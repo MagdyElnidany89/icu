@@ -284,7 +284,7 @@
   function chapterHead(ch) {
     return '<div class="chead"><h1>' + esc(ch.en) + '</h1>' +
       '<span class="ar">' + esc(ch.ar) + '</span>' +
-      '<span class="pages">' + ch.pages + ' صفحة</span></div>';
+      (ch.pages ? '<span class="pages">' + ch.pages + ' صفحة</span>' : '') + '</div>';
   }
 
   function tabsHtml(chId, active) {
@@ -328,6 +328,9 @@
   function homeSub(ch) {
     var C = content(ch.id);
     if (!C) return '';
+    if (C.parts && C.parts.length) {
+      return 'جزئين: ' + C.parts.map(function (p) { return p.en; }).join(' و ');
+    }
     var ex = get('exam.' + ch.id, null);
     var pos = get('cards.' + ch.id + '.pos', 0);
     if (ex && ex.finished && C.exam && C.exam.length) {
@@ -350,7 +353,7 @@
     } else {
       var ready = CHAPTERS.filter(function (c) { return c.ready; }).length;
       html += '<p class="lead">' + (ready === CHAPTERS.length
-        ? 'كل الشباتر جاهزة.'
+        ? (CHAPTERS.length === 1 ? 'شابتر واحد جاهز.' : 'كل الشباتر جاهزة.')
         : (ready ? 'شابتر جاهز من ' + CHAPTERS.length + '. الباقي بيتجهز واحد ورا التاني.'
                  : 'الشباتر لسه بتتجهز. أول ما ينزل شابتر هيظهر هنا.')) + '</p>' +
         '<ul class="chapters">';
@@ -362,7 +365,7 @@
           '<div class="ar">' + esc(ch.ar) + '</div>' +
           (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
           '</div>' +
-          '<div class="meta"><span class="pages">' + ch.pages + ' صفحة</span>' +
+          '<div class="meta">' + (ch.pages ? '<span class="pages">' + ch.pages + ' صفحة</span>' : '') +
           '<span class="badge">' + (ch.ready ? 'جاهز' : 'قريبًا') + '</span></div>' +
           '</a></li>';
       });
@@ -756,6 +759,35 @@
       '<div class="pages-grid">' + grid + '</div>';
   }
 
+  /* ---------------- chapter made of parts ---------------- */
+  function renderParts(ch, C) {
+    setBar(ch.en, true);
+    var html = chapterHead(ch) +
+      '<p class="lead">اختار الجزء.</p>' +
+      '<ul class="chapters">';
+    C.parts.forEach(function (p) {
+      html += '<li><a class="chap ' + (p.ready ? 'ready' : 'soon') + '" href="#/' + ch.id + '/' + p.id + '">' +
+        '<div class="body"><div class="nm">' + esc(p.en) + '</div>' +
+        (p.ar ? '<div class="ar">' + esc(p.ar) + '</div>' : '') +
+        '</div>' +
+        '<div class="meta"><span class="badge">' + (p.ready ? 'جاهز' : 'فاضي') + '</span></div>' +
+        '</a></li>';
+    });
+    html += '</ul>';
+    app.innerHTML = html;
+  }
+
+  function renderPart(ch, C, part) {
+    setBar(part.en + ' · ' + ch.en, true);
+    app.innerHTML = chapterHead(ch) +
+      '<h2 class="sec">' + esc(part.en) + '</h2>' +
+      '<div class="soon-box">' +
+      '<div class="big">0</div>' +
+      '<div class="cap">لسه مفيش محتوى في الجزء ده.</div>' +
+      '</div>' +
+      '<p class="hint">أول ما ينزل محتوى ' + esc(part.en) + '، هيظهر هنا.</p>';
+  }
+
   /* ---------------- coming soon chapter ---------------- */
   function renderSoon(ch) {
     setBar(ch.en, true);
@@ -812,6 +844,13 @@
     var ch = CHAPTERS.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }
     var C = content(ch.id);
+    if (ch.ready && C && C.parts && C.parts.length) {
+      if (!p[1]) { renderParts(ch, C); paintDock(); return; }
+      var part = C.parts.filter(function (x) { return x.id === p[1]; })[0];
+      if (part) renderPart(ch, C, part); else renderNotFound();
+      paintDock();
+      return;
+    }
     if (ch.ready && C) {
       var tab = p[1] || 'lesson';
       if (tab === 'lesson') renderLesson(ch, C);

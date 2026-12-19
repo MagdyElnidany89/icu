@@ -1,5 +1,5 @@
-/* ICU data — empty shell. Add chapters to "chapters" and the
-   matching chapter object here; the app fills in the rest. */
+/* ICU data — chapters and their content. Add to "chapters" and add the matching
+   chapter object here; the app fills in the rest. */
 window.APP_DATA = {
  "app": {
   "id": "icu",
@@ -7,6 +7,30 @@ window.APP_DATA = {
   "subtitle": "مراجعة الشباتر",
   "theme": "#120f37"
  },
- "chapters": [],
- "version": "1.0.0"
+ "chapters": [
+  {
+   "id": "paulmarino",
+   "en": "Paul Marino",
+   "ar": "العناية المركزة",
+   "ready": true
+  }
+ ],
+ "paulmarino": {
+  "id": "paulmarino",
+  "en": "Paul Marino",
+  "ar": "العناية المركزة",
+  "parts": [
+   {
+    "id": "learning",
+    "en": "Learning",
+    "ready": false
+   },
+   {
+    "id": "teaching",
+    "en": "Teaching",
+    "ready": false
+   }
+  ]
+ },
+ "version": "1.1.0"
 };
