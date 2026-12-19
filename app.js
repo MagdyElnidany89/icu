@@ -318,10 +318,7 @@
 
   function installHtml() {
     return '<h2 class="sec">ثبّت التطبيق</h2>' +
-      '<p class="hint">الأندرويد: من قايمة كروم اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>' +
-      'الآيفون: من سفاري، زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>' +
-      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>' +
-      '<p class="hint small">التطبيق بيحفظ مكانك في الكروت وإجابات الامتحان على الجهاز ده، وبيشتغل من غير نت بعد أول فتحة.</p>';
+      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>';
   }
 
   /* ---------------- home ---------------- */
@@ -348,15 +345,10 @@
       '<p>' + esc(APP.subtitle || '') + '</p></div>';
 
     if (!CHAPTERS.length) {
-      html += '<p class="lead">مفيش شباتر هنا لسه.</p>' +
-        emptyBox('شابتر جاهز لحد دلوقتي. أول ما ينزل شابتر، هيظهر هنا بنفس شكل باقي التطبيقات.', '0');
+      html += emptyBox('', '0');
     } else {
       var ready = CHAPTERS.filter(function (c) { return c.ready; }).length;
-      html += '<p class="lead">' + (ready === CHAPTERS.length
-        ? (CHAPTERS.length === 1 ? 'شابتر واحد جاهز.' : 'كل الشباتر جاهزة.')
-        : (ready ? 'شابتر جاهز من ' + CHAPTERS.length + '. الباقي بيتجهز واحد ورا التاني.'
-                 : 'الشباتر لسه بتتجهز. أول ما ينزل شابتر هيظهر هنا.')) + '</p>' +
-        '<ul class="chapters">';
+      html += '<ul class="chapters">';
 
       CHAPTERS.forEach(function (ch) {
         var sub = homeSub(ch);
@@ -783,9 +775,7 @@
       '<h2 class="sec">' + esc(part.en) + '</h2>' +
       '<div class="soon-box">' +
       '<div class="big">0</div>' +
-      '<div class="cap">لسه مفيش محتوى في الجزء ده.</div>' +
-      '</div>' +
-      '<p class="hint">أول ما ينزل محتوى ' + esc(part.en) + '، هيظهر هنا.</p>';
+      '</div>';
   }
 
   /* ---------------- coming soon chapter ---------------- */
