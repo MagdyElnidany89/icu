@@ -424,11 +424,11 @@
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
       '<a class="row" href="' + base + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
-      '<span>' + (C.summary ? C.summary.pages + ' صفحات PDF، عربي' : 'لسه بينزل') + '</span></span><span class="go">‹</span></a>' +
+      '<span>' + (C.summary ? C.summary.pages + ' صفحات PDF، عربي' : 'لسه بينزل') + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="' + base + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
-      '<span>' + esc(cardsSub) + '</span></span><span class="go">‹</span></a>' +
+      '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="' + base + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
-      '<span>' + esc(examSub) + '</span></span><span class="go">‹</span></a>' +
+      '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
       '</div>';
   }
 

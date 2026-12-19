@@ -3,7 +3,7 @@
   "short_name": "ICU",
   "description": "مراجعة شباتر ICU: دروس صوتية، كروت، وامتحانات.",
   "lang": "ar",
-  "dir": "rtl",
+  "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "id": "./",
