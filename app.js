@@ -341,8 +341,7 @@
 
   function renderHome() {
     setBar(APP.name, false);
-    var html = '<div class="hero"><h1>' + esc(APP.name) + '</h1>' +
-      '<p>' + esc(APP.subtitle || '') + '</p></div>';
+    var html = '<div class="hero"><h1>' + esc(APP.name) + '</h1></div>';
 
     if (!CHAPTERS.length) {
       html += emptyBox('', '0');
