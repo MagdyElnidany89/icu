@@ -316,10 +316,6 @@
       '</div></div>';
   }
 
-  function installHtml() {
-    return '<h2 class="sec">ثبّت التطبيق</h2>' +
-      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>';
-  }
 
   /* ---------------- home ---------------- */
   function homeSub(ch) {
@@ -364,9 +360,7 @@
       html += '</ul>';
     }
 
-    html += installHtml();
     app.innerHTML = html;
-    wireInstall();
   }
 
   /* ---------------- chapter: lesson ---------------- */
@@ -800,29 +794,6 @@
       '<a class="primary" href="#/">الرئيسية</a>';
   }
 
-  /* ---------------- install ---------------- */
-  var deferredPrompt = null;
-  window.addEventListener('beforeinstallprompt', function (e) {
-    e.preventDefault();
-    deferredPrompt = e;
-    var b = document.getElementById('installBtn');
-    if (b) b.hidden = false;
-  });
-  window.addEventListener('appinstalled', function () {
-    var b = document.getElementById('installBtn');
-    if (b) b.hidden = true;
-  });
-  function wireInstall() {
-    var b = document.getElementById('installBtn');
-    if (!b) return;
-    if (deferredPrompt) b.hidden = false;
-    b.addEventListener('click', function () {
-      if (!deferredPrompt) return;
-      deferredPrompt.prompt();
-      deferredPrompt = null;
-      b.hidden = true;
-    });
-  }
 
   /* ---------------- boot ---------------- */
   function render() {
