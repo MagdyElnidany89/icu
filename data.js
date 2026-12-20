@@ -149,7 +149,8 @@ window.APP_DATA = {
        "n": 12,
        "topic": "Fever in ICU",
        "length": "27:25",
-       "seconds": 1645
+       "seconds": 1645,
+       "pdf": "pdfs/12-fever-in-icu.pdf"
       },
       {
        "id": "m3-55",
