@@ -43,8 +43,8 @@ window.APP_DATA = {
        "id": "m1-1",
        "n": 1,
        "topic": "AKI",
-       "length": "32:15",
-       "seconds": 1935.28,
+       "length": "45:05",
+       "seconds": 2704.68,
        "src": "audio/renal-01.mp3"
       },
       {
