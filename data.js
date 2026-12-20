@@ -13,7 +13,7 @@ window.APP_DATA = {
    "en": "Paul Marino",
    "ar": "العناية المركزة",
    "ready": true,
-   "badge": "قيد التسجيل"
+   "badge": "جاهز"
   }
  ],
  "paulmarino": {
@@ -37,37 +37,47 @@ window.APP_DATA = {
     {
      "id": "m1",
      "name": "Renal & electrolytes",
-     "status": "progress",
+     "status": "ready",
      "lectures": [
       {
+       "id": "m1-1",
        "n": 1,
        "topic": "AKI",
-       "length": "55:14",
-       "seconds": 3314
+       "length": "32:43",
+       "seconds": 1963,
+       "src": "audio/renal-01.mp3"
       },
       {
+       "id": "m1-2",
        "n": 2,
        "topic": "Osmolarity & Na",
-       "length": "59:40",
-       "seconds": 3580
+       "length": "33:03",
+       "seconds": 1982.68,
+       "src": "audio/renal-02.mp3"
       },
       {
+       "id": "m1-3",
        "n": 3,
        "topic": "Potassium",
-       "length": "51:12",
-       "seconds": 3072
+       "length": "27:58",
+       "seconds": 1677.64,
+       "src": "audio/renal-03.mp3"
       },
       {
+       "id": "m1-4",
        "n": 4,
        "topic": "Mg",
-       "length": "24:16",
-       "seconds": 1456
+       "length": "10:31",
+       "seconds": 630.92,
+       "src": "audio/renal-04.mp3"
       },
       {
+       "id": "m1-5",
        "n": 5,
        "topic": "Calcium & Phosphorus",
-       "length": "38:23",
-       "seconds": 2303
+       "length": "22:21",
+       "seconds": 1340.68,
+       "src": "audio/renal-05.mp3"
       }
      ]
     },
@@ -493,5 +503,20 @@ window.APP_DATA = {
    ]
   }
  },
- "version": "1.2.0"
+ "version": "1.3.0"
 };
+
+/* The player engine builds its players from paulmarino.lessons: the lectures
+   that actually play. Today that is Renal (module 1), five lectures. */
+window.APP_DATA.paulmarino.lessons = window.APP_DATA.paulmarino.learning.modules[0].lectures
+  .filter(function (l) { return !!l.src; })
+  .map(function (l) {
+    return {
+      id: l.id,
+      src: l.src,
+      title: l.topic,
+      desc: 'محاضرة ' + l.n,
+      dur: l.length,
+      hash: '#/paulmarino/learning/m1'
+    };
+  });

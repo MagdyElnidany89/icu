@@ -152,6 +152,21 @@ h2.sec:first-child{margin-top:8px}
 .resume[hidden]{display:none}
 .rbtn{background:transparent; border:1.5px solid rgba(255,210,74,.6); color:var(--gold); border-radius:999px; padding:4px 12px; font-size:14px; font-weight:800; cursor:pointer}
 
+/* ---------- lecture script ---------- */
+.ptext{margin:10px 0 0}
+.ptext summary{
+  cursor:pointer; list-style:none; display:inline-block; color:var(--gold);
+  font-size:15px; font-weight:800; border:1.5px solid rgba(255,210,74,.45);
+  border-radius:999px; padding:5px 14px; text-align:left; unicode-bidi:plaintext;
+}
+.ptext summary::-webkit-details-marker{display:none}
+.ptext summary:focus-visible{outline:3px solid var(--gold); outline-offset:2px; border-radius:999px}
+.ptext .ptxt{
+  margin-top:10px; padding:14px 16px; background:var(--card2); border:1.5px solid var(--line);
+  border-radius:16px; color:var(--txt); font-size:17px; line-height:1.85;
+  white-space:pre-line; text-align:left; unicode-bidi:plaintext;
+}
+
 /* ---------- six questions ---------- */
 .six{list-style:none; margin:10px 0 0; padding:0}
 .six li{

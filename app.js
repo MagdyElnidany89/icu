@@ -77,7 +77,8 @@
     el.playbackRate = rate;
     el.setAttribute('playsinline', '');
     if (mediaHost) mediaHost.appendChild(el);   // stays in the document across routes
-    var p = { id: l.id, chId: chId, lesson: l, el: el, ui: null, resumeAt: null, lastSave: 0 };
+    var p = { id: l.id, chId: chId, lesson: l, el: el, ui: null, resumeAt: null, lastSave: 0,
+      hash: l.hash || null };   // the route its own player lives on
     wire(p);
     return p;
   }
@@ -222,8 +223,10 @@
   function paintDock() {
     var cur = playing();
     var parts = route();
-    var onLesson = cur && parts[0] === cur.chId && (parts.length === 1 || parts[1] === 'lesson');
-    if (cur && !onLesson) {
+    // the dock shows only when the lecture is playing away from its own page
+    var onOwn = cur && (cur.hash ? location.hash === cur.hash
+      : (parts[0] === cur.chId && (parts.length === 1 || parts[1] === 'lesson')));
+    if (cur && !onOwn) {
       dock.hidden = false;
       document.body.classList.add('has-dock');
       dockTitle.textContent = cur.lesson.title;
@@ -245,7 +248,8 @@
 
   dockOpen.addEventListener('click', function () {
     var cur = playing();
-    if (cur && cur.chId) location.hash = '#/' + cur.chId;
+    if (cur && cur.hash) location.hash = cur.hash;
+    else if (cur && cur.chId) location.hash = '#/' + cur.chId;
     else location.hash = '#/';
   });
 
@@ -782,7 +786,7 @@
   // Hours and minutes, kept in separate boxes so the numbers never reorder
   // against the Arabic letters around them.
   function hm(seconds) {
-    var h = Math.floor(seconds / 3600), m = Math.round((seconds % 3600) / 60);
+    var h = Math.floor(seconds / 3600), m = Math.floor((seconds % 3600) / 60);
     if (m === 60) { h += 1; m = 0; }
     var out = [];
     if (h) out.push('<b>' + h + '</b><span>س</span>');
@@ -799,6 +803,15 @@
     return (m.lectures || []).reduce(function (s, l) { return s + (l.seconds || 0); }, 0);
   }
 
+  // The script sits behind a tap, word for word, the same way it does in AMC.
+  function scriptHtml(modId, n) {
+    var S = window.ICU_SCRIPTS || {};
+    var t = S[modId] && S[modId][String(n)];
+    if (!t) return '';
+    return '<details class="ptext"><summary>نص المحاضرة</summary>' +
+      '<div class="ptxt">' + esc(t) + '</div></details>';
+  }
+
   function learningHtml(C, modId) {
     var L = C.learning;
     if (!L || !L.modules || !L.modules.length) return null;
@@ -807,9 +820,24 @@
       var m = L.modules.filter(function (x) { return x.id === modId; })[0];
       if (!m) return null;
       setBar(m.name + ' · Learning', true);
+      var head = '<div class="chead"><h1>' + esc(m.name) + '</h1>' +
+        '<span class="pages">' + lecCount(m.lectures.length) + ' · ' + hm(modSeconds(m)) + '</span></div>';
+
+      // A voiced module plays: one player per lecture, in index order.
+      if (m.status === 'ready') {
+        var all = C.lessons || [];
+        var out = head +
+          '<p class="hint">' + lecCount(m.lectures.length) + '، بالمصري. أول ما تشغّل واحدة، الباقي بيقف لوحده.</p>';
+        m.lectures.forEach(function (l) {
+          var ls = byId(all, l.id);
+          if (!ls) return;
+          out += playerHtml(ls) + scriptHtml(m.id, l.n);
+        });
+        return out;
+      }
+
       var prog = m.status === 'progress';
-      return '<div class="chead"><h1>' + esc(m.name) + '</h1>' +
-        '<span class="pages">' + lecCount(m.lectures.length) + ' · ' + hm(modSeconds(m)) + '</span></div>' +
+      return head +
         '<p class="lead' + (prog ? ' prog' : '') + '">' +
         (prog ? 'قيد التسجيل — المحاضرات هتنزل هنا أول ما تتسجل.' : 'لسه ما بدأش.') + '</p>' +
         '<ul class="lecs">' + m.lectures.map(function (l) {
@@ -826,12 +854,13 @@
       '<span class="pages">' + lecCount(total) + ' · ' + hm(secs) + '</span></div>' +
       '<ul class="chapters">';
     L.modules.forEach(function (m) {
+      var ready = m.status === 'ready';
       var prog = m.status === 'progress';
-      html += '<li><a class="chap ' + (prog ? 'ready' : 'soon') + '" href="#/' + C.id + '/learning/' + m.id + '">' +
+      html += '<li><a class="chap ' + (ready ? 'ready' : 'soon') + '" href="#/' + C.id + '/learning/' + m.id + '">' +
         '<div class="body"><div class="nm">' + esc(m.name) + '</div>' +
         '<div class="sub">' + hm(modSeconds(m)) + '</div></div>' +
         '<div class="meta"><span class="pages">' + lecCount(m.lectures.length) + '</span>' +
-        '<span class="badge">' + (prog ? 'قيد التسجيل' : 'لسه ما بدأش') + '</span></div>' +
+        '<span class="badge">' + (ready ? 'جاهز' : prog ? 'قيد التسجيل' : 'لسه ما بدأش') + '</span></div>' +
         '</a></li>';
     });
     html += '</ul>';
@@ -888,7 +917,7 @@
       if (part) {
         if (part.id === 'learning' && C.learning) {
           var lhtml = learningHtml(C, p[2]);
-          if (lhtml) app.innerHTML = lhtml; else renderNotFound();
+          if (lhtml) { app.innerHTML = lhtml; mountPlayers(ch.id); } else renderNotFound();
         } else {
           renderPart(ch, C, part);
         }
