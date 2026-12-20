@@ -169,19 +169,22 @@ window.APP_DATA = {
        "n": 13,
        "topic": "Lactic acidosis",
        "length": "18:32",
-       "seconds": 1112
+       "seconds": 1112,
+       "pdf": "pdfs/13-lactic-acidosis.pdf"
       },
       {
        "n": 14,
        "topic": "DKA",
        "length": "30:35",
-       "seconds": 1835
+       "seconds": 1835,
+       "pdf": "pdfs/14-dka.pdf"
       },
       {
        "n": 15,
        "topic": "Met. Alkalosis",
        "length": "15:42",
-       "seconds": 942
+       "seconds": 942,
+       "pdf": "pdfs/15-metabolic-alkalosis.pdf"
       },
       {
        "n": 16,
@@ -501,7 +504,8 @@ window.APP_DATA = {
        "n": 11,
        "topic": "Thermoregulatory disorders",
        "length": "33:21",
-       "seconds": 2001
+       "seconds": 2001,
+       "pdf": "pdfs/11-thermoregulatory.pdf"
       },
       {
        "n": 60,
