@@ -789,7 +789,13 @@
     var h = Math.floor(seconds / 3600), m = Math.floor((seconds % 3600) / 60);
     if (m === 60) { h += 1; m = 0; }
     var out = [];
-    if (h) out.push('<b>' + h + '</b><span>س</span>');
+    // under an hour, the exact minutes and seconds are worth keeping
+    if (!h) {
+      var s = Math.round(seconds - m * 60);
+      if (s === 60) { m += 1; s = 0; }
+      return '<span class="hm"><b>' + m + '</b><span>:</span><b>' + (s < 10 ? '0' + s : s) + '</b></span>';
+    }
+    out.push('<b>' + h + '</b><span>س</span>');
     out.push('<b>' + (m < 10 ? '0' + m : m) + '</b><span>د</span>');
     return '<span class="hm">' + out.join('') + '</span>';
   }
@@ -801,6 +807,20 @@
   }
   function modSeconds(m) {
     return (m.lectures || []).reduce(function (s, l) { return s + (l.seconds || 0); }, 0);
+  }
+  // How much of a module is voiced. A module that is only part recorded shows
+  // "1 من 3" and no length, because a total would mix real audio with index
+  // figures that describe a recording nobody has.
+  function voicedCount(m) {
+    return (m.lectures || []).filter(function (l) { return !!l.src; }).length;
+  }
+  function modCount(m) {
+    var n = (m.lectures || []).length, v = voicedCount(m);
+    return (v > 0 && v < n) ? v + ' من ' + n : lecCount(n);
+  }
+  function modSub(m) {
+    var n = (m.lectures || []).length, v = voicedCount(m);
+    return (v > 0 && v < n) ? '' : hm(modSeconds(m));
   }
 
   // The script sits behind a tap, word for word, the same way it does in AMC.
@@ -823,19 +843,30 @@
       var m = L.modules.filter(function (x) { return x.id === modId; })[0];
       if (!m) return null;
       setBar(m.name + ' · Learning', true);
+      var all = C.lessons || [];
+      var sub = modSub(m);
       var head = '<div class="chead"><h1>' + esc(m.name) + '</h1>' +
-        '<span class="pages">' + lecCount(m.lectures.length) + ' · ' + hm(modSeconds(m)) + '</span></div>';
+        '<span class="pages">' + modCount(m) + (sub ? ' · ' + sub : '') + '</span></div>';
+      var voiced = m.lectures.filter(function (l) { return !!byId(all, l.id); });
+      var rest = m.lectures.filter(function (l) { return !byId(all, l.id); });
 
-      // A voiced module plays: one player per lecture, in index order.
-      if (m.status === 'ready') {
-        var all = C.lessons || [];
-        var out = head +
-          '<p class="hint">' + lecCount(m.lectures.length) + '، بالمصري. أول ما تشغّل واحدة، الباقي بيقف لوحده.</p>';
-        m.lectures.forEach(function (l) {
-          var ls = byId(all, l.id);
-          if (!ls) return;
-          out += playerHtml(ls) + scriptHtml(m.id, l.n);
+      // A voiced lecture plays: one player per lecture, in index order.
+      if (voiced.length) {
+        var out = head;
+        if (!rest.length) {
+          out += '<p class="hint">' + lecCount(m.lectures.length) + '، بالمصري. أول ما تشغّل واحدة، الباقي بيقف لوحده.</p>';
+        }
+        voiced.forEach(function (l) {
+          out += playerHtml(byId(all, l.id)) + scriptHtml(m.id, l.n);
         });
+        if (rest.length) {
+          out += '<h2 class="sec">لسه ما بدأش</h2>' +
+            '<ul class="lecs">' + rest.map(function (l) {
+              return '<li><span class="ln">' + l.n + '</span>' +
+                '<span class="lt">' + esc(l.topic) + '</span>' +
+                '<span class="ld">' + esc(l.length) + '</span></li>';
+            }).join('') + '</ul>';
+        }
         return out;
       }
 
@@ -860,10 +891,11 @@
     L.modules.forEach(function (m) {
       var ready = m.status === 'ready';
       var prog = m.status === 'progress';
+      var sub = modSub(m);
       html += '<li><a class="chap ' + (ready ? 'ready' : 'soon') + '" href="#/' + C.id + '/learning/' + m.id + '">' +
         '<div class="body"><div class="nm">' + esc(m.name) + '</div>' +
-        '<div class="sub">' + hm(modSeconds(m)) + '</div></div>' +
-        '<div class="meta"><span class="pages">' + lecCount(m.lectures.length) + '</span>' +
+        (sub ? '<div class="sub">' + sub + '</div>' : '') + '</div>' +
+        '<div class="meta"><span class="pages">' + modCount(m) + '</span>' +
         '<span class="badge">' + (ready ? 'جاهز' : prog ? 'قيد التسجيل' : 'لسه ما بدأش') + '</span></div>' +
         '</a></li>';
     });

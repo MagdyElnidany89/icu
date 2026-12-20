@@ -117,29 +117,31 @@ window.APP_DATA = {
        "length": "13:52",
        "seconds": 831.96,
        "src": "audio/gastro-09.mp3"
-      },
-      {
-       "id": "m2-10",
-       "n": 10,
-       "topic": "UTI in the ICU",
-       "length": "9:33",
-       "seconds": 573.24,
-       "src": "audio/gastro-10.mp3"
       }
      ]
     },
     {
      "id": "m3",
      "name": "Infection",
-     "status": "none",
+     "status": "progress",
      "lectures": [
       {
+       "id": "m3-10",
+       "n": 10,
+       "topic": "UTI in the ICU",
+       "length": "9:33",
+       "seconds": 573.24,
+       "src": "audio/gastro-10.mp3"
+      },
+      {
+       "id": "m3-12",
        "n": 12,
        "topic": "Fever in ICU",
        "length": "27:25",
        "seconds": 1645
       },
       {
+       "id": "m3-55",
        "n": 55,
        "topic": "Antibiotics",
        "length": "85:13",
@@ -513,7 +515,7 @@ window.APP_DATA = {
    ]
   }
  },
- "version": "1.4.0"
+ "version": "1.5.0"
 };
 
 /* The player engine builds its players from paulmarino.lessons: every lecture
