@@ -849,9 +849,10 @@
 
     setBar('Learning · ' + C.en, true);
     var total = L.modules.reduce(function (s, m) { return s + m.lectures.length; }, 0);
-    var secs = L.modules.reduce(function (s, m) { return s + modSeconds(m); }, 0);
+    // only the count: the modules hold a mix of voiced lengths and source-lecture
+    // lengths, so a total here would not mean anything exact
     var html = '<div class="chead"><h1>Learning</h1><span class="ar">المحاضرات</span>' +
-      '<span class="pages">' + lecCount(total) + ' · ' + hm(secs) + '</span></div>' +
+      '<span class="pages">' + lecCount(total) + '</span></div>' +
       '<ul class="chapters">';
     L.modules.forEach(function (m) {
       var ready = m.status === 'ready';
