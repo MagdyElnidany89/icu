@@ -14,6 +14,22 @@ window.APP_DATA = {
    "ar": "العناية المركزة",
    "ready": true,
    "badge": "جاهز"
+  },
+  {
+   "id": "echo",
+   "en": "ECHO",
+   "ar": "الإيكو",
+   "ready": true,
+   "badge": "جاهز",
+   "sub": "Tips and tricks · ٢١ جزء"
+  },
+  {
+   "id": "clinic",
+   "en": "Clinic",
+   "ar": "العيادة",
+   "ready": true,
+   "badge": "فاضي",
+   "sub": "مستنية الروشيتات"
   }
  ],
  "paulmarino": {
@@ -30,28 +46,8 @@ window.APP_DATA = {
     "id": "teaching",
     "en": "Teaching",
     "ready": false
-   },
-   {
-    "id": "clinic",
-    "en": "Clinic",
-    "ar": "العيادة",
-    "ready": true
    }
   ],
-  "clinic": {
-   "id": "clinic",
-   "en": "Clinic",
-   "ar": "العيادة",
-   "sections": [
-    {
-     "id": "echo",
-     "en": "ECHO",
-     "ar": "الإيكو",
-     "ready": true,
-     "sub": "Tips and tricks · 16 جزء"
-    }
-   ]
-  },
   "learning": {
    "modules": [
     {
