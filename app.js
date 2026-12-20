@@ -271,14 +271,21 @@
 
   function parentHash() {
     var p = route();
+    if (!p.length) return '#/';
+    if (p.length > 2) return '#/' + p[0] + '/' + p[1];   // a module belongs to its part
     if (p.length > 1) return '#/' + p[0];
     return '#/';
   }
 
-  barBack.addEventListener('click', function () { nav(parentHash()); });
+  // The in-app back does exactly what the phone's back gesture does.
+  var navCount = 0;
+  barBack.addEventListener('click', function () {
+    if (navCount > 0) history.back();
+    else nav(parentHash());
+  });
   barHome.addEventListener('click', function () { nav('#/'); });
 
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', function () { navCount++; render(); });
 
   /* ---------------- shared fragments ---------------- */
   function chapterHead(ch) {
@@ -353,7 +360,7 @@
           (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
           '</div>' +
           '<div class="meta">' + (ch.pages ? '<span class="pages">' + ch.pages + ' صفحة</span>' : '') +
-          '<span class="badge">' + (ch.ready ? 'جاهز' : 'قريبًا') + '</span></div>' +
+          '<span class="badge">' + esc(ch.badge || (ch.ready ? 'جاهز' : 'قريبًا')) + '</span></div>' +
           '</a></li>';
       });
 
@@ -771,6 +778,77 @@
       '</div>';
   }
 
+  /* ---------------- Paul Marino: the lecture library ---------------- */
+  // Hours and minutes, kept in separate boxes so the numbers never reorder
+  // against the Arabic letters around them.
+  function hm(seconds) {
+    var h = Math.floor(seconds / 3600), m = Math.round((seconds % 3600) / 60);
+    if (m === 60) { h += 1; m = 0; }
+    var out = [];
+    if (h) out.push('<b>' + h + '</b><span>س</span>');
+    out.push('<b>' + (m < 10 ? '0' + m : m) + '</b><span>د</span>');
+    return '<span class="hm">' + out.join('') + '</span>';
+  }
+  function lecCount(n) {
+    if (n === 1) return 'محاضرة واحدة';
+    if (n === 2) return 'محاضرتين';
+    if (n >= 3 && n <= 10) return n + ' محاضرات';
+    return n + ' محاضرة';
+  }
+  function modSeconds(m) {
+    return (m.lectures || []).reduce(function (s, l) { return s + (l.seconds || 0); }, 0);
+  }
+
+  function learningHtml(C, modId) {
+    var L = C.learning;
+    if (!L || !L.modules || !L.modules.length) return null;
+
+    if (modId) {
+      var m = L.modules.filter(function (x) { return x.id === modId; })[0];
+      if (!m) return null;
+      setBar(m.name + ' · Learning', true);
+      var prog = m.status === 'progress';
+      return '<div class="chead"><h1>' + esc(m.name) + '</h1>' +
+        '<span class="pages">' + lecCount(m.lectures.length) + ' · ' + hm(modSeconds(m)) + '</span></div>' +
+        '<p class="lead' + (prog ? ' prog' : '') + '">' +
+        (prog ? 'قيد التسجيل — المحاضرات هتنزل هنا أول ما تتسجل.' : 'لسه ما بدأش.') + '</p>' +
+        '<ul class="lecs">' + m.lectures.map(function (l) {
+          return '<li><span class="ln">' + l.n + '</span>' +
+            '<span class="lt">' + esc(l.topic) + '</span>' +
+            '<span class="ld">' + esc(l.length) + '</span></li>';
+        }).join('') + '</ul>';
+    }
+
+    setBar('Learning · ' + C.en, true);
+    var total = L.modules.reduce(function (s, m) { return s + m.lectures.length; }, 0);
+    var secs = L.modules.reduce(function (s, m) { return s + modSeconds(m); }, 0);
+    var html = '<div class="chead"><h1>Learning</h1><span class="ar">المحاضرات</span>' +
+      '<span class="pages">' + lecCount(total) + ' · ' + hm(secs) + '</span></div>' +
+      '<ul class="chapters">';
+    L.modules.forEach(function (m) {
+      var prog = m.status === 'progress';
+      html += '<li><a class="chap ' + (prog ? 'ready' : 'soon') + '" href="#/' + C.id + '/learning/' + m.id + '">' +
+        '<div class="body"><div class="nm">' + esc(m.name) + '</div>' +
+        '<div class="sub">' + hm(modSeconds(m)) + '</div></div>' +
+        '<div class="meta"><span class="pages">' + lecCount(m.lectures.length) + '</span>' +
+        '<span class="badge">' + (prog ? 'قيد التسجيل' : 'لسه ما بدأش') + '</span></div>' +
+        '</a></li>';
+    });
+    html += '</ul>';
+
+    if (L.extras && L.extras.length) {
+      var exSecs = L.extras.reduce(function (s, e) { return s + (e.seconds || 0); }, 0);
+      html += '<h2 class="sec">زيادات</h2>' +
+        '<p class="hint">' + lecCount(L.extras.length) + ' برّه الترقيم · ' + hm(exSecs) + '</p>' +
+        '<ul class="lecs">' + L.extras.map(function (e) {
+          return '<li><span class="ln">+</span>' +
+            '<span class="lt">' + esc(e.topic) + '</span>' +
+            '<span class="ld">' + esc(e.length) + '</span></li>';
+        }).join('') + '</ul>';
+    }
+    return html;
+  }
+
   /* ---------------- coming soon chapter ---------------- */
   function renderSoon(ch) {
     setBar(ch.en, true);
@@ -807,7 +885,14 @@
     if (ch.ready && C && C.parts && C.parts.length) {
       if (!p[1]) { renderParts(ch, C); paintDock(); return; }
       var part = C.parts.filter(function (x) { return x.id === p[1]; })[0];
-      if (part) renderPart(ch, C, part); else renderNotFound();
+      if (part) {
+        if (part.id === 'learning' && C.learning) {
+          var lhtml = learningHtml(C, p[2]);
+          if (lhtml) app.innerHTML = lhtml; else renderNotFound();
+        } else {
+          renderPart(ch, C, part);
+        }
+      } else renderNotFound();
       paintDock();
       return;
     }
@@ -825,6 +910,18 @@
   }
 
   if (!location.hash) location.replace(location.pathname + location.search + '#/');
+
+  (function seedHistory() {
+    var p = route();
+    if (!p.length) return;
+    var parent = parentHash();
+    if (!parent || parent === location.hash) return;
+    try {
+      history.replaceState(null, '', parent);
+      history.pushState(null, '', '#/' + p.join('/'));
+    } catch (e) {}
+  })();
+
   render();
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
