@@ -333,7 +333,9 @@
     var C = content(ch.id);
     if (!C) return '';
     if (C.parts && C.parts.length) {
-      return 'جزئين: ' + C.parts.map(function (p) { return p.en; }).join(' و ');
+      var n = C.parts.length;
+      var head = n === 2 ? 'جزئين' : (n === 3 ? 'تلات أجزاء' : n + ' أجزاء');
+      return head + ': ' + C.parts.map(function (p) { return p.en; }).join(' و ');
     }
     var ex = get('exam.' + ch.id, null);
     var pos = get('cards.' + ch.id + '.pos', 0);
@@ -925,6 +927,71 @@
     return html;
   }
 
+
+  /* ---------------- Paul Marino: Clinic ---------------- */
+  // Clinic is the practical part: a container of sections, the first of them ECHO.
+  // ECHO is a dialogue, so it reads as speech blocks, one part per page, with the
+  // contents list as the way in.
+  function clinicHtml(C, secId, partId) {
+    var K = C.clinic;
+    if (!K || !K.sections || !K.sections.length) return null;
+
+    if (!secId) {
+      setBar('Clinic · ' + C.en, true);
+      var list = '<div class="chead"><h1>Clinic</h1><span class="ar">العيادة</span></div>' +
+        '<p class="lead">الجزء العملي: اللي بيتعمل بالإيد في الشيفت.</p>' +
+        '<ul class="chapters">';
+      K.sections.forEach(function (s) {
+        list += '<li><a class="chap ' + (s.ready ? 'ready' : 'soon') + '" href="#/' + C.id + '/clinic/' + s.id + '">' +
+          '<div class="body"><div class="nm">' + esc(s.en) + '</div>' +
+          (s.ar ? '<div class="ar">' + esc(s.ar) + '</div>' : '') +
+          (s.sub ? '<div class="sub">' + esc(s.sub) + '</div>' : '') +
+          '</div><div class="meta"><span class="badge">' + (s.ready ? 'جاهز' : 'فاضي') + '</span></div></a></li>';
+      });
+      list += '</ul>';
+      return list;
+    }
+
+    var E = window.ECHO;
+    if (secId !== 'echo' || !E) return null;
+
+    if (!partId) {
+      setBar('ECHO · Clinic', true);
+      var out = '<div class="chead"><h1>ECHO</h1><span class="ar">' + esc(E.ar) + '</span>' +
+        '<span class="pages">' + E.sections.length + ' جزء</span></div>' +
+        '<p class="lead">' + esc(E.title) + '</p>' +
+        E.intro.map(function (p) { return '<p class="ep">' + p + '</p>'; }).join('') +
+        '<h2 class="sec">المحتوى</h2><ul class="chapters">';
+      E.sections.forEach(function (s) {
+        out += '<li><a class="chap ready" href="#/' + C.id + '/clinic/echo/' + s.id + '">' +
+          '<div class="body"><div class="enm">' + s.title + '</div></div>' +
+          '<div class="meta"><span class="pages">' + esc(s.n) + '</span></div></a></li>';
+      });
+      out += '</ul>';
+      if (E.source && E.source.length) {
+        out += '<h2 class="sec">المصدر</h2>' +
+          E.source.map(function (p) { return '<p class="ep small">' + p + '</p>'; }).join('');
+      }
+      return out;
+    }
+
+    var idx = -1;
+    E.sections.forEach(function (x, i) { if (x.id === partId) idx = i; });
+    if (idx < 0) return null;
+    var sec = E.sections[idx];
+    setBar('ECHO · ' + sec.n, true);
+    var page = '<p class="crumb"><a href="#/' + C.id + '/clinic/echo">‹ المحتوى</a></p>' +
+      '<div class="chead"><h1 class="enm">' + sec.title + '</h1>' +
+      '<span class="pages">' + esc(sec.n) + ' من ' + E.sections.length + '</span></div>' +
+      '<div class="echo-part">' + sec.html + '</div>';
+    var prev = E.sections[idx - 1], next = E.sections[idx + 1];
+    page += '<div class="pn">' +
+      (prev ? '<a class="primary" href="#/' + C.id + '/clinic/echo/' + prev.id + '">السابق</a>' : '<span></span>') +
+      (next ? '<a class="primary" href="#/' + C.id + '/clinic/echo/' + next.id + '">التالي</a>' : '<span></span>') +
+      '</div>';
+    return page;
+  }
+
   /* ---------------- coming soon chapter ---------------- */
   function renderSoon(ch) {
     setBar(ch.en, true);
@@ -965,6 +1032,9 @@
         if (part.id === 'learning' && C.learning) {
           var lhtml = learningHtml(C, p[2]);
           if (lhtml) { app.innerHTML = lhtml; mountPlayers(ch.id); } else renderNotFound();
+        } else if (part.id === 'clinic' && C.clinic) {
+          var chtml = clinicHtml(C, p[2], p[3]);
+          if (chtml) app.innerHTML = chtml; else renderNotFound();
         } else {
           renderPart(ch, C, part);
         }

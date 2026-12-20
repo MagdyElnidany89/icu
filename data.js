@@ -30,8 +30,28 @@ window.APP_DATA = {
     "id": "teaching",
     "en": "Teaching",
     "ready": false
+   },
+   {
+    "id": "clinic",
+    "en": "Clinic",
+    "ar": "العيادة",
+    "ready": true
    }
   ],
+  "clinic": {
+   "id": "clinic",
+   "en": "Clinic",
+   "ar": "العيادة",
+   "sections": [
+    {
+     "id": "echo",
+     "en": "ECHO",
+     "ar": "الإيكو",
+     "ready": true,
+     "sub": "Tips and tricks · 16 جزء"
+    }
+   ]
+  },
   "learning": {
    "modules": [
     {
@@ -531,7 +551,7 @@ window.APP_DATA = {
    ]
   }
  },
- "version": "1.5.0"
+ "version": "1.6.0"
 };
 
 /* The player engine builds its players from paulmarino.lessons: every lecture

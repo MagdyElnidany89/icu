@@ -346,3 +346,24 @@ h2.sec:first-child{margin-top:8px}
 .pages,.badge,.tab,.primary,.ghost,.docktitle,.cbar span,.times,.resume .rtext{
   unicode-bidi:plaintext;
 }
+
+/* ---------- Clinic: ECHO dialogue ----------
+   The layout is left to right, so every block sits flush left, and each line
+   takes its own direction (plaintext) so the Arabic reads right to left and the
+   English terms and punctuation land where they belong on a phone. */
+.crumb{margin:2px 0 10px; font-size:15px}
+.crumb a{color:var(--muted); text-decoration:none}
+.chead h1.enm{direction:rtl; unicode-bidi:plaintext; text-align:left; font-size:21px; line-height:1.5}
+.chap .enm{font-size:17.5px; font-weight:700; line-height:1.55; unicode-bidi:plaintext; text-align:left}
+.ep{unicode-bidi:plaintext; text-align:left; margin:0 0 13px; font-size:17px; line-height:1.85}
+.ep.small{font-size:15.5px; color:var(--muted)}
+.echo-part{margin-top:4px}
+.esh{unicode-bidi:plaintext; text-align:left; font-size:18.5px; font-weight:800; color:var(--gold);
+     margin:24px 0 10px; line-height:1.5}
+.esh:first-child{margin-top:8px}
+.dlg{unicode-bidi:plaintext; text-align:left; margin:0 0 10px; padding:11px 13px; border-radius:14px;
+     background:var(--card2); border:1.5px solid var(--line); font-size:17.5px; line-height:1.85}
+.dlg b{color:var(--gold); font-weight:800}
+.dlg.doc{background:var(--card); border-inline-start:3px solid var(--gold)}
+.pn{display:flex; gap:12px; margin:24px 0 6px}
+.pn .primary{flex:1; margin:0; text-align:center}

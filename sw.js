@@ -1,10 +1,10 @@
 /* ICU — app shell cache: network first, cache only when the network fails.
    Audio and the PDF stay on the network (range requests). */
-var CACHE = 'icu-v21';
+var CACHE = 'icu-v22';
 var PREFIX = 'icu-';
 
 var SHELL = [
-  './', './index.html', './styles.css', './app.js', './data.js', './renal-scripts.js', './gastro-scripts.js', './manifest.json',
+  './', './index.html', './styles.css', './app.js', './data.js', './renal-scripts.js', './gastro-scripts.js', './echo.js', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './icons/favicon-32.png'
 ];
