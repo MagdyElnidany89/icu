@@ -181,6 +181,14 @@ h2.sec:first-child{margin-top:8px}
 .ptxt.md th,.ptxt.md td{border:1.5px solid var(--line); padding:7px 8px; text-align:left; unicode-bidi:plaintext; vertical-align:top}
 .ptxt.md th{background:rgba(255,210,74,.12); color:var(--gold); font-weight:800}
 
+/* the topic's text from the book, once its PDF exists */
+.pdfbtn{
+  display:inline-flex; align-items:center; gap:8px; margin:10px 0 0; text-decoration:none;
+  color:var(--gold); font-size:15px; font-weight:800; border:1.5px solid rgba(255,210,74,.45);
+  border-radius:999px; padding:5px 14px; text-align:left; unicode-bidi:plaintext;
+}
+.pdfbtn:focus-visible{outline:3px solid var(--gold); outline-offset:2px}
+
 /* ---------- six questions ---------- */
 .six{list-style:none; margin:10px 0 0; padding:0}
 .six li{

@@ -837,6 +837,14 @@
       '<div class="ptxt' + (plain ? '' : ' md') + '">' + (plain ? esc(t) : t.h) + '</div></details>';
   }
 
+  // The topic's own text from the book, once the PDF exists. Nothing at all
+  // where there is none: no empty slot, no placeholder.
+  function pdfHtml(l) {
+    if (!l || !l.pdf) return '';
+    return '<a class="pdfbtn" href="' + esc(l.pdf) + '" target="_blank" rel="noopener">' +
+      '<span class="ic">' + ICONS.doc + '</span>نص الكتاب (PDF)</a>';
+  }
+
   function learningHtml(C, modId) {
     var L = C.learning;
     if (!L || !L.modules || !L.modules.length) return null;
@@ -859,7 +867,8 @@
           out += '<p class="hint">' + lecCount(m.lectures.length) + '، بالمصري. أول ما تشغّل واحدة، الباقي بيقف لوحده.</p>';
         }
         voiced.forEach(function (l) {
-          out += playerHtml(byId(all, l.id)) + scriptHtml(m.id, l.n);
+          var ls = byId(all, l.id);
+          out += playerHtml(ls) + scriptHtml(m.id, l.n) + pdfHtml(ls);
         });
         if (rest.length) {
           out += '<h2 class="sec">لسه ما بدأش</h2>' +

@@ -530,6 +530,7 @@ window.APP_DATA.paulmarino.learning.modules.forEach(function (m) {
       title: l.topic,
       desc: 'محاضرة ' + l.n,
       dur: l.length,
+      pdf: l.pdf || null,
       hash: '#/paulmarino/learning/' + m.id
     });
   });
