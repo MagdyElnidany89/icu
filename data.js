@@ -51,8 +51,8 @@ window.APP_DATA = {
        "id": "m1-2",
        "n": 2,
        "topic": "Osmolarity & Na",
-       "length": "33:03",
-       "seconds": 1982.68,
+       "length": "38:36",
+       "seconds": 2316.32,
        "src": "audio/renal-02.mp3"
       },
       {
