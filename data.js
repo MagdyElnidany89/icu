@@ -45,7 +45,8 @@ window.APP_DATA = {
        "topic": "AKI",
        "length": "45:05",
        "seconds": 2704.68,
-       "src": "audio/renal-01.mp3"
+       "src": "audio/renal-01.mp3",
+       "pdf": "pdfs/01-aki.pdf"
       },
       {
        "id": "m1-2",
@@ -53,7 +54,8 @@ window.APP_DATA = {
        "topic": "Osmolarity & Na",
        "length": "38:36",
        "seconds": 2316.32,
-       "src": "audio/renal-02.mp3"
+       "src": "audio/renal-02.mp3",
+       "pdf": "pdfs/02-osmolarity-sodium.pdf"
       },
       {
        "id": "m1-3",
@@ -61,7 +63,8 @@ window.APP_DATA = {
        "topic": "Potassium",
        "length": "32:30",
        "seconds": 1950.32,
-       "src": "audio/renal-03.mp3"
+       "src": "audio/renal-03.mp3",
+       "pdf": "pdfs/03-potassium.pdf"
       },
       {
        "id": "m1-4",
@@ -69,7 +72,8 @@ window.APP_DATA = {
        "topic": "Mg",
        "length": "11:33",
        "seconds": 692.96,
-       "src": "audio/renal-04.mp3"
+       "src": "audio/renal-04.mp3",
+       "pdf": "pdfs/04-magnesium.pdf"
       },
       {
        "id": "m1-5",
@@ -77,7 +81,8 @@ window.APP_DATA = {
        "topic": "Calcium & Phosphorus",
        "length": "24:19",
        "seconds": 1458.96,
-       "src": "audio/renal-05.mp3"
+       "src": "audio/renal-05.mp3",
+       "pdf": "pdfs/05-calcium-phosphorus.pdf"
       }
      ]
     },
@@ -100,7 +105,8 @@ window.APP_DATA = {
        "topic": "Liver failure, SBP and HRS",
        "length": "10:50",
        "seconds": 650.16,
-       "src": "audio/gastro-07.mp3"
+       "src": "audio/gastro-07.mp3",
+       "pdf": "pdfs/07-liver-failure-sbp-hrs.pdf"
       },
       {
        "id": "m2-8",
@@ -108,7 +114,8 @@ window.APP_DATA = {
        "topic": "Hepatic encephalopathy",
        "length": "14:54",
        "seconds": 893.8,
-       "src": "audio/gastro-08.mp3"
+       "src": "audio/gastro-08.mp3",
+       "pdf": "pdfs/08-hepatic-encephalopathy.pdf"
       },
       {
        "id": "m2-9",
@@ -116,7 +123,8 @@ window.APP_DATA = {
        "topic": "Abdominal infections",
        "length": "13:52",
        "seconds": 831.96,
-       "src": "audio/gastro-09.mp3"
+       "src": "audio/gastro-09.mp3",
+       "pdf": "pdfs/09-abdominal-infections.pdf"
       }
      ]
     },
@@ -132,7 +140,8 @@ window.APP_DATA = {
        "length": "9:33",
        "seconds": 573.24,
        "idx": 957,
-       "src": "audio/gastro-10.mp3"
+       "src": "audio/gastro-10.mp3",
+       "pdf": "pdfs/10-uti.pdf"
       },
       {
        "id": "m3-12",
