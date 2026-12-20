@@ -97,7 +97,8 @@ window.APP_DATA = {
        "topic": "Acute Pancreatitis",
        "length": "19:22",
        "seconds": 1161.56,
-       "src": "audio/gastro-06.mp3"
+       "src": "audio/gastro-06.mp3",
+       "pdf": "pdfs/06-pancreatitis.pdf"
       },
       {
        "id": "m2-7",
