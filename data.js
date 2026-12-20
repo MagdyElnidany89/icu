@@ -21,7 +21,7 @@ window.APP_DATA = {
    "ar": "الإيكو",
    "ready": true,
    "badge": "جاهز",
-   "sub": "Tips and tricks · ٤٠ جزء"
+   "sub": "Tips and tricks · ٤٤ جزء"
   },
   {
    "id": "clinic",
