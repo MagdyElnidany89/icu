@@ -43,8 +43,8 @@ window.APP_DATA = {
        "id": "m1-1",
        "n": 1,
        "topic": "AKI",
-       "length": "32:43",
-       "seconds": 1963,
+       "length": "32:15",
+       "seconds": 1935.28,
        "src": "audio/renal-01.mp3"
       },
       {
@@ -84,31 +84,47 @@ window.APP_DATA = {
     {
      "id": "m2",
      "name": "Gastro / liver",
-     "status": "none",
+     "status": "ready",
      "lectures": [
       {
+       "id": "m2-6",
        "n": 6,
-       "topic": "Pancreatitis",
-       "length": "24:48",
-       "seconds": 1488
+       "topic": "Acute Pancreatitis",
+       "length": "19:22",
+       "seconds": 1161.56,
+       "src": "audio/gastro-06.mp3"
       },
       {
+       "id": "m2-7",
        "n": 7,
-       "topic": "Liver failure, SBP & HRS",
-       "length": "15:36",
-       "seconds": 936
+       "topic": "Liver failure, SBP and HRS",
+       "length": "10:50",
+       "seconds": 650.16,
+       "src": "audio/gastro-07.mp3"
       },
       {
+       "id": "m2-8",
        "n": 8,
        "topic": "Hepatic encephalopathy",
-       "length": "24:00",
-       "seconds": 1440
+       "length": "14:54",
+       "seconds": 893.8,
+       "src": "audio/gastro-08.mp3"
       },
       {
+       "id": "m2-9",
        "n": 9,
-       "topic": "Abd. infections",
-       "length": "28:17",
-       "seconds": 1697
+       "topic": "Abdominal infections",
+       "length": "13:52",
+       "seconds": 831.96,
+       "src": "audio/gastro-09.mp3"
+      },
+      {
+       "id": "m2-10",
+       "n": 10,
+       "topic": "UTI in the ICU",
+       "length": "9:33",
+       "seconds": 573.24,
+       "src": "audio/gastro-10.mp3"
       }
      ]
     },
@@ -117,12 +133,6 @@ window.APP_DATA = {
      "name": "Infection",
      "status": "none",
      "lectures": [
-      {
-       "n": 10,
-       "topic": "UTI",
-       "length": "15:57",
-       "seconds": 957
-      },
       {
        "n": 12,
        "topic": "Fever in ICU",
@@ -503,20 +513,21 @@ window.APP_DATA = {
    ]
   }
  },
- "version": "1.3.0"
+ "version": "1.4.0"
 };
 
-/* The player engine builds its players from paulmarino.lessons: the lectures
-   that actually play. Today that is Renal (module 1), five lectures. */
-window.APP_DATA.paulmarino.lessons = window.APP_DATA.paulmarino.learning.modules[0].lectures
-  .filter(function (l) { return !!l.src; })
-  .map(function (l) {
-    return {
+/* The player engine builds its players from paulmarino.lessons: every lecture
+   that actually plays, module by module. */
+window.APP_DATA.paulmarino.lessons = [];
+window.APP_DATA.paulmarino.learning.modules.forEach(function (m) {
+  m.lectures.filter(function (l) { return !!l.src; }).forEach(function (l) {
+    window.APP_DATA.paulmarino.lessons.push({
       id: l.id,
       src: l.src,
       title: l.topic,
       desc: 'محاضرة ' + l.n,
       dur: l.length,
-      hash: '#/paulmarino/learning/m1'
-    };
+      hash: '#/paulmarino/learning/' + m.id
+    });
   });
+});

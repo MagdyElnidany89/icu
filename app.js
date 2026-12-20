@@ -804,12 +804,15 @@
   }
 
   // The script sits behind a tap, word for word, the same way it does in AMC.
+  // A script is either plain voiced text (renal) or markdown already rendered to
+  // HTML when the app was built (gastro); the rendered one goes in as it is.
   function scriptHtml(modId, n) {
     var S = window.ICU_SCRIPTS || {};
     var t = S[modId] && S[modId][String(n)];
     if (!t) return '';
+    var plain = typeof t === 'string';
     return '<details class="ptext"><summary>نص المحاضرة</summary>' +
-      '<div class="ptxt">' + esc(t) + '</div></details>';
+      '<div class="ptxt' + (plain ? '' : ' md') + '">' + (plain ? esc(t) : t.h) + '</div></details>';
   }
 
   function learningHtml(C, modId) {
