@@ -59,8 +59,8 @@ window.APP_DATA = {
        "id": "m1-3",
        "n": 3,
        "topic": "Potassium",
-       "length": "27:58",
-       "seconds": 1677.64,
+       "length": "32:30",
+       "seconds": 1950.32,
        "src": "audio/renal-03.mp3"
       },
       {
