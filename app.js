@@ -809,8 +809,8 @@
     return (m.lectures || []).reduce(function (s, l) { return s + (l.seconds || 0); }, 0);
   }
   // How much of a module is voiced. A module that is only part recorded shows
-  // "1 من 3" and no length, because a total would mix real audio with index
-  // figures that describe a recording nobody has.
+  // "1 من 3" so nobody reads its length as what is ready today; the length it
+  // shows is the index total, the same as every module that is not finished.
   function voicedCount(m) {
     return (m.lectures || []).filter(function (l) { return !!l.src; }).length;
   }
@@ -819,8 +819,10 @@
     return (v > 0 && v < n) ? v + ' من ' + n : lecCount(n);
   }
   function modSub(m) {
-    var n = (m.lectures || []).length, v = voicedCount(m);
-    return (v > 0 && v < n) ? '' : hm(modSeconds(m));
+    var sum = (m.lectures || []).reduce(function (s, l) {
+      return s + (l.idx != null ? l.idx : (l.seconds || 0));
+    }, 0);
+    return hm(sum);
   }
 
   // The script sits behind a tap, word for word, the same way it does in AMC.
