@@ -776,12 +776,13 @@
     app.innerHTML = html;
   }
 
-  function renderPart(ch, C, part) {
+  function renderPart(ch, C, part, cap) {
     setBar(part.en + ' · ' + ch.en, true);
     app.innerHTML = chapterHead(ch) +
       '<h2 class="sec">' + esc(part.en) + '</h2>' +
       '<div class="soon-box">' +
       '<div class="big">0</div>' +
+      (cap ? '<div class="cap">' + esc(cap) + '</div>' : '') +
       '</div>';
   }
 
@@ -1040,6 +1041,8 @@
         if (part.id === 'learning' && C.learning) {
           var lhtml = learningHtml(C, p[2]);
           if (lhtml) { app.innerHTML = lhtml; mountPlayers(ch.id); } else renderNotFound();
+        } else if (ch.id === 'mrcp') {
+          renderPart(ch, C, part, 'لسه مفيش حاجة هنا.');
         } else {
           renderPart(ch, C, part);
         }

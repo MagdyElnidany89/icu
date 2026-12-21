@@ -30,8 +30,32 @@ window.APP_DATA = {
    "ready": true,
    "badge": "فاضي",
    "sub": "مستنية الروشيتات"
+  },
+  {
+   "id": "mrcp",
+   "en": "MRCP",
+   "ar": "امتحان MRCP",
+   "ready": true,
+   "badge": "فاضي"
   }
  ],
+ "mrcp": {
+  "id": "mrcp",
+  "en": "MRCP",
+  "ar": "امتحان MRCP",
+  "parts": [
+   {
+    "id": "learning",
+    "en": "Learning",
+    "ready": false
+   },
+   {
+    "id": "teaching",
+    "en": "Teaching",
+    "ready": false
+   }
+  ]
+ },
  "paulmarino": {
   "id": "paulmarino",
   "en": "Paul Marino",
