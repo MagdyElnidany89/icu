@@ -123,26 +123,155 @@
       paint(p);
     });
 
-    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); });
+    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); sessionPos(p); });
 
     el.addEventListener('play', function () {
       allPlayers().forEach(function (o) { if (o !== p) o.el.pause(); });
-      paint(p); paintDock();
+      paint(p); paintDock(); sessionOn(p);
     });
 
     el.addEventListener('pause', function () {
       p.lastSave = 0; savePos(p);
-      paint(p); paintDock();
+      paint(p); paintDock(); sessionState();
     });
 
     el.addEventListener('ended', function () {
       set('audio.' + p.chId + '.' + p.id, 0);
       p.resumeAt = null;
-      paint(p); paintDock();
+      paint(p); paintDock(); sessionNone();
     });
 
     el.addEventListener('error', function () { paint(p); });
   }
+
+  /* ---------------- lock screen and headphones (Media Session) ----------------
+     The <audio> elements live in #mediaHost for the life of the page, so a
+     lecture keeps playing when the route changes. Safari keeps an <audio>
+     element playing when the screen locks (video and Web Audio do not), and
+     the session below puts the lecture on the lock screen and wires its
+     buttons to this player. */
+  var lastActive = null;   // the lecture the lock screen and headset act on
+  var lastPosAt = 0;
+
+  function lectureMeta(p) {
+    var C = content(p.chId) || {};
+    var mod = '';
+    var mods = (C.learning && C.learning.modules) || [];
+    for (var i = 0; i < mods.length && !mod; i++) {
+      var ls = mods[i].lectures || [];
+      for (var j = 0; j < ls.length; j++) {
+        if (ls[j].id === p.id) { mod = mods[i].name || ''; break; }
+      }
+    }
+    var part = '';
+    var parts = C.parts || [];
+    for (var k = 0; k < parts.length; k++) {
+      if ((p.hash || '').indexOf('#/' + p.chId + '/' + parts[k].id) === 0) { part = parts[k].en || ''; break; }
+    }
+    return {
+      title: p.lesson.title || p.lesson.topic || '',
+      artist: [C.en || APP.name, mod].filter(Boolean).join(' · '),
+      album: [part, C.ar || ''].filter(Boolean).join(' · ') || APP.name
+    };
+  }
+
+  function sessionOn(p) {
+    lastActive = p;
+    if (!('mediaSession' in navigator)) return;
+    try {
+      if (window.MediaMetadata) {
+        var m = lectureMeta(p);
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: m.title,
+          artist: m.artist,
+          album: m.album,
+          artwork: [
+            { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+            { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }
+          ]
+        });
+      }
+      navigator.mediaSession.playbackState = 'playing';
+    } catch (e) {}
+    sessionPos(p, true);
+  }
+
+  function sessionState() {
+    if (!('mediaSession' in navigator)) return;
+    var cur = playing();
+    try { navigator.mediaSession.playbackState = cur ? 'playing' : 'paused'; } catch (e) {}
+    if (cur) sessionPos(cur, true);
+  }
+
+  function sessionNone() {
+    if (!('mediaSession' in navigator)) return;
+    if (playing()) return;
+    try { navigator.mediaSession.playbackState = 'none'; } catch (e) {}
+  }
+
+  function sessionPos(p, force) {
+    if (!('mediaSession' in navigator)) return;
+    var ms = navigator.mediaSession;
+    if (!ms.setPositionState) return;
+    var now = Date.now();
+    if (!force && now - lastPosAt < 1000) return;
+    var el = p.el;
+    var dur = el.duration;
+    if (!isFinite(dur) || dur <= 0) return;
+    lastPosAt = now;
+    try {
+      ms.setPositionState({
+        duration: dur,
+        position: clamp(el.currentTime || 0, 0, dur),
+        playbackRate: el.playbackRate || 1
+      });
+    } catch (e) {}
+  }
+
+  function sessionTarget() { return playing() || lastActive; }
+
+  (function wireSession() {
+    if (!('mediaSession' in navigator)) return;
+    var ms = navigator.mediaSession;
+    function on(a, fn) { try { ms.setActionHandler(a, fn); } catch (e) {} }
+    on('play', function () {
+      var p = sessionTarget();
+      if (!p) return;
+      var r = p.el.play();
+      if (r && r.catch) r.catch(function () {});
+      sessionState();
+    });
+    on('pause', function () {
+      var p = sessionTarget();
+      if (p) p.el.pause();
+      sessionState();
+    });
+    on('stop', function () {
+      var p = sessionTarget();
+      if (p) p.el.pause();
+      sessionState();
+    });
+    on('seekbackward', function (d) {
+      var p = sessionTarget();
+      if (!p) return;
+      seekBy(p, -((d && d.seekOffset) || 20));
+      sessionPos(p, true);
+    });
+    on('seekforward', function (d) {
+      var p = sessionTarget();
+      if (!p) return;
+      seekBy(p, ((d && d.seekOffset) || 20));
+      sessionPos(p, true);
+    });
+    on('seekto', function (d) {
+      var p = sessionTarget();
+      if (!p || !d || typeof d.seekTime !== 'number') return;
+      try { p.el.currentTime = d.seekTime; } catch (e) {}
+      set('audio.' + p.chId + '.' + p.id, Math.floor(d.seekTime));
+      paint(p);
+      sessionPos(p, true);
+    });
+  })();
 
   function paint(p) {
     var ui = p.ui;
