@@ -916,7 +916,7 @@
         html += '<li><a class="chap ready" href="#/textbooks/' + b.id + '">' +
           '<div class="body"><div class="nm">' + esc(b.en) + '</div>' +
           '<div class="ar">' + esc(b.ar) + '</div>' +
-          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n === 2 ? 'شابترين جاهزين' : n + ' شابتر جاهز') + '</div></div>' +
+          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n === 2 ? 'شابترين جاهزين' : n === 3 ? 'تلات شباتر جاهزة' : n + ' شابتر جاهز') + '</div></div>' +
           '<div class="meta"><span class="badge">جاهز</span></div></a></li>';
       });
       app.innerHTML = html + '</ul>';
