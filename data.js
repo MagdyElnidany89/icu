@@ -934,7 +934,13 @@ window.APP_DATA.textbooks = {
         "D — الـ PEEP جزء من الـ basic management، وبيتضبط بجداول PEEP/FiO2 أو بميكانيكا الرئة."
        ]
       }
-     ]
+     ],
+     "audio": {
+      "src": "audio/fa-ch4.mp3",
+      "dur": "13:23",
+      "title": "4. Management of critical respiratory emergencies",
+      "desc": "الشابتر كامل بالصوت"
+     }
     }
    ]
   }
