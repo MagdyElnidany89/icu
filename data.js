@@ -856,6 +856,79 @@ window.APP_DATA.textbooks = {
        ]
       }
      ]
+    },
+    {
+     "id": "ch4",
+     "n": 4,
+     "en": "Management of critical respiratory emergencies",
+     "ar": "إدارة الطوارئ التنفسية الحرجة",
+     "html": "<h4 class=\"sh\">Acute severe asthma (status asthmaticus)</h4>\n<p><b>Step 1: immediate assessment</b>. قيّم شدة الحالة وعلامات الـ <b>impending respiratory failure</b>، يعني الفشل التنفسي اللي جاي: <b>severe dyspnea</b> أو عدم القدرة على الكلام، و<b>RR</b> أكتر من 30 في الدقيقة، واستخدام <b>accessory muscles</b>، و<b>silent chest</b> يعني صدر ساكت، و<b>SpO2</b> أقل من 90%، و<b>rising PaCO2</b> اللي بيعمل <b>respiratory acidosis</b>، وتغير في <b>mental status</b>.</p>\n<p><b>Step 2: initial medical therapy</b>. الأكسجين مستهدف <b>SpO2</b> من 94 لـ 98%. والـ <b>bronchodilators</b>: <b>nebulized short-acting β2 agonists</b>، بالـ <b>nebulizer</b> 2.5 لـ 5 مجم كل 20 دقيقة، أو <b>continuous nebulizer</b> 5 لـ 10 مجم في الساعة في الحالات الـ <b>refractory</b>، أو <b>metered-dose inhaler (MDI)</b> من 4 لـ 10 بخات في الساعة. و<b>ipratropium bromide</b> ممكن يتضاف في الهجمات الشديدة 0.5 مجم كل 20 دقيقة. والـ <b>systemic corticosteroids</b>: <b>IV methylprednisolone</b> أو <b>oral prednisone</b>.</p>\n<p><b>Step 3: adjunctive therapies</b> لو الاستجابة للعلاج الأولي مش كافية: <b>IV magnesium sulfate</b> 2 جم، و<b>ketamine</b> للـ <b>sedation</b> والـ <b>bronchodilation</b>، و<b>epinephrine</b> لو في شك في <b>anaphylaxis</b>.</p>\n<p><b>Step 4: escalation of respiratory support</b>. الـ <b>non-invasive ventilation</b> عادةً <b>not effective</b> في الربو، وممكن تتجرب بحذر في العيان المتعاون. ودواعي التنبيب: <b>refractory hypoxemia</b> أو <b>respiratory acidosis</b>، و<b>respiratory exhaustion</b>، وتغير الـ <b>mental status</b>، و<b>hemodynamic instability</b>.</p>\n<p><b>Step 5: mechanical ventilation strategy</b>. الهدف الأساسي منع الـ <b>dynamic hyperinflation</b>، يعني فرط الانتفاخ الديناميكي. والإعدادات: <b>tidal volume</b> من 6 لـ 8 مل/كجم، و<b>low respiratory rate</b>، و<b>long expiratory time</b> بنسبة <b>I:E</b> لحد 1:4، و<b>minimal external PEEP</b>، وقبول <b>permissive hypercapnia</b> بشرط إن الـ <b>pH</b> 7.20 أو أكتر. وممكن تحتاج <b>deep sedation</b> وأحيانًا <b>neuromuscular blockade</b>.</p>\n<p><b>Step 6: rescue therapies</b> للحالات الـ <b>refractory</b>: <b>continuous ketamine infusion</b>، و<b>extracorporeal membrane oxygenation (ECMO)</b>.</p>\n<h4 class=\"sh\">Acute exacerbation of COPD (AECOPD)</h4>\n<p><b>Step 1: initial assessment</b>. العلامات اللي بتقول إن التدهور شديد: <b>marked dyspnea</b>، وزيادة <b>work of breathing</b>، و<b>hypoxemia</b>، و<b>hypercapnia</b> مع <b>respiratory acidosis</b>، وتغير في <b>mental status</b>.</p>\n<p><b>Step 2: initial medical therapy</b>. الأكسجين <b>controlled</b> مستهدف <b>SpO2</b> من 88 لـ 92%، والـ <b>higher SpO2</b> لازم تتجنب. والـ <b>bronchodilators</b>: <b>short-acting β2 agonists</b> زي <b>salbutamol</b>، بالـ <b>nebulizer</b> 2.5 مجم كل 20 دقيقة لتلات جرعات وبعدها 2.5 مجم كل 4 ساعات، أو <b>MDI</b> من 2 لـ 4 بخات كل 20 دقيقة وبعدها كل 4 ساعات. و<b>short-acting anticholinergics</b> زي <b>ipratropium</b> 0.5 مجم كل 4 لـ 6 ساعات. والـ <b>systemic corticosteroids</b>: <b>prednisone</b> 40 مجم يوميًا لمدة 5 أيام.</p>\n<p><b>Step 3: antibiotics</b>. دواعيه: زيادة <b>sputum purulence</b> مع <b>dyspnea</b>، أو زيادة حجم البلغم، أو لو العيان احتاج <b>mechanical ventilation</b>. والميكروبات الشائعة: <b>Haemophilus influenzae</b>، و<b>Streptococcus pneumoniae</b>، و<b>Moraxella catarrhalis</b>.</p>\n<p><b>Step 4: non-invasive ventilation</b>، وهي <b>first-line support</b>. دواعيها: <b>respiratory acidosis</b> بـ <b>pH</b> 7.35 أو أقل مع <b>PaCO2</b> أكتر من 45، أو <b>severe dyspnea</b> مع زيادة <b>work of breathing</b>. وموانعها: عدم القدرة على حماية الـ <b>airway</b>، أو <b>severe agitation</b>، أو <b>hemodynamic instability</b>.</p>\n<p><b>Step 5: indications for intubation</b>: فشل الـ <b>NIV</b> في تصحيح الـ <b>hypoxemia</b> أو الـ <b>respiratory acidosis</b> أو زيادة <b>work of breathing</b>، أو عيان <b>uncooperative</b> أو <b>unconscious</b>، أو <b>cardiopulmonary arrest</b>.</p>\n<p><b>Step 6: mechanical ventilation strategy</b>. الهدف تقليل الـ <b>air trapping</b> والـ <b>dynamic hyperinflation</b>. والمبادئ: <b>low respiratory rate</b>، و<b>tidal volume</b> من 6 لـ 8 مل/كجم، و<b>prolonged expiratory time</b>، و<b>moderate external PEEP</b>، وقبول <b>permissive hypercapnia</b> بشرط <b>pH</b> 7.20 أو أكتر.</p>\n<h4 class=\"sh\">Management of ARDS</h4>\n<p>الـ <b>ARDS</b> بيمشي على مسار من خمس خطوات، وأول خطوة هي الـ <b>basic management</b>. لو العيان <b>improving</b> يبقى تتابع وتخطط لتقليل الدعم. ولو <b>not improving</b> تسأل السؤال التاني: هل في <b>asynchrony</b>؟</p>\n<p>الـ <b>Box 1: basic management</b>: <b>conservative fluid management</b>، و<b>TV</b> من 4 لـ 8 مل/كجم مع <b>PP</b> أقل من 30 سم ماء، و<b>driving pressure</b> أقل من 15 سم ماء، وضبط الـ <b>PEEP</b> بجداول <b>PEEP/FiO2</b> أو بـ <b>lung mechanics</b>، وفي الـ <b>asymmetrical consolidation</b> تفكر تنيم العيان على الـ <b>dependent position</b> للرئة السليمة.</p>\n<p>لو في <b>asynchrony</b>، الـ <b>Box 2</b> بيقول: <b>deep sedation</b>، وحسب النوع: <b>auto-trigger</b> تعالج بفحص الـ <b>sensitivity</b> وتنظيف الإفرازات، و<b>ineffective trigger</b> تفحص الـ <b>sensitivity</b> والـ <b>auto-PEEP</b>، و<b>double triggering</b> تزيد الـ <b>TV</b> أو وقت الشهيق، و<b>air hunger</b> تختار <b>variable flow</b> أو <b>autoflow</b> أو تزود تدفق الشهيق. وبعد كده تسأل: هل في <b>severe ARDS</b> بـ <b>PF ratio</b> أقل من 150 أو <b>pH</b> أقل من 7.25؟ لو لأ، تفضل تتابع. ولو أيوه، تفكر في <b>non-parenchymal pathology</b> زي <b>PE</b> أو مشكلة في الـ <b>airway</b>.</p>\n<p>والـ <b>Box 3: additional therapy</b>: الـ <b>prone position</b> من 16 لـ 20 ساعة في اليوم، وتتوقف لما <b>PF ratio</b> يبقى أكتر من 150 على <b>FiO2</b> 0.6 أو أقل و<b>PEEP</b> 10 أو أقل في وضع الاستلقاء. والـ <b>paralysis</b> في حالات الـ <b>marked asynchrony</b> رغم الـ <b>deep sedation</b>، ومش روتيني، ويبدأ <b>boluses</b> ولو مش كافي يتحول لـ <b>infusion</b>، ويحاول يوقفه في خلال 48 ساعة. والـ <b>higher PEEP</b> أعلى من جدول <b>PEEP/FiO2</b> بـ 4 لـ 6 سم ماء ممكن يتجرب ومش في الـ <b>guidelines</b>. وزيادة نسبة <b>I:E</b> ممكن تتجرب ومش في الـ <b>guidelines</b>. والـ <b>lung recruitment manoeuvre</b> اتوصت ضده في <b>ESICM 2023</b>. والـ <b>inhaled nitric oxide</b> يتجرب لو <b>PF ratio</b> أقل من 100 وكل العلاجات التانية فشلت.</p>\n<p>وبعد الـ <b>additional therapy</b>: لو <b>improving</b> تتابع وتخطط لتقليل الدعم، ولو <b>not improving</b> تروح لمعايير الـ <b>ECMO</b>: <b>PF ratio</b> أقل من 80 لمدة 6 ساعات، أو <b>PF ratio</b> أقل من 50 لمدة 3 ساعات.</p>",
+     "questions": [
+      {
+       "q": "عيان في status asthmaticus، والـ SpO2 بقى 88% والـ PaCO2 بيطلع. إيه هدف الأكسجين الصح في الحالة دي؟",
+       "opts": [
+        "A. SpO2 من 88 لـ 92%.",
+        "B. SpO2 من 94 لـ 98%.",
+        "C. SpO2 أعلى من 99%.",
+        "D. مفيش هدف، المهم إحساس العيان."
+       ],
+       "ans": "B",
+       "why": "الشابتر بيحدد في الربو الحاد هدف SpO2 من 94 لـ 98%، والمدى 88 لـ 92% هو بتاع الـ AECOPD مش الربو.",
+       "others": [
+        "A — ده هدف الـ controlled oxygen therapy في تدهور الـ COPD.",
+        "C — مفيش نص على هدف فوق 99% في الشابتر.",
+        "D — الشابتر بيحدد هدف رقمي لكل حالة، مش إحساس."
+       ]
+      },
+      {
+       "q": "عيان عنده acute severe asthma واتنبط. أنهي إعدادات متنفس تتفق مع Step 5 في الشابتر؟",
+       "opts": [
+        "A. Tidal volume عالي و respiratory rate عالي لتقليل الـ CO2 بسرعة.",
+        "B. Tidal volume 6-8 مل/كجم، respiratory rate واطي، ووقت زفير طويل بنسبة I:E لحد 1:4، مع minimal external PEEP وقبول permissive hypercapnia لو pH 7.20 أو أكتر.",
+        "C. PEEP عالي و I:E 1:1.",
+        "D. مفيش داعي لتعديل الإعدادات، نفس إعدادات أي عيان ARDS."
+       ],
+       "ans": "B",
+       "why": "الهدف في الربو منع الـ dynamic hyperinflation، وده بيتحقق بـ tidal volume 6-8 مل/كجم، ومعدل تنفس واطي، ووقت زفير طويل لحد 1:4، وminimal PEEP، وقبول permissive hypercapnia بشرط pH 7.20 أو أكتر.",
+       "others": [
+        "A — معدل تنفس عالي مع وقت زفير قصير بيزود الـ air trapping والـ hyperinflation.",
+        "C — PEEP عالي و I:E 1:1 بيزودوا فرط الانتفاخ برضه.",
+        "D — إعدادات الربو مختلفة، والهدف هنا منع الـ hyperinflation مش حماية الرئة من الـ ARDS."
+       ]
+      },
+      {
+       "q": "عيان عنده AECOPD، الـ pH 7.28 والـ PaCO2 62، وصاحي ومتعاون وضغطه مستقر. إيه الخطوة اللي الشابتر بيعتبرها first-line support؟",
+       "opts": [
+        "A. Non-invasive ventilation.",
+        "B. تنبيب فوري.",
+        "C. أكسجين عالي التدفق مستهدف SpO2 أعلى من 98%.",
+        "D. انتظار نتيجة المضاد الحيوي."
+       ],
+       "ans": "A",
+       "why": "الـ NIV هي الـ first-line support في AECOPD، ودواعيها respiratory acidosis بـ pH 7.35 أو أقل مع PaCO2 أكتر من 45، وده متوفر في العيان ده، ومفيش موانع (مش agitated ولا غير قادر على حماية المسلك الهوائي ولا غير مستقر).",
+       "others": [
+        "B — التنبيب بيجي بعد فشل الـ NIV أو لو العيان غير متعاون أو فاقد الوعي أو في arrest.",
+        "C — الهدف في الـ COPD هو SpO2 من 88 لـ 92%، والأعلى لازم يتجنب.",
+        "D — المضاد الحيوي بيبدأ مع العلاج الأولي، ومش بديل عن دعم التهوية."
+       ]
+      },
+      {
+       "q": "عيان عنده ARDS على المتنفس، والـ PF ratio 70 لمدة 6 ساعات، وكل العلاجات الإضافية اتعملت ومفيش تحسن. إيه اللي الشابتر بيقول عليه في المرحلة دي؟",
+       "opts": [
+        "A. زوّد الـ tidal volume لحد ما الـ CO2 ينزل.",
+        "B. معايير الـ ECMO متحققة (PF ratio أقل من 80 لمدة 6 ساعات)، والـ lung recruitment manoeuvre اتوصت ضده في ESICM 2023.",
+        "C. ابدأ inhaled nitric oxide فورًا قبل أي حاجة.",
+        "D. وقّف الـ PEEP تمامًا."
+       ],
+       "ans": "B",
+       "why": "مسار الـ ARDS بيخلص لمعايير ECMO: PF ratio أقل من 80 لمدة 6 ساعات أو أقل من 50 لمدة 3 ساعات، وفي الـ Box 3 إن الـ lung recruitment manoeuvre اتوصت ضده في ESICM 2023.",
+       "others": [
+        "A — زيادة الـ tidal volume فوق 8 مل/كجم تتعارض مع الـ basic management اللي بيلتزم بـ PP أقل من 30 و driving pressure أقل من 15.",
+        "C — الـ inhaled nitric oxide يتجرب لو PF ratio أقل من 100 وفشلت كل العلاجات التانية، مش قبلها كخطوة أولى.",
+        "D — الـ PEEP جزء من الـ basic management، وبيتضبط بجداول PEEP/FiO2 أو بميكانيكا الرئة."
+       ]
+      }
+     ]
     }
    ]
   }
