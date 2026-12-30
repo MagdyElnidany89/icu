@@ -622,7 +622,7 @@ window.APP_DATA.textbooks = {
     {
      "id": "teaching",
      "en": "Teaching",
-     "ready": true
+     "ready": false
     }
    ],
    "chapters": [

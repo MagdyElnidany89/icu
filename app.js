@@ -910,13 +910,13 @@
     if (!T || !T.books || !T.books.length) { renderNotFound(); return; }
     if (!p[1]) {
       setBar(T.en, true);
-      var html = tbHead(T.en, T.ar) + '<p class="lead">اختار الكتاب.</p><ul class="chapters">';
+      var html = tbHead(T.en, T.ar) + '<ul class="chapters">';
       T.books.forEach(function (b) {
         var n = (b.chapters || []).length;
         html += '<li><a class="chap ready" href="#/textbooks/' + b.id + '">' +
           '<div class="body"><div class="nm">' + esc(b.en) + '</div>' +
           '<div class="ar">' + esc(b.ar) + '</div>' +
-          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n + ' شابتر جاهز') + '</div></div>' +
+          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n === 2 ? 'شابترين جاهزين' : n + ' شابتر جاهز') + '</div></div>' +
           '<div class="meta"><span class="badge">جاهز</span></div></a></li>';
       });
       app.innerHTML = html + '</ul>';
@@ -926,7 +926,7 @@
     if (!book) { renderNotFound(); return; }
     if (!p[2]) {
       setBar(book.en, true);
-      var h2 = tbHead(book.en, book.ar) + '<p class="lead">اختار الجزء.</p><ul class="chapters">';
+      var h2 = tbHead(book.en, book.ar) + '<ul class="chapters">';
       (book.parts || []).forEach(function (pt) {
         h2 += '<li><a class="chap ' + (pt.ready ? 'ready' : 'soon') + '" href="#/textbooks/' + book.id + '/' + pt.id + '">' +
           '<div class="body"><div class="nm">' + esc(pt.en) + '</div></div>' +
@@ -940,14 +940,14 @@
     if (!part) { renderNotFound(); return; }
     if (!p[3]) {
       setBar(part.en + ' · ' + book.en, true);
-      var lead = part.id === 'teaching' ? 'أسئلة بعد كل شابتر، بالإجابة وسبب كل اختيار.' : 'الشباتر زي ما هي في الكتاب.';
-      var h3 = tbHead(book.en, book.ar) + '<p class="lead">' + lead + '</p><ul class="chapters">';
+      if (part.id === 'teaching') { app.innerHTML = tbHead(book.en, book.ar) + '<p class="hint">فاضي.</p>'; return; }
+      var h3 = tbHead(book.en, book.ar) + '<ul class="chapters">';
       (book.chapters || []).forEach(function (c) {
         var qn = (c.questions || []).length;
         h3 += '<li><a class="chap ready" href="#/textbooks/' + book.id + '/' + part.id + '/' + c.id + '">' +
           '<div class="body"><div class="nm">' + c.n + '. ' + esc(c.en) + '</div>' +
           '<div class="ar">' + esc(c.ar) + '</div></div>' +
-          (part.id === 'teaching' && qn ? '<div class="meta"><span class="badge">' + qn + ' أسئلة</span></div>' : '') +
+          (qn ? '<div class="meta"><span class="badge">' + qn + ' أسئلة</span></div>' : '') +
           '</a></li>';
       });
       app.innerHTML = h3 + '</ul>';
@@ -957,24 +957,23 @@
     if (!c) { renderNotFound(); return; }
     if (part.id === 'teaching') {
       setBar('Teaching · ' + c.n, true);
-      var qs = c.questions || [];
-      var out = tbHead(c.n + '. ' + c.en, c.ar) +
-        '<p class="hint">' + qs.length + ' أسئلة على الشابتر. جاوب الأول، وبعدين افتح الإجابة.</p>';
-      qs.forEach(function (q, i) {
-        out += '<details class="ptext"><summary>س' + (i + 1) + '. ' + esc(q.q) + '</summary>' +
-          '<div class="ptxt">' +
-          '<ul>' + q.opts.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
-          '<p><b>الإجابة: ' + esc(q.ans) + '</b></p>' +
-          '<p>' + esc(q.why) + '</p>' +
-          '<p><b>وليه الباقي غلط</b></p>' +
-          '<ul>' + q.others.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
-          '</div></details>';
-      });
-      app.innerHTML = out;
+      app.innerHTML = tbHead(c.n + '. ' + c.en, c.ar) + '<p class="hint">فاضي.</p>';
       return;
     }
     setBar(book.en + ' · ' + c.n, true);
-    app.innerHTML = tbHead(c.n + '. ' + c.en, c.ar) + '<div class="ptxt md">' + c.html + '</div>';
+    var out = tbHead(c.n + '. ' + c.en, c.ar) + '<div class="ptxt md">' + c.html + '</div>';
+    var qs = c.questions || [];
+    qs.forEach(function (q, i) {
+      out += '<details class="ptext"><summary>س' + (i + 1) + '. ' + esc(q.q) + '</summary>' +
+        '<div class="ptxt">' +
+        '<ul>' + q.opts.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
+        '<p><b>الإجابة: ' + esc(q.ans) + '</b></p>' +
+        '<p>' + esc(q.why) + '</p>' +
+        '<p><b>وليه الباقي غلط</b></p>' +
+        '<ul>' + q.others.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
+        '</div></details>';
+    });
+    app.innerHTML = out;
   }
 
   /* ---------------- chapter made of parts ---------------- */
