@@ -1556,6 +1556,80 @@ window.APP_DATA.textbooks = {
             }
         ]
     }
+,
+    {
+        "id": "ch13",
+        "n": 13,
+        "en": "Sepsis and infections",
+        "ar": "الـ sepsis والعدوى في العناية",
+        "html": "<h4 class=\"sh\">التعريفات</h4>\n<ul><li><b>Sepsis</b>: خلل وظيفي في الأعضاء مهدد للحياة (<b>life-threatening organ dysfunction</b>) ناتج عن استجابة مناعية غير منظمة للعدوى (<b>dysregulated host response to infection</b>).</li><li><b>Septic shock</b>: sepsis مع هبوط مستمر في الضغط محتاج <b>vasopressors</b> للحفاظ على <b>MAP ≥ 65 مم زئبق</b>، مع دليل على <b>hypoperfusion</b> (زي <b>lactate > 2 mmol/L</b>) رغم <b>adequate fluid resuscitation</b>.</li></ul>\n<h4 class=\"sh\">إمتى تشك في الـ sepsis؟</h4>\n<p>أي عيان عنده عدوى وظهر عليه <b>organ dysfunction</b> جديد (زيادة <b>SOFA</b> نقطتين) لازم يتحسب <b>sepsis</b> لحد ما يثبت العكس.</p>\n<p>والشك بيزيد لو فيه أي من العلامات دي: <b>fever</b> أو <b>hypothermia</b>، و<b>altered mental status</b>، و<b>hypotension</b> أو <b>tachycardia</b>، و<b>tachypnea</b> أو <b>hypoxemia</b>، و<b>oliguria</b>، و<b>elevated lactate</b>.</p>\n<h4 class=\"sh\">أول 10-15 دقيقة: A. تقييم سريع ودعم الأعضاء (ABCDE)</h4>\n<ul><li>ادعم أي <b>organ failure</b> موجود، وصحح أي حالة مهددة للحياة <b>قبل</b> أي إجراء تاني.</li><li>ده بيشمل تأمين المسلك الهوائي و<b>respiratory support</b> لو محتاج، وتصحيح الـ <b>hypotension</b>، وتصحيح أي <b>severe acid-base disturbance</b>.</li></ul>\n<h4 class=\"sh\">B. تحديد مصدر العدوى</h4>\n<p>أشيع مصادر العدوى في عيان الـ ICU:</p>\n<ul><li><b>Lines and catheters</b>، وده بيشمل الـ <b>venous and arterial lines</b> والـ <b>drains</b> و<b>urine catheters</b>.</li><li><b>Lungs</b>.</li><li><b>Urinary tract</b>.</li><li><b>Intra-abdominal</b>: <b>bowel ischemia</b>، و<b>anastomotic leakage</b>، و<b>collections and abscesses</b>، و<b>cholangitis</b>، و<b>pancreatitis</b>.</li><li><b>Bloodstream infection</b>.</li><li><b>Skin and soft tissue</b>: <b>bedsores</b> و<b>surgical wounds</b>.</li><li><b>CNS</b>: <b>meningitis</b>، و<b>encephalitis</b>، و<b>brain abscess</b>.</li></ul>\n<h4 class=\"sh\">C. الفحوصات الأولية</h4>\n<ul><li><b>Blood cultures ×2</b> من مكانين مختلفين.</li><li><b>Culture</b> من المصدر المشتبه فيه (بول، بصاق، جرح، إلخ).</li><li><b>CBC</b> و<b>CRP</b> مع أو بدون <b>procalcitonin</b>.</li><li><b>Renal and liver function</b>.</li><li><b>Lactate</b> و/أو <b>capillary refill time</b> كـ <b>baseline</b>.</li><li><b>Focused imaging</b> حسب المصدر المشتبه فيه.</li></ul>\n<h4 class=\"sh\">لو sepsis شديد ومفيش مصدر واضح</h4>\n<p>لما يكون فيه <b>highly suspected sepsis</b> ومفيش <b>source</b> ظاهر، دوّر على الحاجات دي:</p>\n<ul><li><b>Early anastomotic leak</b>.</li><li><b>Infected hematoma</b> في مكان الجراحة وفي الأنسجة تحت الجلد.</li><li><b>Deep pelvic abscess</b>.</li><li><b>Retained foreign body</b>.</li><li><b>Infected prosthesis or implant</b>.</li><li><b>Infective endocarditis</b>، وخصوصًا لو فيه <b>central venous catheter</b>.</li><li>وفكر في <b>fungal bloodstream infection</b>.</li></ul>\n<h4 class=\"sh\">D. الإدارة التفصيلية: المضادات الحيوية</h4>\n<ul><li>تبدأ <b>early as possible</b>، وخلال <b>ساعة واحدة</b> من تشخيص <b>definitive sepsis</b>.</li><li><b>Broad-spectrum</b> في البداية، وبعدها <b>de-escalate</b>.</li><li>قبل ما تختار، راجع: الـ <b>likely organism</b> اللي لازم تغطيه، والـ <b>penetration</b> لمكان العدوى، وهل محتاج <b>loading dose</b>، وحالة الكلى والكبد عشان تحسّن الاختيار.</li><li>الـ <b>reassessment</b> بعد <b>48-72 ساعة</b>: راجع نتيجة الـ <b>culture</b>، و<b>de-escalate</b> لو ممكن، ووقف التغطية غير اللازمة، والمدة المعتادة <b>5-7 أيام</b>، وممكن تقصر لو الـ <b>organ failure</b> خفّ والمصدر اتشال والـ <b>markers</b> بتنزل.</li></ul>\n<h4 class=\"sh\">دواعي مضادات الـ MDR ومضادات الفطريات</h4>\n<ul><li><b>Anti-MDR drugs</b> ليها داعي لما يكون فيه <b>culture</b> وعدوى مؤكدة (مش مجرد <b>colonization</b>)؛ أو <b>empirically</b> لو فيه استخدام مطوّل لـ <b>broad-spectrum drugs</b> من غير استجابة، أو إقامة مطوّلة في وحدة فيها <b>high prevalence of MDR</b>، أو <b>colonization</b> أو عدوى سابقة بـ <b>MDR</b>.</li><li><b>Antifungal drugs</b> بتتكتب على أساس <b>case-by-case</b> في عيانين مختارين عندهم sepsis وعوامل خطر، زي <b>immunosuppression</b>، و<b>prolonged antibiotics</b>، و<b>prolonged hospitalization</b>، و<b>intra-abdominal source of infection</b>.</li></ul>\n<h4 class=\"sh\">إنعاش السوائل في الـ septic shock</h4>\n<ul><li><b>Type</b>: <b>balanced crystalloid</b> (<b>Ringer's lactate</b> أو <b>acetate</b>) لتجنب <b>hyperchloremic metabolic acidosis</b>. و<b>albumin 4%</b> ممكن يفيد أحيانًا في مرحلة الإنعاش في الـ <b>severe septic shock</b> اللي محتاج كميات كبيرة، لكن استخدامه مش مدعوم بأدلة قوية، والفايدة المحتملة لازم تتوزن بتكلفته العالية جدًا. و<b>avoid</b> الـ <b>unbalanced crystalloids</b> (<b>normal saline</b>) والـ <b>gelatin</b> والـ <b>starch colloids</b>.</li><li><b>Amount</b>: الجرعة الأولية المقترحة <b>30 مل/كجم</b> من الـ <b>crystalloid</b> وريد خلال أول <b>3 ساعات</b> من الدخول لأغلب عيانين الـ <b>septic shock</b>، <b>إلا</b> لو كان اتعمله <b>resuscitation</b> في مكان تاني، أو فيه علامات واضحة لـ <b>fluid overload</b>.</li><li><b>Monitoring</b>: <b>point-of-care ultrasound</b> على القلب والرئتين بيتوصى بيه في الإنعاش الأولي لأي عيان <b>hemodynamically unstable</b>، عشان تحدد نوع الـ <b>shock</b> (<b>pump failure</b>، أو <b>right-sided strain</b>، أو <b>hypovolemia</b>، أو <b>vasodilatation</b>)، وتقيّم الـ <b>fluid responsiveness</b>، أو على الأقل الـ <b>fluid tolerance</b>.</li><li>تابع استجابة العيان للسوائل (الفايدة والضرر) وما تدّيش سوائل <b>blindly</b>.</li><li>ما تديرش السوائل بالـ <b>urine output</b> لوحده، يعني ما تخليش هدفك تصحيح الـ <b>oliguria</b> بالسوائل، لأن الـ <b>oliguria</b> ليها أسباب كتير غير الـ <b>hypovolemia</b>، وزيادة السوائل في عيان عنده <b>AKI</b> ممكن تعمل <b>serious congestion</b>.</li></ul>\n<h4 class=\"sh\">الـ Vasopressors</h4>\n<ul><li>خط العلاج الأول في الـ <b>septic shock</b> (وتقريبًا في أي <b>circulatory failure</b>) هو <b>norepinephrine</b>، وممكن يبدأ من <b>peripheral line</b>.</li><li>خط العلاج التاني، لو الـ <b>norepinephrine</b> وصل <b>0.5 mcg/kg/min</b> من غير ما تحقق الأهداف، هو <b>vasopressin</b> أو <b>epinephrine</b>.</li><li><b>Not recommended</b>: <b>terlipressin</b> ولا <b>levosimendan</b>. و<b>dopamine</b> كذلك مش موصى به بسبب تأثيره المسبّب للـ <b>arrhythmia</b>.</li></ul>\n<h4 class=\"sh\">الأهداف (Targets)</h4>\n<ul><li><b>MAP > 65 مم زئبق</b>، وفي العيانين الكبار في السن <b>> 60-65 مم زئبق</b>.</li><li>ما تستهدفش <b>MAP</b> أعلى في العيان اللي <b>perfusion</b> عنده كفاية على <b>MAP 65</b>.</li><li>وما تستهدفش <b>MAP</b> أعلى في عيان الـ <b>chronic hypertension</b>.</li></ul>\n<h4 class=\"sh\">E. العلاجات المساعدة (Adjunctive therapies)</h4>\n<ul><li><b>Corticosteroids</b>: <b>hydrocortisone 200 مجم/يوم</b>.</li><li><b>Glycemic control</b>: أقل من <b>180 مجم/دل</b>.</li><li><b>Respiratory and nutritional support</b>، و<b>DVT</b> و<b>stress ulcer prophylaxis</b> لما يكونوا مطلوبين، من غير أي فرق عن أي عيان critically ill.</li><li><b>Sodium bicarbonate</b> لتصحيح الـ <b>metabolic acidosis</b> بـ <b>pH أقل من 7.2</b>، وخصوصًا في الـ <b>AKI</b>.</li></ul>\n<h4 class=\"sh\">أخطاء شائعة في إدارة الـ sepsis</h4>\n<ul><li>التفريق بين <b>surgical sepsis</b> و<b>medical sepsis</b> حجر أساس في الإدارة.</li><li>ما تدّيش سوائل زيادة (<b>أكتر من 2 لتر</b>) من غير تقييم دقيق.</li><li>تأخير الـ <b>vasopressors</b> لحد ما يتم تركيب <b>CVC</b>، وده خطأ شائع.</li><li>الـ <b>bacterial colonization</b> من غير علامات عدوى ما ياخدش مضادات حيوية.</li><li>تأخير الـ <b>de-escalation</b> للمضادات الحيوية، لأنك بتعالج عيان مش <b>markers</b>.</li><li>العيان اللي عنده <b>low diastolic blood pressure</b> (<b>أقل من 50 مم زئبق</b>) عادةً ما بيستجيبش للسوائل لوحدها، وعشان كده خبراء كتير بيقترحوا بدء الـ <b>vasopressors</b> بدري في الحالات دي، حتى قبل اختبار الـ <b>fluid responsiveness</b>.</li></ul>",
+        "questions": [
+            {
+                "q": "عيان septic shock لسه داخل العناية، ومعمول له resuscitation كويس قبل كده في الطوارئ. إيه الكمية والنوع الصح للسوائل؟",
+                "opts": [
+                    "A. 30 مل/كجم balanced crystalloid خلال أول 3 ساعات مهما كانت حالته.",
+                    "B. balanced crystalloid، والجرعة الأولية المقترحة 30 مل/كجم خلال أول 3 ساعات لأغلب العيانين، إلا لو كان اتعمله resuscitation في مكان تاني أو فيه علامات واضحة لـ fluid overload.",
+                    "C. normal saline بمعدل كبير لحد ما الضغط يتحسن.",
+                    "D. starch colloids لحين تحسن الضغط."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيقول النوع balanced crystalloid (Ringer's lactate أو acetate) لتجنب hyperchloremic metabolic acidosis، والكمية المقترحة 30 مل/كجم خلال أول 3 ساعات لأغلب عيانين septic shock، إلا لو سبق إنعاشه في مكان تاني أو فيه علامات واضحة لـ fluid overload.",
+                "others": [
+                    "A — الاستثناء موجود صريح في الشابتر، والعيان هنا اتعمله resuscitation قبل كده.",
+                    "C — الـ normal saline من الـ unbalanced crystalloids اللي الشابتر بيقول نتجنبها.",
+                    "D — الـ starch colloids من الحاجات اللي لازم تتجنب."
+                ]
+            },
+            {
+                "q": "عيان septic shock على norepinephrine بجرعة 0.5 mcg/kg/min ولسه مش محقق الـ targets. إيه الخطوة التالية؟",
+                "opts": [
+                    "A. أضيف dopamine.",
+                    "B. أضيف vasopressin أو epinephrine.",
+                    "C. أبدأ terlipressin.",
+                    "D. أزود الـ norepinephrine لأقصى جرعة الأول."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيقول خط العلاج الأول هو norepinephrine، وخط العلاج التاني لو الـ norepinephrine وصل 0.5 mcg/kg/min من غير ما تحقق الأهداف هو vasopressin أو epinephrine.",
+                "others": [
+                    "A — الـ dopamine مش موصى به بسبب تأثيره المسبّب للـ arrhythmia.",
+                    "C — الـ terlipressin من الأدوية اللي الشابتر بيقول not recommended.",
+                    "D — الشابتر بيحدد 0.5 mcg/kg/min كنتيجة للانتقال لخط تاني، مش الزيادة."
+                ]
+            },
+            {
+                "q": "إمتى تعيد تقييم المضادات الحيوية في عيان sepsis، وإيه المدة المعتادة للعلاج؟",
+                "opts": [
+                    "A. بعد 24 ساعة، والمدة 14 يوم.",
+                    "B. بعد 48-72 ساعة: راجع الـ cultures، وde-escalate لو ممكن، ووقف التغطية غير اللازمة؛ والمدة المعتادة 5-7 أيام، وممكن تقصر لو الـ organ failure خفّ والمصدر اتشال والـ markers بتنزل.",
+                    "C. بعد أسبوع، والمدة لحد ما الـ CRP يرجع طبيعي.",
+                    "D. مش محتاج إعادة تقييم طالما العيان مستقر."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيحدد reassessment بعد 48-72 ساعة بمراجعة الـ cultures والـ de-escalation ووقف التغطية غير اللازمة، والمدة المعتادة 5-7 أيام، وممكن تقصر لو الـ organ failure خفّ والمصدر اتشال والـ markers بتنزل.",
+                "others": [
+                    "A — المدة والتوقيت مختلفين عن الشابتر.",
+                    "C — الشابتر بيقول تعالج عيان مش markers، والـ CRP لوحده مش هدف.",
+                    "D — الـ reassessment جزء أساسي من الإدارة."
+                ]
+            },
+            {
+                "q": "عيان sepsis والـ diastolic blood pressure أقل من 50 مم زئبق. إيه اللي الشابتر بينصح بيه؟",
+                "opts": [
+                    "A. سوائل بس لحد ما الضغط يتحسن.",
+                    "B. العيان ده عادةً ما بيستجيبش للسوائل لوحدها، وخبراء كتير بيقترحوا بدء الـ vasopressors بدري، حتى قبل اختبار الـ fluid responsiveness.",
+                    "C. أستنى لحد ما أركّب CVC وأبدأ الـ vasopressors بعده.",
+                    "D. أبدأ dopamine."
+                ],
+                "ans": "B",
+                "why": "من الأخطاء الشائعة في الشابتر إن العيان اللي عنده low diastolic blood pressure أقل من 50 مم زئبق عادةً ما بيستجيبش للسوائل لوحدها، وعشان كده خبراء كتير بيقترحوا بدء الـ vasopressors بدري، حتى قبل اختبار الـ fluid responsiveness.",
+                "others": [
+                    "A — الشابتر بيقول ما تديرش السوائل بالـ urine output وبتحسن الضغط بالسوائل لوحدها في الحالة دي.",
+                    "C — تأخير الـ vasopressors لحد تركيب الـ CVC من الأخطاء الشائعة، والـ norepinephrine ممكن يبدأ من peripheral line.",
+                    "D — الـ dopamine مش موصى به للـ arrhythmia."
+                ]
+            }
+        ]
+    }
 
    ]
   }
