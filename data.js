@@ -1314,6 +1314,78 @@ window.APP_DATA.textbooks = {
                 ]
             }
         ]
+    },{
+        "id": "ch10",
+        "n": 10,
+        "en": "Acid-base disorders and interpretation of blood gases",
+        "ar": "اضطرابات الـ acid-base وتفسير الـ blood gases",
+        "html": "<p>تحليل الـ <b>arterial blood gas (ABG)</b> أداة تشخيصية سريعة لتقييم الـ <b>acid-base</b> والـ <b>ventilatory</b> والـ <b>oxygenation status</b>. والمسار المنظم بيديك نظرة شاملة على الـ <b>mixed disorders</b>، وبيساعدك تحدد السبب الأساسي وتوجّه العلاج.</p>\n<h4 class=\"sh\">الخطوات الأربع لتفسير الـ ABG</h4>\n<p><b>1) افحص الـ pH</b> (الطبيعي <b>7.35 لـ 7.45</b>): لو <b>pH أقل من 7.35</b> يبقى <b>acidemia</b>، ولو <b>pH أكتر من 7.45</b> يبقى <b>alkalemia</b>.</p>\n<p><b>2) افحص الـ CO2</b> لتحديد الاضطراب الأساسي: لو الـ <b>CO2</b> بيتحرك في نفس اتجاه الـ <b>pH</b> فالاضطراب الأساسي <b>metabolic</b>، ولو بيتحرك في الاتجاه المعاكس فالاضطراب الأساسي <b>respiratory</b>.</p>\n<p><b>3) افحص الـ expected compensation</b> لتحديد الـ <b>mixed disorders</b>: لو القيم المقاسة خرجت عن حدود التعويض المتوقع، فتشك في <b>mixed disorder</b>.</p>\n<h4 class=\"sh\">جدول قواعد التعويض</h4>\n<ul><li><b>Metabolic acidosis</b>: الـ <b>expected PaCO2</b> = (<b>1.5 × HCO3</b>) + <b>8 ± 2</b>. ولو الـ <b>actual CO2 أعلى</b> من المتوقع يبقى فيه <b>concomitant respiratory acidosis</b> (حتى لو الـ <b>CO2</b> أصلًا واطي)، ولو الـ <b>actual CO2 أقل</b> من المتوقع يبقى فيه <b>concomitant respiratory alkalosis</b>.</li><li><b>Metabolic alkalosis</b>: الـ <b>expected PaCO2</b> = (<b>0.7 × HCO3</b>) + <b>20 ± 5</b>.</li><li><b>Respiratory acidosis</b>: في الحالة <b>Acute</b> كل <b>10 مم زئبق</b> زيادة في الـ <b>CO2</b> فوق <b>40 مم زئبق</b> بيقابلها زيادة <b>1 mmol/L</b> في الـ <b>HCO3</b>؛ وفي الحالة <b>Chronic</b> كل <b>10 مم زئبق</b> زيادة بتقابلها زيادة <b>3 لـ 4 mmol/L</b> في الـ <b>HCO3</b>. ولو الـ <b>actual HCO3 أعلى</b> من المتوقع يبقى فيه <b>concomitant metabolic alkalosis</b> (حتى لو الـ <b>HCO3</b> أصلًا عالي).</li><li><b>Respiratory alkalosis</b>: في الحالة <b>Acute</b> كل <b>10 مم زئبق</b> نقص في الـ <b>CO2</b> تحت <b>40 مم زئبق</b> بيقابلها نقص <b>2 mmol/L</b> في الـ <b>HCO3</b>؛ وفي الحالة <b>Chronic</b> كل <b>10 مم زئبق</b> نقص بتقابلها نقص <b>4 لـ 5 mmol/L</b> في الـ <b>HCO3</b>. ولو الـ <b>actual HCO3 أقل</b> من المتوقع يبقى فيه <b>concomitant metabolic acidosis</b>.</li></ul>\n<h4 class=\"sh\">4) حساب الـ anion gap في حالة الـ metabolic acidosis</h4>\n<ul><li><b>الحساب</b>: <b>anion gap = (Na + K) − (Cl + HCO3)</b>.</li><li><b>القيمة الطبيعية</b>: أقل من <b>12 mmol/L</b>.</li><li><b>إمتى يتحسب؟</b> في الـ <b>metabolic acidosis</b>.</li><li><b>الدلالة</b>: الـ <b>elevated anion gap</b> بيعكس تراكم <b>unmeasured anions</b> زي الـ <b>lactate</b> أو الـ <b>ketones</b>، أما الـ <b>normal anion gap acidosis</b> فبيعكس فقد الـ <b>bicarbonate</b>.</li><li><b>تأثير الـ hypoalbuminemia</b>: كل <b>1 جم/لتر</b> نقص في الـ <b>albumin</b> بيقلل الـ <b>anion gap</b> بحوالي <b>0.25 mmol/L</b>، فاستخدم المعادلة المصححة: <b>corrected anion gap = anion gap − [0.25 (40 − serum albumin)]</b>. و<b>N.B.</b> استخدم <b>serum albumin</b> بالـ <b>g/L</b> مش بالـ <b>mg/dL</b> (الأول عشرة أضعاف التاني).</li><li><b>تأثير الـ hypophosphatemia</b>: ممكن تحتاج تصحيح إضافي بإضافة <b>1.5 × [phosphate] mmol/L</b> للقيمة.</li></ul>\n<p><b>عيوب الـ anion gap</b>:</p>\n<ul><li><b>reduced anions</b>، يعني <b>hypoalbuminemia</b>، وهي شائعة في المرض الحرج، وبتقلل الـ <b>anion gap</b> وتخفي <b>elevated AG</b>.</li><li><b>unmeasured cations</b> زي الـ <b>lithium</b> و<b>hyperglobulinemia</b> بتقلل الـ <b>anion gap</b>.</li><li><b>hypercalcemia</b> و<b>hypermagnesemia</b> بتقلل الـ <b>anion gap</b>.</li><li>أغلب أسباب الـ <b>acid-base disorders</b> بتتشخص سريريًا من غير حاجة لمعادلات معقدة.</li></ul>\n<h4 class=\"sh\">الـ Gap-gap (delta-delta)</h4>\n<ul><li>الـ <b>gap-gap</b> بيستخدم لتقييم الـ <b>mixed acid-base disorders</b> في العيان اللي عنده <b>metabolic acidosis</b>.</li><li><b>Gap-Gap = change in anion gap (AG − 12) / change in HCO3 (24 − HCO3)</b>.</li><li>التفسير: لو الناتج <b>حوالي 1</b> يبقى <b>pure high-anion-gap metabolic acidosis</b>؛ ولو <b>أكتر من 1.2</b> يبقى فيه <b>concurrent metabolic alkalosis</b> أو <b>chronic respiratory acidosis</b> (الـ <b>HCO3</b> أعلى من المتوقع)؛ ولو <b>أقل من 0.8</b> يبقى فيه <b>additional normal-anion-gap metabolic acidosis</b> (الـ <b>HCO3</b> أقل من المتوقع).</li><li><b>القيمة السريرية</b>: بيساعد تكشف <b>hidden mixed acid-base disorders</b> اللي مش واضحة من الـ <b>pH</b> أو الـ <b>bicarbonate</b> لوحدهم، وده بيوجه تشخيص وعلاج أدق.</li></ul>\n<h4 class=\"sh\">1) الـ Metabolic Acidosis</h4>\n<ul><li><b>Diagnosis</b>: <b>low pH</b> مع <b>low HCO3</b>.</li><li><b>High anion gap</b>: <b>sepsis</b>، و<b>lactic acidosis</b> بسبب <b>circulatory failure</b>، و<b>renal impairment</b>، و<b>DKA</b>، و<b>methanol</b>، و<b>salicylates</b>، و<b>propylene glycol</b>، و<b>isoniazid/iron</b>، و<b>ethylene glycol</b>.</li><li><b>Normal anion gap</b>: <b>diarrhea</b>، و<b>renal tubular acidosis</b>، و<b>early renal failure</b>، و<b>ureteric diversions</b>.</li><li><b>Management</b>: عالج السبب (<b>insulin</b> في الـ <b>DKA</b>، و<b>fluids/oxygen</b> في الـ <b>lactic acidosis</b>، و<b>dialysis</b> في الفشل الكلوي والسموم).</li><li><b>IV bicarbonate</b> لو الـ <b>pH أقل من 7.2</b> والسبب مش سهل تصحيحه بسرعة. والجرعة بتختلف حسب شدة الـ <b>acidosis</b> واستجابة العيان، والبداية المعتادة <b>50 meq</b>، وتتكرر كل <b>6 لـ 12 ساعة</b> وتزيد حسب الاستجابة، وممكن تتصاعد لحد <b>continuous infusion</b>.</li><li>أهم <b>side effect</b> للـ <b>IV bicarbonate</b> هو زيادة <b>serum sodium</b>، وممكن كمان يزود الـ <b>PCO2</b> وده بيحتاج <b>ventilatory status</b> كافي لطرده.</li></ul>\n<h4 class=\"sh\">2) الـ Metabolic Alkalosis</h4>\n<ul><li><b>Diagnosis</b>: <b>high pH</b> مع <b>high HCO3</b>.</li><li><b>Chloride-responsive</b>: <b>vomiting</b> و<b>gastric suction</b> و<b>diuretics</b>.</li><li><b>Chloride-resistant</b>: <b>primary hyperaldosteronism</b> و<b>Cushing's</b> و<b>severe hypokalemia</b>.</li><li><b>Management</b>: <b>normal saline</b> وتعويض <b>potassium</b> في الحالات الـ <b>chloride-responsive</b>؛ وعلاج السبب الـ <b>endocrine</b> في الحالات الـ <b>chloride-resistant</b>؛ وفي الحالات الـ <b>refractory</b>: <b>acetazolamide</b> أو <b>dialysis</b>.</li></ul>\n<h4 class=\"sh\">3) الـ Respiratory Acidosis</h4>\n<ul><li><b>Diagnosis</b>: <b>low pH</b> مع <b>high PaCO2</b>.</li><li><b>Acute</b>: <b>hypoventilation</b> بسبب <b>respiratory depression</b> أو أمراض <b>neuromuscular</b> حادة أو <b>upper airway obstruction</b>؛ والأمراض الشديدة في الـ <b>lower airway</b> (<b>acute severe asthma</b> و<b>acute COPD exacerbation</b>).</li><li><b>Chronic</b>: <b>COPD</b> و<b>obesity hypoventilation</b> وأمراض <b>neuromuscular</b> المزمنة.</li><li><b>Management</b>: أمّن المسلك الهوائي وحسّن التهوية، وفكر في وسايل أكتر توغلًا (<b>NIV</b> أو <b>invasive MV</b> في الحالات الشديدة)، وعالج السبب (<b>reversal of drugs</b> و<b>bronchodilators</b> و<b>secretion clearance</b>).</li></ul>\n<h4 class=\"sh\">4) الـ Respiratory Alkalosis</h4>\n<ul><li><b>Diagnosis</b>: <b>high pH</b> مع <b>low PaCO2</b>.</li><li><b>Hypoxemia</b> (بسبب أمراض <b>lung parenchymal</b> أو <b>pleural</b>) اللي بتعمل <b>tachypnea</b> و<b>hyperventilation</b> (<b>PE</b> و<b>pneumonia</b> و<b>high altitude</b>).</li><li>أمراض الـ <b>CNS</b> اللي بتعمل <b>hyperventilation</b> (<b>stroke</b> و<b>trauma</b> و<b>anxiety</b> و<b>fever</b> و<b>sepsis</b> و<b>pregnancy</b>).</li><li><b>Iatrogenic</b>: <b>high minute ventilation</b> في العيان اللي على <b>mechanical ventilation</b>.</li><li><b>Management</b>: <b>oxygen</b> للـ <b>hypoxemia</b>، وعلاج <b>pain</b> و<b>fever</b> و<b>anxiety</b> و<b>infection</b>، وتعديل إعدادات الـ <b>ventilator</b> بتقليل الـ <b>minute ventilation</b> لو السبب <b>iatrogenic</b>.</li></ul>\n<p><b>N.B.</b> الـ <b>respiratory alkalosis</b> بتحصل في حالات الـ <b>hypoxemia</b> بسبب أمراض في الـ <b>lung parenchyma</b> أو الـ <b>pleura</b>، ومش بسبب الـ <b>hypoventilation</b> ولا أمراض المسالك الهوائية الشديدة؛ لأن الأخيرة عادةً بتعمل <b>respiratory acidosis</b>.</p>\n<h4 class=\"sh\">الـ Mixed Disorders</h4>\n<ul><li><b>Diagnosis</b>: تعويض الاضطراب الأساسي بينحرف عن المعادلة المتوقعة، أو وجود <b>normal pH</b> مع <b>abnormal CO2</b> و<b>HCO3</b>.</li><li><b>Examples</b>: <b>sepsis/salicylate poisoning</b> = <b>metabolic acidosis + respiratory alkalosis</b>؛ و<b>COPD on diuretics</b> = <b>respiratory acidosis + metabolic alkalosis</b>.</li></ul>\n<h4 class=\"sh\">مبادئ الإدارة الأساسية في كل اضطرابات الـ acid-base</h4>\n<ul><li><b>Treat the cause first</b> (<b>DKA</b> و<b>sepsis</b> و<b>hypoventilation</b> و<b>hypoxemia</b>).</li><li><b>Support the physiology</b>: حافظ على <b>oxygen delivery</b> والـ <b>perfusion</b> والـ <b>electrolytes</b>.</li><li><b>Avoid overshoot</b>: التصحيح الزيادة ممكن يكون خطر زي الاضطراب الأساسي نفسه.</li><li><b>Use dialysis</b> في اضطرابات الـ <b>metabolic</b> المستعصية أو <b>toxin ingestion</b>.</li></ul>",
+        "questions": [
+            {
+                "q": "عيان عنده metabolic acidosis، والـ anion gap المحسوب 10 mmol/L، والـ albumin عنده 20 جم/لتر. إيه اللي الشابتر بيقوله عن الـ anion gap هنا؟",
+                "opts": [
+                    "A. الـ anion gap طبيعي، فالحالة normal anion gap acidosis.",
+                    "B. لازم تصحح الـ anion gap للـ albumin: corrected AG = AG − [0.25 (40 − serum albumin)]، لأن كل 1 جم/لتر نقص في الـ albumin بيقلل الـ anion gap بحوالي 0.25 mmol/L.",
+                    "C. الـ anion gap مش بيتحسب في الـ metabolic acidosis.",
+                    "D. تضيف 1.5 × [phosphate] وبس."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيقول إن الـ anion gap بيتأثر بالـ hypoalbuminemia، وكل 1 جم/لتر نقص في الـ albumin بيقلل الـ anion gap بحوالي 0.25 mmol/L، فلازم تستخدم المعادلة المصححة corrected anion gap = anion gap − [0.25 (40 − serum albumin)]، وبالـ g/L مش mg/dL.",
+                "others": [
+                    "A — الـ hypoalbuminemia بتخفي elevated AG، فالحكم بالطبيعي من غير تصحيح غلط.",
+                    "C — الشابتر بيقول إنه بيتحسب في الـ metabolic acidosis.",
+                    "D — تصحيح الـ phosphate إضافة تانية منفصلة، مش بديل عن تصحيح الـ albumin."
+                ]
+            },
+            {
+                "q": "مريض DKA عنده pH 7.05 والسبب (الـ DKA) بيتصحح بسرعة بالأنسولين والسوائل. إمتى تديله IV bicarbonate وحاجات إيه لازم تخلي بالك منها؟",
+                "opts": [
+                    "A. تديله bicarbonate على طول في أي acidosis.",
+                    "B. الـ IV bicarbonate لو pH أقل من 7.2 والسبب مش سهل تصحيحه بسرعة؛ والبداية المعتادة 50 meq وتتكرر كل 6 لـ 12 ساعة، وأهم side effect زيادة serum sodium، وممكن يزود PCO2 فيحتاج ventilatory status كافي.",
+                    "C. bicarbonate ممنوع تمامًا في الـ ICU.",
+                    "D. تديله 500 meq مرة واحدة."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيحدد شرطين للـ IV bicarbonate: pH أقل من 7.2 وأن السبب مش سهل تصحيحه بسرعة، وبيحدد الجرعة (بداية 50 meq، تكرار كل 6 لـ 12 ساعة، تصعيد لحد continuous infusion حسب الاستجابة)، وأهم side effect (زيادة serum sodium) وخطر زيادة PCO2 اللي بيحتاج تهوية كافية.",
+                "others": [
+                    "A — فيه شرط pH أقل من 7.2 وشرط إن السبب مش سريع التصحيح.",
+                    "C — الشابتر بيستخدمه بشروط.",
+                    "D — الجرعة غلط تمامًا، والبداية 50 meq."
+                ]
+            },
+            {
+                "q": "عيان على الـ mechanical ventilation، وعنده high pH وlow PaCO2، ومفيش hypoxemia ولا أعراض CNS. إيه التفسير والتصرف؟",
+                "opts": [
+                    "A. respiratory acidosis ومحتاج زيادة minute ventilation.",
+                    "B. respiratory alkalosis iatrogenic من high minute ventilation، والتصرف تعديل إعدادات الـ ventilator بتقليل الـ minute ventilation.",
+                    "C. metabolic alkalosis ومحتاج normal saline.",
+                    "D. mixed disorder ولا يتعمل حاجة."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيذكر الـ iatrogenic high minute ventilation في العيان اللي على mechanical ventilation كسبب للـ respiratory alkalosis (high pH وlow PaCO2)، وبيقول في الإدارة: عدّل إعدادات الـ ventilator بتقليل الـ minute ventilation لو السبب iatrogenic.",
+                "others": [
+                    "A — respiratory acidosis بتكون low pH مع high PaCO2، والعكس هنا.",
+                    "C — metabolic alkalosis بتكون high pH مع high HCO3، والـ PaCO2 هنا واطي.",
+                    "D — السبب واضح والتصرف محدد."
+                ]
+            },
+            {
+                "q": "إيه مبادئ الإدارة الأربعة اللي الشابتر بيحددها لكل اضطرابات الـ acid-base؟",
+                "opts": [
+                    "A. bicarbonate وdialysis وventilation وdiuretics.",
+                    "B. عالج السبب أولًا، وادعم الفسيولوجيا (oxygen delivery وperfusion وelectrolytes)، وتجنب الـ overshoot لأن التصحيح الزيادة ممكن يكون خطر زي الاضطراب نفسه، واستخدم الـ dialysis في الاضطرابات الـ metabolic المستعصية أو toxin ingestion.",
+                    "C. صحح الـ pH للرقم الطبيعي بأي طريقة.",
+                    "D. استنى التعويض الطبيعي من غير تدخل."
+                ],
+                "ans": "B",
+                "why": "الشابتر بيسرد المبادئ الأربعة: Treat the cause first، وSupport the physiology، وAvoid overshoot (overcorrection can be as dangerous as the primary disorder)، وUse dialysis for refractory metabolic disorders or toxin ingestion.",
+                "others": [
+                    "A — دي وسايل مش المبادئ الأربعة.",
+                    "C — الشابتر بيحذر من الـ overshoot صريح.",
+                    "D — فيه حالات محتاجة تدخل، والمبادئ بتقول عالج السبب وادعم الفسيولوجيا."
+                ]
+            }
+        ]
     }
    ]
   }
