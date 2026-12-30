@@ -405,8 +405,7 @@
   function parentHash() {
     var p = route();
     if (!p.length) return '#/';
-    if (p.length > 2) return '#/' + p[0] + '/' + p[1];   // a module belongs to its part
-    if (p.length > 1) return '#/' + p[0];
+    if (p.length > 1) return '#/' + p.slice(0, p.length - 1).join('/');   // one level back
     return '#/';
   }
 
@@ -887,6 +886,97 @@
       '<div class="pages-grid">' + grid + '</div>';
   }
 
+  /* ---------------- Text Books ---------------- */
+  // A book is a list of chapters. Learning is the chapter as text, Teaching is
+  // that chapter's questions with the answer and the reason for each option.
+  // No player and no duration here: nothing is voiced yet.
+  function tbData() { return D.textbooks || null; }
+  function tbBook(id) {
+    var T = tbData(), bs = (T && T.books) || [];
+    for (var i = 0; i < bs.length; i++) if (bs[i].id === id) return bs[i];
+    return null;
+  }
+  function tbChap(book, id) {
+    var cs = (book && book.chapters) || [];
+    for (var i = 0; i < cs.length; i++) if (cs[i].id === id) return cs[i];
+    return null;
+  }
+  function tbHead(en, ar) {
+    return '<div class="chead"><h1>' + esc(en) + '</h1>' +
+      (ar ? '<span class="ar">' + esc(ar) + '</span>' : '') + '</div>';
+  }
+  function renderTextbooks(p) {
+    var T = tbData();
+    if (!T || !T.books || !T.books.length) { renderNotFound(); return; }
+    if (!p[1]) {
+      setBar(T.en, true);
+      var html = tbHead(T.en, T.ar) + '<p class="lead">اختار الكتاب.</p><ul class="chapters">';
+      T.books.forEach(function (b) {
+        var n = (b.chapters || []).length;
+        html += '<li><a class="chap ready" href="#/textbooks/' + b.id + '">' +
+          '<div class="body"><div class="nm">' + esc(b.en) + '</div>' +
+          '<div class="ar">' + esc(b.ar) + '</div>' +
+          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n + ' شابتر جاهز') + '</div></div>' +
+          '<div class="meta"><span class="badge">جاهز</span></div></a></li>';
+      });
+      app.innerHTML = html + '</ul>';
+      return;
+    }
+    var book = tbBook(p[1]);
+    if (!book) { renderNotFound(); return; }
+    if (!p[2]) {
+      setBar(book.en, true);
+      var h2 = tbHead(book.en, book.ar) + '<p class="lead">اختار الجزء.</p><ul class="chapters">';
+      (book.parts || []).forEach(function (pt) {
+        h2 += '<li><a class="chap ' + (pt.ready ? 'ready' : 'soon') + '" href="#/textbooks/' + book.id + '/' + pt.id + '">' +
+          '<div class="body"><div class="nm">' + esc(pt.en) + '</div></div>' +
+          '<div class="meta"><span class="badge">' + (pt.ready ? 'جاهز' : 'فاضي') + '</span></div></a></li>';
+      });
+      app.innerHTML = h2 + '</ul>';
+      return;
+    }
+    var part = null;
+    (book.parts || []).forEach(function (x) { if (x.id === p[2]) part = x; });
+    if (!part) { renderNotFound(); return; }
+    if (!p[3]) {
+      setBar(part.en + ' · ' + book.en, true);
+      var lead = part.id === 'teaching' ? 'أسئلة بعد كل شابتر، بالإجابة وسبب كل اختيار.' : 'الشباتر زي ما هي في الكتاب.';
+      var h3 = tbHead(book.en, book.ar) + '<p class="lead">' + lead + '</p><ul class="chapters">';
+      (book.chapters || []).forEach(function (c) {
+        var qn = (c.questions || []).length;
+        h3 += '<li><a class="chap ready" href="#/textbooks/' + book.id + '/' + part.id + '/' + c.id + '">' +
+          '<div class="body"><div class="nm">' + c.n + '. ' + esc(c.en) + '</div>' +
+          '<div class="ar">' + esc(c.ar) + '</div></div>' +
+          (part.id === 'teaching' && qn ? '<div class="meta"><span class="badge">' + qn + ' أسئلة</span></div>' : '') +
+          '</a></li>';
+      });
+      app.innerHTML = h3 + '</ul>';
+      return;
+    }
+    var c = tbChap(book, p[3]);
+    if (!c) { renderNotFound(); return; }
+    if (part.id === 'teaching') {
+      setBar('Teaching · ' + c.n, true);
+      var qs = c.questions || [];
+      var out = tbHead(c.n + '. ' + c.en, c.ar) +
+        '<p class="hint">' + qs.length + ' أسئلة على الشابتر. جاوب الأول، وبعدين افتح الإجابة.</p>';
+      qs.forEach(function (q, i) {
+        out += '<details class="ptext"><summary>س' + (i + 1) + '. ' + esc(q.q) + '</summary>' +
+          '<div class="ptxt">' +
+          '<ul>' + q.opts.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
+          '<p><b>الإجابة: ' + esc(q.ans) + '</b></p>' +
+          '<p>' + esc(q.why) + '</p>' +
+          '<p><b>وليه الباقي غلط</b></p>' +
+          '<ul>' + q.others.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
+          '</div></details>';
+      });
+      app.innerHTML = out;
+      return;
+    }
+    setBar(book.en + ' · ' + c.n, true);
+    app.innerHTML = tbHead(c.n + '. ' + c.en, c.ar) + '<div class="ptxt md">' + c.html + '</div>';
+  }
+
   /* ---------------- chapter made of parts ---------------- */
   function renderParts(ch, C) {
     setBar(ch.en, true);
@@ -1152,6 +1242,7 @@
     var ch = CHAPTERS.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }
     var C = content(ch.id);
+    if (ch.id === 'textbooks') { renderTextbooks(p); paintDock(); return; }
     if (ch.ready && ch.id === 'echo') {
       var ehtml = echoHtml(p[1]);
       if (ehtml) app.innerHTML = ehtml; else renderNotFound();
