@@ -855,7 +855,13 @@ window.APP_DATA.textbooks = {
         "D — الـ ECMO آخر درجة في التصعيد، بعد الـ invasive ventilation."
        ]
       }
-     ]
+     ],
+     "audio": {
+      "src": "audio/fa-ch3.mp3",
+      "dur": "19:50",
+      "title": "3. Respiratory failure: physiology and initial management",
+      "desc": "الشابتر كامل بالصوت"
+     }
     },
     {
      "id": "ch4",
