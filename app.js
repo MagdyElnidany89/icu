@@ -581,8 +581,8 @@
     if (lessons.length) mountPlayers(ch.id);
   }
 
-  function mountPlayers(chId) {
-    var list = playersFor(chId);
+  function mountPlayers(chId, explicit) {
+    var list = explicit || playersFor(chId);
     list.forEach(function (p) { p.ui = null; });
     var secs = app.querySelectorAll('.player');
     Array.prototype.forEach.call(secs, function (sec) {
@@ -890,6 +890,19 @@
   // A book is a list of chapters. Learning is the chapter as text, Teaching is
   // that chapter's questions with the answer and the reason for each option.
   // No player and no duration here: nothing is voiced yet.
+  var tbSets = {};
+  function tbPlayers(book, c) {
+    var key = book.id + '/' + c.id;
+    if (tbSets[key]) return tbSets[key];
+    var l = { id: 'tb-' + book.id + '-' + c.id, src: c.audio.src,
+      title: c.audio.title || (c.n + '. ' + c.en),
+      desc: c.audio.desc || 'الشابتر كامل بالصوت',
+      dur: c.audio.dur || '',
+      hash: '#/textbooks/' + book.id + '/learning/' + c.id };
+    tbSets[key] = [makePlayer('textbooks', l)];
+    return tbSets[key];
+  }
+
   function tbData() { return D.textbooks || null; }
   function tbBook(id) {
     var T = tbData(), bs = (T && T.books) || [];
@@ -961,7 +974,13 @@
       return;
     }
     setBar(book.en + ' · ' + c.n, true);
-    var out = tbHead(c.n + '. ' + c.en, c.ar) + '<div class="ptxt md">' + c.html + '</div>';
+    var plist = null;
+    var phtml = '';
+    if (c.audio && c.audio.src) {
+      plist = tbPlayers(book, c);
+      phtml = playerHtml(plist[0].lesson);
+    }
+    var out = tbHead(c.n + '. ' + c.en, c.ar) + phtml + '<div class="ptxt md">' + c.html + '</div>';
     var qs = c.questions || [];
     qs.forEach(function (q, i) {
       out += '<details class="ptext"><summary>س' + (i + 1) + '. ' + esc(q.q) + '</summary>' +
@@ -974,6 +993,7 @@
         '</div></details>';
     });
     app.innerHTML = out;
+    if (plist) mountPlayers('textbooks', plist);
   }
 
   /* ---------------- chapter made of parts ---------------- */

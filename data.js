@@ -697,7 +697,13 @@ window.APP_DATA.textbooks = {
         "D — ماتسيبش أي organ failure من غير تشخيص، ودي من التلات pearls."
        ]
       }
-     ]
+     ],
+     "audio": {
+      "src": "audio/fa-ch1.mp3",
+      "dur": "5:43",
+      "title": "1. Introduction to Critical Care Medicine",
+      "desc": "الشابتر كامل بالصوت"
+     }
     },
     {
      "id": "ch2",
@@ -770,7 +776,13 @@ window.APP_DATA.textbooks = {
         "D — تغيير الـ fixation من رعاية ما بعد اليوم الرابع، ومالوش علاقة بالـ distress الحاد."
        ]
       }
-     ]
+     ],
+     "audio": {
+      "src": "audio/fa-ch2.mp3",
+      "dur": "15:53",
+      "title": "2. Airway Management",
+      "desc": "الشابتر كامل بالصوت"
+     }
     },
     {
      "id": "ch3",
