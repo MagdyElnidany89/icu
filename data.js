@@ -605,93 +605,174 @@ window.APP_DATA.chapters.push({
 });
 
 window.APP_DATA.textbooks = {
-  id: 'textbooks',
-  en: 'Text Books',
-  ar: 'الكتب',
-  books: [
+ "id": "textbooks",
+ "en": "Text Books",
+ "ar": "الكتب",
+ "books": [
+  {
+   "id": "firstaid",
+   "en": "First Aid in Critical Care",
+   "ar": "الإسعافات الأولية في الرعاية الحرجة",
+   "parts": [
     {
-      id: 'firstaid',
-      en: 'First Aid in Critical Care',
-      ar: 'الإسعافات الأولية في الرعاية الحرجة',
-      parts: [
-        { id: 'learning', en: 'Learning', ready: true },
-        { id: 'teaching', en: 'Teaching', ready: true }
-      ],
-      chapters: [
-        {
-          id: 'ch1',
-          n: 1,
-          en: 'Introduction to Critical Care Medicine',
-          ar: 'مقدمة في طب الرعاية المركزة',
-          html: "<h4 class=\"sh\">إيه هو الـ critical care؟</h4>\n<p>الـ <b>critical care medicine</b> هي تشخيص وإدارة الـ <b>vital organ failure</b> والحالات اللي بتهدد الحياة، واللي محتاجة دعم للـ <b>acute physiological derangements</b>، ومراقبة مستمرة، ومستوى عالي من الـ <b>nursing care</b>.</p>\n<h4 class=\"sh\">الأهداف الأساسية للـ critical care</h4>\n<ul>\n<li><b>Early recognition</b>: كثير من مضاعفات الـ <b>ICU</b> بتتجنب بالتعرف المبكر والعلاج الشديد والـ <b>prophylaxis</b>.</li>\n<li><b>Physiological support</b>: دعم الأعضاء اللي واقفة (<b>ventilation</b>، <b>vasopressors</b>، <b>dialysis</b>).</li>\n<li><b>Monitoring</b>: متابعة مستمرة، بالـ <b>clinical judgment</b> وبالأدوات المتقدمة مع بعض.</li>\n<li><b>Multidisciplinary care</b>: تعاون بين الـ <b>intensivists</b> والـ <b>nurses</b> والـ <b>respiratory therapists</b> والـ <b>pharmacists</b> والأخصائيين.</li>\n</ul>\n<p>وفي نفس البند: إدارة العيان الحرج فيها شقين. إدارة الـ <b>primary pathology</b> (زي <b>cardiac</b> أو <b>surgical pathology</b>) ودي دور الطبيب الأساسي، وإدارة الـ <b>vital organ failure</b> (زي <b>respiratory</b> و <b>CVS failure</b>) ودي دور الـ <b>intensivist</b>.</p>\n<h4 class=\"sh\">إمتى العيان يدخل الـ ICU</h4>\n<ul>\n<li><b>Respiratory failure</b>: فشل في الـ <b>gas oxygenation</b>، أو <b>respiratory acidosis</b>، أو زيادة الـ <b>work of breathing</b>، أو <b>airway</b> مش مضمون.</li>\n<li><b>Hemodynamic instability</b>: <b>circulatory shock</b>، أو اضطراب نظم متقدم، أو حالات قلبية نشطة زي <b>coronary syndromes</b> والـ <b>infective endocarditis</b>.</li>\n<li><b>Severe ongoing sepsis</b>، خصوصاً لو الـ <b>septic focus</b> مش متحدد (المصدر مش معروف) أو لسه ما اتشالش (<b>surgical pathology</b> معقدة).</li>\n<li><b>Acute neurological emergencies</b>: <b>coma</b>، <b>stroke</b>، <b>convulsions</b>، خصوصاً لو الـ <b>upper airway</b> مش مضمون (معرض للانسداد أو الـ <b>aspiration</b>) أو في تدخل كبير جاي (<b>cath lab</b> أو جراحة).</li>\n<li><b>Postoperative monitoring</b> بعد عمليات مختارة: مفيش تعريف واحد موحد لدخول الـ <b>ICU</b> بعد الجراحات، والموضوع بيعتمد على الـ <b>local protocols</b>، ومستوى الرعاية في الأقسام العادية، والـ <b>surgical</b> والـ <b>anesthetic course</b>، وتوفر أسرّة الـ <b>ICU</b>. بس في عمليات بتدخل بشكل روتيني: <b>cardiac</b> و <b>major thoracic surgeries</b>، <b>aortic</b> و <b>carotid surgeries</b>، <b>major head and neck surgeries</b>، <b>oesophageal</b> و <b>pancreatic resection</b>، والـ <b>transplantation</b>.</li>\n<li><b>Postoperative monitoring</b> للمرضى عالي المخاطر: اللي عندهم خطر <b>organ failure</b> أثناء أو بعد العملية (<b>poor systolic function</b>، <b>uncontrolled arrhythmias</b>، <b>severe valvular lesions</b>، <b>critical cardiac ischemia</b>، <b>baseline hypoxemia</b>)، واللي محتاجين مراقبة قريبة (خطر كبير لـ <b>major cardiac events</b>).</li>\n</ul>\n<h4 class=\"sh\">يوم العمل في الـ ICU</h4>\n<ol>\n<li><b>Morning handover</b> من فريق الليل.</li>\n<li>تحديد مهام اليوم والمشاكل اللي محتاجة انتباه في الـ <b>round</b>.</li>\n<li><b>Multidisciplinary rounds</b>: مراجعة الـ <b>vitals</b> والـ <b>labs</b> والـ <b>imaging</b>، وحل أي <b>organ failure</b> غير متشخص (الوصول للسبب ووضع خطة)، وتعديل خطة العلاج (<b>ventilation</b>، <b>fluids</b>، <b>nutrition</b>، <b>drugs</b>)، و<b>de-escalation</b> لأي دعم أو تدخل مش محتاجه، وأخيراً إيه اللي محتاج عشان العيان يخرج من الـ <b>ICU</b>.</li>\n<li><b>Reassessments</b> على فترات منتظمة، خصوصاً بعد نتائج تحاليل جديدة.</li>\n<li><b>Evening handoff</b> وتخطيط، ومراجعة الـ <b>ins and outs</b> وتعديل السوائل على أساسها.</li>\n</ol>\n<h4 class=\"sh\">Pearls للـ ICU physicians</h4>\n<ul>\n<li>ماتجريش ورا كل رقم: عالج العيان مش الأرقام.</li>\n<li>ماتسيبش أي <b>organ failure</b> من غير تشخيص.</li>\n<li>حاول تربط كل أو أغلب مشاكل العيان بـ <b>primary pathology</b> واحدة، لأن في الغالب سبب واحد لمعظم المشاكل.</li>\n</ul>",
-          questions: [
-           {
-            "q": "عيان عنده 64 سنة، جاله انفجار في القولون (perforated sigmoid) وداخل في septic shock بعد laparotomy طارئة. إيه الوصف الأدق لدور الـ intensivist في الحالة دي؟",
-            "opts": [
-             "A. التحكم الجراحي النهائي في الانفجار وفي مصدر العدوى.",
-             "B. إدارة الـ vital organ failure والدعم الفسيولوجي، وفريق العيان الأساسي بيدير الـ primary pathology.",
-             "C. تحديد نظام المضاد الحيوي النهائي لوحده.",
-             "D. إنه ياخد من فريق الجراحة إدارة الـ primary pathology."
-            ],
-            "ans": "B",
-            "why": "الشابتر بيقسم الإدارة لشقين: الـ primary pathology دور الطبيب الأساسي، والـ vital organ failure دور الـ intensivist. الشقين شغلانة واحدة، بس مش دور واحد.",
-            "others": [
-             "A — التحكم الجراحي هو نفسه الـ primary pathology، وده شغل الجراح.",
-             "C — المضاد الحيوي جزء من خطة الفريق، والـ multidisciplinary care مش إن واحد يقرر لوحده.",
-             "D — الـ intensivist مش بياخد دور حد، بيشتغل جنب الفريق في شقه هو."
-            ]
-           },
-           {
-            "q": "أنهي عيان من دول بيستوفي بشكل واضح indication لدخول الـ ICU زي ما الشابتر بيقول؟",
-            "opts": [
-             "A. عيان عنده 30 سنة، gastroenteritis، بيشرب سوائل بالفم، والـ vitals طبيعية.",
-             "B. عيان عنده 58 سنة، pneumonia، الـ SpO2 88% على 15 L non-rebreather، والـ RR 34، والـ ABG: pH 7.28 و PaCO2 58.",
-             "C. عيان عنده 45 سنة، جاله epistaxis مرة واحدة ووقفت، والـ Hb 13.",
-             "D. عيان عنده 70 سنة، chronic stable angina، دخل العيادة ماشي على رجليه."
-            ],
-            "ans": "B",
-            "why": "فيه تلات حاجات من الشابتر مع بعض: فشل في الـ gas oxygenation، وrespiratory acidosis، وزيادة الـ work of breathing. دول أهم indication في الشابتر.",
-            "others": [
-             "A — gastroenteritis بيتعالج بالفم والـ vitals مستقرة، مفيش فشل عضو.",
-             "C — نزيف وقف والهيموجلوبين طبيعي، مفيش hemodynamic instability ولا فشل تنفسي.",
-             "D — angina مستقرة مش حالة قلبية نشطة، والشابتر بيقول coronary syndromes النشطة مش المرض المزمن المستقر."
-            ]
-           },
-           {
-            "q": "أنهي عملية من دول عادةً بتحتاج دخول الـ ICU بشكل روتيني، زي ما الشابتر بيقول؟",
-            "opts": [
-             "A. Elective inguinal hernia repair.",
-             "B. Oesophageal resection.",
-             "C. Knee arthroscopy.",
-             "D. Cataract surgery."
-            ],
-            "ans": "B",
-            "why": "الشابتر بيحط oesophageal و pancreatic resection في قائمة العمليات اللي بتدخل الـ ICU روتينياً، مع cardiac و major thoracic، وaortic و carotid، وmajor head and neck، والـ transplantation.",
-            "others": [
-             "A — hernia repair بسيطة ومفيش داعي لرعاية مركزة.",
-             "C — arthroscopy عملية يوم واحد، مفيش فشل عضو متوقع.",
-             "D — cataract surgery تحت تخدير موضعي ومش محتاجة رعاية مركزة. وخد بالك إن الشابتر بيقول إن القاعدة نفسها مش مطلقة: مفيش تعريف موحد لدخول الـ ICU بعد الجراحات، والقرار بيعتمد على الـ protocols ومستوى الرعاية في الأقسام والـ surgical والـ anesthetic course وتوفر الأسرّة."
-            ]
-           },
-           {
-            "q": "في الـ multidisciplinary round على عيان عنده organ failure لسه مش متشخص، أنهي تصرف أقرب لطريقة الشابتر؟",
-            "opts": [
-             "A. تكرر التحاليل كل ساعتين لحد ما كل رقم غير طبيعي يرجع طبيعي.",
-             "B. تدور على primary pathology واحدة تربط أغلب المشاكل، وتحط خطة لإدارتها، وتظبط الدعم، وتشيل الدعم اللي مش محتاجه، وتسأل إيه الناقص عشان العيان يخرج من الـ ICU.",
-             "C. تأجل أي تعديل في الخطة لحد الـ evening handoff.",
-             "D. تسيب الـ organ failure غير المتشخص للفريق اللي بعده."
-            ],
-            "ans": "B",
-            "why": "دي خطوات الـ round في الشابتر: مراجعة، حل الـ undifferentiated organ failure، تعديل الخطة، de-escalation، وسؤال الخروج من الـ ICU.",
-            "others": [
-             "A — ده بالظبط اللي الشابتر بينهى عنه: ماتجريش ورا كل رقم، عالج العيان مش الأرقام.",
-             "C — التأجيل بيضيع الوقت، والـ reassessment على فترات منتظمة جزء من الشغل.",
-             "D — ماتسيبش أي organ failure من غير تشخيص، ودي من التلات pearls."
-            ]
-           }
-          ]
-        }
-      ]
+     "id": "learning",
+     "en": "Learning",
+     "ready": true
+    },
+    {
+     "id": "teaching",
+     "en": "Teaching",
+     "ready": true
     }
-  ]
+   ],
+   "chapters": [
+    {
+     "id": "ch1",
+     "n": 1,
+     "en": "Introduction to Critical Care Medicine",
+     "ar": "مقدمة في طب الرعاية المركزة",
+     "html": "<h4 class=\"sh\">إيه هو الـ critical care؟</h4>\n<p>الـ <b>critical care medicine</b> هي تشخيص وإدارة الـ <b>vital organ failure</b> والحالات اللي بتهدد الحياة، واللي محتاجة دعم للـ <b>acute physiological derangements</b>، ومراقبة مستمرة، ومستوى عالي من الـ <b>nursing care</b>.</p>\n<h4 class=\"sh\">الأهداف الأساسية للـ critical care</h4>\n<ul>\n<li><b>Early recognition</b>: كثير من مضاعفات الـ <b>ICU</b> بتتجنب بالتعرف المبكر والعلاج الشديد والـ <b>prophylaxis</b>.</li>\n<li><b>Physiological support</b>: دعم الأعضاء اللي واقفة (<b>ventilation</b>، <b>vasopressors</b>، <b>dialysis</b>).</li>\n<li><b>Monitoring</b>: متابعة مستمرة، بالـ <b>clinical judgment</b> وبالأدوات المتقدمة مع بعض.</li>\n<li><b>Multidisciplinary care</b>: تعاون بين الـ <b>intensivists</b> والـ <b>nurses</b> والـ <b>respiratory therapists</b> والـ <b>pharmacists</b> والأخصائيين.</li>\n</ul>\n<p>وفي نفس البند: إدارة العيان الحرج فيها شقين. إدارة الـ <b>primary pathology</b> (زي <b>cardiac</b> أو <b>surgical pathology</b>) ودي دور الطبيب الأساسي، وإدارة الـ <b>vital organ failure</b> (زي <b>respiratory</b> و <b>CVS failure</b>) ودي دور الـ <b>intensivist</b>.</p>\n<h4 class=\"sh\">إمتى العيان يدخل الـ ICU</h4>\n<ul>\n<li><b>Respiratory failure</b>: فشل في الـ <b>gas oxygenation</b>، أو <b>respiratory acidosis</b>، أو زيادة الـ <b>work of breathing</b>، أو <b>airway</b> مش مضمون.</li>\n<li><b>Hemodynamic instability</b>: <b>circulatory shock</b>، أو اضطراب نظم متقدم، أو حالات قلبية نشطة زي <b>coronary syndromes</b> والـ <b>infective endocarditis</b>.</li>\n<li><b>Severe ongoing sepsis</b>، خصوصاً لو الـ <b>septic focus</b> مش متحدد (المصدر مش معروف) أو لسه ما اتشالش (<b>surgical pathology</b> معقدة).</li>\n<li><b>Acute neurological emergencies</b>: <b>coma</b>، <b>stroke</b>، <b>convulsions</b>، خصوصاً لو الـ <b>upper airway</b> مش مضمون (معرض للانسداد أو الـ <b>aspiration</b>) أو في تدخل كبير جاي (<b>cath lab</b> أو جراحة).</li>\n<li><b>Postoperative monitoring</b> بعد عمليات مختارة: مفيش تعريف واحد موحد لدخول الـ <b>ICU</b> بعد الجراحات، والموضوع بيعتمد على الـ <b>local protocols</b>، ومستوى الرعاية في الأقسام العادية، والـ <b>surgical</b> والـ <b>anesthetic course</b>، وتوفر أسرّة الـ <b>ICU</b>. بس في عمليات بتدخل بشكل روتيني: <b>cardiac</b> و <b>major thoracic surgeries</b>، <b>aortic</b> و <b>carotid surgeries</b>، <b>major head and neck surgeries</b>، <b>oesophageal</b> و <b>pancreatic resection</b>، والـ <b>transplantation</b>.</li>\n<li><b>Postoperative monitoring</b> للمرضى عالي المخاطر: اللي عندهم خطر <b>organ failure</b> أثناء أو بعد العملية (<b>poor systolic function</b>، <b>uncontrolled arrhythmias</b>، <b>severe valvular lesions</b>، <b>critical cardiac ischemia</b>، <b>baseline hypoxemia</b>)، واللي محتاجين مراقبة قريبة (خطر كبير لـ <b>major cardiac events</b>).</li>\n</ul>\n<h4 class=\"sh\">يوم العمل في الـ ICU</h4>\n<ol>\n<li><b>Morning handover</b> من فريق الليل.</li>\n<li>تحديد مهام اليوم والمشاكل اللي محتاجة انتباه في الـ <b>round</b>.</li>\n<li><b>Multidisciplinary rounds</b>: مراجعة الـ <b>vitals</b> والـ <b>labs</b> والـ <b>imaging</b>، وحل أي <b>organ failure</b> غير متشخص (الوصول للسبب ووضع خطة)، وتعديل خطة العلاج (<b>ventilation</b>، <b>fluids</b>، <b>nutrition</b>، <b>drugs</b>)، و<b>de-escalation</b> لأي دعم أو تدخل مش محتاجه، وأخيراً إيه اللي محتاج عشان العيان يخرج من الـ <b>ICU</b>.</li>\n<li><b>Reassessments</b> على فترات منتظمة، خصوصاً بعد نتائج تحاليل جديدة.</li>\n<li><b>Evening handoff</b> وتخطيط، ومراجعة الـ <b>ins and outs</b> وتعديل السوائل على أساسها.</li>\n</ol>\n<h4 class=\"sh\">Pearls للـ ICU physicians</h4>\n<ul>\n<li>ماتجريش ورا كل رقم: عالج العيان مش الأرقام.</li>\n<li>ماتسيبش أي <b>organ failure</b> من غير تشخيص.</li>\n<li>حاول تربط كل أو أغلب مشاكل العيان بـ <b>primary pathology</b> واحدة، لأن في الغالب سبب واحد لمعظم المشاكل.</li>\n</ul>",
+     "questions": [
+      {
+       "q": "عيان عنده 64 سنة، جاله انفجار في القولون (perforated sigmoid) وداخل في septic shock بعد laparotomy طارئة. إيه الوصف الأدق لدور الـ intensivist في الحالة دي؟",
+       "opts": [
+        "A. التحكم الجراحي النهائي في الانفجار وفي مصدر العدوى.",
+        "B. إدارة الـ vital organ failure والدعم الفسيولوجي، وفريق العيان الأساسي بيدير الـ primary pathology.",
+        "C. تحديد نظام المضاد الحيوي النهائي لوحده.",
+        "D. إنه ياخد من فريق الجراحة إدارة الـ primary pathology."
+       ],
+       "ans": "B",
+       "why": "الشابتر بيقسم الإدارة لشقين: الـ primary pathology دور الطبيب الأساسي، والـ vital organ failure دور الـ intensivist. الشقين شغلانة واحدة، بس مش دور واحد.",
+       "others": [
+        "A — التحكم الجراحي هو نفسه الـ primary pathology، وده شغل الجراح.",
+        "C — المضاد الحيوي جزء من خطة الفريق، والـ multidisciplinary care مش إن واحد يقرر لوحده.",
+        "D — الـ intensivist مش بياخد دور حد، بيشتغل جنب الفريق في شقه هو."
+       ]
+      },
+      {
+       "q": "أنهي عيان من دول بيستوفي بشكل واضح indication لدخول الـ ICU زي ما الشابتر بيقول؟",
+       "opts": [
+        "A. عيان عنده 30 سنة، gastroenteritis، بيشرب سوائل بالفم، والـ vitals طبيعية.",
+        "B. عيان عنده 58 سنة، pneumonia، الـ SpO2 88% على 15 L non-rebreather، والـ RR 34، والـ ABG: pH 7.28 و PaCO2 58.",
+        "C. عيان عنده 45 سنة، جاله epistaxis مرة واحدة ووقفت، والـ Hb 13.",
+        "D. عيان عنده 70 سنة، chronic stable angina، دخل العيادة ماشي على رجليه."
+       ],
+       "ans": "B",
+       "why": "فيه تلات حاجات من الشابتر مع بعض: فشل في الـ gas oxygenation، وrespiratory acidosis، وزيادة الـ work of breathing. دول أهم indication في الشابتر.",
+       "others": [
+        "A — gastroenteritis بيتعالج بالفم والـ vitals مستقرة، مفيش فشل عضو.",
+        "C — نزيف وقف والهيموجلوبين طبيعي، مفيش hemodynamic instability ولا فشل تنفسي.",
+        "D — angina مستقرة مش حالة قلبية نشطة، والشابتر بيقول coronary syndromes النشطة مش المرض المزمن المستقر."
+       ]
+      },
+      {
+       "q": "أنهي عملية من دول عادةً بتحتاج دخول الـ ICU بشكل روتيني، زي ما الشابتر بيقول؟",
+       "opts": [
+        "A. Elective inguinal hernia repair.",
+        "B. Oesophageal resection.",
+        "C. Knee arthroscopy.",
+        "D. Cataract surgery."
+       ],
+       "ans": "B",
+       "why": "الشابتر بيحط oesophageal و pancreatic resection في قائمة العمليات اللي بتدخل الـ ICU روتينياً، مع cardiac و major thoracic، وaortic و carotid، وmajor head and neck، والـ transplantation.",
+       "others": [
+        "A — hernia repair بسيطة ومفيش داعي لرعاية مركزة.",
+        "C — arthroscopy عملية يوم واحد، مفيش فشل عضو متوقع.",
+        "D — cataract surgery تحت تخدير موضعي ومش محتاجة رعاية مركزة. وخد بالك إن الشابتر بيقول إن القاعدة نفسها مش مطلقة: مفيش تعريف موحد لدخول الـ ICU بعد الجراحات، والقرار بيعتمد على الـ protocols ومستوى الرعاية في الأقسام والـ surgical والـ anesthetic course وتوفر الأسرّة."
+       ]
+      },
+      {
+       "q": "في الـ multidisciplinary round على عيان عنده organ failure لسه مش متشخص، أنهي تصرف أقرب لطريقة الشابتر؟",
+       "opts": [
+        "A. تكرر التحاليل كل ساعتين لحد ما كل رقم غير طبيعي يرجع طبيعي.",
+        "B. تدور على primary pathology واحدة تربط أغلب المشاكل، وتحط خطة لإدارتها، وتظبط الدعم، وتشيل الدعم اللي مش محتاجه، وتسأل إيه الناقص عشان العيان يخرج من الـ ICU.",
+        "C. تأجل أي تعديل في الخطة لحد الـ evening handoff.",
+        "D. تسيب الـ organ failure غير المتشخص للفريق اللي بعده."
+       ],
+       "ans": "B",
+       "why": "دي خطوات الـ round في الشابتر: مراجعة، حل الـ undifferentiated organ failure، تعديل الخطة، de-escalation، وسؤال الخروج من الـ ICU.",
+       "others": [
+        "A — ده بالظبط اللي الشابتر بينهى عنه: ماتجريش ورا كل رقم، عالج العيان مش الأرقام.",
+        "C — التأجيل بيضيع الوقت، والـ reassessment على فترات منتظمة جزء من الشغل.",
+        "D — ماتسيبش أي organ failure من غير تشخيص، ودي من التلات pearls."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch2",
+     "n": 2,
+     "en": "Airway Management",
+     "ar": "إدارة المسالك الهوائية",
+     "html": "<h4 class=\"sh\">إيه هو الـ airway management وليه هو أساس الشغل</h4>\n<p>الـ <b>airway management</b> عمود أساسي في الـ <b>critical care</b>. قلة الخبرة فيه بتعمل <b>critical events</b> وقت الشغل نفسه: <b>severe hypoxemia</b> أو <b>hypotension</b> لحد <b>cardiac arrest</b>. عشان كده التعرف المبكر على الـ <b>deteriorating airway</b> والتدخل السريع والمناسب هو اللي بيقلل الـ <b>morbidity</b> والـ <b>mortality</b>.</p>\n<h4 class=\"sh\">طرق إدارة الـ airway</h4>\n<p><b>Basic airway maneuvers and devices</b>: بتستخدم لما المشكلة تكون <b>upper airway obstruction</b> بس، وهي <b>head tilt–chin lift</b> أو <b>jaw thrust</b>، و<b>nasopharyngeal</b> أو <b>oropharyngeal airway</b>.</p>\n<p><b>Advanced airway devices</b>: بتستخدم لأغراض أقدم، زي توفير <b>positive pressure ventilation</b> ومنع <b>aspiration</b> لمحتوى المعدة، وهي:</p>\n<ul>\n<li><b>Supraglottic devices</b>: ودي مش بتحمي من الـ <b>aspiration</b>.</li>\n<li><b>Tracheal intubation</b>.</li>\n<li><b>Surgical airway</b> زي الـ <b>tracheostomy</b>.</li>\n</ul>\n<h4 class=\"sh\">دواعي الـ tracheal intubation</h4>\n<ol>\n<li><b>Respiratory failure</b>:<br>— <b>Hypoxemic failure (Type 1)</b>: <b>refractory hypoxia</b> رغم الوسايل غير التداخلية، يعني <b>PaO2</b> أقل من 60 أو <b>SpO2</b> ثابتة تحت 90% على <b>high FiO2</b>.<br>— <b>Hypercapnic failure (Type 2)</b>: <b>respiratory acidosis</b> بـ <b>pH</b> أقل من 7.25 مع <b>elevated PaCO2</b>.<br>— <b>Excessive work of breathing</b>: ودي بتعتبر <b>impending respiratory failure</b>، وعلاماتها <b>signs of impending exhaustion</b>: استخدام <b>accessory respiratory muscles</b>، و<b>paradoxical breathing</b>، و<b>respiratory rate</b> أكتر من 35 في الدقيقة، و<b>diaphoresis</b>، و<b>altered mentation</b>.</li>\n<li><b>Inability to maintain airway patency</b>: <b>progressive upper airway obstruction</b> زي <b>edema</b> أو <b>tumor</b> أو <b>epiglottitis</b> أو <b>trauma</b>، أو <b>reduced consciousness</b> بـ <b>GCS</b> أقل من 8، وده بيعرّض العيان لخطر <b>soft tissue collapse</b>.</li>\n<li><b>Inability to protect the airway</b>: <b>decreased level of consciousness</b>، أو فقدان <b>airway protective reflexes</b> زي <b>gag</b> و<b>cough reflex</b> في <b>bulbar palsy</b>، أو <b>severe facial trauma</b> أو <b>burns</b>، أو <b>airway obstruction</b> من <b>tumor</b> أو <b>swelling</b>، أو خطر <b>aspiration</b> زي <b>massive vomiting</b> أو <b>GI bleeding</b>.</li>\n<li><b>Advanced and worsening hemodynamic instability</b>: وده بند <b>highly subjective</b> بيتقيّم لكل عيان لوحده. الـ <b>high dose of vasopressors</b>، يعني <b>norepinephrine</b> أكتر من 0.2 mcg/kg/min، عادةً بيحتاج <b>mechanical ventilatory support</b>، خصوصاً لو الـ <b>primary pathology</b> مش متحكم فيها. بس في حالات قليلة ممكن نسيب العيان من غير تنبيب بشرط إن جرعة الـ <b>vasopressor</b> مش بتزيد، وإن الـ <b>attending expert</b> شايف إن الـ <b>positive pressure ventilation</b> والـ <b>sedation</b> هيعملوا <b>cardiovascular instability</b> أشد.</li>\n</ol>\n<h4 class=\"sh\">ليه التنبيب في الـ ICU أصعب من الأوضة</h4>\n<p>الـ <b>intubation</b> في الـ ICU أخطر وأصعب من الأوضة لأربع أسباب:</p>\n<ul>\n<li>العيان عادةً <b>not paralyzed</b>.</li>\n<li><b>Full stomach</b>: احتمال <b>aspiration</b> أكبر، وصعب نـ<b>ventilate</b> بالـ <b>facemask</b> لو التنبيب فشل.</li>\n<li><b>Airway edema</b>.</li>\n<li><b>Not properly preoxygenated</b>، وساعات التنبيب بيحصل في وجود <b>severe hypoxia</b>، وده بيخلي العيان مش قادر يستحمل محاولات طويلة.</li>\n</ul>\n<h4 class=\"sh\">تقييم الـ airway قبل التنبيب</h4>\n<p>الـ <b>anatomical airway assessment</b> طريقة منظمة للتنبؤ بالـ <b>difficult airway</b> وتوجيه القرار. مكونات <b>LEMON</b> هي:</p>\n<ul>\n<li><b>L: Look</b> من بره: <b>facial trauma</b>، <b>beard</b>، <b>large tongue</b>، <b>obesity</b>.</li>\n<li><b>E: Evaluate</b> بقاعدة <b>3-3-2</b>.</li>\n<li><b>M: Mallampati score</b> من <b>Class I</b> لـ <b>Class IV</b>.</li>\n<li><b>O: Obstruction</b> زي <b>tumor</b> أو <b>abscess</b> أو <b>angioedema</b>.</li>\n<li><b>N: Neck mobility</b> زي <b>cervical collar</b> أو <b>arthritis</b>.</li>\n</ul>\n<h4 class=\"sh\">قاعدة الـ 3-3-2</h4>\n<ul>\n<li><b>التلاتة الأولى: mouth opening</b>. اطلب من العيان يفتح بقّه، ولازم تدخل 3 صوابع من صوابع العيان نفسه بين الـ <b>upper</b> والـ <b>lower incisors</b>. مسافة أقل من 3 صوابع معناها <b>limited mouth opening</b>، وده بيعمّل صعوبة في إدخال <b>laryngoscope blade</b>.</li>\n<li><b>التلاتة التانية: mandibular space</b>. قيس من نهاية الذقن (<b>mentum</b>) للـ <b>hyoid bone</b> في الرقبة تحت تفاحة آدم بشوية، ولازم تكون 3 <b>finger breadths</b> على الأقل. مسافة أقل معناها <b>small submandibular space</b>، وده بيحد من حركة اللسان أثناء الـ <b>laryngoscopy</b>.</li>\n<li><b>الاتنين: laryngeal position</b>. قيس من الـ <b>hyoid bone</b> للـ <b>thyroid notch</b>، ولازم تكون <b>2 finger breadths</b> على الأقل. مسافة أقل ممكن تعني <b>more anterior larynx</b>، وده بيصعّب رؤية الـ <b>glottis</b>.</li>\n</ul>\n<h4 class=\"sh\">التقييم الفسيولوجي: الـ physiologically difficult airway</h4>\n<p>الـ <b>physiologically difficult airway</b> هي الحالة اللي فيها تأمين الـ <b>airway</b> نفسه ممكن يعمل <b>life-threatening derangement</b> في الـ <b>oxygenation</b> أو الـ <b>circulation</b> أو الـ <b>pH</b>.</p>\n<p>أسبابه:</p>\n<ul>\n<li><b>Hypoxemia</b>.</li>\n<li><b>Hemodynamic instability</b>: <b>BP</b> واطي أو على الحد، أو <b>shock index</b> عالي.</li>\n<li><b>Metabolic acidosis</b>.</li>\n<li><b>High oxygen demand</b> زي الـ <b>sepsis</b> والـ <b>pregnancy</b> والـ <b>trauma</b>.</li>\n</ul>\n<p>مبادئ الإدارة:</p>\n<ul>\n<li><b>Preoxygenation</b> لمدة 3–5 دقايق بـ <b>100% oxygen</b> أو بـ <b>non-invasive positive pressure</b>، أو حتى <b>gentle manual ventilation</b> بالـ <b>bag</b> لو مفيش خطر <b>aspiration</b>.</li>\n<li><b>Apneic oxygenation</b> بـ <b>nasal cannula</b> على 15 لتر في الدقيقة أثناء الـ <b>laryngoscopy</b>.</li>\n<li><b>Hemodynamic optimization</b>: <b>fluid bolus</b> لو العيان <b>volume responsive</b>، وابدأ أو ظبّط الـ <b>vasopressors</b> قبل الـ <b>induction</b> لو الـ <b>MAP</b> واطي أو على الحد.</li>\n<li><b>Gentle induction</b>: استخدم أدوية أقل تأثير على الـ <b>hemodynamics</b> زي <b>ketamine</b> و<b>ketamine-lidocaine</b> و<b>ketofol</b> و<b>etomidate</b>.</li>\n</ul>\n<h4 class=\"sh\">احتياطات أثناء تركيب أو تغيير أنبوبة في الـ ICU</h4>\n<ul>\n<li>لازم يكون في <b>two persons</b> على الأقل.</li>\n<li><b>Adequate preoxygenation</b>.</li>\n<li>الـ <b>neuromuscular blocker</b> يكون جنبك جاهز. عادةً مش محتاجه في 80% من الحالات، بس في حالات بيكون منقذ للحياة. خلي الأمبولة جنبك من غير ما تسحبها في السرنجة.</li>\n<li>راجع معدات الإنقاذ <b>BBBSSS</b>: <b>Ambu bag</b>، <b>Bougie</b>، <b>Blades</b> (laryngoscope)، <b>Suction</b>، <b>Stylet</b>، <b>Supraglottic devices</b>.</li>\n<li>ماتديش <b>muscle relaxant</b> غير لما تكون شايف الـ <b>vocal cords</b> ومتأكد إنك تقدر تنبّب أو على الأقل تأكسج العيان.</li>\n<li>لو بتغيّر الأنبوبة، ماتشيلش القديمة غير لما تشوف الـ <b>vocal cords</b> بالـ <b>laryngoscope</b> وتتأكد إنك قادر تدخل الجديدة.</li>\n</ul>\n<h4 class=\"sh\">الـ tracheostomy: الفوايد والمضاعفات</h4>\n<p>الـ <b>tracheostomy</b> بتحتاج في عيان الـ ICU اللي محتاج <b>prolonged airway access</b>، وبتتعمل <b>percutaneously</b> عند السرير أو <b>surgically</b> في الأوضة.</p>\n<p>الفوايد:</p>\n<ul>\n<li><b>Suction</b> أسهل و<b>oral care</b> أحسن من الـ <b>tracheal tube</b>.</li>\n<li>بتقلل <b>laryngeal</b> و<b>vocal cord injuries</b> والـ <b>edema</b> والـ <b>erosions</b>، وبالتالي بتقلل <b>dysphagia</b> و<b>dysphonia</b> والـ <b>aspiration</b> بعد الـ <b>weaning</b>.</li>\n<li>بتحتاج <b>sedation</b> أقل وبتدي <b>better patient comfort</b>.</li>\n<li>بتسمح للعيان يتحرك ويقعد على كرسي وهو على الـ <b>ventilation</b>.</li>\n<li>بتسهّل الـ <b>weaning</b> لما يكون فيه <b>repeated failure</b>، وبتسهّل الرجوع للـ <b>ventilator</b> لو الـ <b>weaning</b> فشل.</li>\n</ul>\n<p>المضاعفات: <b>bleeding</b> — <b>infection</b> — <b>tracheal stenosis</b> على المدى الطويل — <b>dislodgement</b> أو <b>blockage</b> — والتركيب الغلط اللي بيعمل <b>false pathway</b>، وده خطير لأنه بيبوّظ الـ <b>ventilation</b> وبيعمل <b>surgical emphysema</b>.</p>\n<h4 class=\"sh\">إمتى نعمل الـ tracheostomy</h4>\n<p>القاعدة إن الـ <b>tracheostomy</b> بتتعمل لو العيان ما اتعملوش <b>weaning</b> من الـ <b>ventilator</b> لمدة 14 يوم. بس فيه معايير بتخلي الـ <b>early tracheostomy</b> أفضل:</p>\n<ul>\n<li>العيان <b>already intubated for 4 days</b>، وعمرك ما تعمل tracheostomy قبل 4 أيام.</li>\n<li>الحالة <b>unlikely to be resolved within 14 days</b>، زي <b>severe disturbed consciousness level</b> أو <b>severe respiratory failure</b> اللي الـ <b>weaning</b> فيها مش ممكن أو فشل كذا مرة.</li>\n<li>فيه <b>high chance for survival</b>: ماتعملش <b>early tracheostomy</b> في عيان متوقع يموت في أسبوع أو اتنين، زي <b>late metastatic cancer</b> أو <b>profound CNS failure</b> أو <b>severe uncontrolled sepsis</b>.</li>\n</ul>\n<h4 class=\"sh\">حاجات عملية قبل الـ tracheostomy</h4>\n<ul>\n<li>تتعمل والعيان <b>clinically stable</b>: مش على جرعات <b>vasopressors</b> عالية، ومش على <b>ventilatory parameters</b> عالية، ومن غير <b>severe coagulopathy</b>.</li>\n<li><b>Percutaneous dilatational tracheostomy</b> بتفضّل على الـ <b>surgical</b> بشرط <b>low bleeding risk</b>، و<b>expert operator</b>، و<b>favorable anatomy</b>: مش <b>morbid obese</b>، ولا <b>previous tracheostomy</b>، ولا <b>neck radiation</b> أو <b>surgery</b>، ولا <b>cervical trauma</b>، ولا <b>goiter</b>.</li>\n<li>التخطيط وأخذ الـ <b>consent</b> يبدأوا يوم أو اتنين قبل ميعاد العملية، ومعاهم اعتبارات <b>financial</b> و<b>communication</b>.</li>\n</ul>\n<h4 class=\"sh\">الرعاية بعد الـ tracheostomy</h4>\n<p>في الساعات الأولى:</p>\n<ul>\n<li>اتأكد من الوضع: <b>distal end</b> الأنبوبة يكون 4–6 سم فوق الـ <b>carina</b>، واتجنب الربط الواسع أو الضيق، والحركة تكون محدودة بصبع واحد.</li>\n<li>راجع <b>airway pressures</b>، وخلي <b>cuff pressure</b> من 25 لـ 35 <b>cmH2O</b>.</li>\n<li><b>Full equipment</b> للـ <b>urgent oral intubation</b> يكون موجود دايمًا.</li>\n<li>في أول كام ساعة الـ <b>frequent regular suction</b> ضروري، لأن في العادة فيه <b>minor bleeding</b> عند الـ <b>stoma</b> وجو الـ <b>trachea</b>، وده بيسد الأنبوبة بسهولة.</li>\n</ul>\n<p>من يوم 0 لـ 4:</p>\n<ul>\n<li>راقب <b>hemorrhage</b> و<b>infection</b>.</li>\n<li>راقب <b>surgical emphysema</b>، وهي مضاعفة خطيرة، والـ <b>pneumothorax</b>؛ ولو مشكوك فيه: <b>auscultation</b> و<b>X-ray</b>.</li>\n<li><b>Regular suction</b> و<b>dressing</b> و<b>humidification</b>.</li>\n<li><b>Head elevation</b> وخليها في <b>median position</b>.</li>\n<li>ماتشيلش الأنبوبة لأي سبب في أول 4 أيام، عشان تتجنب الـ <b>false track</b>. ولو في ضرورة ملحة للشيل في الفترة دي، ماتحاولش تركبها تاني غير بحضور <b>ENT surgeon</b>.</li>\n<li><b>N.B.</b>: ممكن تستخدم <b>suction catheter</b>، بعد قطع الوصلة الكاوتش، كـ <b>guide</b> للأنبوبة وقت الشيل وإعادة التركيب عشان تتجنب <b>false track</b>، بس الطريقة دي مش بتضمن <b>safe reinsertion</b>، خصوصاً في المراحل الأولى.</li>\n</ul>\n<p>بعد يوم 4:</p>\n<ul>\n<li>غيّر الـ <b>fixation</b> كل يوم أو لو اتوسخت.</li>\n<li>فرّغ الـ <b>cuff</b> بانتظام وقت ما العيان بيتنفس لوحده.</li>\n</ul>\n<h4 class=\"sh\">لو العيان اللي عنده tracheostomy تعب تنفسيًا</h4>\n<ol>\n<li>حاول تمرر <b>suction catheter</b>. لو عدّى بسهولة، دوّر على سبب تاني للتعب بس خد في اعتبارك <b>partial obstruction</b>. ولو الـ <b>catheter</b> مش عادي، انتقل للخطوة اللي بعدها.</li>\n<li>فرّغ الـ <b>cuff</b> و<b>look, listen and feel</b> عند البق والـ <b>tracheostomy opening</b>؛ لو العيان اتحسن، يبقى فيه <b>partial obstruction</b>.</li>\n<li>شيل الأنبوبة و<b>look, listen and feel</b>، وادي <b>oxygen</b> عند البق وعند الـ <b>stoma</b>. لو العيان ماحصلش تحسن والأنبوبة سليمة، غطي الـ <b>stoma</b> واعمل <b>standard oral airway maneuvers</b>: <b>bag and mask</b> — <b>orotracheal intubation</b> — <b>supraglottic devices</b>.</li>\n</ol>\n<p><b>N.B.</b>: لو التعب حصل والعيان موصول بالـ <b>ventilator</b> والـ <b>asynchrony</b> هي السبب المتوقع، زيادة الـ <b>sedation</b> ممكن تحسّن الحالة.</p>\n<h4 class=\"sh\">شيل الـ tracheostomy (decannulation)</h4>\n<p>قبل ما تشيل الـ <b>tracheostomy</b>، لازم العيان يكون:</p>\n<ul>\n<li><b>Weaned</b> من الـ <b>ventilator</b> لمدة 24–48 ساعة متصلة.</li>\n<li><b>Able to cough and swallow</b>.</li>\n<li><b>Not needing frequent suction</b>.</li>\n</ul>\n<p><b>N.B.</b>: رغم إن النقطة دي مش عملية في كل المستشفيات، الـ <b>guidelines</b> بتقترح <b>nasal endoscopy</b> لفحص مكان الـ <b>cuff</b> بحثًا عن <b>secretions</b> وبواقي أكل قبل الـ <b>decannulation</b>.</p>",
+     "questions": [
+      {
+       "q": "عيان عنده 62 سنة، بعد نزيف مخي بقى GCS 7 ولسه مش متنبب. أنهي بند من دواعي التنبيب في الشابتر بيوصف الحالة دي؟",
+       "opts": [
+        "A. Inability to maintain airway patency بسبب reduced consciousness.",
+        "B. Inability to protect the airway بسبب severe facial trauma.",
+        "C. Hypoxemic respiratory failure.",
+        "D. Advanced hemodynamic instability."
+       ],
+       "ans": "A",
+       "why": "الشابتر بيحط reduced consciousness بـ GCS أقل من 8 تحت بند inability to maintain airway patency، لأن فيه خطر soft tissue collapse.",
+       "others": [
+        "B — الـ facial trauma بند تاني، وهو inability to protect the airway، ومالوش وجود في الحالة دي.",
+        "C — مفيش هنا كلام عن hypoxia ولا PaO2 ولا SpO2، والـ hypoxemic failure ليه معايير رقمية واضحة.",
+        "D — البند ده عن جرعات vasopressors عالية، والحالة مش بتتكلم عن hemodynamic instability."
+       ]
+      },
+      {
+       "q": "عيان septic وضغطه على الحد ومحتاج تنبيب. أنهي مجموعة تصرفات تتفق مع مبادئ إدارة الـ physiologically difficult airway في الشابتر؟",
+       "opts": [
+        "A. تبدأ الـ induction فورًا وتظبط الـ vasopressors بعد التنبيب.",
+        "B. Preoxygenation من 3 لـ 5 دقايق، وapneic oxygenation بـ nasal cannula على 15 لتر، وتظبط الـ vasopressors أو fluid bolus قبل الـ induction، وتختار دواء أقل تأثير على الـ hemodynamics زي ketamine أو etomidate.",
+        "C. تدي propofol بجرعة كبيرة عشان تضمن إن العيان مش هيقاوم.",
+        "D. تستنى الضغط يرتفع لوحده قبل التنبيب."
+       ],
+       "ans": "B",
+       "why": "الشابتر بيجمع الأربعة مع بعض: preoxygenation، وapneic oxygenation، وhemodynamic optimization قبل الـ induction، وgentle induction بأدوية أقل تأثير على الـ hemodynamics.",
+       "others": [
+        "A — الشابتر بيقول ابدأ أو ظبط الـ vasopressors قبل الـ induction، مش بعده.",
+        "C — المطلوب أقل تأثير على الـ hemodynamics، والـ propofol بجرعة كبيرة بيهبط الضغط.",
+        "D — الـ hemodynamic instability نفسها من أسباب الـ physiologically difficult airway، والانتظار من غير تدخل بيسيب العيان في نفس الخطر."
+       ]
+      },
+      {
+       "q": "عيان متنبب من 6 أيام، الـ weaning فشل مرتين، وحالته المتوقعة إنها ماتتحلش في أسبوعين. أنهي قرار يتفق مع الشابتر؟",
+       "opts": [
+        "A. نستنى لليوم 14 قبل أي tracheostomy.",
+        "B. نعمل early tracheostomy، لأن من معاييرها إن العيان متنبب 4 أيام والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة.",
+        "C. نعمل tracheostomy النهاردة حتى لو العيان على جرعات vasopressors عالية.",
+        "D. نأجل لأن الـ weaning فشل مرتين بس."
+       ],
+       "ans": "B",
+       "why": "القاعدة في الشابتر 14 يوم، بس الـ early tracheostomy بتتعمل لو العيان متنبب 4 أيام، والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة، والحالة دي فيها التلاتة.",
+       "others": [
+        "A — الـ 14 يوم هي القاعدة العامة، والـ early tracheostomy ليها معايير بتسبقها.",
+        "C — الشابتر بيشترط clinically stable، مش جرعات vasopressors عالية.",
+        "D — تكرار فشل الـ weaning من أسباب الـ early tracheostomy، مش سبب تأجيل."
+       ]
+      },
+      {
+       "q": "عيان عنده tracheostomy بدأ يتعب تنفسيًا. أنهي أول خطوة في الشابتر؟",
+       "opts": [
+        "A. تشيل الأنبوبة على طول وتنبه بالـ bag and mask.",
+        "B. تمرر suction catheter، ولو عدّى بسهولة تدور على سبب تاني مع وضع partial obstruction في الحسبان.",
+        "C. تزود الـ sedation فورًا.",
+        "D. تغيّر الـ fixation وتستنى."
+       ],
+       "ans": "B",
+       "why": "الشابتر بيبدأ بالـ suction catheter: لو عدّى بسهولة تدور على سبب تاني، ولو مش عادي تنتقل لتفريغ الـ cuff وبعدها شيل الأنبوبة.",
+       "others": [
+        "A — شيل الأنبوبة هو الخطوة التالتة، بعد الـ suction وتفريغ الـ cuff.",
+        "C — زيادة الـ sedation بند خاص بالـ asynchrony مع الـ ventilator، مش أول خطوة في التعب التنفسي عمومًا.",
+        "D — تغيير الـ fixation من رعاية ما بعد اليوم الرابع، ومالوش علاقة بالـ distress الحاد."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
 };
