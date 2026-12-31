@@ -814,71 +814,177 @@ window.APP_DATA.textbooks = {
      "ar": "إدارة المسالك الهوائية",
      "html": "<h4 class=\"sh\">إيه هو الـ airway management وليه هو أساس الشغل</h4>\n<p>الـ <b>airway management</b> عمود أساسي في الـ <b>critical care</b>. قلة الخبرة فيه بتعمل <b>critical events</b> وقت الشغل نفسه: <b>severe hypoxemia</b> أو <b>hypotension</b> لحد <b>cardiac arrest</b>. عشان كده التعرف المبكر على الـ <b>deteriorating airway</b> والتدخل السريع والمناسب هو اللي بيقلل الـ <b>morbidity</b> والـ <b>mortality</b>.</p>\n<h4 class=\"sh\">طرق إدارة الـ airway</h4>\n<p><b>Basic airway maneuvers and devices</b>: بتستخدم لما المشكلة تكون <b>upper airway obstruction</b> بس، وهي <b>head tilt–chin lift</b> أو <b>jaw thrust</b>، و<b>nasopharyngeal</b> أو <b>oropharyngeal airway</b>.</p>\n<p><b>Advanced airway devices</b>: بتستخدم لأغراض أقدم، زي توفير <b>positive pressure ventilation</b> ومنع <b>aspiration</b> لمحتوى المعدة، وهي:</p>\n<ul>\n<li><b>Supraglottic devices</b>: ودي مش بتحمي من الـ <b>aspiration</b>.</li>\n<li><b>Tracheal intubation</b>.</li>\n<li><b>Surgical airway</b> زي الـ <b>tracheostomy</b>.</li>\n</ul>\n<h4 class=\"sh\">دواعي الـ tracheal intubation</h4>\n<ol>\n<li><b>Respiratory failure</b>:<br>— <b>Hypoxemic failure (Type 1)</b>: <b>refractory hypoxia</b> رغم الوسايل غير التداخلية، يعني <b>PaO2</b> أقل من 60 أو <b>SpO2</b> ثابتة تحت ⁦90%⁩ على <b>high FiO2</b>.<br>— <b>Hypercapnic failure (Type 2)</b>: <b>respiratory acidosis</b> بـ <b>pH</b> أقل من 7.25 مع <b>elevated PaCO2</b>.<br>— <b>Excessive work of breathing</b>: ودي بتعتبر <b>impending respiratory failure</b>، وعلاماتها <b>signs of impending exhaustion</b>: استخدام <b>accessory respiratory muscles</b>، و<b>paradoxical breathing</b>، و<b>respiratory rate</b> أكتر من 35 في الدقيقة، و<b>diaphoresis</b>، و<b>altered mentation</b>.</li>\n<li><b>Inability to maintain airway patency</b>: <b>progressive upper airway obstruction</b> زي <b>edema</b> أو <b>tumor</b> أو <b>epiglottitis</b> أو <b>trauma</b>، أو <b>reduced consciousness</b> بـ <b>GCS</b> أقل من 8، وده بيعرّض العيان لخطر <b>soft tissue collapse</b>.</li>\n<li><b>Inability to protect the airway</b>: <b>decreased level of consciousness</b>، أو فقدان <b>airway protective reflexes</b> زي <b>gag</b> و<b>cough reflex</b> في <b>bulbar palsy</b>، أو <b>severe facial trauma</b> أو <b>burns</b>، أو <b>airway obstruction</b> من <b>tumor</b> أو <b>swelling</b>، أو خطر <b>aspiration</b> زي <b>massive vomiting</b> أو <b>GI bleeding</b>.</li>\n<li><b>Advanced and worsening hemodynamic instability</b>: وده بند <b>highly subjective</b> بيتقيّم لكل عيان لوحده. الـ <b>high dose of vasopressors</b>، يعني <b>norepinephrine</b> أكتر من 0.2 mcg/kg/min، عادةً بيحتاج <b>mechanical ventilatory support</b>، خصوصاً لو الـ <b>primary pathology</b> مش متحكم فيها. بس في حالات قليلة ممكن نسيب العيان من غير تنبيب بشرط إن جرعة الـ <b>vasopressor</b> مش بتزيد، وإن الـ <b>attending expert</b> شايف إن الـ <b>positive pressure ventilation</b> والـ <b>sedation</b> هيعملوا <b>cardiovascular instability</b> أشد.</li>\n</ol>\n<h4 class=\"sh\">ليه التنبيب في الـ ICU أصعب من الأوضة</h4>\n<p>الـ <b>intubation</b> في الـ ICU أخطر وأصعب من الأوضة لأربع أسباب:</p>\n<ul>\n<li>العيان عادةً <b>not paralyzed</b>.</li>\n<li><b>Full stomach</b>: احتمال <b>aspiration</b> أكبر، وصعب نـ<b>ventilate</b> بالـ <b>facemask</b> لو التنبيب فشل.</li>\n<li><b>Airway edema</b>.</li>\n<li><b>Not properly preoxygenated</b>، وساعات التنبيب بيحصل في وجود <b>severe hypoxia</b>، وده بيخلي العيان مش قادر يستحمل محاولات طويلة.</li>\n</ul>\n<h4 class=\"sh\">تقييم الـ airway قبل التنبيب</h4>\n<p>الـ <b>anatomical airway assessment</b> طريقة منظمة للتنبؤ بالـ <b>difficult airway</b> وتوجيه القرار. مكونات <b>LEMON</b> هي:</p>\n<ul>\n<li><b>L: Look</b> من بره: <b>facial trauma</b>، <b>beard</b>، <b>large tongue</b>، <b>obesity</b>.</li>\n<li><b>E: Evaluate</b> بقاعدة <b>3-3-2</b>.</li>\n<li><b>M: Mallampati score</b> من <b>Class I</b> لـ <b>Class IV</b>.</li>\n<li><b>O: Obstruction</b> زي <b>tumor</b> أو <b>abscess</b> أو <b>angioedema</b>.</li>\n<li><b>N: Neck mobility</b> زي <b>cervical collar</b> أو <b>arthritis</b>.</li>\n</ul>\n<h4 class=\"sh\">قاعدة الـ 3-3-2</h4>\n<ul>\n<li><b>التلاتة الأولى: mouth opening</b>. اطلب من العيان يفتح بقّه، ولازم تدخل 3 صوابع من صوابع العيان نفسه بين الـ <b>upper</b> والـ <b>lower incisors</b>. مسافة أقل من 3 صوابع معناها <b>limited mouth opening</b>، وده بيعمّل صعوبة في إدخال <b>laryngoscope blade</b>.</li>\n<li><b>التلاتة التانية: mandibular space</b>. قيس من نهاية الذقن (<b>mentum</b>) للـ <b>hyoid bone</b> في الرقبة تحت تفاحة آدم بشوية، ولازم تكون 3 <b>finger breadths</b> على الأقل. مسافة أقل معناها <b>small submandibular space</b>، وده بيحد من حركة اللسان أثناء الـ <b>laryngoscopy</b>.</li>\n<li><b>الاتنين: laryngeal position</b>. قيس من الـ <b>hyoid bone</b> للـ <b>thyroid notch</b>، ولازم تكون <b>2 finger breadths</b> على الأقل. مسافة أقل ممكن تعني <b>more anterior larynx</b>، وده بيصعّب رؤية الـ <b>glottis</b>.</li>\n</ul>\n<h4 class=\"sh\">التقييم الفسيولوجي: الـ physiologically difficult airway</h4>\n<p>الـ <b>physiologically difficult airway</b> هي الحالة اللي فيها تأمين الـ <b>airway</b> نفسه ممكن يعمل <b>life-threatening derangement</b> في الـ <b>oxygenation</b> أو الـ <b>circulation</b> أو الـ <b>pH</b>.</p>\n<p>أسبابه:</p>\n<ul>\n<li><b>Hypoxemia</b>.</li>\n<li><b>Hemodynamic instability</b>: <b>BP</b> واطي أو على الحد، أو <b>shock index</b> عالي.</li>\n<li><b>Metabolic acidosis</b>.</li>\n<li><b>High oxygen demand</b> زي الـ <b>sepsis</b> والـ <b>pregnancy</b> والـ <b>trauma</b>.</li>\n</ul>\n<p>مبادئ الإدارة:</p>\n<ul>\n<li><b>Preoxygenation</b> لمدة 3–5 دقايق بـ <b>⁦100%⁩ oxygen</b> أو بـ <b>non-invasive positive pressure</b>، أو حتى <b>gentle manual ventilation</b> بالـ <b>bag</b> لو مفيش خطر <b>aspiration</b>.</li>\n<li><b>Apneic oxygenation</b> بـ <b>nasal cannula</b> على 15 لتر في الدقيقة أثناء الـ <b>laryngoscopy</b>.</li>\n<li><b>Hemodynamic optimization</b>: <b>fluid bolus</b> لو العيان <b>volume responsive</b>، وابدأ أو ظبّط الـ <b>vasopressors</b> قبل الـ <b>induction</b> لو الـ <b>MAP</b> واطي أو على الحد.</li>\n<li><b>Gentle induction</b>: استخدم أدوية أقل تأثير على الـ <b>hemodynamics</b> زي <b>ketamine</b> و<b>ketamine-lidocaine</b> و<b>ketofol</b> و<b>etomidate</b>.</li>\n</ul>\n<h4 class=\"sh\">احتياطات أثناء تركيب أو تغيير أنبوبة في الـ ICU</h4>\n<ul>\n<li>لازم يكون في <b>two persons</b> على الأقل.</li>\n<li><b>Adequate preoxygenation</b>.</li>\n<li>الـ <b>neuromuscular blocker</b> يكون جنبك جاهز. عادةً مش محتاجه في ⁦80%⁩ من الحالات، بس في حالات بيكون منقذ للحياة. خلي الأمبولة جنبك من غير ما تسحبها في السرنجة.</li>\n<li>راجع معدات الإنقاذ <b>BBBSSS</b>: <b>Ambu bag</b>، <b>Bougie</b>، <b>Blades</b> (laryngoscope)، <b>Suction</b>، <b>Stylet</b>، <b>Supraglottic devices</b>.</li>\n<li>ماتديش <b>muscle relaxant</b> غير لما تكون شايف الـ <b>vocal cords</b> ومتأكد إنك تقدر تنبّب أو على الأقل تأكسج العيان.</li>\n<li>لو بتغيّر الأنبوبة، ماتشيلش القديمة غير لما تشوف الـ <b>vocal cords</b> بالـ <b>laryngoscope</b> وتتأكد إنك قادر تدخل الجديدة.</li>\n</ul>\n<h4 class=\"sh\">الـ tracheostomy: الفوايد والمضاعفات</h4>\n<p>الـ <b>tracheostomy</b> بتحتاج في عيان الـ ICU اللي محتاج <b>prolonged airway access</b>، وبتتعمل <b>percutaneously</b> عند السرير أو <b>surgically</b> في الأوضة.</p>\n<p>الفوايد:</p>\n<ul>\n<li><b>Suction</b> أسهل و<b>oral care</b> أحسن من الـ <b>tracheal tube</b>.</li>\n<li>بتقلل <b>laryngeal</b> و<b>vocal cord injuries</b> والـ <b>edema</b> والـ <b>erosions</b>، وبالتالي بتقلل <b>dysphagia</b> و<b>dysphonia</b> والـ <b>aspiration</b> بعد الـ <b>weaning</b>.</li>\n<li>بتحتاج <b>sedation</b> أقل وبتدي <b>better patient comfort</b>.</li>\n<li>بتسمح للعيان يتحرك ويقعد على كرسي وهو على الـ <b>ventilation</b>.</li>\n<li>بتسهّل الـ <b>weaning</b> لما يكون فيه <b>repeated failure</b>، وبتسهّل الرجوع للـ <b>ventilator</b> لو الـ <b>weaning</b> فشل.</li>\n</ul>\n<p>المضاعفات: <b>bleeding</b> — <b>infection</b> — <b>tracheal stenosis</b> على المدى الطويل — <b>dislodgement</b> أو <b>blockage</b> — والتركيب الغلط اللي بيعمل <b>false pathway</b>، وده خطير لأنه بيبوّظ الـ <b>ventilation</b> وبيعمل <b>surgical emphysema</b>.</p>\n<h4 class=\"sh\">إمتى نعمل الـ tracheostomy</h4>\n<p>القاعدة إن الـ <b>tracheostomy</b> بتتعمل لو العيان ما اتعملوش <b>weaning</b> من الـ <b>ventilator</b> لمدة 14 يوم. بس فيه معايير بتخلي الـ <b>early tracheostomy</b> أفضل:</p>\n<ul>\n<li>العيان <b>already intubated for 4 days</b>، وعمرك ما تعمل tracheostomy قبل 4 أيام.</li>\n<li>الحالة <b>unlikely to be resolved within 14 days</b>، زي <b>severe disturbed consciousness level</b> أو <b>severe respiratory failure</b> اللي الـ <b>weaning</b> فيها مش ممكن أو فشل كذا مرة.</li>\n<li>فيه <b>high chance for survival</b>: ماتعملش <b>early tracheostomy</b> في عيان متوقع يموت في أسبوع أو اتنين، زي <b>late metastatic cancer</b> أو <b>profound CNS failure</b> أو <b>severe uncontrolled sepsis</b>.</li>\n</ul>\n<h4 class=\"sh\">حاجات عملية قبل الـ tracheostomy</h4>\n<ul>\n<li>تتعمل والعيان <b>clinically stable</b>: مش على جرعات <b>vasopressors</b> عالية، ومش على <b>ventilatory parameters</b> عالية، ومن غير <b>severe coagulopathy</b>.</li>\n<li><b>Percutaneous dilatational tracheostomy</b> بتفضّل على الـ <b>surgical</b> بشرط <b>low bleeding risk</b>، و<b>expert operator</b>، و<b>favorable anatomy</b>: مش <b>morbid obese</b>، ولا <b>previous tracheostomy</b>، ولا <b>neck radiation</b> أو <b>surgery</b>، ولا <b>cervical trauma</b>، ولا <b>goiter</b>.</li>\n<li>التخطيط وأخذ الـ <b>consent</b> يبدأوا يوم أو اتنين قبل ميعاد العملية، ومعاهم اعتبارات <b>financial</b> و<b>communication</b>.</li>\n</ul>\n<h4 class=\"sh\">الرعاية بعد الـ tracheostomy</h4>\n<p>في الساعات الأولى:</p>\n<ul>\n<li>اتأكد من الوضع: <b>distal end</b> الأنبوبة يكون 4–6 سم فوق الـ <b>carina</b>، واتجنب الربط الواسع أو الضيق، والحركة تكون محدودة بصبع واحد.</li>\n<li>راجع <b>airway pressures</b>، وخلي <b>cuff pressure</b> من 25 لـ 35 <b>cmH2O</b>.</li>\n<li><b>Full equipment</b> للـ <b>urgent oral intubation</b> يكون موجود دايمًا.</li>\n<li>في أول كام ساعة الـ <b>frequent regular suction</b> ضروري، لأن في العادة فيه <b>minor bleeding</b> عند الـ <b>stoma</b> وجو الـ <b>trachea</b>، وده بيسد الأنبوبة بسهولة.</li>\n</ul>\n<p>من يوم 0 لـ 4:</p>\n<ul>\n<li>راقب <b>hemorrhage</b> و<b>infection</b>.</li>\n<li>راقب <b>surgical emphysema</b>، وهي مضاعفة خطيرة، والـ <b>pneumothorax</b>؛ ولو مشكوك فيه: <b>auscultation</b> و<b>X-ray</b>.</li>\n<li><b>Regular suction</b> و<b>dressing</b> و<b>humidification</b>.</li>\n<li><b>Head elevation</b> وخليها في <b>median position</b>.</li>\n<li>ماتشيلش الأنبوبة لأي سبب في أول 4 أيام، عشان تتجنب الـ <b>false track</b>. ولو في ضرورة ملحة للشيل في الفترة دي، ماتحاولش تركبها تاني غير بحضور <b>ENT surgeon</b>.</li>\n<li><b>N.B.</b>: ممكن تستخدم <b>suction catheter</b>، بعد قطع الوصلة الكاوتش، كـ <b>guide</b> للأنبوبة وقت الشيل وإعادة التركيب عشان تتجنب <b>false track</b>، بس الطريقة دي مش بتضمن <b>safe reinsertion</b>، خصوصاً في المراحل الأولى.</li>\n</ul>\n<p>بعد يوم 4:</p>\n<ul>\n<li>غيّر الـ <b>fixation</b> كل يوم أو لو اتوسخت.</li>\n<li>فرّغ الـ <b>cuff</b> بانتظام وقت ما العيان بيتنفس لوحده.</li>\n</ul>\n<h4 class=\"sh\">لو العيان اللي عنده tracheostomy تعب تنفسيًا</h4>\n<ol>\n<li>حاول تمرر <b>suction catheter</b>. لو عدّى بسهولة، دوّر على سبب تاني للتعب بس خد في اعتبارك <b>partial obstruction</b>. ولو الـ <b>catheter</b> مش عادي، انتقل للخطوة اللي بعدها.</li>\n<li>فرّغ الـ <b>cuff</b> و<b>look, listen and feel</b> عند البق والـ <b>tracheostomy opening</b>؛ لو العيان اتحسن، يبقى فيه <b>partial obstruction</b>.</li>\n<li>شيل الأنبوبة و<b>look, listen and feel</b>، وادي <b>oxygen</b> عند البق وعند الـ <b>stoma</b>. لو العيان ماحصلش تحسن والأنبوبة سليمة، غطي الـ <b>stoma</b> واعمل <b>standard oral airway maneuvers</b>: <b>bag and mask</b> — <b>orotracheal intubation</b> — <b>supraglottic devices</b>.</li>\n</ol>\n<p><b>N.B.</b>: لو التعب حصل والعيان موصول بالـ <b>ventilator</b> والـ <b>asynchrony</b> هي السبب المتوقع، زيادة الـ <b>sedation</b> ممكن تحسّن الحالة.</p>\n<h4 class=\"sh\">شيل الـ tracheostomy (decannulation)</h4>\n<p>قبل ما تشيل الـ <b>tracheostomy</b>، لازم العيان يكون:</p>\n<ul>\n<li><b>Weaned</b> من الـ <b>ventilator</b> لمدة 24–48 ساعة متصلة.</li>\n<li><b>Able to cough and swallow</b>.</li>\n<li><b>Not needing frequent suction</b>.</li>\n</ul>\n<p><b>N.B.</b>: رغم إن النقطة دي مش عملية في كل المستشفيات، الـ <b>guidelines</b> بتقترح <b>nasal endoscopy</b> لفحص مكان الـ <b>cuff</b> بحثًا عن <b>secretions</b> وبواقي أكل قبل الـ <b>decannulation</b>.</p>",
      "questions": [
-      {
-       "q": "عيان عنده 62 سنة، بعد نزيف مخي بقى GCS 7 ولسه مش متنبب. أنهي بند من دواعي التنبيب في الشابتر بيوصف الحالة دي؟",
-       "opts": [
-        "A. Inability to maintain airway patency بسبب reduced consciousness.",
-        "B. Inability to protect the airway بسبب severe facial trauma.",
-        "C. Hypoxemic respiratory failure.",
-        "D. Advanced hemodynamic instability."
-       ],
-       "ans": "A",
-       "why": "الشابتر بيحط reduced consciousness بـ GCS أقل من 8 تحت بند inability to maintain airway patency، لأن فيه خطر soft tissue collapse.",
-       "others": [
-        "B — الـ facial trauma بند تاني، وهو inability to protect the airway، ومالوش وجود في الحالة دي.",
-        "C — مفيش هنا كلام عن hypoxia ولا PaO2 ولا SpO2، والـ hypoxemic failure ليه معايير رقمية واضحة.",
-        "D — البند ده عن جرعات vasopressors عالية، والحالة مش بتتكلم عن hemodynamic instability."
-       ]
-      },
-      {
-       "q": "عيان septic وضغطه على الحد ومحتاج تنبيب. أنهي مجموعة تصرفات تتفق مع مبادئ إدارة الـ physiologically difficult airway في الشابتر؟",
-       "opts": [
-        "A. تبدأ الـ induction فورًا وتظبط الـ vasopressors بعد التنبيب.",
-        "B. Preoxygenation من 3 لـ 5 دقايق، وapneic oxygenation بـ nasal cannula على 15 لتر، وتظبط الـ vasopressors أو fluid bolus قبل الـ induction، وتختار دواء أقل تأثير على الـ hemodynamics زي ketamine أو etomidate.",
-        "C. تدي propofol بجرعة كبيرة عشان تضمن إن العيان مش هيقاوم.",
-        "D. تستنى الضغط يرتفع لوحده قبل التنبيب."
-       ],
-       "ans": "B",
-       "why": "الشابتر بيجمع الأربعة مع بعض: preoxygenation، وapneic oxygenation، وhemodynamic optimization قبل الـ induction، وgentle induction بأدوية أقل تأثير على الـ hemodynamics.",
-       "others": [
-        "A — الشابتر بيقول ابدأ أو ظبط الـ vasopressors قبل الـ induction، مش بعده.",
-        "C — المطلوب أقل تأثير على الـ hemodynamics، والـ propofol بجرعة كبيرة بيهبط الضغط.",
-        "D — الـ hemodynamic instability نفسها من أسباب الـ physiologically difficult airway، والانتظار من غير تدخل بيسيب العيان في نفس الخطر."
-       ]
-      },
-      {
-       "q": "عيان متنبب من 6 أيام، الـ weaning فشل مرتين، وحالته المتوقعة إنها ماتتحلش في أسبوعين. أنهي قرار يتفق مع الشابتر؟",
-       "opts": [
-        "A. نستنى لليوم 14 قبل أي tracheostomy.",
-        "B. نعمل early tracheostomy، لأن من معاييرها إن العيان متنبب 4 أيام والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة.",
-        "C. نعمل tracheostomy النهاردة حتى لو العيان على جرعات vasopressors عالية.",
-        "D. نأجل لأن الـ weaning فشل مرتين بس."
-       ],
-       "ans": "B",
-       "why": "القاعدة في الشابتر 14 يوم، بس الـ early tracheostomy بتتعمل لو العيان متنبب 4 أيام، والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة، والحالة دي فيها التلاتة.",
-       "others": [
-        "A — الـ 14 يوم هي القاعدة العامة، والـ early tracheostomy ليها معايير بتسبقها.",
-        "C — الشابتر بيشترط clinically stable، مش جرعات vasopressors عالية.",
-        "D — تكرار فشل الـ weaning من أسباب الـ early tracheostomy، مش سبب تأجيل."
-       ]
-      },
-      {
-       "q": "عيان عنده tracheostomy بدأ يتعب تنفسيًا. أنهي أول خطوة في الشابتر؟",
-       "opts": [
-        "A. تشيل الأنبوبة على طول وتنبه بالـ bag and mask.",
-        "B. تمرر suction catheter، ولو عدّى بسهولة تدور على سبب تاني مع وضع partial obstruction في الحسبان.",
-        "C. تزود الـ sedation فورًا.",
-        "D. تغيّر الـ fixation وتستنى."
-       ],
-       "ans": "B",
-       "why": "الشابتر بيبدأ بالـ suction catheter: لو عدّى بسهولة تدور على سبب تاني، ولو مش عادي تنتقل لتفريغ الـ cuff وبعدها شيل الأنبوبة.",
-       "others": [
-        "A — شيل الأنبوبة هو الخطوة التالتة، بعد الـ suction وتفريغ الـ cuff.",
-        "C — زيادة الـ sedation بند خاص بالـ asynchrony مع الـ ventilator، مش أول خطوة في التعب التنفسي عمومًا.",
-        "D — تغيير الـ fixation من رعاية ما بعد اليوم الرابع، ومالوش علاقة بالـ distress الحاد."
-       ]
-      }
-     ],
+        {
+            "q": "عيان عنده 62 سنة، بعد نزيف مخي بقى GCS 7 ولسه مش متنبب. أنهي بند من دواعي التنبيب في الشابتر بيوصف الحالة دي؟",
+            "opts": [
+                "A. Inability to maintain airway patency بسبب reduced consciousness.",
+                "B. Inability to protect the airway بسبب severe facial trauma.",
+                "C. Hypoxemic respiratory failure.",
+                "D. Advanced hemodynamic instability."
+            ],
+            "ans": "A",
+            "why": "الشابتر بيحط reduced consciousness بـ GCS أقل من 8 تحت بند inability to maintain airway patency، لأن فيه خطر soft tissue collapse.",
+            "others": [
+                "B — الـ facial trauma بند تاني، وهو inability to protect the airway، ومالوش وجود في الحالة دي.",
+                "C — مفيش هنا كلام عن hypoxia ولا PaO2 ولا SpO2، والـ hypoxemic failure ليه معايير رقمية واضحة.",
+                "D — البند ده عن جرعات vasopressors عالية، والحالة مش بتتكلم عن hemodynamic instability."
+            ]
+        },
+        {
+            "q": "عيان septic وضغطه على الحد ومحتاج تنبيب. أنهي مجموعة تصرفات تتفق مع مبادئ إدارة الـ physiologically difficult airway في الشابتر؟",
+            "opts": [
+                "A. تبدأ الـ induction فورًا وتظبط الـ vasopressors بعد التنبيب.",
+                "B. Preoxygenation من 3 لـ 5 دقايق، وapneic oxygenation بـ nasal cannula على 15 لتر، وتظبط الـ vasopressors أو fluid bolus قبل الـ induction، وتختار دواء أقل تأثير على الـ hemodynamics زي ketamine أو etomidate.",
+                "C. تدي propofol بجرعة كبيرة عشان تضمن إن العيان مش هيقاوم.",
+                "D. تستنى الضغط يرتفع لوحده قبل التنبيب."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيجمع الأربعة مع بعض: preoxygenation، وapneic oxygenation، وhemodynamic optimization قبل الـ induction، وgentle induction بأدوية أقل تأثير على الـ hemodynamics.",
+            "others": [
+                "A — الشابتر بيقول ابدأ أو ظبط الـ vasopressors قبل الـ induction، مش بعده.",
+                "C — المطلوب أقل تأثير على الـ hemodynamics، والـ propofol بجرعة كبيرة بيهبط الضغط.",
+                "D — الـ hemodynamic instability نفسها من أسباب الـ physiologically difficult airway، والانتظار من غير تدخل بيسيب العيان في نفس الخطر."
+            ]
+        },
+        {
+            "q": "عيان متنبب من 6 أيام، الـ weaning فشل مرتين، وحالته المتوقعة إنها ماتتحلش في أسبوعين. أنهي قرار يتفق مع الشابتر؟",
+            "opts": [
+                "A. نستنى لليوم 14 قبل أي tracheostomy.",
+                "B. نعمل early tracheostomy، لأن من معاييرها إن العيان متنبب 4 أيام والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة.",
+                "C. نعمل tracheostomy النهاردة حتى لو العيان على جرعات vasopressors عالية.",
+                "D. نأجل لأن الـ weaning فشل مرتين بس."
+            ],
+            "ans": "B",
+            "why": "القاعدة في الشابتر 14 يوم، بس الـ early tracheostomy بتتعمل لو العيان متنبب 4 أيام، والحالة مش متوقعة تتحل في 14 يوم، وفيه chance للنجاة، والحالة دي فيها التلاتة.",
+            "others": [
+                "A — الـ 14 يوم هي القاعدة العامة، والـ early tracheostomy ليها معايير بتسبقها.",
+                "C — الشابتر بيشترط clinically stable، مش جرعات vasopressors عالية.",
+                "D — تكرار فشل الـ weaning من أسباب الـ early tracheostomy، مش سبب تأجيل."
+            ]
+        },
+        {
+            "q": "عيان عنده tracheostomy بدأ يتعب تنفسيًا. أنهي أول خطوة في الشابتر؟",
+            "opts": [
+                "A. تشيل الأنبوبة على طول وتنبه بالـ bag and mask.",
+                "B. تمرر suction catheter، ولو عدّى بسهولة تدور على سبب تاني مع وضع partial obstruction في الحسبان.",
+                "C. تزود الـ sedation فورًا.",
+                "D. تغيّر الـ fixation وتستنى."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيبدأ بالـ suction catheter: لو عدّى بسهولة تدور على سبب تاني، ولو مش عادي تنتقل لتفريغ الـ cuff وبعدها شيل الأنبوبة.",
+            "others": [
+                "A — شيل الأنبوبة هو الخطوة التالتة، بعد الـ suction وتفريغ الـ cuff.",
+                "C — زيادة الـ sedation بند خاص بالـ asynchrony مع الـ ventilator، مش أول خطوة في التعب التنفسي عمومًا.",
+                "D — تغيير الـ fixation من رعاية ما بعد اليوم الرابع، ومالوش علاقة بالـ distress الحاد."
+            ]
+        },
+        {
+            "q": "عيان في الـ ICU بقى فجأة عنده acute severe hypoxia مع hypotension. إيه الاحتمالين اللي لازم تفكر فيهم فورًا زي ما الشابتر بيقول؟",
+            "opts": [
+                "A. massive pulmonary embolism وtension pneumothorax.",
+                "B. pneumonia وpleural effusion.",
+                "C. bronchial asthma وCOPD.",
+                "D. pulmonary edema وARDS."
+            ],
+            "ans": "A",
+            "why": "الشابتر بيقول في خطوة استبعاد الـ obstructive shock، يعني acute severe hypoxia مع hypotension، فكر في احتمالين بس: massive pulmonary embolism وtension pneumothorax، وتفويتهم معناه خسارة العيان.",
+            "others": [
+                "B — دول من أمراض الـ parenchymal والـ pleural، مش obstructive shock حاد كده.",
+                "C — دول lower airway pathology.",
+                "D — دول أسباب تانية مش الاحتمالين الحادين المذكورين."
+            ]
+        },
+        {
+            "q": "عيان عنده respiratory acidosis، إيه ترتيب الدعم الصح؟",
+            "opts": [
+                "A. ابدأ بـ simple oxygen mask وبعدها صعّد.",
+                "B. ابدأ بـ noninvasive ventilation وبعدها صعّد، ومفيش مكان لـ simple oxygen delivery ولا high-flow nasal cannula.",
+                "C. ابدأ بـ high-flow nasal cannula على طول.",
+                "D. استنى لحد ما يتحسن لوحده."
+            ],
+            "ans": "B",
+            "why": "السيناريو التالت في خلاصة الشابتر هو الـ respiratory acidosis، وهنا تبدأ بـ noninvasive ventilation وبعدها تصعّد، ومفيش مكان لـ simple oxygen delivery ولا high-flow nasal cannula.",
+            "others": [
+                "A — دي طريقة الـ hypoxia من غير acidosis.",
+                "C — برضه مش مسار الـ acidosis.",
+                "D — الـ acidosis محتاجة دعم مش انتظار."
+            ]
+        },
+        {
+            "q": "إزاي تفرّق بين مشكلة الأكسجين ومشكلة التهوية في الـ acute respiratory failure؟",
+            "opts": [
+                "A. بالـ respiratory rate بس.",
+                "B. بالـ respiratory acidosis: مفيش acidosis مع مشاكل الأكسجين، وفيه acidosis مع مشاكل التهوية.",
+                "C. بالـ chest X-ray بس.",
+                "D. بالـ SpO2 بس."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول إن failure of gas exchange يا إما impaired oxygenation يا إما impaired ventilation من الـ lower airway، وبتفرق بينهم بالـ respiratory acidosis: مفيش acidosis مع مشاكل الأكسجين، وفيه acidosis مع مشاكل التهوية.",
+            "others": [
+                "A — الـ RR علامة على زيادة المجهود مش تفريق.",
+                "C — التصوير بيشوف الـ parenchymal والـ pleural.",
+                "D — الـ SpO2 بيقيس الأكسجين مش التهوية."
+            ]
+        },
+        {
+            "q": "في التشخيص بالـ ultrasound للـ pneumothorax، إيه اللي يأكد التشخيص 100%؟",
+            "opts": [
+                "A. وجود B lines.",
+                "B. وجود lung point.",
+                "C. وجود pleural sliding.",
+                "D. وجود consolidation."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول لو مفيش lung sliding تسأل على lung point: لو موجود فالـ pneumothorax مؤكدة 100%، ولو مش موجود تطلب CT أو X-ray. أما وجود B lines أو pleural sliding فبيستبعد الـ pneumothorax.",
+            "others": [
+                "A — B lines بتستبعد الـ pneumothorax.",
+                "C — الـ sliding بيستبعده.",
+                "D — الـ consolidation من الـ real images اللي بتستبعد الـ pneumothorax."
+            ]
+        }
+    ]
+        ,"cards": [
+        {
+            "q": "إمتى تستخدم الـ basic airway maneuvers وأمثلتها؟",
+            "a": "لما المشكلة تكون upper airway obstruction بس، وهي head tilt–chin lift أو jaw thrust، مع nasopharyngeal أو oropharyngeal airway."
+        },
+        {
+            "q": "دواعي الـ tracheal intubation الأساسية؟",
+            "a": "Respiratory failure بنوعيه (hypoxemic بفشل رغم الوسائل غير التداخلية، وhypercapnic بـ pH أقل من 7.25 مع PaCO2 عالي)، والـ excessive work of breathing كـ impending failure، وعدم القدرة على الحفاظ على الـ airway patency زي انسداد علوي متزايد أو GCS أقل من 8."
+        },
+        {
+            "q": "علامات الـ impending respiratory exhaustion؟",
+            "a": "استخدام accessory respiratory muscles، وparadoxical breathing، وrespiratory rate أكتر من 35 في الدقيقة، وdiaphoresis، وaltered mentation."
+        },
+        {
+            "q": "ترتيب تصعيد الأكسجين في الشابتر؟",
+            "a": "simple mask، ثم high-flow O2 mask، ثم non-rebreathing mask، ثم high-flow nasal cannula، ثم NIPPV، ثم invasive mechanical ventilation، وأخيرًا ECMO، مع استهداف SpO2 أكتر من 90% وRR أقل من 30."
+        },
+        {
+            "q": "الاحتمالين اللي لازم تستبعدهم في obstructive shock؟",
+            "a": "massive pulmonary embolism وtension pneumothorax، والـ fatal PE ممكن يتلقط بـ bedside echocardiography، والتشخيص الدقيق للـ PE بـ CT pulmonary angiography."
+        },
+        {
+            "q": "إزاي تختار أداة التصوير في أمراض الـ pleural والـ parenchymal؟",
+            "a": "العيان المستقر ياخد CT، وغير المستقر bedside X-ray أو lung ultrasound، والاختيار بيعتمد كمان على الإمكانيات في الوحدة، يعني الـ equipment ومهارات الأطباء."
+        },
+        {
+            "q": "أدوات تشخيص سبب الـ respiratory failure؟",
+            "a": "clinical examination (history وauscultation وpattern of breathing وفحص lower limbs)، وarterial blood gases، والـ imaging (chest X-ray وCT وultrasound)، وventilator mechanics في العيان المتنبب (lung compliance وairway resistance)."
+        },
+        {
+            "q": "خطوات التشخيص بالترتيب في الشابتر؟",
+            "a": "Detect and manage rapidly lethal emergencies، ثم البحث عن lower airway pathology، ثم pleural وlung parenchymal pathologies بالتصوير، ثم تقييم احتمال الـ venous thromboembolism، وأخيرًا localized obstructive pathology زي mucus plug بالـ bronchoscopy."
+        },
+        {
+            "q": "الـ basic rules للتشخيص في الشابتر؟",
+            "a": "أمراض الـ parenchymal والـ pleural عمرها ما تتشخص من غير imaging، والتقييم المثالي للـ acute respiratory failure لازم يشمل تصوير ويفضل CT مع ultrasound أو X-ray كبديل، والـ normal non-contrast imaging معناها سبب vascular زي thromboembolism أو acute airway pathology."
+        },
+        {
+            "q": "السيناريوهات التلاتة لتصعيد الدعم التنفسي؟",
+            "a": "hypoventilation من central depression أو upper airway obstruction: invasive ventilation من الأول لأنها emergency. hypoxia و/أو increased work of breathing من غير acidosis: تصعيد الأكسجين من simple O2 لحد ECMO. respiratory acidosis: noninvasive ventilation أولًا ثم تصعيد."
+        }
+    ],
      "audio": {
       "src": "audio/fa-ch2.mp3",
       "dur": "15:53",
