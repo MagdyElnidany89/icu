@@ -4398,7 +4398,7 @@ window.APP_DATA.textbooks = {
               "D. tigecycline لوحده."
             ],
             "ans": "A",
-            "why": "الفصل بيقول في Pseudomonas الاختيار الأول هو ceftolozane مع tazobactam أو اتنين أو أكتر من polymyxins aminoglycoside وfosfomycin.",
+            "why": "الفصل بيقول في Pseudomonas الاختيار الأول هو ceftolozane مع tazobactam أو اتنين أو أكتر من polymyxins / aminoglycoside وfosfomycin.",
             "others": [
               "B — للموجب.",
               "C — للاهوائيات.",
@@ -4408,13 +4408,13 @@ window.APP_DATA.textbooks = {
           {
             "q": "إيه الاختيار الأول في Enterobacteriaceae المقاومة carbapenem؟",
             "opts": [
-              "A. ceftazidime مع avibactam aztreonam.",
+              "A. ceftazidime مع avibactam أو aztreonam.",
               "B. ampicillin لوحده.",
               "C. macrolide.",
               "D. vancomycin."
             ],
             "ans": "A",
-            "why": "الفصل بيقول في Enterobacteriaceae الاختيار الأول هو ceftazidime مع avibactam aztreonam أو اتنين أو أكتر من polymyxins aminoglycoside وfosfomycin / tigecycline.",
+            "why": "الفصل بيقول في Enterobacteriaceae الاختيار الأول هو ceftazidime مع avibactam أو aztreonam أو اتنين أو أكتر من polymyxins / aminoglycoside وfosfomycin / tigecycline.",
             "others": [
               "B — مش كفاية.",
               "C — مش للجرام السالب.",
@@ -4461,7 +4461,7 @@ window.APP_DATA.textbooks = {
           },
           {
             "q": "الاختيار الأول Pseudomonas وEnterobacteriaceae؟",
-            "a": "Pseudomonas: ceftolozane مع tazobactam. Enterobacteriaceae: ceftazidime مع avibactam aztreonam."
+            "a": "Pseudomonas: ceftolozane مع tazobactam. Enterobacteriaceae: ceftazidime مع avibactam أو aztreonam."
           }
         ]
       },
@@ -4515,7 +4515,7 @@ window.APP_DATA.textbooks = {
             "ans": "A",
             "why": "الجدول بيقول عيوب echinocandins إن مفيش نفاذ للجهاز العصبي المركزي ولا للعين ولا للبول، وإنها غالية، ومزاياها أعراض جانبية أقل وتفاعلات دوائية قليلة.",
             "others": [
-              "B — دي سمية amphotericin ب.",
+              "B — دي سمية amphotericin B.",
               "C — دي سمية voriconazole.",
               "D — بالعكس، تفاعلاتها قليلة."
             ]
@@ -4524,12 +4524,12 @@ window.APP_DATA.textbooks = {
             "q": "مين أول اختيار في invasive candidiasis في غير نقص العدلات؟",
             "opts": [
               "A. echinocandin، fluconazole بديل مناسب في غير الحرجة.",
-              "B. amphotericin ب أول اختيار.",
+              "B. amphotericin B أول اختيار.",
               "C. voriconazole أول اختيار.",
               "D. مفيش علاج."
             ],
             "ans": "A",
-            "why": "الفصل بيقول الاختيار الأول echinocandin، fluconazole بديل مناسب في المرضى غير الحرجة اللي مش محتمل تكون عندهم Candida مقاومة fluconazole amphotericin ب بيتستخدم لو العزلة مقاومة لكل الأدوية التانية.",
+            "why": "الفصل بيقول الاختيار الأول echinocandin، fluconazole بديل مناسب في المرضى غير الحرجة اللي مش محتمل تكون عندهم Candida مقاومة fluconazole amphotericin B بيتستخدم لو العزلة مقاومة لكل الأدوية التانية.",
             "others": [
               "B — بيتستخدم في المقاومة.",
               "C — voriconazole خط أول في Aspergillus.",
@@ -4608,14 +4608,14 @@ window.APP_DATA.textbooks = {
           },
           {
             "q": "عائلات مضادات الفطريات؟",
-            "a": "polyenes: amphotericin ب. azoles: fluconazole / voriconazole. echinocandins: caspofungin micafungin anidulafungin."
+            "a": "polyenes: amphotericin B. azoles: fluconazole / voriconazole. echinocandins: caspofungin micafungin anidulafungin."
           },
           {
             "q": "فعل كل عائلة؟",
             "a": "polyenes بتكوّن ثقوب في الغشاء وقتل، azoles بتثبط ergosterol وتوقف النمو، echinocandins بتثبط beta-glucan في جدار الخلية وقتل."
           },
           {
-            "q": "مزايا وعيوب amphotericin ب؟",
+            "q": "مزايا وعيوب amphotericin B؟",
             "a": "مزاياه قوي جدا وقتل سريع وتأثير ما بعد المضاد الفطري، وعيوبه سمية كلوية عالية."
           },
           {
@@ -4627,7 +4627,7 @@ window.APP_DATA.textbooks = {
             "a": "قاتل للفطر ضد Aspergillus، لكنه سام للكبد ومش مفيد في عدوى البول."
           },
           {
-            "q": "amphotericin ب والنفاذ للجهاز العصبي المركزي؟",
+            "q": "amphotericin B والنفاذ للجهاز العصبي المركزي؟",
             "a": "نفاذه ضعيف، لكنه مفيد في التهاب السحايا بCryptococcus."
           },
           {
@@ -4640,7 +4640,7 @@ window.APP_DATA.textbooks = {
           },
           {
             "q": "Candida البولية بأعراض؟",
-            "a": "نشيل العوامل المهيئة، fluconazole الفموي 14 يوم للحساسة، amphotericin ب الفموي أو flucytosine 7 لـ 10 أيام مع غسيل amphotericin ب في التهاب المثانة للمقاومة."
+            "a": "نشيل العوامل المهيئة، fluconazole الفموي 14 يوم للحساسة، amphotericin B الفموي أو flucytosine 7 لـ 10 أيام مع غسيل amphotericin B في التهاب المثانة للمقاومة."
           }
         ]
       },
@@ -4670,13 +4670,13 @@ window.APP_DATA.textbooks = {
           {
             "q": "أي مضادات البكتيريا في الجدول تنفع في المواقع السبعة كلها؟",
             "opts": [
-              "A. ceftriaxone cefepime ceftazidime.",
+              "A. ceftriaxone / cefepime ceftazidime.",
               "B. metronidazole clindamycin.",
               "C. fosfomycin colistin.",
               "D. ampicillin/sulbactam amoxicillin."
             ],
             "ans": "A",
-            "why": "في الجدول، صفوف ceftriaxone cefepime ceftazidime ملوّنة في المواقع السبعة كلها، أما metronidazole clindamycin وfosfomycin colistin ففيهم خانات فاضية.",
+            "why": "في الجدول، صفوف ceftriaxone / cefepime ceftazidime ملوّنة في المواقع السبعة كلها، أما metronidazole clindamycin وfosfomycin colistin ففيهم خانات فاضية.",
             "others": [
               "B — metronidazole مالوش في الدم والمسالك، clindamycin مالوش في الدم والرئة والمسالك والبطن.",
               "C — fosfomycin مالوش في الجهاز العصبي ولا البطن ولا الجلد ولا العظم.",
@@ -4692,7 +4692,7 @@ window.APP_DATA.textbooks = {
               "D. *"
             ],
             "ans": "A",
-            "why": "الدليل بيقول † يُستخدم في التوليفات، زي fosfomycin amikacin colistin في الدم والرئة والمسالك.",
+            "why": "الدليل بيقول † يُستخدم في التوليفات، زي fosfomycin / amikacin / colistin في الدم والرئة والمسالك.",
             "others": [
               "B — ده للجرعات العالية.",
               "C — ده للتأثير الضعيف اللي بيزيد مع التهاب السحايا.",
@@ -4718,10 +4718,10 @@ window.APP_DATA.textbooks = {
           {
             "q": "أي مضاد في الجدول عنده سمية كبدية مسجلة بمربع أحمر؟",
             "opts": [
-              "A. amoxicillin/clavulanic fluoroquinolones azithromycin tigecycline.",
-              "B. vancomycin linezolid.",
-              "C. amikacin colistin.",
-              "D. ceftriaxone cefepime."
+              "A. amoxicillin/clavulanic fluoroquinolones azithromycin / tigecycline.",
+              "B. vancomycin / linezolid.",
+              "C. amikacin / colistin.",
+              "D. ceftriaxone / cefepime."
             ],
             "ans": "A",
             "why": "المربع الأحمر في عمود السمية الكبدية موجود عند amoxicillin/clavulanic ampicillin/sulbactam ciprofloxacin levofloxacin moxifloxacin azithromycin clarithromycin tigecycline.",
@@ -4734,13 +4734,13 @@ window.APP_DATA.textbooks = {
           {
             "q": "أي مضاد عنده تثبيط نخاع العظم مسجل؟",
             "opts": [
-              "A. piperacillin-tazobactam doxycycline vancomycin linezolid.",
+              "A. piperacillin-tazobactam doxycycline vancomycin / linezolid.",
               "B. ceftriaxone cefotaxime.",
               "C. fosfomycin teicoplanin.",
               "D. metronidazole clindamycin."
             ],
             "ans": "A",
-            "why": "عمود تثبيط نخاع العظم فيه مربع أحمر عند piperacillin-tazobactam doxycycline vancomycin linezolid.",
+            "why": "عمود تثبيط نخاع العظم فيه مربع أحمر عند piperacillin-tazobactam doxycycline vancomycin / linezolid.",
             "others": [
               "B — مالهمش مربع أحمر في النخاع.",
               "C — مالهمش مربع أحمر في النخاع.",
@@ -4787,11 +4787,11 @@ window.APP_DATA.textbooks = {
           },
           {
             "q": "مضادات تنفع في المواقع السبعة كلها؟",
-            "a": "ceftriaxone cefepime ceftazidime."
+            "a": "ceftriaxone / cefepime ceftazidime."
           },
           {
             "q": "مضادات بتنفع في الدم والرئة والمسالك كتوليفات؟",
-            "a": "fosfomycin amikacin colistin وكلهم عليهم † في التلات خانات."
+            "a": "fosfomycin / amikacin / colistin وكلهم عليهم † في التلات خانات."
           },
           {
             "q": "tigecycline في الجدول؟",
@@ -4807,18 +4807,18 @@ window.APP_DATA.textbooks = {
           },
           {
             "q": "مضادات بتثبط نخاع العظم؟",
-            "a": "piperacillin-tazobactam doxycycline vancomycin linezolid."
+            "a": "piperacillin-tazobactam doxycycline vancomycin / linezolid."
           },
           {
             "q": "مضادات بسمية كلوية في الجدول؟",
-            "a": "piperacillin-tazobactam vancomycin amikacin colistin."
+            "a": "piperacillin-tazobactam vancomycin amikacin / colistin."
           },
           {
-            "q": "amikacin colistin؟",
+            "q": "amikacin / colistin؟",
             "a": "الاتنين سمية كلوية وعصبية مركزية، وسمية أذنية، وحصار عصبي عضلي في عمود أخرى. amikacin كمان بيتستخدم في التوليفات في الدم والرئة والمسالك."
           },
           {
-            "q": "daptomycin linezolid؟",
+            "q": "daptomycin / linezolid؟",
             "a": "daptomycin: مفيش مربع أحمر، وأعراضه اعتلال عضلي وانحلال ربيدي والتهاب رئة حمضي واعتلال عصبي محيطي. linezolid: تثبيط نخاع العظم، وحماض لاكتيكي والإسهال المرتبط بـ Clostridioides difficile ومتلازمة السيروتونين واعتلال عصبي بصري ومحيطي."
           }
         ]
