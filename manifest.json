@@ -1,7 +1,7 @@
 {
-  "name": "ICU — مراجعة الشباتر",
+  "name": "ICU — مراجعة الفصول",
   "short_name": "ICU",
-  "description": "مراجعة شباتر ICU: دروس صوتية، كروت، وامتحانات.",
+  "description": "مراجعة فصول ICU: دروس صوتية، كروت، وامتحانات.",
   "lang": "ar",
   "dir": "ltr",
   "start_url": "./",
