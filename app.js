@@ -429,7 +429,7 @@
   function tabsHtml(chId, active) {
     var items = [
       ['lesson', 'الدرس', '#/' + chId],
-      ['cards', 'الكروت', '#/' + chId + '/cards'],
+      ['cards', 'البطاقات', '#/' + chId + '/cards'],
       ['exam', 'الامتحان', '#/' + chId + '/exam'],
       ['summary', 'الملخص', '#/' + chId + '/summary']
     ];
@@ -450,7 +450,7 @@
       '<div style="margin-top:14px">' +
       soonRow(ICONS.audio, 'الدروس الصوتية') +
       soonRow(ICONS.doc, 'ملخص الفصل') +
-      soonRow(ICONS.cards, 'الكروت') +
+      soonRow(ICONS.cards, 'البطاقات') +
       soonRow(ICONS.check, 'الامتحان') +
       '</div></div>';
   }
@@ -472,7 +472,7 @@
       return 'امتحانك: ' + scoreOf(C.exam, ex) + ' من ' + C.exam.length;
     }
     if (pos > 0 && C.cards && C.cards.length) {
-      return 'واقف عند كارت ' + (pos + 1) + ' من ' + C.cards.length;
+      return 'واقف عند بطاقة ' + (pos + 1) + ' من ' + C.cards.length;
     }
     return '';
   }
@@ -546,13 +546,13 @@
       ? ('نتيجتك ' + scoreOf(qs, ex) + ' من ' + qs.length)
       : (qs.length + ' سؤال، تصحيح فوري');
     var pos = get('cards.' + ch.id + '.pos', 0);
-    var cardsSub = pos > 0 ? ('واقف عند كارت ' + (pos + 1) + ' من ' + cards.length) : (cards.length + ' كارت');
+    var cardsSub = pos > 0 ? ('واقف عند بطاقة ' + (pos + 1) + ' من ' + cards.length) : (cards.length + ' بطاقة');
     var base = '#/' + ch.id;
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
       '<a class="row" href="' + base + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
       '<span>' + (C.summary ? C.summary.pages + ' صفحات PDF، عربي' : 'لسه بينزل') + '</span></span><span class="go">›</span></a>' +
-      '<a class="row" href="' + base + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
+      '<a class="row" href="' + base + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>البطاقات</b>' +
       '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="' + base + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
       '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
@@ -566,7 +566,7 @@
 
     if (!lessons.length) {
       html += '<h2 class="sec">الدرس الصوتي</h2>' +
-        '<p class="hint">لسه مفيش دروس صوتية في الشابتر ده.</p>' +
+        '<p class="hint">لسه مفيش دروس صوتية في الفصل ده.</p>' +
         emptyBox('أول ما ينزل الصوت، هتلاقيه هنا.', '0');
     } else {
       html += '<h2 class="sec">الدرس الصوتي</h2>' +
@@ -652,13 +652,13 @@
 
   /* ---------------- cards ---------------- */
   function renderCards(ch, C) {
-    setBar('الكروت · ' + ch.en, true);
+    setBar('البطاقات · ' + ch.en, true);
     var CARDS = C.cards || [];
     var n = CARDS.length;
 
     if (!n) {
       app.innerHTML = tabsHtml(ch.id, 'cards') + chapterHead(ch) +
-        emptyBox('لسه مفيش كروت في الشابتر ده.', '0');
+        emptyBox('لسه مفيش بطاقات في الفصل ده.', '0');
       return;
     }
 
@@ -669,10 +669,10 @@
       '<div class="cbar"><span id="pos"></span><b id="pct"></b></div>' +
       '<div class="cprog"><i id="cprogfill"></i></div>' +
       '<div class="flash" id="flash" role="button" tabindex="0" aria-live="polite"></div>' +
-      '<p class="hint center" id="chint">دوس على الكارت تشوف الإجابة</p>' +
+      '<p class="hint center" id="chint">دوس على البطاقة تشوف الإجابة</p>' +
       '<div class="nav2"><button class="navbtn" id="prev" type="button">السابق</button>' +
       '<button class="navbtn gold" id="next" type="button">التالي</button></div>' +
-      '<p class="hint center small" id="ctail">مكانك محفوظ: لو قفلت التطبيق وفتحته تاني هتكمل من نفس الكارت.</p>';
+      '<p class="hint center small" id="ctail">مكانك محفوظ: لو قفلت التطبيق وفتحته تاني هتكمل من نفس البطاقة.</p>';
 
     var flash = document.getElementById('flash');
     var pos = document.getElementById('pos');
@@ -688,15 +688,15 @@
       flash.innerHTML = '<div class="fq">' + esc(c.front) + '</div>' +
         (revealed
           ? '<div class="fa">' + esc(c.back) + '</div>'
-          : '<div class="tap">اضغط على الكارت للإجابة</div>');
-      pos.textContent = 'كارت ' + (i + 1) + ' من ' + n;
+          : '<div class="tap">اضغط على البطاقة للإجابة</div>');
+      pos.textContent = 'بطاقة ' + (i + 1) + ' من ' + n;
       pct.textContent = Math.round(((i + 1) / n) * 100) + '%';
       fill.style.width = ((i + 1) / n * 100) + '%';
       prev.disabled = i === 0;
       next.disabled = i === n - 1;
-      chint.textContent = revealed ? 'دوس تاني تقلب الكارت' : 'دوس على الكارت تشوف الإجابة';
+      chint.textContent = revealed ? 'دوس تاني تقلب البطاقة' : 'دوس على البطاقة تشوف الإجابة';
       if (i === n - 1) {
-        chint.innerHTML = 'دي آخر كارت. <a href="#/' + ch.id + '/exam">افتح الامتحان</a> واختبر نفسك.';
+        chint.innerHTML = 'دي آخر بطاقة. <a href="#/' + ch.id + '/exam">افتح الامتحان</a> واختبر نفسك.';
       }
       set('cards.' + ch.id + '.pos', i);
     }
@@ -730,6 +730,16 @@
     return s;
   }
   function saveExam(chId, s) { set('exam.' + chId, s); }
+  function arDigits(x) {
+    return String(x).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'[d]; });
+  }
+  function chaptersLabel(n) {
+    if (n === 0) return 'لسه مفيش فصول جاهزة';
+    if (n === 1) return 'فصل واحد جاهز';
+    if (n === 2) return 'فصلين جاهزين';
+    if (n >= 3 && n <= 10) return arDigits(n) + ' فصول جاهزة';
+    return arDigits(n) + ' فصل جاهز';
+  }
   function scoreOf(qs, s) {
     var c = 0;
     qs.forEach(function (q) { if (s.answers[q.id] === q.correct) c++; });
@@ -742,7 +752,7 @@
 
     if (!QS.length) {
       app.innerHTML = tabsHtml(ch.id, 'exam') + chapterHead(ch) +
-        emptyBox('لسه مفيش امتحان في الشابتر ده.', '0');
+        emptyBox('لسه مفيش امتحان في الفصل ده.', '0');
       return;
     }
 
@@ -827,10 +837,10 @@
     var pct = Math.round((correct / n) * 100);
     var missed = QS.filter(function (q) { return s.answers[q.id] !== q.correct; });
 
-    var msg = pct === 100 ? 'كلهم صح. الشابتر ده تمام.'
+    var msg = pct === 100 ? 'كلهم صح. الفصل ده تمام.'
       : pct >= 85 ? 'ممتاز. راجع اللي فاتك بس.'
       : pct >= 60 ? 'كويس. اللي فاتك محتاج مراجعة سريعة.'
-      : 'راجع الكروت تاني، وبعدها أعيد الامتحان.';
+      : 'راجع البطاقات تاني، وبعدها أعيد الامتحان.';
 
     var html = tabsHtml(ch.id, 'exam') +
       '<div class="scorebig">' + correct + ' <span>من ' + n + '</span></div>' +
@@ -852,7 +862,7 @@
     }
 
     html += '<button class="primary" id="restart" type="button">أعد الامتحان</button>' +
-      '<a class="ghost" href="#/' + ch.id + '/cards">ارجع للكروت</a>' +
+      '<a class="ghost" href="#/' + ch.id + '/cards">ارجع للبطاقات</a>' +
       '<p class="hint center small">نتيجتك وإجاباتك محفوظة. لو قفلت التطبيق وفتحته هتلاقيها زي ما هي.</p>';
 
     app.innerHTML = html;
@@ -869,7 +879,7 @@
 
     if (!s || !s.images || !s.images.length) {
       app.innerHTML = tabsHtml(ch.id, 'summary') + chapterHead(ch) +
-        emptyBox('لسه مفيش ملخص في الشابتر ده.', '0');
+        emptyBox('لسه مفيش ملخص في الفصل ده.', '0');
       return;
     }
 
@@ -896,7 +906,7 @@
     if (tbSets[key]) return tbSets[key];
     var l = { id: 'tb-' + book.id + '-' + c.id, src: c.audio.src,
       title: c.audio.title || (c.n + '. ' + c.en),
-      desc: c.audio.desc || 'الشابتر كامل بالصوت',
+      desc: c.audio.desc || 'الفصل كامل بالصوت',
       dur: c.audio.dur || '',
       hash: '#/textbooks/' + book.id + '/learning/' + c.id };
     tbSets[key] = [makePlayer('textbooks', l)];
@@ -929,7 +939,7 @@
         html += '<li><a class="chap ready" href="#/textbooks/' + b.id + '">' +
           '<div class="body"><div class="nm">' + esc(b.en) + '</div>' +
           '<div class="ar">' + esc(b.ar) + '</div>' +
-          '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n === 2 ? 'شابترين جاهزين' : n === 3 ? 'تلات شباتر جاهزة' : n === 4 ? 'أربع شباتر جاهزة' : n === 5 ? 'خمس شباتر جاهزة' : n === 6 ? 'ست شباتر جاهزة' : n === 7 ? 'سبع شباتر جاهزة' : n === 8 ? 'تمن شباتر جاهزة' : n === 9 ? 'تسع شباتر جاهزة' : n === 10 ? 'عشر شباتر جاهزة' : n === 11 ? 'إحداشر شابتر جاهز' : n === 12 ? 'اتناشر شابتر جاهز' : n === 13 ? 'تلاتاشر شابتر جاهز' : n === 14 ? 'أربعتاشر شابتر جاهز' : n === 15 ? 'خمستاشر شابتر جاهز' : n + ' شابتر جاهز') + '</div></div>' +
+          '<div class="sub">' + chaptersLabel(n) + '</div></div>' +
           '<div class="meta"><span class="badge">جاهز</span></div></a></li>';
       });
       app.innerHTML = '<div class="tb">' + html + '</ul></div>';
@@ -960,7 +970,7 @@
         h3 += '<li><a class="chap ready" href="#/textbooks/' + book.id + '/' + part.id + '/' + c.id + '">' +
           '<div class="body"><div class="nm">' + c.n + '. ' + esc(c.en) + '</div>' +
           '<div class="ar">' + esc(c.ar) + '</div></div>' +
-          (qn || cn ? '<div class="meta"><span class="badge">' + (qn ? qn + ' أسئلة' : '') + (qn && cn ? ' · ' : '') + (cn ? cn + ' كروت' : '') + '</span></div>' : '') +
+          (qn || cn ? '<div class="meta"><span class="badge">' + (qn ? qn + ' أسئلة' : '') + (qn && cn ? ' · ' : '') + (cn ? cn + ' بطاقات' : '') + '</span></div>' : '') +
           '</a></li>';
       });
       app.innerHTML = '<div class="tb">' + h3 + '</ul></div>';
@@ -994,9 +1004,9 @@
     });
     var cards = c.cards || [];
     if (cards.length) {
-      out += '<h4 class="sh">كروت الشابتر</h4><div class="cards">';
+      out += '<h4 class="sh">بطاقات الفصل</h4><div class="cards">';
       cards.forEach(function (k, i) {
-        out += '<details class="ptext"><summary>كارت ' + (i + 1) + '. ' + esc(k.q) + '</summary>' +
+        out += '<details class="ptext"><summary>بطاقة ' + (i + 1) + '. ' + esc(k.q) + '</summary>' +
           '<div class="ptxt"><p>' + esc(k.a) + '</p></div></details>';
       });
       out += '</div>';
@@ -1243,14 +1253,14 @@
     app.innerHTML = chapterHead(ch) +
       '<div class="soon-box">' +
       '<div class="big">' + ch.pages + '</div>' +
-      '<div class="cap">صفحة في الشابتر ده، ولسه بيتجهز.</div>' +
+      '<div class="cap">صفحة في الفصل ده، ولسه بيتجهز.</div>' +
       '<div style="margin-top:14px">' +
       soonRow(ICONS.audio, 'الدروس الصوتية') +
       soonRow(ICONS.doc, 'ملخص الفصل') +
-      soonRow(ICONS.cards, 'الكروت') +
+      soonRow(ICONS.cards, 'البطاقات') +
       soonRow(ICONS.check, 'الامتحان') +
       '</div></div>' +
-      '<p class="hint">الشابتر ده لسه بيتجهز، وهيظهر هنا أول ما يخلص.</p>' +
+      '<p class="hint">الفصل ده لسه بيتجهز، وهيظهر هنا أول ما يخلص.</p>' +
       '<a class="primary" href="#/">الرئيسية</a>';
   }
 
