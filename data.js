@@ -1902,6 +1902,98 @@ window.APP_DATA.textbooks = {
         ]
       }
     ]
+  },
+{
+    "id": "dm",
+    "en": "Diabetic Maze",
+    "ar": "متاهة السكري",
+    "parts": [
+      {
+        "id": "learning",
+        "en": "Learning",
+        "ready": true
+      },
+      {
+        "id": "teaching",
+        "en": "Teaching",
+        "ready": false
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ch1",
+        "n": 1,
+        "en": "Insulin physiology",
+        "ar": "فسيولوجيا الإنسولين",
+        "html": "<h4 class=\"sh\">الـ insulin: الهرمون البنائي الأساسي (anabolic)</h4>\n<p>الـ <b>insulin</b> هو الهرمون <b>anabolic</b> الأساسي في الجسم، وبيتحكم في مسارات كتير:</p>\n<ul><li>بيزوّد: <b>glycolysis</b>، و<b>glycogen synthesis</b>، و<b>protein synthesis</b>، و<b>glucose uptake</b> في العضل والنسيج الدهني، و<b>uptake of ions</b> وخصوصًا <b>K+</b> و<b>PO4</b>.</li><li>وبيقلّل: <b>lipolysis</b>، و<b>ketogenesis</b>، و<b>gluconeogenesis</b>، و<b>proteolysis</b>، و<b>glycogenolysis</b>.</li></ul>\n<p>والـ insulin هرمون <b>peptide</b> بتنتجه الـ <b>B-cells</b> في جزر البنكرياس، وهو <b>polypeptide</b> من <b>51 amino acid</b>، مكوّن من <b>A-chain</b> و<b>B-chain</b> مرتبطين بـ <b>disulfide bonds</b>.</p>\n<h4 class=\"sh\">الـ insulin composition والـ proinsulin</h4>\n<ul><li>الـ <b>precursor</b> اسمه <b>preproinsulin</b>، وبيتنتج في الـ <b>rough endoplasmic reticulum</b> في خلايا بيتا البنكرياسية.</li><li>بيتقسّم بعد كده لـ <b>proinsulin</b> وبيتنقل للـ <b>Golgi apparatus</b>، وهناك بيتعبّى في <b>secretory granules</b>.</li><li>وأثناء نضوج الحبيبات، الـ <b>proinsulin</b> بيتقسّم لـ <b>3 peptide chains</b>: الـ <b>insulin</b> (سلسلتين، A وB) والـ <b>C-peptide</b>.</li></ul>\n<h4 class=\"sh\">الـ C-peptide</h4>\n<ul><li>تاريخيًا كان بيتحسب إنه من غير نشاط حيوي، لكن الدراسات بتقول إنه ممكن يحسّن تدفق الدم في الشعيرات في القدمين، ويقلل إفراز الألبومين في البول، ويحسّن وظيفة الأعصاب في مرضى <b>T1DM</b>.</li><li>الـ <b>C-peptide</b> بيتكوّن من <b>31 amino acid</b>، وبيتفرز من خلايا بيتا وقت انفصال الـ insulin عن الـ proinsulin، وبيتخلص منه أساسًا عن طريق الكلى، و<b>half-life</b> بتاعه أطول من الـ insulin بـ <b>3-4</b> أضعاف.</li><li>بيتربط بأغشية الخلايا وبيحفّز <b>endothelial nitric oxide synthase (eNOS)</b> و<b>Na+/K+-ATPase</b>.</li></ul>\n<p>فوائد الـ C-peptide:</p>\n<ul><li><b>Kidney</b>: تأثير وقائي على وظائف الكلى.</li><li><b>Nervous System</b>: تحسّن وظيفة الأعصاب الطرفية وتقليل التغيّرات التركيبية.</li><li><b>Vascular Endothelium and Circulation</b>: تحسّن وظيفة البطانة الوعائية.</li><li><b>Heart</b>: تحسّن تدفق الدم التاجي وقوة انقباض القلب، وتأثيرات <b>anti-inflammatory</b> و<b>cytoprotective</b> و<b>anti-apoptotic</b>، وتحسّن الـ <b>cardiac autonomic dysfunction</b>.</li></ul>\n<h4 class=\"sh\">إمتى يكون الـ insulin عالي وإمتى يكون منخفض؟</h4>\n<table><thead><tr><th>الزيادة</th><th>النقص</th></tr></thead><tbody><tr><td><b>Elevated in</b></td><td><b>Suppressed in</b></td></tr><tr><td><b>Insulinoma</b> (ورم في البنكرياس)، و<b>sulfonylurea intoxication</b>، و<b>non-insulinoma pancreatogenous hypoglycemia syndrome (NIPHS)</b>، وحالات الـ <b>insulin resistance</b> زي <b>obesity</b> و<b>Cushing</b> و<b>polycystic ovary</b>، و<b>chronic kidney disease</b>.</td><td><b>Type 1 diabetes mellitus</b>، و<b>exogenous insulin injection</b>.</td></tr></tbody></table>\n<h4 class=\"sh\">تخزين الـ insulin وانتشاره</h4>\n<ul><li>الـ <b>insulin monomers</b> بتتجمّع في صورة <b>hexamers</b> عشان تتخزن في حالة غير نشطة لحد ما تكون جاهزة للإفراز في الدم. وبعد الإفراز، الـ <b>hexamer</b> بيتفكك لـ <b>monomers</b> اللي بترتبط بالـ <b>insulin receptor</b>.</li><li>الـ <b>zinc</b> مهم لتخزين الـ insulin: أيونين زنك بينسّقوا <b>6 insulin monomers</b> ويكوّنوا الـ <b>hexamer</b>، وصورة الـ hexamer أكتر استقرارًا وغير نشطة.</li><li>ولما الـ <b>storage vesicle</b> تتحد مع غشاء الخلية وتفرّغ محتواها في السائل بين الخلوي، الـ <b>hexamer</b> بيذوب لـ <b>monomers</b> وهي الصورة النشطة حيويًا.</li></ul>\n<h4 class=\"sh\">مراحل إفراز الـ insulin</h4>\n<p>عندنا نوعين من الـ <b>secretory granules</b>:</p>\n<ul><li><b>Readily releasable granules (5%)</b>: مسؤولة عن الإفراز السريع لكميات صغيرة من الـ insulin استجابةً للوجبات.</li><li>وباقي الحبيبات مسؤولة عن الإفراز المستمر، <b>sustained insulin release (95%)</b>.</li></ul>\n<p>وإفراز الـ insulin بيتقسم لمرحلتين:</p>\n<ul><li><b>First / bolus phase</b>: الـ insulin بيتفرز بعد <b>2 minutes</b> من الوجبة وبيفضل لمدة <b>10 minutes</b>.</li><li><b>Second phase / sustained</b>: إفراز مستمر طول ما الـ glucose عالي.</li></ul>\n<p>وآلية الإفراز خطوة بخطوة:</p>\n<ul><li><b>Step 1: Glucose Entry</b>: الجلوكوز بيدخل خلايا بيتا عن طريق <b>GLUT2 transporter</b>، وهو <b>insulin independent receptor</b>.</li><li><b>Step 2: Glucose Metabolism</b>: الجلوكوز بيمر بـ <b>glycolysis</b> وبعدها <b>mitochondrial metabolism</b>.</li><li><b>Step 3: Increase in ATP Production</b>: عمليات الأيض بتزوّد نسبة <b>ATP/ADP</b> جوه الخلية.</li><li><b>Step 4: Closure of KATP Channels</b>: زيادة نسبة الـ ATP/ADP بتقفل قنوات البوتاسيوم الحساسة للـ ATP، <b>KATP channels</b>.</li><li><b>Step 5: Membrane Depolarization</b>: قفل قنوات البوتاسيوم بيسبب <b>depolarization</b> لغشاء خلية بيتا.</li><li><b>Step 6: Opening of Calcium Channels</b>: الـ depolarization بيفتح قنوات الكالسيوم المعتمدة على الجهد، <b>voltage-dependent calcium channels (VDCCs)</b>.</li><li><b>Step 7: Calcium Influx</b>: أيونات الكالسيوم بتدخل الخلية من القنوات دي.</li><li><b>Step 8: Insulin Exocytosis</b>: زيادة الكالسيوم جوه الخلية بتحفّز اندماج حبيبات الـ insulin مع غشاء الخلية، وده بيؤدي لإفراز الـ insulin.</li></ul>\n<h4 class=\"sh\">آلية عمل الـ insulin</h4>\n<ul><li>الـ insulin بيرتبط بالـ <b>insulin receptor (IR)</b>، وهو بروتين <b>heterotetrameric</b> مكوّن من <b>two extracellular alpha units</b> و<b>two transmembrane beta units</b>.</li><li>الارتباط بالـ <b>alpha subunit</b> بيحفّز نشاط <b>tyrosine kinase</b> الموجود في الـ <b>beta subunit</b>.</li><li>المستقبل المرتبط بيقدر يعمل <b>phosphorylation</b> لعدد كبير من المركبات داخل الخلية زي <b>insulin receptor substrates (IRS)</b>.</li><li>والبروتينات المنشّطة دي بتؤدي لتنشيط جزيئات إشارة زي <b>PI3 kinase</b> و<b>Akt</b>.</li><li>والـ <b>Akt</b> مسؤول عن تسهيل انتقال <b>GLUT4</b> لغشاء الخلية وزيادة نشاط <b>glycogen synthase</b>.</li></ul>\n<h4 class=\"sh\">تنظيم إفراز الـ insulin</h4>\n<p>1. <b>Amino Acids</b>: أحماض أمينية زي <b>Arginine</b>، وهو <b>cationic amino acid</b> بيسبب <b>membrane depolarization</b>، و<b>Alanine</b> و<b>Leucine</b> و<b>Glutamine</b> عن طريق دورة الـ <b>Krebs cycle</b> لتوليد الـ ATP، كلهم بيزوّدوا إفراز الـ insulin.</p>\n<p>2. <b>GIT Hormones (Incretins)</b>: الـ <b>GLP-1</b> والـ <b>GIP</b> هرمونات incretin بتتفرز من الجهاز الهضمي بعد الأكل، وبيحسّنوا إفراز الـ insulin المعتمد على الجلوكوز من خلايا بيتا. والـ <b>GLP-1</b> كمان بيثبّط إفراز الـ <b>glucagon</b>، وبيبطّئ تفريغ المعدة، وبيزود الإحساس بالشبع. والاتنين بيتعطّلوا بسرعة بواسطة إنزيم <b>dipeptidyl peptidase-4 (DPP-4)</b>.</p>\n<p>3. <b>Blood glucose</b>: الجلوكوز هو المحفّز الأساسي لإفراز الـ insulin، وزيادة سكر الدم بتزود إفرازه.</p>\n<h4 class=\"sh\">ناقلات الجلوكوز (Glucose transporters)</h4>\n<p>فيه <b>13</b> نوع منهم، لكن عندنا فهم كويس لـ <b>4</b> أنواع:</p>\n<ul><li><b>GLUT 1, 2, 3</b> غير معتمدين على الـ insulin، يعني مش محتاجين insulin للتنشيط، على عكس <b>GLUT 4</b> اللي معتمد على الـ insulin.</li><li><b>GLUT 1</b>: موجود خصوصًا في <b>RBCs</b> و<b>Blood Brain Barrier</b>. و<b>GLUT 3</b>: في <b>Brain</b> و<b>placenta</b>. والاتنين ليهم انجذاب قوي للجلوكوز عشان يضمنوا إن الأعضاء دي عندها جلوكوز كافي لوظيفتها.</li><li><b>GLUT 2</b>: في <b>liver</b> و<b>kidney</b> و<b>gut</b> و<b>pancreatic B cells</b>، وبيتنقل الجلوكوز بس لما سكر الدم يكون عالي، وهو <b>bidirectional transporter</b> يعني بيقدر ياخد الجلوكوز ويطلقه عن طريق <b>gluconeogenesis</b> و<b>glycogenolysis</b> في نسيج الكبد.</li><li><b>GLUT 4</b>: <b>insulin dependent transporter</b>، موجود في <b>skeletal muscle</b> و<b>adipose tissue</b>، وموجود جوه الخلية وبيتحرك ناحية غشاء الخلية لما الـ insulin يرتبط بمستقبله.</li></ul>",
+        "questions": [
+          {
+            "q": "إيه اللي بيحصل للـ insulin hexamer بعد الإفراز؟",
+            "opts": [
+              "A. بيفضل hexamer ويرتبط بالمستقبل كده.",
+              "B. بيتفكك لـ monomers وهي الصورة النشطة حيويًا اللي بترتبط بالمستقبل.",
+              "C. بيتحول لـ proinsulin.",
+              "D. بيتكسر في الكبد على طول."
+            ],
+            "ans": "B",
+            "why": "الكتاب بيقول إن الـ monomers بتتجمّع في صورة hexamers للتخزين في حالة غير نشطة، وبعد الإفراز الـ hexamer بيتفكك لـ monomers اللي بترتبط بالـ insulin receptor، والـ hexamer نفسه أكتر استقرارًا وغير نشط.",
+            "others": [
+              "A — الـ hexamer صورة تخزين غير نشطة.",
+              "C — الـ proinsulin هو precursor قبل التقسيم، مش ناتج بعد الإفراز.",
+              "D — مش مذكور في الكتاب."
+            ]
+          },
+          {
+            "q": "أنهي transporter في خلايا بيتا البنكرياسية هو المسؤول عن دخول الجلوكوز كأول خطوة في إفراز الـ insulin؟",
+            "opts": [
+              "A. GLUT4.",
+              "B. GLUT2.",
+              "C. GLUT1.",
+              "D. GLUT3."
+            ],
+            "ans": "B",
+            "why": "الخطوة الأولى في آلية الإفراز هي دخول الجلوكوز لخلايا بيتا عن طريق GLUT2، وهو insulin independent receptor، وبعدها glycolysis وأيض الميتوكوندريا وزيادة ATP/ADP وقفل KATP ثم depolarization.",
+            "others": [
+              "A — GLUT4 معتمد على الـ insulin وموجود في العضل والنسيج الدهني.",
+              "C — GLUT1 في كريات الدم الحمراء وحاجز الدم المخي.",
+              "D — GLUT3 في المخ والمشيمة."
+            ]
+          },
+          {
+            "q": "مريض عنده زيادة في الـ insulin، وأنهي حالة من دول بتزوّد الـ insulin فعلًا؟",
+            "opts": [
+              "A. Type 1 diabetes mellitus.",
+              "B. Insulinoma.",
+              "C. exogenous insulin injection.",
+              "D. مفيش حاجة منهم."
+            ],
+            "ans": "B",
+            "why": "جدول الكتاب بيحط الـ insulinoma (ورم في البنكرياس) في خانة Elevated in، مع sulfonylurea intoxication وNIPHS وحالات insulin resistance زي obesity وCushing وPCOS وchronic kidney disease.",
+            "others": [
+              "A — دي في خانة Suppressed in.",
+              "C — دي كمان في خانة Suppressed in.",
+              "D — فيه إجابة صحيحة."
+            ]
+          },
+          {
+            "q": "إيه الفرق الأساسي بين GLUT4 وباقي الناقلات المذكورة؟",
+            "opts": [
+              "A. GLUT4 insulin dependent وموجود في العضل الهيكلي والنسيج الدهني، وبيتحرك لغشاء الخلية لما الـ insulin يرتبط بمستقبله.",
+              "B. GLUT4 موجود في كريات الدم الحمراء.",
+              "C. GLUT4 مش بيتأثر بالـ insulin خالص.",
+              "D. GLUT4 موجود في المشيمة."
+            ],
+            "ans": "A",
+            "why": "الكتاب بيقول إن GLUT 1 و2 و3 غير معتمدين على الـ insulin، أما GLUT4 فهو insulin dependent، موجود في skeletal muscle وadipose tissue، وموجود جوه الخلية وبيتحرك ناحية الغشاء لما الـ insulin يرتبط بمستقبله.",
+            "others": [
+              "B — دي GLUT1.",
+              "C — العكس، هو المعتمد على الـ insulin.",
+              "D — دي GLUT3."
+            ]
+          }
+        ]
+      }
+    ]
   }
    ]
 };
