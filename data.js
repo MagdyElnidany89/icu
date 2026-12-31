@@ -3169,7 +3169,7 @@ window.APP_DATA.textbooks = {
       "en": "Diabetes mellitus",
       "ar": "مرض السكري",
         "audio": {
-         "src": "audio/ch2.mp3",
+         "src": "audio/dm-ch2.mp3",
          "dur": "7:47",
          "title": "Diabetes mellitus",
          "desc": "الشابتر كامل بالصوت"
@@ -3354,7 +3354,7 @@ window.APP_DATA.textbooks = {
       "en": "Type 1 DM",
       "ar": "سكري النوع الأول",
         "audio": {
-         "src": "audio/ch3.mp3",
+         "src": "audio/dm-ch3.mp3",
          "dur": "11:59",
          "title": "Type 1 DM",
          "desc": "الشابتر كامل بالصوت"
