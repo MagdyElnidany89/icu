@@ -441,3 +441,8 @@ body.tb-mode .player .speeds{display:flex; flex-wrap:nowrap; align-items:center;
 body.tb-mode .player .speeds .lbl{font-size:13px; flex:0 0 auto; margin-inline-end:2px}
 body.tb-mode .player .spd{padding:5px 9px; font-size:13px; min-width:0; flex:0 0 auto}
 @media (min-width:430px){ body.tb-mode .player .spd{padding:6px 12px; font-size:14px} }
+
+/* speed row: fit all five at 390px without clipping */
+body.tb-mode .player .speeds{display:flex; flex-wrap:nowrap; align-items:center; gap:4px; overflow:visible}
+body.tb-mode .player .speeds .lbl{font-size:12px; flex:0 0 auto; margin-inline-end:0}
+body.tb-mode .player .spd{flex:1 1 auto; min-width:0; padding:4px 4px; font-size:12px; text-align:center}
