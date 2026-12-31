@@ -5020,8 +5020,187 @@ window.APP_DATA.textbooks = {
              "a": "FAST: تغذية وسوائل، تسكين، تهدئة، وقاية من الجلطات. HUG: رفع الرأس، وقاية من القرحة، ضبط السكر. BID: عناية بالأمعاء، القسطرة الباقية، تقليل المضادات. والأربع مضادات: مضاد حيوي، مضاد تجلط، مثبط مضخة البروتون، وخافض حرارة ومسكن."
            }
          ]
-       }
-     ]
+       },
+{
+       "id": "ch2",
+       "n": 2,
+       "en": "Shock Management",
+       "ar": "إدارة الصدمة",
+       "html": "<h4 class=\"sh\">1. تعريف الصدمة (Definition)</h4>\n<p>الصدمة <span class=\"tm\">shock</span> متلازمة حادة مهددة للحياة وناتجة عن فشل دوري عام، <span class=\"tm\">acute life threatening generalized syndrome of acute circulatory failure</span>.</p>\n<p>والمعادلة اللي لازم تفضل في دماغك: الصدمة = هبوط في الضغط + نقص في التروية، <span class=\"tm\">hypotension</span> + <span class=\"tm\">hypoperfusion</span>، ومش هبوط في الضغط بس.</p>\n<p><b>أولا الهبوط في الضغط</b> <span class=\"tm\">hypotension</span>:</p>\n<ul><li>الضغط الانقباضي أقل من 90 مم زئبق، <span class=\"tm\">SBP < 90 mmHg</span>.</li><li>متوسط الضغط أقل من 65 مم زئبق، <span class=\"tm\">MAP < 65 mmHg</span>.</li><li>مؤشر الصدمة <span class=\"tm\">shock index</span> = النبض ÷ الضغط الانقباضي، <span class=\"tm\">HR / SBP</span>، والكتاب كاتب جنبه طبيعي أكبر من 0.8.</li></ul>\n<p><b>وتانيا نقص التروية</b> <span class=\"tm\">hypoperfusion</span>، وده بيتقاس بست حاجات:</p>\n<ul><li>زمن امتلاء الشعيرات <span class=\"tm\">capillary refill time</span>، <span class=\"tm\">CRT</span>، وطبيعته أقل من 3 ثواني.</li><li>درجة التبقّع <span class=\"tm\">mottling score</span>، البقع البنفسجية من الرضفة <span class=\"tm\">patella</span> لحد الأطراف.</li><li>اللاكتات <span class=\"tm\">lactate</span> 2 ملليمول/لتر أو أكتر، واللاكتات العالي مش محدد، لأنه بيزيد في حالات تانية.</li><li>اضطراب مستوى الوعي <span class=\"tm\">DCL</span>، يعني <span class=\"tm\">GCS</span> أقل من 15، مع التشخيص التفريقي لاضطراب الوعي.</li><li>قلة البول <span class=\"tm\">oliguria</span>، أقل من 0.5 مل/كجم/ساعة.</li><li>فرق ثاني أكسيد الكربون <span class=\"tm\">CO2 gap</span> = ثاني أكسيد الكربون في الوريد ناقص ثاني أكسيد الكربون في الشريان، <span class=\"tm\">venous CO2 - arterial CO2</span>، وطبيعته أقل من 6 مم زئبق، وهو أكثر تحديدا للـ <span class=\"tm\">COP</span>. وده بيتحسب عن طريق سحب عينة غازات دم من الوريد وآخر من الشريان.</li></ul>\n<h4 class=\"sh\">2. أنواع الصدمة (Types of shock)</h4>\n<p>الصدمة التوزيعية <span class=\"tm\">distributive shock</span> هي أشد أنواع الصدمة، وسببها توسع الأوعية <span class=\"tm\">vasodilation</span>، ولها تلات أنواع:</p>\n<div class=\"tw\"><table><thead><tr><th>النوع</th><th>التفاصيل</th></tr></thead><tbody><tr><td><b><span class=\"tm\">Septic shock</span></b></td><td>أشهر سبب للصدمة، 62%. و<span class=\"tm\">sepsis</span> هي استجابة غير منظمة في الجسم بسبب عدوى وتؤدي لخلل وظيفي مهدد للحياة في الأعضاء. و<span class=\"tm\">septic shock</span> هي هبوط مستمر في الضغط ونقص تروية محتاج <span class=\"tm\">vasopressors</span> للحفاظ على <span class=\"tm\">MAP</span> أكبر من 65 مم زئبق.</td></tr><tr><td><b><span class=\"tm\">Neurogenic shock</span></b></td><td>اختلال التوازن بين السمبثاوي والباراسمبثاوي، <span class=\"tm\">imbalance between sympathetic & parasympathetic</span>، ويحدث في إصابة المخ الرضية <span class=\"tm\">TBI</span> وإصابة النخاع الشوكي <span class=\"tm\">spinal cord injury</span>.</td></tr><tr><td><b><span class=\"tm\">Anaphylactic shock</span></b></td><td>حساسية <span class=\"tm\">allergy</span>، والأسباب أدوية أو طعام أو لدغة حشرة.</td></tr></tbody></table></div>\n<p>وشعار <span class=\"tm\">SEPSIS</span> بيجمع علامات الإنذار: رجفة أو حمى أو برد شديد، ألم شديد أو عدم ارتياح عام، جلد شاحب أو متغير اللون، نعاس وصعوبة في الاستيقاظ أو تشوش، إحساس المريض إنه هيموت، وضيق في النفس.</p>\n<ul><li><b><span class=\"tm\">Cardiogenic shock</span></b>: مؤشر القلب <span class=\"tm\">cardiac index</span> أقل من 2.2 لتر/دقيقة/م²، ومؤشر القلب = <span class=\"tm\">COP</span> × <span class=\"tm\">MAP</span> ÷ 451. وأسبابه تلاتة: فشل المضخة <span class=\"tm\">pump failure</span> زي اعتلال عضلة القلب وفشل القلب وجلطة واسعة تصيب البطين الأيسر. واضطراب نظم شديد يؤثر على <span class=\"tm\">COP</span>، سريع زي <span class=\"tm\">rapid AF</span> والـ <span class=\"tm\">SVT</span>، أو بطيء زي <span class=\"tm\">CHB</span> والـ <span class=\"tm\">Mobitz type II HB</span>. وأسباب ميكانيكية زي <span class=\"tm\">severe MR</span>، وتمزق الجدار الحر <span class=\"tm\">free wall rupture</span>، وتمزق الحاجز البطيني <span class=\"tm\">ventricular septal rupture</span>.</li><li><b><span class=\"tm\">Hypovolemic shock</span></b>: 16%، وفيه دليل على فقد سوائل، نزيف أو فقد سوائل الجسم بسبب إسهال أو قيء أو حرق.</li><li><b><span class=\"tm\">Obstructive shock</span></b>: 2%، انسداد في وعاء دموي كبير أو في القلب، زي جلطة رئوية <span class=\"tm\">PE</span>، واسترواح صدري ضاغط <span class=\"tm\">tension pneumothorax</span>، ودك القلب <span class=\"tm\">cardiac tamponade</span>.</li></ul>\n<p>وخلي بالك: ممكن يكون فيه أكتر من نوع صدمة في نفس المريض.</p>\n<h4 class=\"sh\">3. تشخيص الصدمة (Diagnosis of shock)</h4>\n<p><b>المنهج الأساسي</b> <span class=\"tm\">basic approach</span>، والبداية في كل الأنواع هي هبوط الضغط مع نقص التروية، وبعدها بيتفرق النوع بالجدول:</p>\n<div class=\"tw\"><table><thead><tr><th>المقارنة</th><th>توزيعية <span class=\"tm\">septic</span></th><th><span class=\"tm\">Cardiogenic</span></th><th><span class=\"tm\">Obstructive</span></th><th><span class=\"tm\">Hypovolemic</span></th></tr></thead><tbody><tr><td><b><span class=\"tm\">CVP</span></b></td><td>منخفض أو طبيعي</td><td>عالي</td><td>عالي</td><td>منخفض</td></tr><tr><td><b>السمع</b> <span class=\"tm\">auscultation</span></td><td>جاف إلا لو فيه عدوى صدرية</td><td>رئة مبللة بخراخر <span class=\"tm\">crepitation</span></td><td>رئة جافة</td><td>رئة جافة</td></tr><tr><td><b>الطرف السفلي</b> <span class=\"tm\">LL</span></td><td>طبيعي</td><td>وذمة <span class=\"tm\">edema</span></td><td>طبيعي</td><td>طبيعي</td></tr><tr><td><b>الفحص والفحوصات</b></td><td>علامات عدوى: حمى و<span class=\"tm\">TLC</span> و<span class=\"tm\">CRP</span> و<span class=\"tm\">PCT</span></td><td>تاريخ قلبي وفشل قلب و<span class=\"tm\">ECG</span> و<span class=\"tm\">troponin</span></td><td><span class=\"tm\">Wells score</span> و<span class=\"tm\">Revised Geneva score</span> ودوبلر أوردة الطرف السفلي و<span class=\"tm\">D-dimer</span></td><td>دليل على فقد سوائل</td></tr></tbody></table></div>\n<p><b>المنهج المتقدم</b> <span class=\"tm\">advanced approach</span>، والموجات الصوتية <span class=\"tm\">ECHO</span> هي اللي بتحسم: نشوف الأول دك القلب <span class=\"tm\">tamponade</span>، لو موجود فالصدمة انسدادية. لو مش موجود، نشوف إجهاد البطين الأيمن <span class=\"tm\">RV strain</span>، لو موجود فانسدادية بسبب جلطة رئوية <span class=\"tm\">PE</span>، لو مش موجود، نشوف الصمامات <span class=\"tm\">valvular</span>، لو فيها مشكلة فالصدمة قلبية. ولو سليمة، نشوف كفاءة القذف <span class=\"tm\">EF</span>، ولو أقل من 40% فالصدمة قلبية. ولو مش كده، ندي سوائل ونقيّم الوريد الأجوف <span class=\"tm\">IVC</span> وندور على مصدر تعفن: لو الوريد متغير <span class=\"tm\">variable</span> فالصدمة توزيعية، ولو منكمش <span class=\"tm\">collapsed</span> فنقص حجم.</p>\n<p>والرئة المبللة مع <span class=\"tm\">VTI</span> أقل من 15 معناها صدمة قلبية، والرئة الجافة مع <span class=\"tm\">VTI</span> 18 أو أكتر معناها اعتلال عضلة قلب في الصدمة التوزيعية. وفي الصدمة القلبية الـ <span class=\"tm\">COP</span> منخفض، و<span class=\"tm\">COP</span> = النبض × حجم الضربة <span class=\"tm\">HR × SV</span>، وحجم الضربة = تلاتة أرباع مساحة الأورطي × <span class=\"tm\">VTI</span>.</p>\n<h4 class=\"sh\">4. تقييم السوائل أثناء الإنعاش (Fluid assessment)</h4>\n<p>وده لازم يتعمل لأي مريض صدمة أو فشل كلوي حاد <span class=\"tm\">AKI</span> أو حرق <span class=\"tm\">burn</span>.</p>\n<p><b>أهداف الإنعاش بالسوائل</b> <span class=\"tm\">goals of fluid resuscitation</span>: زيادة النتاج القلبي <span class=\"tm\">COP</span> وتوصيل الأكسجين <span class=\"tm\">O2 delivery</span>. لكن لو السوائل زادت من غير دليل على فقد سوائل، زي حالة النزيف، ممكن يحصل حمل زائد بالسوائل <span class=\"tm\">volume overload</span> وت congested.</p>\n<p>وعلامات الحمل الزائد <span class=\"tm\">congestion</span>: نقص أكسجين، وضيق نفس عند الاستلقاء <span class=\"tm\">orthopnea</span>، وخراخر قاعدية <span class=\"tm\">basal crepitation</span>، ووذمة رئوية <span class=\"tm\">pulmonary edema</span>. فلازم تخلي بالك وانت بتدي المريض سوائل، ولازم تكون عارف امتى توقف.</p>\n<p><b>استجابة السوائل</b> <span class=\"tm\">fluid responsiveness</span> مش معناها إن المريض محتاج سوائل، لكن معناها إن حجم الضربة <span class=\"tm\">stroke volume</span> بيزيد أكتر من 10% بعد جرعة السوائل <span class=\"tm\">bolus fluid</span>.</p>\n<p>وتقييم السوائل تلات طرق:</p>\n<div class=\"tw\"><table><thead><tr><th>الطريقة</th><th>القياس والقرار</th></tr></thead><tbody><tr><td><b>ثابت</b> <span class=\"tm\">Static = CVP</span></td><td>ندي جرعة 500 مل، وتقلل لـ 250 مل في مريض فشل القلب أو نقص الأكسجين أو انقطاع البول. لو الضغط الوريدي المركزي زاد 4 لـ 7 سم ماء يعني 3 لـ 5 مم زئبق بعد الجرعة، نوقف السوائل. ولو وصل 15 مم زئبق، نوقف. ولو المريض محمّل وعليه علامات احتقان، نوقف.</td></tr><tr><td><b>ديناميكي</b> <span class=\"tm\">Dynamic (ECHO IVC)</span></td><td>وده الأدق. لو الوريد الأجوف أقل من 1.5 سم يعني منكمش، ندي سوائل. ولو من 1.5 لـ 2.5 سم يعني طبيعي. ولو أكتر من 2.5 سم يعني متوسع، نوقف.</td></tr><tr><td><b>إكلينيكي</b> <span class=\"tm\">Clinically</span></td><td>علامات الجفاف: عطش وجفاف اللسان ومطاطية الجلد. وعلامات الحمل الزائد: نقص أكسجين وضيق نفس عند الاستلقاء وخراخر قاعدية ووذمة رئوية.</td></tr></tbody></table></div>\n<p>وفيه مؤشرات ديناميكية تانية: <span class=\"tm\">SVV</span> ومحتاج مونيتور نتاج قلبي، و<span class=\"tm\">PPV</span> ومحتاج خط شرياني، و<span class=\"tm\">PVI</span> ومحتاج مقياس تأكسج نبضي خاص، و<span class=\"tm\">cardiometry</span>.</p>\n<h4 class=\"sh\">5. العلاج (Treatment)</h4>\n<p><b>أولا التثبيت</b> <span class=\"tm\">ABC</span>: المجرى الهوائي، هل المريض مركّب أنبوبة ولا لأ. والتنفس، معدل التنفس والتشبع وغازات الدم. والدورة، الإنعاش بالسوائل.</p>\n<p>والهدف متوسط ضغط 65 مم زئبق أو أكتر، <span class=\"tm\">target MAP >= 65 mmHg</span>، وهنوصل للرقم ده إزاي على حسب نوع الصدمة:</p>\n<div class=\"tw\"><table><thead><tr><th>النوع</th><th>العلاج</th></tr></thead><tbody><tr><td><b>توزيعية</b> <span class=\"tm\">Distributive</span></td><td>سوائل و<span class=\"tm\">vasopressor</span>.</td></tr><tr><td><b>نقص حجم</b> <span class=\"tm\">Hypovolemic</span></td><td>دم وسوائل و<span class=\"tm\">vasopressor</span>.</td></tr><tr><td><b>قلبية</b> <span class=\"tm\">Cardiogenic</span></td><td>سحب سوائل و<span class=\"tm\">vasopressor</span> مع أو بدون <span class=\"tm\">inotropes</span>.</td></tr><tr><td><b>انسدادية</b> <span class=\"tm\">Obstructive</span></td><td>سحب سوائل و<span class=\"tm\">vasopressor</span> مع أو بدون <span class=\"tm\">inotropes</span>.</td></tr></tbody></table></div>\n<p><b>وتانيا تقييم تروية الأنسجة</b> <span class=\"tm\">assess tissue perfusion</span> بالـ <span class=\"tm\">CRT</span> واللاكتات كل ساعتين. لو التروية كافية، نبدأ نفصل أدوية الضغط <span class=\"tm\">weaning of vasopressor</span>، والنورأدرينالين <span class=\"tm\">noradrenaline</span> بيتنزل 1 أو 0.5 مل كل ساعة. ولو التروية غير كافية، ندي سوائل، ودم، و<span class=\"tm\">inotropes</span> لو الصدمة قلبية.</p>\n<p><b>وتالتا علاج السبب</b> <span class=\"tm\">treatment of the cause</span>:</p>\n<div class=\"tw\"><table><thead><tr><th>السبب</th><th>العلاج</th></tr></thead><tbody><tr><td><b><span class=\"tm\">Sepsis</span></b></td><td>تحكم في المصدر <span class=\"tm\">source control</span> ومضاد حيوي.</td></tr><tr><td><b>نزيف</b> <span class=\"tm\">Hemorrhage</span></td><td>إيقاف النزيف <span class=\"tm\">control bleeding</span>.</td></tr><tr><td><b>صدمة قلبية</b></td><td>جلطة قلبية فإعادة توعية <span class=\"tm\">revascularization</span>، وانسداد أذيني بطيني كامل فمنظم ضربات <span class=\"tm\">pacemaker</span>.</td></tr><tr><td><b>جلطة رئوية</b> <span class=\"tm\">PE</span></td><td>محللات <span class=\"tm\">thrombolysis</span> أو استخراج الجلطة <span class=\"tm\">embolectomy</span>.</td></tr><tr><td><b>دك القلب</b> <span class=\"tm\">Tamponade</span></td><td>بزل التامور <span class=\"tm\">pericardiocentesis</span>.</td></tr><tr><td><b>استرواح صدري ضاغط</b></td><td>إبرة ثم أنبوبة صدرية <span class=\"tm\">needle tube thoracotomy, chest tube</span>.</td></tr></tbody></table></div>\n<h4 class=\"sh\">علاج الصدمة التوزيعية التعفنية (Septic shock)</h4>\n<p><span class=\"tm\">Sepsis</span> = مقياس فشل الأعضاء <span class=\"tm\">SOFA score</span> 2 أو أكتر، واحسبه على الموبايل، وبيعتمد على نسبة الضغط الجزئي للأكسجين للـ <span class=\"tm\">P/F ratio</span>، والصفائح <span class=\"tm\">PLT</span>، والصفراء <span class=\"tm\">Bilirubin</span>، ومتوسط الضغط <span class=\"tm\">MAP</span>، ومقياس جلاسكو <span class=\"tm\">GCS</span>، والكرياتينين <span class=\"tm\">creat</span>.</p>\n<p>و<span class=\"tm\">Septic shock</span> = <span class=\"tm\">sepsis</span> + هبوط مستمر في الضغط محتاج <span class=\"tm\">vasopressors</span> للحفاظ على <span class=\"tm\">MAP</span> 65 أو أكتر. والعلاج النوعي للصدمة التعفنية تلات خطوات أساسية زائد إضافات.</p>\n<p><b>1. المضادات الحيوية</b> <span class=\"tm\">Antibiotics</span>: اسحب مزارع وأبدأ المضاد الحيوي على حسب موقع العدوى على طول، والمزارع من البول والبلغم والدم <span class=\"tm\">urine, sputum, blood</span>. وابدأ المضاد الحيوي خلال ساعة، <span class=\"tm\">start antibiotic within 1 hr</span>.</p>\n<ul><li>غطّي الـ <span class=\"tm\">MRSA</span> لو المريض على غسيل كلوي، أو خد مضاد حيوي في آخر 40 يوم، أو إقامة طويلة في المستشفى.</li><li>ابدأ مضادين، واحد منهم يغطي سالب الجرام <span class=\"tm\">gram -ve</span>، وده في الصدمة التعفنية ومريض نقص المناعة والمقاومة المتعددة.</li><li>ابدأ مضاد فطري لو فيه خطر عالي من عدوى فطرية.</li></ul>\n<p><b>2. السوائل</b> <span class=\"tm\">Fluids</span>: على الأقل 30 مل/كجم محلول بلوري في الوريد، <span class=\"tm\">IV crystalloid</span>، زي <span class=\"tm\">Ringer lactate</span> أو <span class=\"tm\">acetate</span>، خلال أول 3 ساعات. وهتديها جرعات 500 سم كل 15 لـ 30 دقيقة، وبعد كل مرة تعمل تقييم التروية وتقييم السوائل، وتخلي بالك من علامات الحمل الزائد.</p>\n<p>والحمل الزائد بيأذي كل عضو: المخ بوذمة دماغية وضعف إدراك وهذيان، والقلب بوذمة عضلة القلب واضطراب التوصيل وضعف الانقباض وخلل الانبساط، والرئة بوذمة رئوية وضعف تبادل الغازات ونقص المطاوعة وزيادة مجهود التنفس، والكبد بركود كبدي وضعف التصنيع والركود الصفراوي، والأمعاء بوذمة معوية وسوء امتصاص وشلل معوي، والكلى بارتفاع الضغط الوريدي الكلوي ووذمة خلالية كلوية ونقص الترشيح واليوريميا واحتباس الملح والماء، والأنسجة بوذمة وضعف التصريف اللمفاوي واضطراب الدوران الدقيق وضعف التئام الجرح وعدوى الجرح وقرح الفراش.</p>\n<p><b>3. أدوية الضغط</b> <span class=\"tm\">Vasopressors</span>: هبدأ امتى؟ بعد أول جرعة سوائل هحسب متوسط الضغط وأشوف الضغط الانبساطي <span class=\"tm\">diastolic blood pressure</span>.</p>\n<ul><li>هنبدأ نورأدرينالين <span class=\"tm\">noradrenaline</span> بمعدل 0.1 ميكروجرام/كجم/دقيقة، يعني حوالي 6 مل/ساعة في مريض وزنه 80 كجم.</li><li>لو الضغط الانبساطي أقل من 50 مم زئبق أو متوسط الضغط أقل من 65، الأفضل أبدأ على طول بالنورأدرينالين قبل ما أشوف استجابة السوائل.</li><li>لو متوسط الضغط لسه أقل من 65، أزود فازوبريسين <span class=\"tm\">vasopressin (glypressin)</span> 0.1 لـ 0.3 مجم/ساعة.</li><li>ولو لسه أقل من 65، أزود أدرينالين <span class=\"tm\">adrenaline</span>.</li><li>ومع كل الخطوات السابقة هنضيف هيدروكورتيزون <span class=\"tm\">hydrocortisone</span> فيال 50 مجم كل 6 ساعات.</li><li>وخلي بالك لو المريض مركّب أنبوبة ونائم على بروبوفول <span class=\"tm\">propofol</span>، وهو بيوقّع الضغط، فالأفضل تغيّره لميدازولام <span class=\"tm\">midazolam</span>.</li></ul>\n<p><b>4. إضافات</b> <span class=\"tm\">Additional</span>: نقل دم ومشتقاته على حسب صورة الدم <span class=\"tm\">CBC</span>، وضبط السكر مع سكر عشوائي أقل من 180، والتغذية، والبيكربونات حسب الفشل الكلوي أو غازات الدم، والوقاية من الجلطات الوريدية <span class=\"tm\">VTE</span> بمضاد تجلط وقائي.</p>\n<h4 class=\"sh\">علاج الصدمة القلبية (Cardiogenic shock)</h4>\n<p>الهدف متوسط ضغط 65 أو أكتر. ولو المريض محمّل <span class=\"tm\">wet</span>، يعني عنده احتقان: نورأدرينالين، ولازيكس في الوريد <span class=\"tm\">Lasix IV</span>، وضغط إيجابي مستمر <span class=\"tm\">CPAP</span>، وتنفس صناعي <span class=\"tm\">MV</span>. ولو المريض مش محمّل <span class=\"tm\">dry</span>، يعني مش محتقن: نورأدرينالين، واختبار سوائل 250 مل، وتقييم.</p>\n<p>ولو المريض على النورأدرينالين وماوصلش للهدف، نضيف دوبوتامين <span class=\"tm\">dobutamine</span>. وخلي بالك: تجنّب الدوبامين <span class=\"tm\">dopamine</span> لأنه بيعمل اضطراب نظم، واستخدم <span class=\"tm\">VA ECMO</span> لو الضغط مستمر في الهبوط رغم <span class=\"tm\">inotropes</span>. ولو فيه جلطة قلبية، إعادة توعية بـ <span class=\"tm\">PCI</span> أولي أو <span class=\"tm\">CABG</span> أو محللات. ولو مفيش جلطة، قيّم أسباب تانية.</p>\n<h4 class=\"sh\">علاج الصدمة التحسسية (Anaphylactic shock)</h4>\n<ul><li>أدرينالين عضلي <span class=\"tm\">intramuscular adrenaline</span>، 0.5 مل في العضل بعمق لتجنب خراج عضلي.</li><li>سوائل من 500 لـ 1000 سم.</li><li>لو مفيش استجابة، تسريب أدرينالين <span class=\"tm\">adrenaline infusion</span>.</li><li>ولو مقاوم، أضف دواء ضغط تاني.</li></ul>\n<h4 class=\"sh\">أدوية الضغط والمقويات (Vasopressors & inotropes)</h4>\n<p>أدوية الضغط <span class=\"tm\">vasopressors</span> هي اللي بترفع متوسط الضغط: نورأدرينالين وأدرينالين وفازوبريسين. والمقويات <span class=\"tm\">inotropes</span> هي اللي بترفع النتاج القلبي وقوة الانقباض، وأشهرها دوبوتامين.</p>\n<div class=\"tw\"><table><thead><tr><th>الدواء</th><th>التركيز</th><th>الجرعة</th></tr></thead><tbody><tr><td><span class=\"tm\">Noradrenaline</span></td><td>4 مجم/4 مل أو 8 مجم/4 مل</td><td>0.02 لـ 3 ميكروجرام/كجم/دقيقة</td></tr><tr><td><span class=\"tm\">Adrenaline</span></td><td>1 مجم/1 مل</td><td>0.01 لـ 0.1 ميكروجرام/كجم/دقيقة</td></tr><tr><td><span class=\"tm\">Dobutamine</span></td><td>250 مجم/5 مل</td><td>2.5 لـ 20 ميكروجرام/كجم/دقيقة</td></tr></tbody></table></div>\n<p>والفهم بيبدأ من المستقبلات: كل دواء بيأثر على ألفا 1 وألفا 2 وبيتا 1 وبيتا 2، وعلى المستقبلات الأربعة بيتحدد أثره على الضغط والقلب.</p>\n<p>وأي دواء فيهم هتحطه على 50 سم جلوكوز 5%، ومعدل الإعطاء بيتحسب بالمعادلة: المعدل بالساعة = الجرعة (ميكروجرام/كجم/دقيقة) × الوزن × حجم التخفيف (50 مل) × 60، مقسوم على تركيز الدواء (ميكروجرام/مل).</p>\n<p><b>مثال</b>: مريض وزنه 80 كجم وعايزين نورأدرينالين 0.1 ميكروجرام/كجم/دقيقة. الأمبول 4 مجم/4 مل، وحطيناه في 50 مل، فالتركيز 4000 ميكروجرام. المعدل = 0.1 × 80 × 50 × 60 ÷ 4000 = 6 مل/ساعة.</p>\n<p>وهتكتب في العلاجات كده: جرعة واحدة، أمبول نورأدرينالين 4 مجم + 50 سم جلوكوز 5% بمعدل 6 سم/ساعة. وجرعتين، 2 أمبول نورأدرينالين 4 مجم + 50 سم جلوكوز 5% بمعدل 3 سم/ساعة. وعشان نحول من ميكروجرام لمليجرام نضرب في 1000.</p>",
+       "questions": [
+         {
+           "q": "إيه تعريف الصدمة في الفصل؟",
+           "opts": [
+             "A. هبوط الضغط + نقص التروية، مش هبوط الضغط بس.",
+             "B. هبوط الضغط بس.",
+             "C. نقص التروية بس.",
+             "D. ارتفاع الضغط مع نقص التروية."
+           ],
+           "ans": "A",
+           "why": "الصفحة بتقول الصدمة = hypotension + hypoperfusion و«not hypotension only»، وتعريفها متلازمة حادة مهددة للحياة من فشل دوري عام.",
+           "others": [
+             "B — الكتاب بينفي إنها هبوط ضغط بس.",
+             "C — لازم معاها هبوط الضغط.",
+             "D — عكس التعريف."
+           ]
+         },
+         {
+           "q": "إزاي بتتحسب نسبة الصدمة shock index؟",
+           "opts": [
+             "A. النبض ÷ الضغط الانقباضي.",
+             "B. الضغط الانقباضي ÷ النبض.",
+             "C. متوسط الضغط ÷ النبض.",
+             "D. النبض × الضغط الانقباضي."
+           ],
+           "ans": "A",
+           "why": "الكتاب كاتب shock index = HR / SBP، وجنبه طبيعي أكبر من 0.8.",
+           "others": [
+             "B — مقلوبة.",
+             "C — مش الصيغة.",
+             "D — مش الصيغة."
+           ]
+         },
+         {
+           "q": "أشهر أنواع الصدمة وأشدها؟",
+           "opts": [
+             "A. التوزيعية distributive، والسبب توسع الأوعية، والتعفنية هي الأشهر بـ 62%.",
+             "B. القلبية cardiogenic بـ 62%.",
+             "C. الانسدادية obstructive بـ 62%.",
+             "D. نقص الحجم hypovolemic بـ 62%."
+           ],
+           "ans": "A",
+           "why": "الفصل بيقول الصدمة التوزيعية أشد أنواع الصدمة وسببها vasodilation، والتعفنية septic هي الأشهر بنسبة 62%.",
+           "others": [
+             "B — نسبتها مش 62%.",
+             "C — نسبتها 2%.",
+             "D — نسبتها 16%."
+           ]
+         },
+         {
+           "q": "إيه تعريف الصدمة التعفنية septic shock؟",
+           "opts": [
+             "A. sepsis + هبوط مستمر في الضغط محتاج vasopressors للحفاظ على MAP 65 أو أكتر.",
+             "B. sepsis + حمى.",
+             "C. هبوط ضغط من غير عدوى.",
+             "D. ارتفاع حرارة مع كرات دم بيضاء طبيعية."
+           ],
+           "ans": "A",
+           "why": "الصفحة بتعرّفها كده بالحرف: sepsis + persistent hypotension needing vasopressors to maintain MAP > 65 mmHg.",
+           "others": [
+             "B — الحمى علامة مش تعريف.",
+             "C — لازم وجود sepsis.",
+             "D — مش التعريف."
+           ]
+         },
+         {
+           "q": "إيه معنى fluid responsiveness؟",
+           "opts": [
+             "A. حجم الضربة SV بيزيد أكتر من 10% بعد جرعة السوائل، وده مش معناه إن المريض محتاج سوائل.",
+             "B. الضغط بيرتفع بعد السوائل.",
+             "C. المريض محتاج سوائل على طول.",
+             "D. الـ CVP بيزيد."
+           ],
+           "ans": "A",
+           "why": "الفصل بيقول إنها مش معناها إن المريض محتاج fluid، لكن معناها إن stroke volume بيزيد أكتر من 10% بعد bolus fluid.",
+           "others": [
+             "B — مش المقياس المذكور.",
+             "C — الكتاب بينفي ده صريح.",
+             "D — ده تقييم ثابت مش استجابة."
+           ]
+         },
+         {
+           "q": "إيه أدق طريقة لتقييم السوائل في الفصل؟",
+           "opts": [
+             "A. الديناميكي بموجات القلب على الوريد الأجوف: أقل من 1.5 سم منكمش ندي سوائل، وأكتر من 2.5 سم متوسع نوقف.",
+             "B. الضغط الوريدي المركزي لوحده.",
+             "C. علامات الجفاف الإكلينيكية بس.",
+             "D. وزن المريض."
+           ],
+           "ans": "A",
+           "why": "الجدول بيوصف Dynamic (ECHO IVC) بأنه MOST ACCURATE، وبيحدد 1.5 سم و2.5 سم كحدود القرار.",
+           "others": [
+             "B — ده تقييم ثابت.",
+             "C — ده التقييم الإكلينيكي، مش الأدق.",
+             "D — مش مذكور."
+           ]
+         },
+         {
+           "q": "مريض صدمة تعفنية: إيه أول حاجة في المضادات الحيوية؟",
+           "opts": [
+             "A. اسحب مزارع من البول والبلغم والدم وابدأ المضاد الحيوي خلال ساعة، ومضادين واحد منهم يغطي سالب الجرام.",
+             "B. ابدأ المضاد الحيوي بعد ما نتيجة المزرعة تطلع.",
+             "C. مضاد واحد بس على طول.",
+             "D. استنى 6 ساعات."
+           ],
+           "ans": "A",
+           "why": "الصفحة بتقول اسحب مزارع وأبدأ المضاد على حسب موقع العدوى على طول، والمزارع urine, sputum, blood، والبدء خلال ساعة، وابدأ 2 AB واحد منهم يغطي gram -ve.",
+           "others": [
+             "B — الانتظار خطر.",
+             "C — الكتاب بيطلب مضادين في الصدمة التعفنية.",
+             "D — عكس التوقيت المطلوب."
+           ]
+         },
+         {
+           "q": "لو المريض على نورأدرينالين وماوصلش للهدف في الصدمة القلبية، تعمل إيه؟",
+           "opts": [
+             "A. تضيف دوبوتامين، وتتجنب الدوبامين لأنه arrhythmogenic.",
+             "B. تزود النورأدرينالين بس.",
+             "C. تديله دوبامين.",
+             "D. توقف كل الأدوية."
+           ],
+           "ans": "A",
+           "why": "الفقرة بتقول لو المريض على noradrenaline وماوصلش للهدف add dobutamine، والملاحظة بتقول AVOID USING DOPAMIN as it arrhythmogenic.",
+           "others": [
+             "B — الكتاب بيطلب إضافة dobutamine.",
+             "C — الكتاب بينهى عنه.",
+             "D — خطر على المريض."
+           ]
+         }
+       ],
+       "cards": [
+         {
+           "q": "تعريف الصدمة؟",
+           "a": "متلازمة حادة مهددة للحياة من فشل دوري عام، وبتساوي hypotension + hypoperfusion، مش هبوط ضغط بس."
+         },
+         {
+           "q": "حدود الهبوط في الضغط؟",
+           "a": "SBP أقل من 90 مم زئبق، أو MAP أقل من 65 مم زئبق، وشوك إندكس = HR/SBP والكتاب كاتب طبيعي أكبر من 0.8."
+         },
+         {
+           "q": "علامات نقص التروية الستة؟",
+           "a": "CRT أقل من 3 ثواني، mottling score، lactate 2 أو أكتر، DCL بـ GCS أقل من 15، قلة بول أقل من 0.5 مل/كجم/ساعة، وCO2 gap أقل من 6 مم زئبق."
+         },
+         {
+           "q": "أنواع الصدمة التوزيعية؟",
+           "a": "septic 62%، وneurogenic من اختلال السمبثاوي والباراسمبثاوي في TBI وإصابة النخاع، وanaphylactic من أدوية وطعام ولدغة حشرة."
+         },
+         {
+           "q": "أنواع الصدمة الأربعة ونسبها؟",
+           "a": "توزيعية 62%، ونقص حجم 16%، وانسدادية 2%، والقلبية بمؤشر قلب أقل من 2.2 لتر/دقيقة/م²، وممكن أكتر من نوع في نفس المريض."
+         },
+         {
+           "q": "إيه اللي بيفرق الصدمة القلبية في الفحص؟",
+           "a": "CVP عالي، رئة مبللة بخراخر، وذمة في الطرف السفلي، وتاريخ قلبي مع ECG وtroponin."
+         },
+         {
+           "q": "أهداف الإنعاش بالسوائل وعلامات الحمل الزائد؟",
+           "a": "الهدف زيادة COP وتوصيل الأكسجين، وعلامات الحمل الزائد hypoxia وorthopnea وbasal crepitation وpulmonary edema."
+         },
+         {
+           "q": "جرعة السوائل في الصدمة التعفنية؟",
+           "a": "30 مل/كجم محلول بلوري خلال أول 3 ساعات، جرعات 500 سم كل 15-30 دقيقة، مع تقييم التروية والسوائل بعد كل مرة."
+         },
+         {
+           "q": "ترتيب أدوية الضغط في الصدمة التعفنية؟",
+           "a": "noradrenaline 0.1 ميكروجم/كجم/دقيقة، بعدها vasopressin 0.1-0.3 مجم/ساعة، بعدها adrenaline، ومعاهم hydrocortisone 50 مجم كل 6 ساعات."
+         },
+         {
+           "q": "معادلة معدل إعطاء الدواء؟",
+           "a": "المعدل (مل/ساعة) = الجرعة × الوزن × 50 × 60 ÷ التركيز. مثال: 0.1 ميكروجم/كجم/دقيقة لمريض 80 كجم بتركيز 4000 ميكروجم = 6 مل/ساعة."
+         }
+       ]
+     }
+    ]
    }
   ]
 };
