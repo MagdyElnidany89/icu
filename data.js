@@ -999,71 +999,181 @@ window.APP_DATA.textbooks = {
      "ar": "الفشل التنفسي: الفسيولوجيا والعلاج الأولي",
      "html": "<h4 class=\"sh\">إزاي تتعامل مع الـ acute respiratory failure</h4>\n<p>التعامل العملي مع الـ <b>acute respiratory failure</b> بيمشي على تلات خطوات أساسية:</p>\n<ol>\n<li><b>Rapid stabilization</b> للحالات اللي بتهدد الحياة فورًا: <b>airway obstruction</b>، أو <b>acute hypoventilation</b>، أو <b>obstructive shock</b>.</li>\n<li>تحديد <b>the cause</b>، يعني السبب، عن طريق الـ <b>etiological classification</b>.</li>\n<li>فهم الـ <b>pathophysiology</b>، يعني الميكانيزم اللي بيعمل الفشل.</li>\n</ol>\n<p>والخطوتين التانية والتالتة بيمشوا <b>in parallel</b>، يعني مع بعض. تحديد الـ <b>etiology</b>، زي <b>infection</b> أو <b>congestion</b> أو <b>pneumothorax</b>، بيوصلك للـ <b>causative management</b>، يعني علاج السبب. وفهم الـ <b>pathophysiology</b>، زي <b>shunt</b> أو <b>dead space</b> أو <b>hypoventilation</b>، بيوجّه اختيار طريقة الـ <b>respiratory support</b>: <b>simple oxygen therapy</b> أو <b>non-invasive ventilation</b> أو <b>invasive ventilation</b>.</p>\n<h4 class=\"sh\">ليه فهم الـ pathophysiology مهم</h4>\n<p>خد مثالين لعيانين عندهم <b>acute postoperative hypoxemia</b>. العيان <b>A</b> عنده نقص أكسجين بسبب <b>residual effect</b> من <b>narcotic</b> أو <b>neuromuscular blocking drugs</b>، يعني مخدر أو مرخي لسه بيأثر. والعيان <b>B</b> عنده نقص أكسجين بسبب <b>parenchymal lung injury</b> من <b>massive transfusion</b>.</p>\n<p>السؤال: هل إضافة أكسجين بقناع بسيط أو <b>venturi mask</b> تنفع كأول خطة في الاتنين؟ الإجابة: لا. لأن سبب الـ <b>hypoxia</b> في العيان <b>A</b> هو <b>hypoventilation</b>، يعني تهوية ناقصة، وفي العيان <b>B</b> هو <b>parenchymal lung pathology</b> بتأثر على <b>gas diffusion</b>. فإضافة الأكسجين خطوة مفيدة كبداية في العيان <b>B</b>، لكنها <b>useless</b> في العيان <b>A</b>، واللي محتاج <b>positive pressure ventilation</b> لحد ما سبب الـ <b>hypoventilation</b> يتشخص ويتعالج.</p>\n<h4 class=\"sh\">التقسيم حسب السبب (etiological classification)</h4>\n<ol>\n<li><b>Neuromuscular pathology</b> اللي بتعمل <b>hypoventilation</b>: <b>central depression</b> لمركز التنفس زي الأدوية، أو <b>neurologic disorders</b> زي <b>spinal cord injury</b> و<b>peripheral nerve disorders</b>، أو <b>neuromuscular disorders</b> زي <b>myasthenia gravis</b> و<b>overdose of muscle relaxants</b>.</li>\n<li><b>Upper airway pathology</b> والـ <b>obstruction</b>.</li>\n<li><b>Lower airway pathology</b>، يعني مشاكل الـ <b>bronchial tree</b>.</li>\n<li><b>Pleural pathology</b> زي <b>pleural effusion</b> و<b>pneumothorax</b>.</li>\n<li><b>Parenchymal lung disease</b> زي <b>congestion</b> و<b>infection</b>.</li>\n<li><b>Vascular occlusion</b> زي <b>venous thromboembolism</b>.</li>\n</ol>\n<h4 class=\"sh\">التقسيم حسب الميكانيزم (pathophysiological classification)</h4>\n<ol>\n<li><b>Alveolar hypoventilation</b>، وبتشمل كل مشاكل <b>extrapulmonary</b> والـ <b>upper airway</b>.</li>\n<li><b>Obstructive lung disease</b>، وبتشمل أمراض الـ <b>lower airway</b>.</li>\n<li><b>Restrictive lung disease</b>، وبتشمل معظم أمراض الـ <b>pleural</b> والـ <b>lung parenchymal</b>.</li>\n<li><b>Dead space</b>، زي الـ <b>venous thromboembolism</b>.</li>\n</ol>\n<p>وبشكل عام الـ <b>acute respiratory failure</b> إما <b>alveolar hypoventilation</b>، سواء سببها <b>central</b> أو <b>peripheral</b>، وإما <b>disorders of gas diffusion</b> بسبب <b>shunt</b> أو <b>dead space</b>. وعلى كده بنقسمها نوعين أساسيين.</p>\n<h4 class=\"sh\">النوع الأول والنوع التاني</h4>\n<p><b>Type I respiratory failure</b>: بيشمل <b>disorders of gas diffusion</b>، يعني <b>restrictive lung disease</b> اللي بتعمل <b>shunt</b>، وبيتميز بـ <b>hypoxia</b>.</p>\n<p><b>Type II respiratory failure</b>: بيشمل <b>advanced obstructive disorders</b> و<b>massive dead space</b> و<b>alveolar hypoventilation</b>، وبيتميز بـ <b>hypoxia</b> و<b>hypercarbia</b> مع بعض.</p>\n<p>وهنا <b>keynote</b> مهم: مشاكل <b>gas diffusion</b> زي الـ <b>shunt</b> بتعمل <b>hypoxia without hypercarbia</b>، لأن <b>CO2</b> قدرته على الانتشار <b>20 times</b> أكتر من <b>O2</b>. وعشان كده مشاكل الانتشار عادةً بتبقى معاها <b>hypocarbia</b> بسبب زيادة <b>respiratory rate</b>.</p>\n<p>وبالمقابل: أي وقت تلاقي <b>increased CO2</b> مع <b>respiratory acidosis</b>، فكر في <b>alveolar hypoventilation</b> أو <b>advanced obstructive airway disorder</b>، وأمراض الـ <b>parenchymal lung</b> بتبقى <b>unlikely</b>، زي <b>congestion</b> و<b>ARDS</b> و<b>consolidation</b> والمشاكل <b>pleural</b>.</p>\n<h4 class=\"sh\">إزاي الـ pathophysiology بيغيّر خطة العلاج</h4>\n<p><b>Type I failure</b>، يعني مشكلة <b>gas diffusion</b> بتعمل <b>hypoxia</b>، بتدعمها في الأول بزيادة نسبة الأكسجين: <b>simple mask</b>، بعدها <b>higher flow masks</b>، بعدها <b>high-flow nasal cannula</b>. ولو الأكسجين البسيط ماثبّتش العيان، تنتقل لـ <b>positive pressure ventilation</b>، <b>non-invasive</b> في الأول وبعدها <b>invasive</b>.</p>\n<p><b>Type II failure</b>، يعني <b>alveolar hypoventilation</b> والمراحل المتقدمة من <b>obstructive lung disorders</b>، <b>does not benefit</b> من زيادة نسبة الأكسجين، والعلاج الفعّال فيها <b>positive pressure ventilation</b>، سواء <b>invasive</b> أو <b>non-invasive</b>. والـ <b>advanced obstructive lung disease</b> مع <b>respiratory acidosis</b> تبدأ فيها بـ <b>non-invasive ventilation</b>، ومفيش مكان لـ <b>simple oxygen therapy</b>. أما <b>alveolar hypoventilation</b>، سواء <b>central</b> أو <b>peripheral respiratory depression</b>، فبتاخد <b>invasive ventilation</b> من الأول.</p>\n<h4 class=\"sh\">الخطوط الأساسية للعلاج الأولي</h4>\n<ol>\n<li><b>Detect and control</b> بسرعة للحالات <b>rapidly lethal</b>.</li>\n<li>توفير طريقة <b>support</b> تضمن <b>adequate gas exchange</b>.</li>\n<li>تشخيص السبب وبدء علاجه.</li>\n</ol>\n<p>والـ <b>rapidly lethal pathologies</b> هي: <b>upper airway obstruction</b>، و<b>acute hypoventilation</b>، و<b>obstructive shock</b>، واللي معناه <b>tension pneumothorax</b> و<b>massive venous thromboembolism</b>.</p>\n<p>أما طرق الدعم فبتترتب كده: <b>simple oxygen supplementation</b> عن طريق الفم أو الأنف، بعدها <b>high flow masks</b> زي <b>venturi masks</b>، بعدها <b>high-flow nasal cannula</b>، بعدها <b>noninvasive positive pressure ventilation</b> عن طريق <b>CPAP mask</b>، بعدها <b>invasive positive pressure ventilation</b> عن طريق <b>tracheal tube</b>، وأخيرًا <b>extracorporeal membrane oxygenation</b> يعني <b>ECMO</b>.</p>\n<p>وأدوات تشخيص السبب: <b>clinical examination</b>، يعني <b>history</b> و<b>auscultation</b> و<b>pattern of breathing</b> وفحص <b>lower limbs</b>، و<b>arterial blood gases</b>، والـ <b>imaging</b>: <b>chest X-ray</b> و<b>CT</b> و<b>ultrasound</b>، وأخيرًا <b>ventilator mechanics</b> في العيان المتنبب، يعني <b>lung compliance</b> و<b>airway resistance</b>.</p>\n<h4 class=\"sh\">الخطوات بالترتيب في التشخيص</h4>\n<ol>\n<li><b>Detect and manage rapidly lethal emergencies</b>، وفيها تلات حاجات: <b>a</b>) اتأكد إن الـ <b>upper airway</b> مفتوح و<b>patent</b>، ودي أول حاجة في أي عيان بيهبط. <b>b</b>) استبعد الـ <b>hypoventilation</b>، وهي بتحصل في <b>central respiratory depression</b> و<b>spinal cord injuries</b> و<b>neuromuscular disorders</b>، ومصدر قلق خاص في الـ <b>postoperative</b> بسبب عدم اكتمال الإفاقة وتأثير أدوية التخدير. <b>c</b>) استبعد الـ <b>obstructive shock</b>، يعني <b>acute severe hypoxia</b> مع <b>hypotension</b>، وساعتها فكر في احتمالين بس: <b>massive pulmonary embolism</b> و<b>tension pneumothorax</b>، وتفويتهم معناه خسارة العيان. الـ <b>pulmonary embolism</b> مش بيتشخص بدقة غير بـ <b>CT pulmonary angiography</b>، لكن الـ <b>fatal pulmonary embolism</b> ممكن يتلقط بـ <b>bedside echocardiography</b>. والـ <b>tension pneumothorax</b> ليها سيناريو خاص، لأنها بتحصل في العيان المتنبب، خصوصاً عيان الـ <b>ARDS</b> اللي ضغوط الشهيق عنده بتتجاوز الـ <b>protective lung strategy</b>.</li>\n<li><b>Search for lower airway pathology</b>، وعلامتها <b>wheezy</b> أو <b>silent chest</b>. وبتتلقط بالـ <b>auscultation</b> و/أو بـ <b>pattern of respiratory effort</b>، يعني مجهود الزفير واستخدام <b>accessory expiratory muscles</b> زي عضلات البطن. ونقطة مهمة: الـ <b>severe bronchospasm</b> ممكن تظهر بـ <b>SILENT chest</b>، وده بيلخبط التشخيص، والتشخيص ساعتها بيعتمد على <b>accessory expiratory effort</b> و<b>increased CO2</b>.</li>\n<li><b>Search for pleural and lung parenchymal pathologies</b>، وهنا الـ <b>lung imaging</b> أساسي. واختيار أداة التصوير بيعتمد على استقرار العيان وعلى الإمكانيات في الوحدة: <b>equipment</b> و<b>physician skills</b>. العيان المستقر ياخد <b>CT</b>، وغير المستقر <b>bedside X-ray</b> أو <b>lung ultrasound</b>.</li>\n<li>لو كل ده سلبي، <b>evaluate the possibility of venous thromboembolism</b>. والمشكلة الأساسية إن تشخيصها الدقيق محتاج <b>CT pulmonary angiography</b> أو <b>V/Q scan</b>. وكل أنظمة الـ <b>clinical scoring</b> للـ <b>pulmonary embolism</b> كويسة كـ <b>negative</b> ومش كويسة كـ <b>positive</b>، يعني بتستخدم لاستبعاد العيان مش لتأكيد التشخيص. والبحث عن <b>pulmonary embolism</b> ضروري لما التصوير الأولي يوريك مفيش مشكلة <b>parenchymal</b> ولا <b>pleural</b>.</li>\n<li>لو كل الخطوات دي فشلت، حتى مع <b>CT pulmonary angiography</b>، فآخر سبب محتمل هو <b>localized obstructive pathology</b> في الـ <b>bronchial tree</b>، زي <b>mucus plug</b>، والـ <b>bronchoscopy</b> بتساعد في تشخيصها.</li>\n</ol>\n<h4 class=\"sh\">التشخيص بالـ ultrasound</h4>\n<p>الـ <b>ultrasound-based approach</b> بيمشي بنفس الترتيب: <b>evaluate for congestion</b>، ولو لقيت <b>effusion</b> أو <b>B lines</b> فالنتيجة <b>interstitial syndrome</b>، يعني <b>congestion</b> أو <b>ARDS</b>. بعدها <b>evaluate for consolidation</b>، ولو لقيت <b>hepatization</b> فالـ <b>consolidation</b> متأكد. بعدها <b>evaluate for pneumothorax</b>: لو في <b>B lines</b> فالـ <b>pneumothorax</b> مستبعدة، ولو في <b>real images</b> زي <b>effusion</b> أو <b>consolidation</b> فمستبعدة <b>⁦100%⁩</b>، ولو في <b>clear pleural sliding</b> يبقى مش pneumothorax، ولو مفيش sliding تسأل على <b>lung point</b>: لو موجود فالـ <b>pneumothorax</b> مؤكدة <b>⁦100%⁩</b>، ولو مش موجود تطلب <b>CT</b> أو <b>X-ray</b>. وأخيرًا لو مفيش أي <b>abnormality</b>، فكر في <b>pulmonary embolism</b> أو <b>obstructive airway disorders</b>.</p>\n<p>وملاحظتين: الـ <b>mixed pathologies</b> بتتجمع مع بعض بشكل شائع، والـ <b>deep parenchymal lesions</b> زي الـ <b>consolidation</b> ممكن ماتبانش بالـ <b>ultrasound</b>.</p>\n<p>وفي <b>basic rules</b> للتشخيص: أمراض الـ <b>parenchymal</b> والـ <b>pleural</b> عمرها ما تتشخص من غير <b>imaging</b>. والتقييم المثالي للـ <b>acute respiratory failure</b> لازم يشمل تصوير، ويفضل <b>CT chest</b> مع <b>ultrasound</b>، أو <b>X-ray</b> كبديل. والـ <b>normal non-contrast imaging</b> في عيان عنده <b>acute respiratory failure</b> معناها إن السبب إما <b>vascular pathology</b> زي <b>thromboembolism</b>، أو <b>acute airway pathology</b>.</p>\n<h4 class=\"sh\">خلاصة الدعم التنفسي</h4>\n<p>الـ <b>summarized supportive management</b> بيسأل تلات أسئلة بالترتيب. السؤال الأول: إيه هي المشكلة الحالية؟ لو المشكلة <b>increased work of breathing</b>، العلامات <b>tachypnea</b> واستخدام <b>accessory muscles</b>. ولو المشكلة <b>failure of gas exchange</b>، يا إما <b>impaired oxygenation</b> يا إما <b>impaired ventilation</b> من الـ <b>lower airway</b>، وبتفرق بينهم بالـ <b>respiratory acidosis</b>: مفيش acidosis مع مشاكل الأكسجين، وفيه acidosis مع مشاكل التهوية. ولو المشكلة <b>hypoventilation</b>، فسببها <b>neuromuscular</b> أو <b>upper airway pathology</b>.</p>\n<p>السؤال التاني: إيه هو الدعم الأولي؟ بتصعّد الأكسجين مستهدفًا <b>SpO2</b> أكتر من ⁦90%⁩ و<b>RR</b> أقل من 30 في الدقيقة، وده بالترتيب: <b>simple mask</b>، بعدها <b>high-flow O2 mask</b>، بعدها <b>non-rebreathing mask</b>، بعدها <b>high flow nasal cannula</b>، بعدها <b>NIPPV</b> مستهدفة <b>SpO2</b> أكتر من ⁦90%⁩ و<b>pH</b> طبيعي، بعدها <b>invasive mechanical ventilation</b> وأخيرًا <b>ECMO</b>. أما الـ <b>hypoventilation</b> فتروح على طول لـ <b>invasive mechanical ventilation</b>.</p>\n<p>والسؤال التالت: إزاي تصعّد الدعم؟ والخلاصة تلات سيناريوهات. السيناريو الأول <b>hypoventilation</b>، سواء <b>central respiratory depression</b> أو <b>upper airway obstruction</b>، والعلاج <b>invasive ventilation</b> من الأول لأنها <b>emergency</b>. السيناريو التاني <b>hypoxia</b> و/أو <b>increased work of breathing</b> من غير <b>respiratory acidosis</b>، وهنا تصعّد دعم الأكسجين من <b>simple O2 supplementation</b> لحد <b>ECMO</b>. والسيناريو التالت <b>respiratory acidosis</b>، وهنا تبدأ بـ <b>noninvasive ventilation</b> وبعدها تصعّد، ومفيش مكان لـ <b>simple oxygen delivery</b> ولا <b>high-flow nasal cannula</b>.</p>",
      "questions": [
-      {
-       "q": "عيان بعد عملية كبيرة عنده hypoxemia، والسبب في الأغلب residual effect من المخدر والمرخي. إيه التصرف الصح حسب الشابتر؟",
-       "opts": [
-        "A. تكفي أكسجين بقناع بسيط وتستنى.",
-        "B. Positive pressure ventilation، لأن السبب hypoventilation والأكسجين لوحده useless هنا.",
-        "C. تبدأ high-flow nasal cannula وتقفل الموضوع.",
-        "D. تستنى نتيجة الـ CT الأول."
-       ],
-       "ans": "B",
-       "why": "الشابتر بيقول إن سبب الـ hypoxia في الحالة دي هو hypoventilation، وإضافة الأكسجين useless فيها، واللي محتاج positive pressure ventilation لحد ما السبب يتشخص ويتعالج.",
-       "others": [
-        "A — القناع البسيط مفيد في مشاكل الـ diffusion، مش في الـ hypoventilation.",
-        "C — الـ high-flow nasal cannula بند في تصعيد الأكسجين لمشاكل الـ diffusion، مش علاج الـ hypoventilation.",
-        "D — الانتظار من غير دعم بيسيب العيان في hypoxia، والدعم مش متوقف على التصوير."
-       ]
-      },
-      {
-       "q": "عيان عنده respiratory acidosis وPaCO2 عالي، والـ imaging مافيهوش أي مشكلة parenchymal ولا pleural. أنهي استنتاج يتفق مع الـ keynote في الشابتر؟",
-       "opts": [
-        "A. المشكلة في الأغلب parenchymal lung disease زي ARDS أو consolidation.",
-        "B. فكر في alveolar hypoventilation أو advanced obstructive airway disorder، لأن أمراض الـ parenchymal بتبقى unlikely مع ارتفاع الـ CO2.",
-        "C. ده shunt نموذجي، والـ shunt بيعمل hypercarbia دايمًا.",
-        "D. مفيش داعي تدور على سبب، ابدأ أكسجين بقناع بسيط."
-       ],
-       "ans": "B",
-       "why": "الـ keynote بيقول: أي وقت تلاقي increased CO2 مع respiratory acidosis، اشك في alveolar hypoventilation أو advanced obstructive airway disorder، وأمراض الـ parenchymal تبقى unlikely.",
-       "others": [
-        "A — الشابتر بيستبعد أمراض الـ parenchymal في الوجود مع respiratory acidosis.",
-        "C — الـ shunt بيعمل hypoxia بدون hypercarbia، لأن CO2 بينتشر 20 مرة أكتر من O2.",
-        "D — respiratory acidosis مفيش مكان فيها لـ simple oxygen، والبداية noninvasive ventilation."
-       ]
-      },
-      {
-       "q": "عيان على الـ ventilator وعنده ARDS، وبقى فجأة عنده hypoxia شديدة وهبوط في الضغط. أنهي احتمال لازم تفكره فيه فورًا حسب الشابتر؟",
-       "opts": [
-        "A. Tension pneumothorax، لأنها بتحصل في العيان المتنبب خصوصاً مع ARDS اللي ضغوط الشهيق عنده بتتجاوز الـ protective lung strategy.",
-        "B. Bronchospasm، وده بيبان دايمًا بـ wheezy chest مش silent.",
-        "C. Mucus plug، وده أول حاجة تتشخص بالـ bronchoscopy.",
-        "D. Pulmonary embolism مستبعدة لأن العيان على ventilator."
-       ],
-       "ans": "A",
-       "why": "الشابتر بيحط tension pneumothorax وmassive pulmonary embolism كأسباب obstructive shock، وبيقول إن الـ tension pneumothorax ليها سيناريو خاص في العيان المتنبب، خصوصاً ARDS مع تجاوز الـ protective lung strategy.",
-       "others": [
-        "B — الشابتر بيقول إن الـ severe bronchospasm ممكن تظهر بـ silent chest، فالقاعدة دي مش مطلقة.",
-        "C — الـ mucus plug آخر احتمال في الترتيب، بعد التصوير واستبعاد الـ PE.",
-        "D — الـ PE من الاحتمالات المطروحة، والـ bedside echocardiography ممكن تلقط الـ fatal PE."
-       ]
-      },
-      {
-       "q": "عيان عنده respiratory acidosis بسبب advanced obstructive lung disease. إيه أول خطوة في الدعم حسب الشابتر؟",
-       "opts": [
-        "A. أكسجين بقناع بسيط.",
-        "B. Non-invasive ventilation كخطوة أولى، ومفيش مكان لـ simple oxygen therapy.",
-        "C. High-flow nasal cannula.",
-        "D. ECMO على طول."
-       ],
-       "ans": "B",
-       "why": "الشابتر بيقول إن الـ advanced obstructive lung disease مع respiratory acidosis تبدأ بـ non-invasive ventilation، وإنه مفيش مكان لـ simple oxygen therapy.",
-       "others": [
-        "A — الشابتر بينفي الـ simple oxygen في الـ respiratory acidosis.",
-        "C — الـ high-flow nasal cannula كمان مستبعدة في السيناريو ده.",
-        "D — الـ ECMO آخر درجة في التصعيد، بعد الـ invasive ventilation."
-       ]
-      }
-     ],
+        {
+            "q": "عيان بعد عملية كبيرة عنده hypoxemia، والسبب في الأغلب residual effect من المخدر والمرخي. إيه التصرف الصح حسب الشابتر؟",
+            "opts": [
+                "A. تكفي أكسجين بقناع بسيط وتستنى.",
+                "B. Positive pressure ventilation، لأن السبب hypoventilation والأكسجين لوحده useless هنا.",
+                "C. تبدأ high-flow nasal cannula وتقفل الموضوع.",
+                "D. تستنى نتيجة الـ CT الأول."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول إن سبب الـ hypoxia في الحالة دي هو hypoventilation، وإضافة الأكسجين useless فيها، واللي محتاج positive pressure ventilation لحد ما السبب يتشخص ويتعالج.",
+            "others": [
+                "A — القناع البسيط مفيد في مشاكل الـ diffusion، مش في الـ hypoventilation.",
+                "C — الـ high-flow nasal cannula بند في تصعيد الأكسجين لمشاكل الـ diffusion، مش علاج الـ hypoventilation.",
+                "D — الانتظار من غير دعم بيسيب العيان في hypoxia، والدعم مش متوقف على التصوير."
+            ]
+        },
+        {
+            "q": "عيان عنده respiratory acidosis وPaCO2 عالي، والـ imaging مافيهوش أي مشكلة parenchymal ولا pleural. أنهي استنتاج يتفق مع الـ keynote في الشابتر؟",
+            "opts": [
+                "A. المشكلة في الأغلب parenchymal lung disease زي ARDS أو consolidation.",
+                "B. فكر في alveolar hypoventilation أو advanced obstructive airway disorder، لأن أمراض الـ parenchymal بتبقى unlikely مع ارتفاع الـ CO2.",
+                "C. ده shunt نموذجي، والـ shunt بيعمل hypercarbia دايمًا.",
+                "D. مفيش داعي تدور على سبب، ابدأ أكسجين بقناع بسيط."
+            ],
+            "ans": "B",
+            "why": "الـ keynote بيقول: أي وقت تلاقي increased CO2 مع respiratory acidosis، اشك في alveolar hypoventilation أو advanced obstructive airway disorder، وأمراض الـ parenchymal تبقى unlikely.",
+            "others": [
+                "A — الشابتر بيستبعد أمراض الـ parenchymal في الوجود مع respiratory acidosis.",
+                "C — الـ shunt بيعمل hypoxia بدون hypercarbia، لأن CO2 بينتشر 20 مرة أكتر من O2.",
+                "D — respiratory acidosis مفيش مكان فيها لـ simple oxygen، والبداية noninvasive ventilation."
+            ]
+        },
+        {
+            "q": "عيان على الـ ventilator وعنده ARDS، وبقى فجأة عنده hypoxia شديدة وهبوط في الضغط. أنهي احتمال لازم تفكره فيه فورًا حسب الشابتر؟",
+            "opts": [
+                "A. Tension pneumothorax، لأنها بتحصل في العيان المتنبب خصوصاً مع ARDS اللي ضغوط الشهيق عنده بتتجاوز الـ protective lung strategy.",
+                "B. Bronchospasm، وده بيبان دايمًا بـ wheezy chest مش silent.",
+                "C. Mucus plug، وده أول حاجة تتشخص بالـ bronchoscopy.",
+                "D. Pulmonary embolism مستبعدة لأن العيان على ventilator."
+            ],
+            "ans": "A",
+            "why": "الشابتر بيحط tension pneumothorax وmassive pulmonary embolism كأسباب obstructive shock، وبيقول إن الـ tension pneumothorax ليها سيناريو خاص في العيان المتنبب، خصوصاً ARDS مع تجاوز الـ protective lung strategy.",
+            "others": [
+                "B — الشابتر بيقول إن الـ severe bronchospasm ممكن تظهر بـ silent chest، فالقاعدة دي مش مطلقة.",
+                "C — الـ mucus plug آخر احتمال في الترتيب، بعد التصوير واستبعاد الـ PE.",
+                "D — الـ PE من الاحتمالات المطروحة، والـ bedside echocardiography ممكن تلقط الـ fatal PE."
+            ]
+        },
+        {
+            "q": "عيان عنده respiratory acidosis بسبب advanced obstructive lung disease. إيه أول خطوة في الدعم حسب الشابتر؟",
+            "opts": [
+                "A. أكسجين بقناع بسيط.",
+                "B. Non-invasive ventilation كخطوة أولى، ومفيش مكان لـ simple oxygen therapy.",
+                "C. High-flow nasal cannula.",
+                "D. ECMO على طول."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول إن الـ advanced obstructive lung disease مع respiratory acidosis تبدأ بـ non-invasive ventilation، وإنه مفيش مكان لـ simple oxygen therapy.",
+            "others": [
+                "A — الشابتر بينفي الـ simple oxygen في الـ respiratory acidosis.",
+                "C — الـ high-flow nasal cannula كمان مستبعدة في السيناريو ده.",
+                "D — الـ ECMO آخر درجة في التصعيد، بعد الـ invasive ventilation."
+            ]
+        },
+        {
+            "q": "عيانان عندهم acute postoperative hypoxemia: واحد بسبب residual neuromuscular blocking drugs والتاني بسبب parenchymal lung injury بعد massive transfusion. إيه الصح عن الأكسجين بالقناع البسيط كأول خطة؟",
+            "opts": [
+                "A. ينفع في الاتنين.",
+                "B. ينفع كبداية في عيان الـ parenchymal، لكنه useless في عيان الـ hypoventilation اللي محتاج positive pressure ventilation.",
+                "C. مينفعش في الاتنين.",
+                "D. ينفع في عيان الـ hypoventilation بس."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول إن إضافة الأكسجين خطوة مفيدة كبداية في العيان اللي عنده parenchymal lung pathology بتأثر على gas diffusion، لكنها useless في العيان اللي سبب الـ hypoxia عنده hypoventilation، واللي محتاج positive pressure ventilation لحد ما السبب يتشخص ويتعالج.",
+            "others": [
+                "A — السبب مختلف فالتعامل مختلف.",
+                "C — مفيد في الـ parenchymal.",
+                "D — العكس."
+            ]
+        },
+        {
+            "q": "عيان عنده hypoxia من غير hypercarbia. إيه التفسير زي ما الشابتر بيقول؟",
+            "opts": [
+                "A. مشاكل الـ gas diffusion زي الـ shunt، لأن قدرة CO2 على الانتشار 20 ضعف O2، فمشاكل الانتشار بتبقى معاها hypocarbia بسبب زيادة respiratory rate.",
+                "B. alveolar hypoventilation.",
+                "C. advanced obstructive airway disease.",
+                "D. massive dead space."
+            ],
+            "ans": "A",
+            "why": "الـ keynote في الشابتر إن مشاكل gas diffusion زي الـ shunt بتعمل hypoxia without hypercarbia لأن CO2 قدرته على الانتشار 20 مرة أكتر من O2، وعشان كده مشاكل الانتشار عادة بتبقى معاها hypocarbia بسبب زيادة respiratory rate.",
+            "others": [
+                "B — دي بتعمل hypercarbia.",
+                "C — دي من أسباب Type II.",
+                "D — الـ dead space من أسباب Type II كمان."
+            ]
+        },
+        {
+            "q": "إمتى تشك في alveolar hypoventilation أو advanced obstructive airway disorder بدل أمراض الـ parenchymal؟",
+            "opts": [
+                "A. لما تلاقي SpO2 واطية بس.",
+                "B. لما تلاقي increased CO2 مع respiratory acidosis.",
+                "C. لما تلاقي hypocarbia.",
+                "D. لما تلاقي chest X-ray فيه consolidation."
+            ],
+            "ans": "B",
+            "why": "الشابتر بيقول أي وقت تلاقي increased CO2 مع respiratory acidosis، فكر في alveolar hypoventilation أو advanced obstructive airway disorder، وأمراض الـ parenchymal زي congestion وARDS وconsolidation والمشاكل pleural بتبقى unlikely.",
+            "others": [
+                "A — دي مش تفريق كافي.",
+                "C — الـ hypocarbia بتترافق مع مشاكل الانتشار.",
+                "D — الـ consolidation من أمراض الـ parenchymal."
+            ]
+        },
+        {
+            "q": "عيان عنده alveolar hypoventilation بسبب central respiratory depression، إيه الدعم التنفسي المناسب؟",
+            "opts": [
+                "A. simple oxygen therapy.",
+                "B. high-flow nasal cannula.",
+                "C. invasive mechanical ventilation من الأول.",
+                "D. استنى ونراقب."
+            ],
+            "ans": "C",
+            "why": "الشابتر بيقول إن الـ alveolar hypoventilation، سواء central أو peripheral respiratory depression، بتاخد invasive ventilation من الأول، لأنها emergency، ومفيش مكان لـ simple oxygen therapy ولا high-flow nasal cannula في المسار ده.",
+            "others": [
+                "A — مش كافي في hypoventilation.",
+                "B — برضه مش المسار الصح.",
+                "D — الحالة مهددة للحياة."
+            ]
+        }
+    ]
+        ,"cards": [
+        {
+            "q": "الخطوات التلاتة في التعامل مع الـ acute respiratory failure؟",
+            "a": "Rapid stabilization للحالات المهددة فورًا (airway obstruction أو acute hypoventilation أو obstructive shock)، وتحديد السبب بالـ etiological classification، وفهم الـ pathophysiology اللي بيوجه اختيار الدعم."
+        },
+        {
+            "q": "الـ etiological classification للـ acute respiratory failure؟",
+            "a": "Neuromuscular pathology (central depression أو neurologic أو neuromuscular)، وUpper airway pathology، وLower airway pathology، وPleural pathology، وParenchymal lung disease، وVascular occlusion زي venous thromboembolism."
+        },
+        {
+            "q": "الـ pathophysiological classification؟",
+            "a": "Alveolar hypoventilation (كل مشاكل extrapulmonary والـ upper airway)، وObstructive lung disease (الـ lower airway)، وRestrictive lung disease (معظم أمراض الـ pleural والـ parenchymal)، وDead space زي venous thromboembolism."
+        },
+        {
+            "q": "Type I وType II respiratory failure؟",
+            "a": "Type I يشمل disorders of gas diffusion زي restrictive lung disease اللي بتعمل shunt وبيتميز بـ hypoxia. Type II يشمل advanced obstructive disorders وmassive dead space وalveolar hypoventilation وبيتميز بـ hypoxia وhypercarbia مع بعض."
+        },
+        {
+            "q": "ليه مشاكل الانتشار بتعمل hypoxia من غير hypercarbia؟",
+            "a": "لأن قدرة CO2 على الانتشار 20 ضعف O2، وعشان كده مشاكل الانتشار عادة بتبقى معاها hypocarbia بسبب زيادة respiratory rate."
+        },
+        {
+            "q": "علامة الـ hypercarbia مع acidosis بتوجهك لإيه؟",
+            "a": "لـ alveolar hypoventilation أو advanced obstructive airway disorder، وأمراض الـ parenchymal زي congestion وARDS وconsolidation والمشاكل pleural بتبقى unlikely."
+        },
+        {
+            "q": "إزاي الـ pathophysiology بيغير خطة العلاج في Type I؟",
+            "a": "زيادة نسبة الأكسجين بالتدريج: simple mask ثم higher flow masks ثم high-flow nasal cannula، ولو الأكسجين البسيط ماثبتش العيان ننتقل لـ positive pressure ventilation، non-invasive أولًا ثم invasive."
+        },
+        {
+            "q": "إزاي الـ pathophysiology بيغير خطة العلاج في Type II؟",
+            "a": "زيادة نسبة الأكسجين مش بيفيد، والعلاج الفعال positive pressure ventilation. الـ advanced obstructive disease مع acidosis تبدأ بـ non-invasive ventilation ومفيش مكان لـ simple oxygen، والـ alveolar hypoventilation تاخد invasive ventilation من الأول."
+        },
+        {
+            "q": "الـ rapidly lethal pathologies التلاتة؟",
+            "a": "Upper airway obstruction، وacute hypoventilation، وobstructive shock اللي معناه tension pneumothorax وmassive venous thromboembolism."
+        },
+        {
+            "q": "ترتيب طرق الدعم التنفسي من الأبسط للأعقد؟",
+            "a": "simple oxygen supplementation، ثم high flow masks زي venturi masks، ثم high-flow nasal cannula، ثم noninvasive positive pressure ventilation بـ CPAP mask، ثم invasive positive pressure ventilation بـ tracheal tube، وأخيرًا ECMO."
+        },
+        {
+            "q": "الـ basic rules التشخيصية في الشابتر؟",
+            "a": "أمراض الـ parenchymal والـ pleural عمرها ما تتشخص من غير imaging، والتقييم المثالي للـ acute respiratory failure لازم يشمل تصوير ويفضل CT مع ultrasound أو X-ray كبديل، والـ normal non-contrast imaging معناها سبب vascular أو acute airway pathology."
+        }
+    ],
      "audio": {
       "src": "audio/fa-ch3.mp3",
       "dur": "19:50",
