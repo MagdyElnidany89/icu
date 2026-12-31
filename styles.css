@@ -435,3 +435,9 @@ body.tb-mode .player .fill{background:var(--gold)}
 body.tb-mode .player .knob{background:var(--gold); box-shadow:0 0 0 4px rgba(255,210,74,.16)}
 body.tb-mode details.ptext{background:var(--card); border:2px solid var(--line); border-radius:16px}
 body.tb-mode .chap{background:var(--card2); border:2px solid var(--line); border-radius:16px}
+
+/* speed pills: one row at phone width */
+body.tb-mode .player .speeds{display:flex; flex-wrap:nowrap; align-items:center; gap:6px; direction:ltr; overflow:hidden}
+body.tb-mode .player .speeds .lbl{font-size:13px; flex:0 0 auto; margin-inline-end:2px}
+body.tb-mode .player .spd{padding:5px 9px; font-size:13px; min-width:0; flex:0 0 auto}
+@media (min-width:430px){ body.tb-mode .player .spd{padding:6px 12px; font-size:14px} }
