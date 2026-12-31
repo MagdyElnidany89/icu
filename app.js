@@ -1266,6 +1266,7 @@
     allPlayers().forEach(function (p) { p.ui = null; });
     window.scrollTo(0, 0);
     var p = route();
+    document.body.classList.toggle('tb-mode', p[0] === 'textbooks');
     if (p.length === 0) { renderHome(); paintDock(); return; }
     var ch = CHAPTERS.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }

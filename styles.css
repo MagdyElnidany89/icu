@@ -415,3 +415,23 @@ h2.sec:first-child{margin-top:8px}
 .tb details.ptext{background:var(--card);border:2px solid var(--line);border-radius:16px;margin:0 0 10px;padding:10px 14px}
 .tb details.ptext summary{font-weight:800;font-size:16px;unicode-bidi:plaintext;cursor:pointer}
 .tb details.ptext .ptxt{font-size:16px;line-height:1.8}
+
+/* ---- Text Books route: AMC shell tokens ---- */
+body.tb-mode{--bg:#0f2537; --bg2:#0b1c2a; --card:#17364d; --card2:#132c40; --line:#2a5673; --gold:#ffd24a; --txt:#f2f7fb; --muted:#9db6c8; background:var(--bg)}
+body.tb-mode .bar{background:rgba(11,28,42,.96); border-bottom:2px solid var(--line)}
+body.tb-mode .player{background:var(--card); border:2px solid var(--line); border-radius:22px; padding:14px 16px}
+body.tb-mode .player .ptitle{font-size:20px; font-weight:800; direction:ltr; text-align:left}
+body.tb-mode .player .psub{font-size:15px; color:var(--muted); text-align:left; unicode-bidi:plaintext}
+body.tb-mode .player .pdur{font-size:15px; font-weight:800; color:var(--gold); direction:ltr}
+body.tb-mode .player .times{font-size:15px; color:var(--muted); direction:ltr; font-variant-numeric:tabular-nums}
+body.tb-mode .player .controls{direction:ltr}
+body.tb-mode .player .cbtn{background:var(--card2); border:2px solid var(--line); border-radius:16px; min-width:66px; font-size:16px; font-weight:800; color:var(--txt); direction:ltr}
+body.tb-mode .player .cbtn.play{background:var(--gold); border-color:var(--gold); color:#12222e; min-width:80px; font-size:20px}
+body.tb-mode .player .spd{background:var(--card2); border:2px solid var(--line); border-radius:999px; font-size:15px; font-weight:800; color:var(--txt); direction:ltr}
+body.tb-mode .player .spd[aria-pressed="true"]{background:var(--gold); border-color:var(--gold); color:#12222e}
+body.tb-mode .player .speeds .lbl{color:var(--muted); font-size:15px}
+body.tb-mode .player .track{height:8px; background:#0d2133; border-radius:999px}
+body.tb-mode .player .fill{background:var(--gold)}
+body.tb-mode .player .knob{background:var(--gold); box-shadow:0 0 0 4px rgba(255,210,74,.16)}
+body.tb-mode details.ptext{background:var(--card); border:2px solid var(--line); border-radius:16px}
+body.tb-mode .chap{background:var(--card2); border:2px solid var(--line); border-radius:16px}
