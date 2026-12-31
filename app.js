@@ -7,7 +7,7 @@
   var D = window.APP_DATA || {};
   var APP = D.app || { id: 'app', name: 'App', subtitle: '' };
   var NS = (APP.id || 'app') + '.v1.';
-  var RATES = [1, 1.25, 1.5, 1.57, 2];
+  var RATES = [1, 1.25, 1.5, 1.75, 2];
   var CHAPTERS = D.chapters || [];
 
   var app = document.getElementById('app');
