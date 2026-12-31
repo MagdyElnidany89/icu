@@ -2330,8 +2330,151 @@ window.APP_DATA.textbooks = {
             "a": "Priority 1: حرج وغير مستقر مع احتمال تعافي جيد. Priority 2: محتاج مراقبة مكثفة مع مرض مزمن ممكن يتدهور. Priority 3: حرج مع تعاف محدود بسبب مرض متقدم. Priority 4: غير مناسب عمومًا للعناية المركزة زي الموت الدماغي وفشل الأعضاء النهائي."
         }
     ]
-      }
-    ]
+      },
+{
+      "id": "ch2",
+      "n": 2,
+      "en": "Introduction to the respiratory system",
+      "ar": "مقدمة في الجهاز التنفسي",
+      "html": "<h4 class=\"sh\">إيه هو الجهاز التنفسي؟</h4>\n<p>الجهاز التنفسي بيتكون من مجموعة من الأعضاء، ووظيفته الرئيسية هي إدخال الأكسجين وإخراج ثاني أكسيد الكربون، وبجانب إنه بيوفر الحماية من الجزيئات الضارة والجراثيم، ويساعد على الـ <b>smelling</b> والـ <b>speaking</b>.</p>\n<h4 class=\"sh\">وظائف الجهاز التنفسي</h4>\n<ul><li>الوظيفة الأساسية هي الـ <b>gas exchange</b>، يعني تبادل الغازات، حيث بيسحب الأكسجين الضروري من الهواء ويخرجه عبر عملية الـ <b>exhalation</b>.</li><li>وبيساعد كمان في: <b>Warming and moisturizing air</b> لضمان توافقه مع حرارة ورطوبة الجسم، و<b>Protecting your airways</b> من الجزيئات اللي قد تكون مؤذية أو ضارة، و<b>allowing you to talk</b>، و<b>helping you smell</b> عن طريق نقل جزيئات الهواء العطرية للخلايا العصبية.</li></ul>\n<h4 class=\"sh\">أجزاء الجهاز التنفسي</h4>\n<p>الجهاز التنفسي بيتقسم لجزئين: <b>Upper Respiratory Tract</b> و<b>Lower Respiratory Tract</b>.</p>\n<ul><li><b>Upper Respiratory Tract</b>: بيتكون من الأنف، والـ <b>sinuses</b>، والفم، والـ <b>pharynx</b>، والـ <b>larynx</b>.</li><li><b>Lower Respiratory Tract</b>: بيشمل الـ <b>trachea</b>، والـ <b>diaphragm</b>، والـ <b>lungs</b>، والـ <b>bronchi</b>، والـ <b>bronchioles</b>، والـ <b>alveoli</b> اللي بيتم فيها تبادل الأكسجين وثاني أكسيد الكربون.</li></ul>\n<h4 class=\"sh\">الجهاز التنفسي والدورة الدموية</h4>\n<p>الجهاز التنفسي بيجيب الأكسجين للخلايا، والجهاز الدوري هو اللي بيوزع الدم الغني بالأكسجين على الخلايا عبر الـ <b>trachea</b> والـ <b>bronchial tubes</b> اللي بتتفرع للـ <b>alveoli</b>، وهناك بيتم تبادل الغازات مع الدم.</p>\n<h4 class=\"sh\">الشهيق والزفير</h4>\n<p>أثناء الـ <b>inhalation</b>، عضلة الـ <b>diaphragm</b> بتتقلص وبتتسطح، والقفص الصدري بيتحرك لأعلى ولبره، وبالتالي بيتكوّن ضغط سالب ويدخل الهواء للرئتين. وأثناء الـ <b>exhalation</b> بيحدث العكس.</p>\n<h4 class=\"sh\">إزاي الجهاز التنفسي بينضف الهواء؟</h4>\n<ul><li><b>nose hairs</b>: شعيرات الأنف بتحجز الجزيئات الكبيرة.</li><li><b>tiny hairs called cilia</b>: الشعيرات الدقيقة اللي بتحرك المخاط والجزيئات لأعلى.</li><li><b>mucus</b>: المخاط اللي بيلتقط الجزيئات والجراثيم.</li></ul>\n<h4 class=\"sh\">تشريح الرئة</h4>\n<ul><li>الرئة اليمنى فيها <b>upper lobe</b> و<b>middle lobe</b> و<b>lower lobe</b>، وبينهم <b>oblique fissure</b>.</li><li>الرئة الشمال فيها <b>upper lobe</b> و<b>lower lobe</b>، وفيها <b>cardiac notch</b>.</li><li>ومن المناطق المهمة: <b>apex</b> و<b>hilum</b>، و<b>trachea</b> اللي بتتفرع لـ <b>bronchus</b> ثم <b>bronchioles</b> وتنتهي عند <b>base of lung</b>.</li></ul>\n<h4 class=\"sh\">إزاي بيتخلص من ثاني أكسيد الكربون</h4>\n<p>ثاني أكسيد الكربون بيتجمع من الخلايا وينتقل بالدم للرئتين، وهناك بيخرج مع الزفير، وده اللي بيحافظ على توازن الغازات في الدم.</p>\n<h4 class=\"sh\">أمراض الجهاز التنفسي وأعراضه وتقييمه وعلاجه</h4>\n<ul><li>أمثلة الأمراض: <b>idiopathic pulmonary fibrosis</b>، حيث نسيج الرئة بيتليّف ومش بيشتغل صح، و<b>sarcoidosis</b>، حيث بتتكوّن تجمعات من الخلايا الالتهابية اسمها <b>granulomas</b> في الرئتين والعقد اللمفاوية.</li><li>الأعراض: <b>shortness of breath</b>، و<b>runny or stuffy nose</b>، و<b>cyanosis</b> يعني ازرقاق الجلد أو الشفايف أو الأظافر.</li><li>التقييم: <b>pulse oximetry</b> لقياس مستوى الأكسجين في الدم، و<b>pulmonary function tests</b>، و<b>chest X-rays</b>، و<b>arterial blood gas</b>.</li><li>العلاج: <b>inhaled corticosteroids or bronchodilators</b> وخصوصًا للربو، و<b>antiviral, antibiotic, or antifungal medications</b>، و<b>antihistamines</b>، و<b>leukotriene modifiers</b>، و<b>pulmonary rehabilitation</b>، و<b>surgery or lung transplant</b> في الحالات الشديدة.</li></ul>",
+      "questions": [
+        {
+          "q": "إيه الوظيفة الأساسية للجهاز التنفسي؟",
+          "opts": [
+            "A. تبادل الغازات: سحب الأكسجين وإخراج ثاني أكسيد الكربون.",
+            "B. إنتاج الدم.",
+            "C. هضم الطعام.",
+            "D. تنظيم سكر الدم."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيقول الوظيفة الأساسية هي الـ gas exchange، حيث بيسحب الأكسجين الضروري من الهواء ويخرجه عبر عملية الـ exhalation، وبجانب ده وظائف تانية زي التدفئة والترطيب والحماية والتحدث والشم.",
+          "others": [
+            "B — إنتاج الدم مش وظيفة الرئة.",
+            "C — الهضم مش من وظايفه.",
+            "D — تنظيم سكر الدم وظيفة هرمونية."
+          ]
+        },
+        {
+          "q": "أنهي مجموعة بتمثل الـ Upper Respiratory Tract؟",
+          "opts": [
+            "A. الأنف والـ sinuses والفم والـ pharynx والـ larynx.",
+            "B. الـ trachea والـ bronchi والـ alveoli.",
+            "C. الـ diaphragm والـ lungs.",
+            "D. الـ alveoli والـ bronchioles."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيقول الـ Upper Respiratory Tract بيتكون من الأنف والـ sinuses والفم والـ pharynx والـ larynx، أما الـ Lower Respiratory Tract فبيشمل الـ trachea والـ diaphragm والـ lungs والـ bronchi والـ bronchioles والـ alveoli.",
+          "others": [
+            "B — دي أجزاء من الـ lower tract.",
+            "C — دي أجزاء من الـ lower tract.",
+            "D — دي أجزاء من الـ lower tract."
+          ]
+        },
+        {
+          "q": "إيه اللي بيحصل أثناء الـ inhalation؟",
+          "opts": [
+            "A. الـ diaphragm بيسترخي والقفص الصدري بيضيق.",
+            "B. الـ diaphragm بيتقلص وبيتسطح والقفص الصدري بيتحرك لأعلى ولبره، فيتكوّن ضغط سالب ويدخل الهواء.",
+            "C. الهواء بيخرج من الرئتين.",
+            "D. الـ alveoli بتقفل."
+          ],
+          "ans": "B",
+          "why": "الشابتر بيقول أثناء الـ inhalation عضلة الـ diaphragm بتتقلص وبتتسطح، والقفص الصدري بيتحرك لأعلى ولبره، وبالتالي بيتكوّن ضغط سالب ويدخل الهواء للرئتين.",
+          "others": [
+            "A — ده عكس الشهيق.",
+            "C — ده الزفير.",
+            "D — مش مذكور."
+          ]
+        },
+        {
+          "q": "إيه دور الـ cilia في تنضيف الهواء؟",
+          "opts": [
+            "A. بتحجز الجزيئات الكبيرة بس.",
+            "B. شعيرات دقيقة بتحرك المخاط والجزيئات لأعلى.",
+            "C. بتفرز الأكسجين.",
+            "D. بتوسع الشعب الهوائية."
+          ],
+          "ans": "B",
+          "why": "الشابتر بيذكر تلات آليات لتنضيف الهواء: nose hairs اللي بتحجز الجزيئات الكبيرة، وtiny hairs called cilia اللي بتحرك المخاط والجزيئات لأعلى، وmucus اللي بيلتقط الجزيئات والجراثيم.",
+          "others": [
+            "A — دي وظيفة nose hairs.",
+            "C — مش وظيفتها.",
+            "D — التوسيع مش وظيفة الـ cilia."
+          ]
+        },
+        {
+          "q": "عيان عنده ازرقاق في الشفايف والأظافر، إيه المصطلح اللي الشابتر بيستخدمه؟",
+          "opts": [
+            "A. cyanosis.",
+            "B. sarcoidosis.",
+            "C. fibrosis.",
+            "D. granuloma."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيحط blue skin, lips, or nails (cyanosis) ضمن أعراض مشاكل الجهاز التنفسي.",
+          "others": [
+            "B — دي مرض مناعي التهابي.",
+            "C — دي تليف.",
+            "D — دي تجمعات خلايا التهابية."
+          ]
+        },
+        {
+          "q": "أنهي مجموعة من أدوات التقييم بيذكرها الشابتر لمشاكل الجهاز التنفسي؟",
+          "opts": [
+            "A. pulse oximetry وpulmonary function tests وchest X-rays وarterial blood gas.",
+            "B. EEG و lumbar puncture.",
+            "C. bone marrow biopsy.",
+            "D. endoscopy و colonoscopy."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيقول التقييم بيستخدم pulse oximetry لقياس مستوى الأكسجين في الدم، وpulmonary function tests، وchest X-rays، وarterial blood gas.",
+          "others": [
+            "B — دي للجهاز العصبي.",
+            "C — دي للنخاع.",
+            "D — دي للجهاز الهضمي."
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "q": "تعريف ووظيفة الجهاز التنفسي؟",
+          "a": "مجموعة من الأعضاء وظيفتها إدخال الأكسجين وإخراج ثاني أكسيد الكربون، مع حماية من الجزيئات الضارة والجراثيم، والمساعدة على الشم والكلام."
+        },
+        {
+          "q": "وظايف الجهاز التنفسي غير تبادل الغازات؟",
+          "a": "Warming and moisturizing air، وProtecting your airways، وallowing you to talk، وhelping you smell."
+        },
+        {
+          "q": "أجزاء الـ Upper Respiratory Tract؟",
+          "a": "الأنف، والـ sinuses، والفم، والـ pharynx، والـ larynx."
+        },
+        {
+          "q": "أجزاء الـ Lower Respiratory Tract؟",
+          "a": "الـ trachea، والـ diaphragm، والـ lungs، والـ bronchi، والـ bronchioles، والـ alveoli اللي بيتم فيها تبادل الأكسجين وثاني أكسيد الكربون."
+        },
+        {
+          "q": "ميكانيزم الشهيق؟",
+          "a": "الـ diaphragm بيتقلص وبيتسطح، والقفص الصدري بيتحرك لأعلى ولبره، فيتكوّن ضغط سالب ويدخل الهواء للرئتين، والزفير بيحدث بالعكس."
+        },
+        {
+          "q": "آليات تنضيف الهواء التلاتة؟",
+          "a": "nose hairs بتحجز الجزيئات الكبيرة، وcilia بتحرك المخاط والجزيئات لأعلى، وmucus بيلتقط الجزيئات والجراثيم."
+        },
+        {
+          "q": "فصوص الرئة اليمنى والشمال والعلامات التشريحية المهمة؟",
+          "a": "اليمنى فيها upper وmiddle وlower lobe مع oblique fissure، والشمال فيها upper وlower lobe مع cardiac notch، ومن العلامات apex وhilum وtrachea وbronchus وbronchioles وbase of lung."
+        },
+        {
+          "q": "أعراض مشاكل الجهاز التنفسي في الشابتر؟",
+          "a": "shortness of breath، وrunny or stuffy nose، وcyanosis اللي هو ازرقاق الجلد أو الشفايف أو الأظافر."
+        },
+        {
+          "q": "خيارات علاج مشاكل الجهاز التنفسي؟",
+          "a": "inhaled corticosteroids or bronchodilators، وantiviral أو antibiotic أو antifungal medications، وantihistamines، وleukotriene modifiers، وpulmonary rehabilitation، وsurgery or lung transplant في الحالات الشديدة."
+        }
+      ]
+    }
+   ]
   },
 {
     "id": "dm",
