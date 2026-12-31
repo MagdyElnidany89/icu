@@ -446,3 +446,9 @@ body.tb-mode .player .spd{padding:5px 9px; font-size:13px; min-width:0; flex:0 0
 body.tb-mode .player .speeds{display:flex; flex-wrap:nowrap; align-items:center; gap:4px; overflow:visible}
 body.tb-mode .player .speeds .lbl{font-size:12px; flex:0 0 auto; margin-inline-end:0}
 body.tb-mode .player .spd{flex:1 1 auto; min-width:0; padding:4px 4px; font-size:12px; text-align:center}
+
+/* ---- tables at phone width: scroll inside the card, page never scrolls sideways ---- */
+.tb .tw{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 14px; padding-bottom:2px; max-width:100%}
+.tb .tw table{min-width:620px; margin:0; border-collapse:collapse; font-size:15px}
+.tb .tw::-webkit-scrollbar{height:6px}
+.tb .tw::-webkit-scrollbar-thumb{background:#2a5673; border-radius:999px}
