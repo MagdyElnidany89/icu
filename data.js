@@ -4824,6 +4824,204 @@ window.APP_DATA.textbooks = {
         ]
       }
     ]
+   },
+{
+     "id": "icuology",
+     "en": "ICUOLOGY",
+     "ar": "أيكيولوجي",
+     "parts": [
+       {
+         "id": "learning",
+         "en": "Learning",
+         "ready": true
+       },
+       {
+         "id": "teaching",
+         "en": "Teaching",
+         "ready": false
+       }
+     ],
+     "chapters": [
+       {
+         "id": "ch1",
+         "n": 1,
+         "en": "Admission Sheet",
+         "ar": "صفحة الدخول",
+         "html": "<h4 class=\"sh\">ليه الـ Admission sheet مهم؟</h4>\n<p>الـ <span class=\"tm\">Admission sheet</span> من الحاجات المهمة جدا، وخلاله بتكون جمّعت كل الداتا عن المريض اللي معاك، وده هيفيدك في التسليم والتسلم، وكمان بيرتب دماغك وانت شغال مع المريض.</p>\n<p>بس لما المريض يدخل الرعاية، قبل ما نبدأ في الـ <span class=\"tm\">Admission sheet</span>، لازم نعمله <span class=\"tm\">stabilization</span>، وده اللي هنتعامل بيه مع أي مريض بمجرد دخوله الرعاية، وبيتم عن طريق الـ <span class=\"tm\">ABC approach</span>.</p>\n<h4 class=\"sh\">1. Stabilization</h4>\n<p>التثبيت بيتم بالترتيب من A لـ E.</p>\n<ul><li><b>A - <span class=\"tm\">Airway</span></b>: لو المريض جاي لك وهو مركّب <span class=\"tm\">endotracheal tube</span>، أول حاجة نتأكد إنه في مكانه، وإن المريض جوه الرعاية فيه <span class=\"tm\">ETT</span> أو <span class=\"tm\">CVP</span> (سنت) أو <span class=\"tm\">urinary catheter</span> (قسطرة بولية) أو <span class=\"tm\">NG</span> (أنبوبة معوية)، ولازم نتأكد إنهم في أماكنهم وشغالين كويس. ولو المريض مش مركّب تيوب، نشوف هل فيه <span class=\"tm\">indication</span> للتركيب ولا لأ.</li><li><b>B - <span class=\"tm\">Breathing</span></b>: معدل التنفس، والسمع على الناحيتين ومقارنتهم ببعض، وغازات الدم <span class=\"tm\">ABG</span>، ونسبة تشبع الأكسجين <span class=\"tm\">O2 saturation</span> كام وعلى إيه.</li><li><b>C - <span class=\"tm\">Circulation</span></b>: الضغط و<span class=\"tm\">MAP</span>، والـ <span class=\"tm\">MAP</span> بتتحسب <span class=\"tm\">diastolic</span> + ثلث (<span class=\"tm\">systolic</span> - <span class=\"tm\">diastolic</span>)، وبنحافظ عليها 65 أو أكتر. وكمان معدل النبض، وزمن امتلاء الشعيرات <span class=\"tm\">capillary refill time</span> وطبيعته أقل من 3 ثواني، والـ <span class=\"tm\">IV access</span> أو الـ <span class=\"tm\">CVP</span> أيهما أسرع.</li><li><b>D - <span class=\"tm\">Disability</span></b> (في مريض الإصابات): تقييم مستوى الوعي، وفحص حدقة العين.</li><li><b>E - <span class=\"tm\">Exposure</span></b> (في مريض الإصابات): تعريض المريض بالكامل، وتأمين حرارة الجسم الطبيعية <span class=\"tm\">normothermia</span>.</li></ul>\n<h4 class=\"sh\">2. Admission sheet: أربع أعمدة</h4>\n<p>الـ <span class=\"tm\">Admission sheet</span> واقف على أربع حاجات:</p>\n<ul><li><b><span class=\"tm\">History</span></b>: شخصي، ومرضي، وجراحي.</li><li><b><span class=\"tm\">Examination</span></b>: عام، ومنظومي، و<span class=\"tm\">+/- trauma survey</span>.</li><li><b><span class=\"tm\">Investigation</span></b>: تحاليل، وأشعة.</li><li><b><span class=\"tm\">Treatment</span></b>: رعاية عامة، ورعاية محددة، والمشاكل المزمنة.</li></ul>\n<h4 class=\"sh\">History</h4>\n<ul><li><b>شخصي</b>: الاسم ثلاثي، والسن، والنوع، والعادات الخاصة زي التدخين.</li><li><b>مرضي</b>: أي مرض عند المريض بيتعالج منه بيتكتب بالتفصيل، زي الـ <span class=\"tm\">DM</span> والـ <span class=\"tm\">HTN</span> والـ <span class=\"tm\">IHD</span> (<span class=\"tm\">ischemic heart disease</span>) وأمراض الغدة الدرقية. وبتسأل عن المرض ده من إمتى، وبيراجعه بأدوية إيه، وحصل معاه مضاعفات ولا لأ.</li><li><b>جراحي</b>: وخصوصا لو كان سبب الحجز في العناية <span class=\"tm\">post-operative</span>.</li></ul>\n<h4 class=\"sh\">Examination - العام</h4>\n<p>وكل دا بيتقاس للمريض:</p>\n<div class=\"tw\"><table><thead><tr><th>القياس</th><th>القيمة</th></tr></thead><tbody><tr><td><b><span class=\"tm\">BP + MAP</span></b></td><td>ضغط الدم الانقباضي من 90 لـ 140 مم زئبق، والانبساطي من 60 لـ 90، والـ <span class=\"tm\">MAP</span> 65 أو أكتر</td></tr><tr><td><b><span class=\"tm\">HR</span></b></td><td>من 60 لـ 100 نبضة في الدقيقة</td></tr><tr><td><b><span class=\"tm\">RR</span></b></td><td>من 12 لـ 18 نفس في الدقيقة</td></tr><tr><td><b><span class=\"tm\">Temp</span></b></td><td>من 36.5 لـ 37.5 درجة مئوية</td></tr><tr><td><b><span class=\"tm\">SO2</span></b></td><td>94% أو أكتر، ولو مريض <span class=\"tm\">COPD</span> من النوع اللي بيحتفظ بـ <span class=\"tm\">CO2</span> فمن 88 لـ 92%</td></tr><tr><td><b><span class=\"tm\">RBG</span></b></td><td>من 140 لـ 180 مجم/دل</td></tr><tr><td><b><span class=\"tm\">Input</span></b></td><td>أي حاجة داخلة للمريض</td></tr><tr><td><b><span class=\"tm\">Output</span></b></td><td>البول من 0.5 لـ 1 مل/كجم/ساعة، وبيتقيّم كل 6 ساعات</td></tr><tr><td><b><span class=\"tm\">Balance</span></b></td><td>الفرق بين الـ <span class=\"tm\">input</span> والـ <span class=\"tm\">output</span>، ولو المريض عايز، يبقى الـ <span class=\"tm\">output</span> أكتر من الـ <span class=\"tm\">input</span> والعكس</td></tr><tr><td><b><span class=\"tm\">CVP</span></b></td><td>من 3 لـ 8 سم ماء، يعني حوالي 2 لـ 6 مم زئبق</td></tr><tr><td><b><span class=\"tm\">ABG</span></b></td><td>غازات دم مُرضية</td></tr></tbody></table></div>\n<h4 class=\"sh\">Examination - المنظومي</h4>\n<p>هنا بناخد كل جهاز ونكمّل باقي الفحص، وكل حاجة من الـ <span class=\"tm\">vital</span> هنلاقيها في الموضوع بتاعها وهنفهم إزاي نتعامل معاها بشكل صحيح.</p>\n<ul><li><b><span class=\"tm\">CNS</span></b>: الحدقة 3R يعني مدورة ومنتظمة ومتفاعلة، مع التساوي بين الاتنين. وعلامات التمركز الجانبي زي شلل طرف واحد أو شلل نصفي، وقريب أو بعيد. ومقياس جلاسكو للغاية، مع التشخيص التفريقي لاضطراب مستوى الوعي.</li><li><b><span class=\"tm\">CVS</span></b>: بالسمع، أصوات القلب الأول والتاني، والأصوات الإضافية واللغط.</li><li><b><span class=\"tm\">Chest</span></b>: بالسمع، دخول هواء متساوي في الناحيتين، ونقص دخول الهواء، وخراخر قاعدية خشنة أو ناعمة، وأزيز.</li><li><b><span class=\"tm\">Abdomen</span></b>: بالنظر، ندبة أو جرح أو درنقة أو فتق أو أوردة متسعة أو سرة. وبالجس، رخاوة أو تيبس أو ألم عند الضغط أو كتلة.</li><li><b><span class=\"tm\">Back</span></b> والطرف السفلي: قرح الفراش مكانها ودرجتها، وتابع جدول تقييم المريض بنفسك، ومتتساش المرتبة الهوائية، ولما المريض يبقى مستقر لازم ينزل من السرير ويقعد على الكرسي يوميا، ولو على <span class=\"tm\">inotropes</span> أو <span class=\"tm\">morbid obese</span> تظبط حركات السرير نفسه وتخليه زي الكرسي. ولو المريض داخل وعنده قرح فراش، لازم يتكتب في التذكرة إنها موجودة.</li><li><b>الوذمة</b>: بتعمل حفرة عند الضغط ولا لأ، في ناحية واحدة ولا في الاتنين، وممتدة لحد فين.</li></ul>\n<div class=\"tw\"><table><thead><tr><th>مقياس جلاسكو للغاية</th><th>العلامة</th><th>الدرجة</th></tr></thead><tbody><tr><td><b>فتح العين</b></td><td>تلقائي</td><td>4</td></tr><tr><td></td><td>استجابة للصوت</td><td>3</td></tr><tr><td></td><td>استجابة للألم</td><td>2</td></tr><tr><td></td><td>مفيش</td><td>1</td></tr><tr><td><b>الاستجابة اللفظية</b></td><td>واعي للزمان والمكان والأشخاص</td><td>5</td></tr><tr><td></td><td>مرتبك وجمل</td><td>4</td></tr><tr><td></td><td>كلمات</td><td>3</td></tr><tr><td></td><td>أصوات</td><td>2</td></tr><tr><td></td><td>مفيش</td><td>1</td></tr><tr><td><b>الاستجابة الحركية</b></td><td>ينفذ الأوامر</td><td>6</td></tr><tr><td></td><td>يحرك يده لمكان الألم</td><td>5</td></tr><tr><td></td><td>يثني طرفه بعيدا عن الألم</td><td>4</td></tr><tr><td></td><td>ثني غير طبيعي</td><td>3</td></tr><tr><td></td><td>بسط</td><td>2</td></tr><tr><td></td><td>مفيش</td><td>1</td></tr></tbody></table></div>\n<p>التقييم: من 3 لـ 8 شديد، ومن 9 لـ 12 متوسط، ومن 13 لـ 15 بسيط.</p>\n<div class=\"tw\"><table><thead><tr><th>التشخيص التفريقي لاضطراب مستوى الوعي - داخل القحف</th><th>خارج القحف (من A لـ H)</th></tr></thead><tbody><tr><td><b><span class=\"tm\">Trauma</span></b>: نزيف أو كسر أو رضة<br><b><span class=\"tm\">Infection</span></b>: خراج بالمخ أو التهاب سحايا أو التهاب دماغ<br><b><span class=\"tm\">Tumor</span></b>: ورم بالمخ<br><b>أخرى</b>: جلطة أو اعتلال دماغي بارتفاع الضغط أو صرع وما بعد النوبة</td><td><b>1. A</b> - حماض أو قلوية شديدة (نقص أكسجين أو فرط ثاني أكسيد الكربون)<br><b>2. B</b> - <span class=\"tm\">Blood infection</span>: تعفن دم<br><b>3. C</b> - <span class=\"tm\">Cold</span>: انخفاض حرارة الجسم<br><b>4. D</b> - <span class=\"tm\">Drugs</span>: مخدرات<br><b>5. E</b> - غدد صماء وكهارل وفشل أعضاء نهائي (اعتلال دماغي كبدي)<br><b>6. F</b> - حمى<br><b>7. G</b> - <span class=\"tm\">Glucose</span>: نقص أو زيادة سكر الدم<br><b>8. H</b> - هستيري</td></tr></tbody></table></div>\n<div class=\"tw\"><table><thead><tr><th>درجة قرح الفراش</th><th>الوصف</th></tr></thead><tbody><tr><td><b>الدرجة الأولى</b></td><td>تغير لون الجلد (أحمر أو أزرق أو بنفسجي أو أسود)</td></tr><tr><td><b>الدرجة الثانية</b></td><td>فقد جزئي للجلد أو تلف في الطبقات السطحية</td></tr><tr><td><b>الدرجة الثالثة</b></td><td>تنخّر أو تلف في بقعة الجلد، ومحدود في طبقات الجلد</td></tr><tr><td><b>الدرجة الرابعة</b></td><td>تنخّر أو تلف في بقعة الجلد والأنسجة اللي تحتها زي الوتر أو المفصل أو العظم</td></tr></tbody></table></div>\n<h4 class=\"sh\">Trauma survey</h4>\n<p>ده في حالات الـ <span class=\"tm\">trauma</span> بس.</p>\n<ul><li>في حالات الـ <span class=\"tm\">trauma</span> بتتطلب عروضات، وكل تخصص بييجي يبص على المريض ويطلب الأشعة أو التحاليل، أو يرد بخلاصة المريض على التذكرة، وده المفروض يتم لحظة دخول الحالة الطوارئ.</li><li>وانت بتستلم الحالة في الرعاية، لازم تشوف كل العروضات اللي اتعملت ورد الدكاترة عليها، والعروضات اللي بتتطلب بتكون على حسب نوع الـ <span class=\"tm\">trauma</span>: <span class=\"tm\">general surgery</span> (جراحة عامة)، <span class=\"tm\">plastic</span> (تجميل)، <span class=\"tm\">neurosurgery</span> (مخ وأعصاب)، <span class=\"tm\">orthopedic</span> (عظام)، <span class=\"tm\">cardiothoracic</span> (قلب وصدر)، <span class=\"tm\">vascular</span> (أوعية دموية)، <span class=\"tm\">urology</span> (مسالك)، <span class=\"tm\">ENT</span> (أنف وأذن)، <span class=\"tm\">ophthalmology</span> (رمد).</li></ul>\n<h4 class=\"sh\">3. Investigation</h4>\n<p><b>التحاليل</b>: أي <span class=\"tm\">admission</span> جديد بنطلبله <span class=\"tm\">full labs</span>، ومطلوب مننا نشوف الـ <span class=\"tm\">abnormal</span> ونعالجه ونصلحه، ونعيد التحاليل تاني ونتابعها لحد ما تبقى طبيعية.</p>\n<ul><li><b><span class=\"tm\">VBG</span></b>: لو فيه نقص أكسجين، وبنعمل <span class=\"tm\">ABG</span>.</li><li><b><span class=\"tm\">CBC</span></b>: صورة دم كاملة.</li><li><b><span class=\"tm\">Sepsis marker</span></b>: <span class=\"tm\">CRP</span> و<span class=\"tm\">Procalcitonin (PCT)</span> و<span class=\"tm\">ESR</span> وتحليل بول.</li><li><b>وظائف كلى</b>: <span class=\"tm\">urea</span> و<span class=\"tm\">creat</span>.</li><li><b>وظائف كبد</b>: <span class=\"tm\">SGOT</span> و<span class=\"tm\">SGPT</span> و<span class=\"tm\">Bilirubin</span> (كلي ومباشر) و<span class=\"tm\">albumin</span>.</li><li><b>كهارل</b>: <span class=\"tm\">Na</span> و<span class=\"tm\">K</span> و<span class=\"tm\">Ca</span> (كلي ومتأين) و<span class=\"tm\">Mg</span> و<span class=\"tm\">PO4</span> و<span class=\"tm\">Cl</span>.</li><li><b>صورة تجلط</b>: <span class=\"tm\">PT</span> و<span class=\"tm\">PTT</span> و<span class=\"tm\">INR</span>.</li></ul>\n<p>وفي بعض التحاليل ممكن نزودها على حسب كل مريض، زي: <span class=\"tm\">Thyroid profile</span> في اضطراب نظم القلب، و<span class=\"tm\">Cardiac enzymes</span> في ألم الصدر، والـ <span class=\"tm\">D-dimer</span> لو مشتبه جلطة رئوية، و<span class=\"tm\">Lipid profile</span> في مرض الشريان التاجي.</p>\n<p><b>الأشعة</b>:</p>\n<ul><li><span class=\"tm\">ECG</span> (رسم قلب)، و<span class=\"tm\">CXR</span> (أشعة عادية على الصدر)، و<span class=\"tm\">ECHO</span> (موجات صوتية للقلب)، و<span class=\"tm\">U/S</span> (سونار).</li><li><span class=\"tm\">CT chest</span> (أشعة مقطعية على الصدر) بنافذة المنصف ونافذة الرئة.</li><li><span class=\"tm\">CT brain</span> (أشعة مقطعية على المخ) بنافذة المخ ونافذة العظم.</li><li><span class=\"tm\">MRI</span> (رنين مغناطيسي).</li></ul>\n<h4 class=\"sh\">4. Treatment</h4>\n<p>قبل ما نبدأ العلاج لازم أكون وصلت لحاجتين: الـ <span class=\"tm\">acute problems</span>، ودي الحاجات اللي المريض اتحجز بيها في الرعاية ومطلوب مني أعالجها وأتعامل معاها بصورة صحيحة، وممكن تكون أكتر من حاجة واحدة. والـ <span class=\"tm\">chronic problems</span>، ودي اللي بنعرفها من الـ <span class=\"tm\">history</span> ونحطش العلاج بتاعها معانا.</p>\n<p>بعدها نبدأ نكتب العلاجات للمريض، وهم أربعة:</p>\n<ul><li><b><span class=\"tm\">ABC</span></b>: أول حاجة، تثبيت المريض زي ما قلنا في الأول.</li><li><b><span class=\"tm\">General care</span></b>: الرعاية العامة في الجدول اللي تحت.</li><li><b><span class=\"tm\">Specific care</span></b>: وده علاج الـ <span class=\"tm\">acute problems</span> اللي المريض اتحجز بيها عندنا في الرعاية.</li><li><b>علاج المشاكل المزمنة</b> لو مش متعارض مع الحالة، زي السكر والضغط، مع قياس سكر عشوائي كل 6 ساعات وإعطاء إنسولين حسب الجدول.</li></ul>\n<div class=\"tw\"><table><thead><tr><th>FAST</th><th>HUG</th><th>BID</th></tr></thead><tbody><tr><td>تغذية وسوائل</td><td>رفع الرأس</td><td>العناية بالأمعاء</td></tr><tr><td>تسكين الألم</td><td>الوقاية من القرحة</td><td>القسطرة الباقية</td></tr><tr><td>تهدئة</td><td>ضبط سكر الدم</td><td>تقليل المضادات الحيوية</td></tr><tr><td>الوقاية من الجلطات</td><td></td><td></td></tr></tbody></table></div>\n<p><b>ملخص الرعاية العامة: أربع مضادات + سوائل وتغذية</b></p>\n<ul><li><b>مضاد حيوي</b>: على حسب الحرارة و<span class=\"tm\">TLC</span> والـ <span class=\"tm\">CRP</span>.</li><li><b>مضاد تجلط</b>: وقائي أو علاجي.</li><li><b>مضاد حموضة</b>: مثبط مضخة البروتون، زي فيال كونترولوك 10 سم في محلول ملح ويتدي ببطء على 24 ساعة.</li><li><b>خافض حرارة ومسكن</b>: فيال بفالجان كل 6 ساعات أو عند اللزوم.</li></ul>\n<p>وخلي بالك من الـ <span class=\"tm\">contraindication</span>، مثلا لو مريض محجوز عندك بسبب <span class=\"tm\">shock</span> وهو أصلا مريض ضغط مرتفع، فمش هينفع دواء الضغط وهو على <span class=\"tm\">vasopressors</span>.</p>",
+         "questions": [
+           {
+             "q": "إيه أول حاجة تتعمل مع المريض بمجرد دخوله الرعاية؟",
+             "opts": [
+               "A. التثبيت بمنهج A-B-C.",
+               "B. كتابة الـ admission sheet كاملة.",
+               "C. طلب أشعة مقطعية على المخ.",
+               "D. بدء المضاد الحيوي."
+             ],
+             "ans": "A",
+             "why": "الفصل بيقول قبل ما نبدأ في الـ admission sheet لازم نعمل stabilization، وده بيتم عن طريق الـ ABC approach.",
+             "others": [
+               "B — بعد التثبيت.",
+               "C — جزء من الفحوصات وبيجي بعد التثبيت.",
+               "D — جزء من العلاج وبيجي بعد التثبيت."
+             ]
+           },
+           {
+             "q": "إزاي بتتحسب الـ MAP؟",
+             "opts": [
+               "A. الانبساطي + ثلث (الانقباضي - الانبساطي)، وبنحافظ عليها 65 أو أكتر.",
+               "B. الانقباضي + الانبساطي.",
+               "C. الانقباضي ناقص الانبساطي.",
+               "D. الانبساطي × 2."
+             ],
+             "ans": "A",
+             "why": "الصفحة بتقول MAP = diastolic + ثلث (systolic - diastolic) وبنحافظ عليها 65 أو أكتر.",
+             "others": [
+               "B — مش الصيغة المذكورة.",
+               "C — ده ضغط النبض.",
+               "D — مش الصيغة المذكورة."
+             ]
+           },
+           {
+             "q": "إيه الأربع أعمدة اللي واقف عليها الـ admission sheet؟",
+             "opts": [
+               "A. History و Examination و Investigation و Treatment.",
+               "B. Airway و Breathing و Circulation و Disability.",
+               "C. Personal و Medical و Surgical و Trauma.",
+               "D. Labs و Imaging و ECG و CXR."
+             ],
+             "ans": "A",
+             "why": "الفصل بيقسم الـ admission sheet لأربعة: التاريخ، والفحص، والفحوصات، والعلاج.",
+             "others": [
+               "B — دي خطوات التثبيت.",
+               "C — دي أجزاء التاريخ.",
+               "D — دي أجزاء الفحوصات."
+             ]
+           },
+           {
+             "q": "إيه حدود المعدل الطبيعي للبول في الساعة؟",
+             "opts": [
+               "A. من 0.5 لـ 1 مل/كجم/ساعة، وبيتقيّم كل 6 ساعات.",
+               "B. من 2 لـ 3 مل/كجم/ساعة.",
+               "C. أقل من 0.1 مل/كجم/ساعة.",
+               "D. 5 مل/كجم/ساعة."
+             ],
+             "ans": "A",
+             "why": "جدول القياسات بيقول الـ output البول من 0.5 لـ 1 مل/كجم/ساعة وبيتقيّم كل 6 ساعات.",
+             "others": [
+               "B — أعلى من الطبيعي.",
+               "C — أقل بكتير.",
+               "D — أعلى بكتير."
+             ]
+           },
+           {
+             "q": "إيه أقسام مقياس جلاسكو للغاية ودرجاتها العليا؟",
+             "opts": [
+               "A. فتح العين 4، والاستجابة اللفظية 5، والاستجابة الحركية 6.",
+               "B. فتح العين 6، واللفظية 5، والحركية 4.",
+               "C. كلهم 5.",
+               "D. فتح العين 3، واللفظية 3، والحركية 3."
+             ],
+             "ans": "A",
+             "why": "الجدول بيقول فتح العين أعلى درجة 4، والاستجابة اللفظية 5، والاستجابة الحركية 6، والمجموع من 3 لـ 15.",
+             "others": [
+               "B — الترتيب مقلوب.",
+               "C — الدرجات مختلفة.",
+               "D — دي أقل درجة في كل بند."
+             ]
+           },
+           {
+             "q": "إيه تصنيف شدة الـ GCS؟",
+             "opts": [
+               "A. من 3 لـ 8 شديد، ومن 9 لـ 12 متوسط، ومن 13 لـ 15 بسيط.",
+               "B. من 3 لـ 6 شديد بس.",
+               "C. من 8 لـ 15 شديد.",
+               "D. مفيش تصنيف."
+             ],
+             "ans": "A",
+             "why": "الصفحة بتقول severe من 3 لـ 8، وmoderate من 9 لـ 12، وmild من 13 لـ 15.",
+             "others": [
+               "B — الحد مختلف.",
+               "C — غلط.",
+               "D — فيه تصنيف."
+             ]
+           },
+           {
+             "q": "إيه مكونات الرعاية العامة باختصار FAST و HUG و BID؟",
+             "opts": [
+               "A. FAST: تغذية وسوائل وتسكين وتهدئة ووقاية من الجلطات. HUG: رفع الرأس ووقاية من القرحة وضبط السكر. BID: عناية بالأمعاء وقسطرة باقية وتقليل المضادات.",
+               "B. FAST: أشعة وسونار وتخطيط وتحاليل.",
+               "C. HUG: مضاد حيوي ومضاد تجلط.",
+               "D. BID: مرتين يوميا بس ومفيش محتوى تاني."
+             ],
+             "ans": "A",
+             "why": "جدول الرعاية العامة بيقسمها كده: FAST للتغذية والسوائل والتسكين والتهدئة والوقاية من الجلطات، HUG لرفع الرأس والوقاية من القرحة وضبط سكر الدم، BID للعناية بالأمعاء والقسطرة الباقية وتقليل المضادات الحيوية.",
+             "others": [
+               "B — دي فحوصات مش رعاية عامة.",
+               "C — دول من ملخص الأربع مضادات.",
+               "D — BID عندها محتوى في الجدول."
+             ]
+           },
+           {
+             "q": "مريض محجوز بسبب shock وهو أصلا مريض ضغط مرتفع، تعمل إيه في علاج الضغط؟",
+             "opts": [
+               "A. تخلي بالك من التعارض، فمش هينفع دواء الضغط وهو على vasopressors.",
+               "B. تديله دواء الضغط بأقصى جرعة.",
+               "C. توقف الـ vasopressors عشان تديله دواء الضغط.",
+               "D. مفيش تعارض أصلا."
+             ],
+             "ans": "A",
+             "why": "تنبيه الفصل بيقول خلي بالك لو العلاج ليه contraindication، والمثال بالحرف: مريض ضغط مرتفع محجوز بسبب shock وهو على vasopressors فمش هينفع دواء الضغط.",
+             "others": [
+               "B — خطر في حالة الصدمة.",
+               "C — بيوقف دعم الضغط اللي محتاجه.",
+               "D — فيه تعارض واضح."
+             ]
+           }
+         ],
+         "cards": [
+           {
+             "q": "أول حاجة عند دخول المريض الرعاية؟",
+             "a": "التثبيت بمنهج ABC، وقبل كتابة الـ admission sheet."
+           },
+           {
+             "q": "خطوات التثبيت الخمسة؟",
+             "a": "A المجرى الهوائي، B التنفس، C الدورة، D الوعي والحدقة في مريض الإصابات، E التعريض وتأمين الحرارة."
+           },
+           {
+             "q": "أربع أعمدة الـ admission sheet؟",
+             "a": "History و Examination و Investigation و Treatment."
+           },
+           {
+             "q": "أقسام التاريخ المرضي؟",
+             "a": "شخصي (اسم ثلاثي وسن ونوع وعادات)، ومرضي (من إمتى وبيراجعه بإيه ومضاعفات)، وجراحي وخصوصا لو post-operative."
+           },
+           {
+             "q": "القياسات الطبيعية الأساسية؟",
+             "a": "الضغط 90-140 على 60-90 وMAP 65 أو أكتر، النبض 60-100، التنفس 12-18، الحرارة 36.5-37.5، التشبع 94% أو أكتر، السكر 140-180، البول 0.5-1 مل/كجم/ساعة."
+           },
+           {
+             "q": "مقياس جلاسكو: أعلى درجة في كل بند؟",
+             "a": "فتح العين 4، اللفظية 5، الحركية 6، والمجموع من 3 لـ 15: شديد 3-8، متوسط 9-12، بسيط 13-15."
+           },
+           {
+             "q": "التشخيص التفريقي لاضطراب الوعي خارج القحف؟",
+             "a": "من A لـ H: حماض وقلوية، تعفن دم، انخفاض حرارة، مخدرات، غدد وكهارل وفشل أعضاء، حمى، سكر الدم، هستيري."
+           },
+           {
+             "q": "درجات قرح الفراش؟",
+             "a": "الأولى تغير لون الجلد، الثانية فقد جزئي في الطبقات السطحية، الثالثة تنخّر محدود في طبقات الجلد، الرابعة تنخّر يوصل للوتر أو المفصل أو العظم."
+           },
+           {
+             "q": "التحاليل الأساسية في أي admission جديد؟",
+             "a": "CBC، وعلامات التعفن CRP وPCT وESR وتحليل بول، ووظائف كلى وكبد، وكهارل، وصورة تجلط، وVBG لو فيه نقص أكسجين."
+           },
+           {
+             "q": "الرعاية العامة باختصار؟",
+             "a": "FAST: تغذية وسوائل، تسكين، تهدئة، وقاية من الجلطات. HUG: رفع الرأس، وقاية من القرحة، ضبط السكر. BID: عناية بالأمعاء، القسطرة الباقية، تقليل المضادات. والأربع مضادات: مضاد حيوي، مضاد تجلط، مثبط مضخة البروتون، وخافض حرارة ومسكن."
+           }
+         ]
+       }
+     ]
    }
   ]
 };
