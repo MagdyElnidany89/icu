@@ -956,11 +956,11 @@
       if (part.id === 'teaching') { app.innerHTML = tbHead(book.en, book.ar) + '<p class="hint">فاضي.</p>'; return; }
       var h3 = tbHead(book.en, book.ar) + '<ul class="chapters">';
       (book.chapters || []).forEach(function (c) {
-        var qn = (c.questions || []).length;
+        var qn = (c.questions || []).length, cn = (c.cards || []).length;
         h3 += '<li><a class="chap ready" href="#/textbooks/' + book.id + '/' + part.id + '/' + c.id + '">' +
           '<div class="body"><div class="nm">' + c.n + '. ' + esc(c.en) + '</div>' +
           '<div class="ar">' + esc(c.ar) + '</div></div>' +
-          (qn ? '<div class="meta"><span class="badge">' + qn + ' أسئلة</span></div>' : '') +
+          (qn || cn ? '<div class="meta"><span class="badge">' + (qn ? qn + ' أسئلة' : '') + (qn && cn ? ' · ' : '') + (cn ? cn + ' كروت' : '') + '</span></div>' : '') +
           '</a></li>';
       });
       app.innerHTML = h3 + '</ul>';
@@ -992,6 +992,15 @@
         '<ul>' + q.others.map(function (o) { return '<li>' + esc(o) + '</li>'; }).join('') + '</ul>' +
         '</div></details>';
     });
+    var cards = c.cards || [];
+    if (cards.length) {
+      out += '<h4 class="sh">كروت الشابتر</h4><div class="cards">';
+      cards.forEach(function (k, i) {
+        out += '<details class="ptext"><summary>كارت ' + (i + 1) + '. ' + esc(k.q) + '</summary>' +
+          '<div class="ptxt"><p>' + esc(k.a) + '</p></div></details>';
+      });
+      out += '</div>';
+    }
     app.innerHTML = out;
     if (plist) mountPlayers('textbooks', plist);
   }
