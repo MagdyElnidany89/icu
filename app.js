@@ -932,7 +932,7 @@
           '<div class="sub">' + (n === 1 ? 'شابتر واحد جاهز' : n === 2 ? 'شابترين جاهزين' : n === 3 ? 'تلات شباتر جاهزة' : n === 4 ? 'أربع شباتر جاهزة' : n === 5 ? 'خمس شباتر جاهزة' : n === 6 ? 'ست شباتر جاهزة' : n === 7 ? 'سبع شباتر جاهزة' : n === 8 ? 'تمن شباتر جاهزة' : n === 9 ? 'تسع شباتر جاهزة' : n === 10 ? 'عشر شباتر جاهزة' : n === 11 ? 'إحداشر شابتر جاهز' : n === 12 ? 'اتناشر شابتر جاهز' : n === 13 ? 'تلاتاشر شابتر جاهز' : n === 14 ? 'أربعتاشر شابتر جاهز' : n === 15 ? 'خمستاشر شابتر جاهز' : n + ' شابتر جاهز') + '</div></div>' +
           '<div class="meta"><span class="badge">جاهز</span></div></a></li>';
       });
-      app.innerHTML = html + '</ul>';
+      app.innerHTML = '<div class="tb">' + html + '</ul></div>';
       return;
     }
     var book = tbBook(p[1]);
@@ -945,7 +945,7 @@
           '<div class="body"><div class="nm">' + esc(pt.en) + '</div></div>' +
           '<div class="meta"><span class="badge">' + (pt.ready ? 'جاهز' : 'فاضي') + '</span></div></a></li>';
       });
-      app.innerHTML = h2 + '</ul>';
+      app.innerHTML = '<div class="tb">' + h2 + '</ul></div>';
       return;
     }
     var part = null;
@@ -963,7 +963,7 @@
           (qn || cn ? '<div class="meta"><span class="badge">' + (qn ? qn + ' أسئلة' : '') + (qn && cn ? ' · ' : '') + (cn ? cn + ' كروت' : '') + '</span></div>' : '') +
           '</a></li>';
       });
-      app.innerHTML = h3 + '</ul>';
+      app.innerHTML = '<div class="tb">' + h3 + '</ul></div>';
       return;
     }
     var c = tbChap(book, p[3]);
@@ -1001,7 +1001,7 @@
       });
       out += '</div>';
     }
-    app.innerHTML = out;
+    app.innerHTML = '<div class="tb">' + out + '</div>';
     if (plist) mountPlayers('textbooks', plist);
   }
 

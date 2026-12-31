@@ -369,3 +369,49 @@ h2.sec:first-child{margin-top:8px}
 .dlg.doc{background:var(--card); border-inline-start:3px solid var(--gold)}
 .pn{display:flex; gap:12px; margin:24px 0 6px}
 .pn .primary{flex:1; margin:0; text-align:center}
+
+/* ---- Text Books: AMC design system ---- */
+.tb{--bg:#0f2537;--bg2:#0b1c2a;--card:#17364d;--card2:#132c40;--line:#2a5673;--gold:#ffd24a;--txt:#f2f7fb;--muted:#9db6c8;
+  background:var(--bg);color:var(--txt);font-size:19px;line-height:1.7;border-radius:14px;padding:12px 14px 18px;margin:-4px -2px 0}
+.tb .chead{margin:6px 0 14px}
+.tb .chead h1{font-size:27px;font-weight:800;direction:ltr;text-align:left;margin:0;color:var(--txt)}
+.tb .chead .ar{display:block;font-size:17px;color:var(--muted);margin-top:4px;unicode-bidi:plaintext}
+.tb .chapters{list-style:none;margin:0;padding:0}
+.tb .chap{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card2);border:2px solid var(--line);border-radius:16px;padding:12px 14px;margin:0 0 10px;text-decoration:none;color:var(--txt)}
+.tb .chap .nm{font-size:17px;font-weight:800;unicode-bidi:plaintext}
+.tb .chap .ar{font-size:15px;color:var(--muted);unicode-bidi:plaintext}
+.tb .chap .sub{font-size:15px;color:var(--muted)}
+.tb .badge{background:var(--card2);border:2px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:800;color:var(--muted)}
+.tb .player{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:14px 16px;margin:0 0 16px;direction:ltr}
+.tb .player .phead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;direction:ltr}
+.tb .player .ptitle{font-size:20px;font-weight:800;direction:ltr;text-align:left}
+.tb .player .psub{font-size:15px;color:var(--muted);unicode-bidi:plaintext;text-align:left}
+.tb .player .pdur{font-size:15px;font-weight:800;color:var(--gold);direction:ltr}
+.tb .player .seek{padding:12px 0 4px}
+.tb .player .track{position:relative;height:8px;background:#0d2133;border-radius:999px}
+.tb .player .fill{position:absolute;left:0;top:0;bottom:0;background:var(--gold);border-radius:999px;width:0}
+.tb .player .knob{position:absolute;top:50%;left:0;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(255,210,74,.16)}
+.tb .player .times{display:flex;justify-content:space-between;font-size:15px;color:var(--muted);direction:ltr;font-variant-numeric:tabular-nums}
+.tb .player .controls{display:flex;justify-content:center;gap:10px;margin:10px 0 8px;direction:ltr}
+.tb .player .cbtn{background:var(--card2);border:2px solid var(--line);border-radius:16px;min-width:66px;padding:10px 8px;font-size:16px;font-weight:800;color:var(--txt);direction:ltr}
+.tb .player .cbtn.play{background:var(--gold);border-color:var(--gold);color:#12222e;min-width:80px;font-size:20px}
+.tb .player .speeds{display:flex;align-items:center;gap:8px;flex-wrap:wrap;direction:ltr}
+.tb .player .speeds .lbl{font-size:15px;color:var(--muted);direction:rtl}
+.tb .player .spd{background:var(--card2);border:2px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px;font-weight:800;color:var(--txt);direction:ltr}
+.tb .player .spd[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#12222e}
+.tb .ptxt.md{background:var(--card2);border:2px solid var(--line);border-radius:16px;padding:16px 18px;font-size:17px;line-height:1.85;letter-spacing:0}
+.tb .ptxt.md p{margin:0 0 16px;unicode-bidi:plaintext;text-align:left}
+.tb .ptxt.md .sh{font-size:19px;font-weight:800;color:var(--gold);margin:22px 0 10px;border-top:0;padding-top:0;unicode-bidi:plaintext}
+.tb .ptxt.md li{margin:8px 0;unicode-bidi:plaintext}
+.tb .ptxt.md ul{list-style:none;padding-inline-start:22px}
+.tb .ptxt.md ul li{position:relative}
+.tb .ptxt.md ul li::before{content:"•";color:var(--gold);position:absolute;inset-inline-start:-18px}
+.tb .ptxt.md .tm{color:#9FD3FF;font-weight:400;unicode-bidi:isolate}
+.tb .ptxt.md b,.tb .ptxt.md b.num{color:#9FD3FF;font-weight:400;unicode-bidi:isolate}
+.tb .ptxt.md b.num{color:#fff;font-weight:800}
+.tb .ptxt.md table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}
+.tb .ptxt.md th,.tb .ptxt.md td{border:1px solid var(--line);padding:8px;unicode-bidi:plaintext;text-align:left}
+.tb .ptxt.md th{color:var(--gold);font-weight:800}
+.tb details.ptext{background:var(--card);border:2px solid var(--line);border-radius:16px;margin:0 0 10px;padding:10px 14px}
+.tb details.ptext summary{font-weight:800;font-size:16px;unicode-bidi:plaintext;cursor:pointer}
+.tb details.ptext .ptxt{font-size:16px;line-height:1.8}
