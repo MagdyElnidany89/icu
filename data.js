@@ -2479,6 +2479,153 @@ window.APP_DATA.textbooks = {
           "a": "inhaled corticosteroids or bronchodilators، وantiviral أو antibiotic أو antifungal medications، وantihistamines، وleukotriene modifiers، وpulmonary rehabilitation، وsurgery or lung transplant في الحالات الشديدة."
         }
       ]
+    },
+{
+      "id": "ch3",
+      "n": 3,
+      "en": "Asthma",
+      "ar": "الربو",
+      "html": "<h4 class=\"sh\">تعريف الربو</h4>\n<p>الربو، الـ <b>asthma</b>، هو اضطراب التهابي مزمن في الشعب الهوائية بيتميز بتقييد تدفق الهواء العكسي، الـ <b>reversible airflow limitation</b>، وبيتظاهر بنوبات متكررة من الأعراض زي السعال والأزيز وضيق التنفس وضيق الصدر، وغالبا اللي بتحدث نتيجة محفزات مختلفة، ونسبته كبيرة في الأطفال.</p>\n<h4 class=\"sh\">الأعراض</h4>\n<ul><li><b>Wheezing</b>: صوت صفير أثناء التنفس، ويكون ملحوظا بشكل خاص عند الزفير.</li><li><b>Coughing</b>، وخصوصا بالليل أو في الصبح بدري.</li><li><b>Shortness of breath or rapid breathing</b>: ضيق في التنفس أو تنفس سريع.</li><li><b>Chest tightness or discomfort</b>: ضيق في الصدر أو عدم الراحة.</li></ul>\n<p>والأعراض بتزيد بسبب مسببات الحساسية أو المهيجات أو النشاط البدني أو التهابات الجهاز التنفسي، وبتزيد بعد منتصف الليل وفي الصبح بدري، وفي الحالات الشديدة بيقل أو يغيب صوت التنفس، مع تعرق شديد، وعدم القدرة على التنفس، واستخدام العضلات المساعدة في التنفس في الحالات الشديدة، خصوصا عضلات البطن، الـ <b>accessory respiratory muscles</b>.</p>\n<h4 class=\"sh\">أنواع الربو</h4>\n<ul><li><b>Allergic asthma</b>: بيتحفز بمسببات الحساسية زي حبوب اللقاح أو وبر الحيوانات.</li><li><b>Non-allergic asthma</b>: بيتحفز بعوامل زي التهابات الجهاز التنفسي أو ممارسة الرياضة أو الهواء البارد أو التوتر.</li><li><b>Occupational asthma</b>: بيحدث بسبب التعرض لعوامل محفزة في مكان العمل.</li><li><b>Exercise-induced bronchoconstriction</b>: الأعراض بتتحفز بالنشاط البدني.</li></ul>\n<h4 class=\"sh\">الأسباب والمحفزات</h4>\n<p>الأسباب الدقيقة للربو بتشمل عوامل وراثية وبيئية، والمحفزات الشائعة تشمل:</p>\n<ul><li><b>Allergens</b>: عثة الغبار والقطط والكلاب وغيرها.</li><li><b>Irritants</b>: زي الدخان والتلوث.</li><li>التهابات الجهاز التنفسي، والمجهود البدني، والهواء البارد، وبعض الأدوية.</li></ul>\n<h4 class=\"sh\">الـ pathophysiology</h4>\n<p>الربو بيتأثر بعوامل وراثية وبيئية مع بعض، والتفاعل بينهم بيتحدد بالـ <b>epigenetics</b>، والعوامل الوراثية بتشمل دراسات <b>pharmacogenetic</b> و<b>GWAS</b> والجينات المرشحة، والعوامل البيئية بتشمل مسببات الحساسية والتدخين والتعرض للحيوانات في الطفولة والعوامل النفسية والتعرض لأنواع معينة من البكتيريا والالتهابات.</p>\n<p>وميكانيزم تضييق الشعب الهوائية، الـ <b>airway narrowing</b>، بيشمل:</p>\n<ul><li><b>Edema</b> مع زيادة إفراز المخاط وإطلاق الوسائط الالتهابية.</li><li>زيادة كتلة العضلات الملساء، <b>increased smooth muscle mass</b>، عن طريق تضخم الخلايا الـ <b>cellular hypertrophy</b> وزيادة عددها <b>hyperplasia</b>، مع عوامل زي <b>TGF-β</b> و<b>VEGF</b> و<b>CTGF</b> و<b>IL-8</b> و<b>TNF-α</b>.</li><li>والـ <b>airway remodeling</b> بيشمل تلف الخلايا الطلائية، وترسيب بروتينات المصفوفة خارج الخلية <b>ECM proteins</b>، وسماكة الطبقة الطلائية، وزيادة حجم وعدد الأوعية الدموية، وفرط الاستجابة، الـ <b>hyperresponsiveness</b>.</li></ul>\n<h4 class=\"sh\">الفحوصات التشخيصية</h4>\n<ul><li><b>Spirometry</b>: بيقيس وظيفة الرئة لتقييم تقييد تدفق الهواء.</li><li><b>Peak flow measurement</b>: بيقيس معدلات التدفق الزفيري.</li><li><b>Skin allergy testing</b>: بيحدد مسببات الحساسية المحددة.</li><li><b>Chest X-ray or CT scan</b>: بيساعد في استبعاد أمراض تنفسية أخرى.</li><li><b>Pulse oximeter</b>.</li></ul>\n<h4 class=\"sh\">العلاج الدوائي</h4>\n<p>الـ <b>medical management</b> بيشمل موسعات الشعب الهوائية، والكورتيزون المستنشق، ومعدلات الـ <b>leukotriene</b>، والأدوية المناعية، وخطة عمل للربو، وتجنب مسببات الحساسية، والتطعيمات ضد الإنفلونزا والالتهاب الرئوي. والـ <b>SABA</b>، يعني <b>short acting beta agonist</b>، زي الـ <b>Ventolin</b>، بيستخدم لتوسيع الشعب بسرعة في النوبة.</p>\n<h4 class=\"sh\">تصنيف شدة الربو والخطة العلاجية</h4>\n<table><thead><tr><th>الدرجة</th><th>المعايير والخطوة</th></tr></thead><tbody><tr><td><b>Intermittent</b></td><td>أعراض أقل من أو تساوي مرتين في الأسبوع، ونهض بالليل أقل من أو تساوي مرتين في الشهر، واستخدام SABA أقل من أو يساوي مرتين في الأسبوع، ومفيش تعارض مع النشاط الطبيعي، ووظيفة الرئة طبيعية (FEV1 أو PEF أكبر من 80% من المتوقع وFEV1/FVC طبيعية)، والخطوة المقترحة: <b>Step 1</b>.</td></tr><tr><td><b>Mild persistent</b></td><td>أعراض أكتر من مرتين في الأسبوع لكن مش يوميا، ونهض بالليل 3-4 مرات في الشهر، واستخدام SABA أكتر من مرتين في الأسبوع لكن مش يوميا، وتعارض بسيط مع النشاط، ووظيفة الرئة (FEV1 أو PEF أكبر من 80% من المتوقع وFEV1/FVC طبيعية)، والخطوة: <b>Step 2</b>.</td></tr><tr><td><b>Moderate persistent</b></td><td>أعراض يومية، ونهض بالليل أكتر من مرة في الأسبوع لكن مش كل ليلة، واستخدام SABA يومي، وتعارض بسيط مع النشاط، ووظيفة الرئة (FEV1 أو PEF من 60 لـ 80% من المتوقع وFEV1/FVC أقل من الطبيعي بـ 5%)، والخطوة: <b>Step 3</b>.</td></tr><tr><td><b>Severe persistent</b></td><td>أعراض طول اليوم، ونهض بالليل 7 مرات في الأسبوع، واستخدام SABA عدة مرات في اليوم، وتعارض شديد مع النشاط، ووظيفة الرئة (FEV1 أو PEF أقل من 60% من المتوقع وFEV1/FVC أقل من الطبيعي بـ 5%)، والخطوة: <b>Step 4-6</b>.</td></tr></tbody></table>\n<p>والأدوية المستخدمة في الربو بتتقسم لمجموعات: <b>bronchodilators</b> وبيشمل <b>β2 agonists</b> (SABA وLABA) و<b>muscarinic antagonists</b>، و<b>methylxanthines</b>، و<b>anti-inflammatory agents</b> وبيشمل <b>corticosteroids</b> (ICS أو oral) و<b>leukotriene modifiers</b> (مثبطات الـ lipoxygenase ومحصرات المستقبلات) و<b>mast cell degranulation inhibitors</b> و<b>antibodies</b>، وكذلك <b>oxygen</b> للحالات اللي فيها نقص أكسجين.</p>",
+      "questions": [
+        {
+          "q": "إيه اللي بيميز الربو كتعريف؟",
+          "opts": [
+            "A. اضطراب التهابي مزمن في الشعب الهوائية مع reversible airflow limitation.",
+            "B. تليف دائم غير قابل للرجوع في نسيج الرئة.",
+            "C. التهاب رئوي حاد بميكروب واحد.",
+            "D. انسداد رئوي ثابت مش بيتحسن أبدا."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيعرّف الربو كاضطراب التهابي مزمن في الشعب الهوائية بيتميز بتقييد تدفق الهواء العكسي، reversible airflow limitation، وبيتظاهر بنوبات متكررة من السعال والأزيز وضيق التنفس وضيق الصدر.",
+          "others": [
+            "B — ده التليف الرئوي.",
+            "C — ده التهاب رئوي عدوى.",
+            "D — الربو عكسي بطبيعته."
+          ]
+        },
+        {
+          "q": "أنهي نوع ربو بيتحفز بالتهابات الجهاز التنفسي والرياضة والهواء البارد والتوتر؟",
+          "opts": [
+            "A. Allergic asthma.",
+            "B. Non-allergic asthma.",
+            "C. Occupational asthma.",
+            "D. Exercise-induced bronchoconstriction بس."
+          ],
+          "ans": "B",
+          "why": "الشابتر بيقول الـ non-allergic asthma بيتحفز بعوامل زي التهابات الجهاز التنفسي أو ممارسة الرياضة أو الهواء البارد أو التوتر، أما الـ allergic فبمسببات الحساسية زي حبوب اللقاح ووبر الحيوانات.",
+          "others": [
+            "A — ده بيتحفز بمسببات الحساسية.",
+            "C — ده مرتبط بمكان العمل.",
+            "D — ده نوع خاص بالنشاط البدني فقط."
+          ]
+        },
+        {
+          "q": "إيه الميكانيزم اللي بيزود كتلة العضلات الملساء في الربو؟",
+          "opts": [
+            "A. cellular hypertrophy وhyperplasia مع عوامل زي TGF-β وVEGF.",
+            "B. نقص عدد الخلايا العضلية.",
+            "C. تكوّن حصوات في الشعب.",
+            "D. انسداد بالمخاط بس."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيقول زيادة كتلة العضلات الملساء بتحصل عن طريق cellular hypertrophy وhyperplasia، مع عوامل زي TGF-β وVEGF وCTGF وIL-8 وTNF-α، وده جزء من الـ airway remodeling.",
+          "others": [
+            "B — العكس.",
+            "C — مش مذكور.",
+            "D — المخاط جزء من الـ edema لكن مش تفسير زيادة الكتلة العضلية."
+          ]
+        },
+        {
+          "q": "عيان عنده أعراض يومية، ونهض بالليل أكتر من مرة في الأسبوع، وFEV1 حوالي 70% من المتوقع. إيه التصنيف والخطوة؟",
+          "opts": [
+            "A. Intermittent، Step 1.",
+            "B. Mild persistent، Step 2.",
+            "C. Moderate persistent، Step 3.",
+            "D. Severe persistent، Step 4-6."
+          ],
+          "ans": "C",
+          "why": "الشابتر بيصنف الـ moderate persistent بأعراض يومية، ونهض بالليل أكتر من مرة في الأسبوع لكن مش كل ليلة، واستخدام SABA يومي، وتعارض بسيط مع النشاط، وFEV1 أو PEF من 60 لـ 80% من المتوقع، والخطوة المقترحة Step 3.",
+          "others": [
+            "A — الأعراض اليومية مش intermittent.",
+            "B — الـ mild مش يومي.",
+            "D — الـ severe أعراضه طول اليوم وFEV1 أقل من 60%."
+          ]
+        },
+        {
+          "q": "إيه الفرق بين الـ SABA والـ LABA زي ما الشابتر بيعرضهم؟",
+          "opts": [
+            "A. الاتنين من β2 agonists، والـ SABA قصير المفعول ويستخدم لتوسيع سريع في النوبة زي Ventolin، والـ LABA طويل المفعول.",
+            "B. الـ SABA للالتهاب والـ LABA للعدوى.",
+            "C. الـ LABA بيستخدم في النوبة الحادة بدل الـ SABA.",
+            "D. الاتنين مضادات هيستامين."
+          ],
+          "ans": "A",
+          "why": "الشابتر بيحط β2 agonists في مجموعتين SABA وLABA تحت الـ bronchodilators، والـ SABA هو short acting beta agonist زي Ventolin وبيستخدم لتوسيع الشعب بسرعة في النوبة.",
+          "others": [
+            "B — مش ده الفرق.",
+            "C — العكس في الاستخدام الحاد.",
+            "D — دول موسعات شعب مش مضادات هيستامين."
+          ]
+        },
+        {
+          "q": "أنهي فحص من دول بيستخدم لتحديد مسببات الحساسية المحددة؟",
+          "opts": [
+            "A. Spirometry.",
+            "B. Skin allergy testing.",
+            "C. Pulse oximeter.",
+            "D. Chest X-ray."
+          ],
+          "ans": "B",
+          "why": "الشابتر بيقول الـ skin allergy testing بيحدد مسببات الحساسية المحددة، أما الـ spirometry فبيقيس وظيفة الرئة، والـ peak flow بيقيس معدلات التدفق الزفيري، والـ chest X-ray أو CT بيساعدوا في استبعاد أمراض تنفسية أخرى.",
+          "others": [
+            "A — لوظيفة الرئة.",
+            "C — لقياس الأكسجين.",
+            "D — لاستبعاد أمراض أخرى."
+          ]
+        }
+      ],
+      "cards": [
+        {
+          "q": "تعريف الربو؟",
+          "a": "اضطراب التهابي مزمن في الشعب الهوائية بيتميز بـ reversible airflow limitation، وبيتظاهر بنوبات متكررة من السعال والأزيز وضيق التنفس وضيق الصدر نتيجة محفزات مختلفة."
+        },
+        {
+          "q": "أعراض الربو الأساسية؟",
+          "a": "Wheezing ملحوظ عند الزفير، وcoughing خصوصا بالليل والصبح بدري، وshortness of breath or rapid breathing، وchest tightness or discomfort."
+        },
+        {
+          "q": "علامات الحالة الشديدة في الربو؟",
+          "a": "غياب أو نقص صوت التنفس، وتعرق شديد، وعدم القدرة على التنفس، واستخدام accessory respiratory muscles خصوصا عضلات البطن."
+        },
+        {
+          "q": "أنواع الربو الأربعة؟",
+          "a": "Allergic (حبوب اللقاح ووبر الحيوانات)، وNon-allergic (التهابات تنفسية ورياضة وهواء بارد وتوتر)، وOccupational (عوامل مكان العمل)، وExercise-induced bronchoconstriction."
+        },
+        {
+          "q": "المحفزات الشائعة للربو؟",
+          "a": "Allergens زي عثة الغبار والقطط والكلاب، وIrritants زي الدخان والتلوث، والتهابات الجهاز التنفسي والمجهود البدني والهواء البارد وبعض الأدوية."
+        },
+        {
+          "q": "مكونات تضييق الشعب الهوائية في الربو؟",
+          "a": "Edema مع زيادة إفراز المخاط وإطلاق الوسائط الالتهابية، وزيادة كتلة العضلات الملساء بالـ hypertrophy وhyperplasia مع TGF-β وVEGF وCTGF وIL-8 وTNF-α."
+        },
+        {
+          "q": "الـ airway remodeling بيشمل إيه؟",
+          "a": "تلف الخلايا الطلائية، وترسيب ECM proteins، وسماكة الطبقة الطلائية، وزيادة حجم وعدد الأوعية، وhyperresponsiveness."
+        },
+        {
+          "q": "الفحوصات التشخيصية في الربو؟",
+          "a": "Spirometry، وPeak flow measurement، وSkin allergy testing، وChest X-ray or CT scan، وPulse oximeter."
+        },
+        {
+          "q": "تصنيف شدة الربو والخطوة المقابلة؟",
+          "a": "Intermittent Step 1، وMild persistent Step 2، وModerate persistent Step 3، وSevere persistent Steps 4-6، وكل درجة ليها معاييرها في الأعراض والنهض الليلي واستخدام SABA ووظيفة الرئة."
+        },
+        {
+          "q": "مجموعات أدوية الربو؟",
+          "a": "Bronchodilators (β2 agonists زي SABA وLABA، وmuscarinic antagonists)، وmethylxanthines، وanti-inflammatory agents (corticosteroids ICS أو oral، وleukotriene modifiers، وmast cell degranulation inhibitors، وantibodies)، وoxygen."
+        }
+      ]
     }
    ]
   },
