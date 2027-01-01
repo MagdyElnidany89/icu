@@ -10039,6 +10039,121 @@ window.APP_DATA.textbooks = {
         "a": "لأن left ventricle فيه كهرباء أكتر من right ventricle."
       }
     ]
+  },
+  {
+    "id": "ch6",
+    "n": 6,
+    "en": "Bundle branch blocks and enlargement",
+    "ar": "حصار الفروع وتضخيم البطينين",
+    "html": "<h4 class=\"sh\">ودنين الأرنب</h4>\n<p>أشهر شكل في الـ <span class=\"tm\">ECG</span> هو الودنين: موجة موجبة، وبعدها سالبة، وبعدها موجبة تانية، يعني <span class=\"tm\">RSR'</span>. وده مش شكل طبيعي، ده معناه إن فيه فرع من الفروع مقفول.</p>\n<ul><li>لو الودنين ظهروا في <span class=\"tm\">V1</span>، يبقى حصار الفرع الأيمن <span class=\"tm\">right bundle branch block</span>.</li><li>ولو ملقتهمش في <span class=\"tm\">V1</span>، تروح على <span class=\"tm\">V6</span>: لو لقيت ودنين هناك، يبقى حصار الفرع الشمال <span class=\"tm\">left bundle branch block</span>.</li><li>ولو ملقتهمش في الاتنين، ترجع تاني لـ <span class=\"tm\">V1</span> وتقرا الشكل العادي <span class=\"tm\">rS</span>.</li></ul>\n<h4 class=\"sh\">ليه الودنين بيظهروا</h4>\n<p>الفكرة إن الفرع لما بيتقفل، البطين اللي بياخد كهربته من الفرع ده بيتأخر. فالجزء اللي بيشتغل في ميعاده بيكتب موجة، والجزء المتأخر بيكتب موجة تانية بعده، فبيبقى عندك قمتين بدل قمة واحدة.</p>\n<h4 class=\"sh\">حصار الفرع الأيمن</h4>\n<ul><li>الـ <span class=\"tm\">right bundle branch</span> مقفول، فالـ <span class=\"tm\">septum</span> بيتفعل من الشمال لليمين، والـ <span class=\"tm\">V1</span> بيقراها موجبة، يعني <span class=\"tm\">r</span>.</li><li>وبعدها الكهرباء تروح للـ <span class=\"tm\">left ventricle</span>، وهي ماشية بعيد عن الـ <span class=\"tm\">V1</span>، فبيقراها سالبة، يعني <span class=\"tm\">S</span>.</li><li>وبعدها الـ <span class=\"tm\">right ventricle</span> بيتفعل متأخر، والكهرباء بتمشي في حيطته ناحية الـ <span class=\"tm\">V1</span>، فبيقراها موجبة تاني، يعني <span class=\"tm\">R'</span>.</li><li>فالشكل النهائي في <span class=\"tm\">V1</span> هو <span class=\"tm\">RSR'</span>.</li></ul>\n<h4 class=\"sh\">حصار الفرع الشمال</h4>\n<p>هنا الـ <span class=\"tm\">left bundle branch</span> هو المقفول، فالـ <span class=\"tm\">right bundle branch</span> هو اللي بيفعّل الـ <span class=\"tm\">septum</span>، والكهرباء بتبقى ماشية من اليمين للشمال. فالودنين بيتنقلوا للـ <span class=\"tm\">V6</span>، والـ <span class=\"tm\">V6</span> بيبقى فيه موجة <span class=\"tm\">R</span> عريضة ومشرشرة، والـ <span class=\"tm\">V1</span> بيبقى صورة سالبة عريضة.</p>\n<h4 class=\"sh\">تضخيم البطين الأيمن</h4>\n<p>في <span class=\"tm\">V1</span>، الـ <span class=\"tm\">R</span> بتمثل الـ <span class=\"tm\">septum</span> والـ <span class=\"tm\">right ventricle</span>، والـ <span class=\"tm\">S</span> بتمثل الـ <span class=\"tm\">left ventricle</span>. فلو الـ <span class=\"tm\">right ventricle</span> اتضخم، الـ <span class=\"tm\">R</span> بتطول، ولو بقت أكبر من الـ <span class=\"tm\">S</span> أو ساوتها، يبقى ده تضخم البطين الأيمن <span class=\"tm\">right ventricular enlargement</span>.</p>\n<ul><li>وفي <span class=\"tm\">V6</span> العكس: لو لقيت <span class=\"tm\">S</span> كبيرة، يبقى <span class=\"tm\">right ventricular enlargement</span>.</li><li>ولو لقيت <span class=\"tm\">R</span> كبيرة في <span class=\"tm\">V6</span>، يبقى تضخم البطين الشمال <span class=\"tm\">left ventricular enlargement</span>.</li><li>ولو لقيت <span class=\"tm\">R</span> كبيرة في <span class=\"tm\">V1</span> و<span class=\"tm\">Q</span> عميقة في <span class=\"tm\">V6</span>، يبقى تضخم الحاجز <span class=\"tm\">septal hypertrophy</span>.</li></ul>\n<p>والقاعدة اللي تمشي بيها: كل حرف في الـ <span class=\"tm\">QRS</span> بيقولك حاجة عن جزء من القلب، والجزء اللي بيكبر بيكبّر حرفه.</p>",
+    "questions": [
+      {
+        "q": "RSR' في V1 معناه إيه؟",
+        "opts": [
+          "A. حصار الفرع الأيمن (right bundle branch block).",
+          "B. حصار الفرع الشمال.",
+          "C. تضخيم البطين الشمال.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: ودنين أرنب RSR' في V1 يبقى right bundle branch block، ولو ملقتهمش في V1 تروح على V6.",
+        "others": [
+          "B — ده ودنين في V6.",
+          "C — ده R كبيرة في V6.",
+          "D — الطبيعي rS."
+        ]
+      },
+      {
+        "q": "ليه الودنين بيظهروا في الحصار؟",
+        "opts": [
+          "A. لأن البطين اللي بياخد كهربته من الفرع المقفول بيتفعل متأخر ويكتب موجة تانية.",
+          "B. لأن الأذين بيتضخم.",
+          "C. لأن الـ PR بيطول.",
+          "D. لأن الـ electrode مش متوصل."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الفرع المقفول بيأخر بطين، فالجزء المتأخر بيكتب موجة ورا الموجة الأولى.",
+        "others": [
+          "B — الأذين شغله في P.",
+          "C — الـ PR موضوع تاني.",
+          "D — مش علاقة بالقراءة."
+        ]
+      },
+      {
+        "q": "في حصار الفرع الأيمن، الـ R' بتيجي من إيه؟",
+        "opts": [
+          "A. من تفعيل الـ right ventricle المتأخر.",
+          "B. من الـ left ventricle.",
+          "C. من الـ left atrium.",
+          "D. من الـ AV node."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الكهرباء بتمشي في حيطة الـ right ventricle ناحية V1 بعد ما الـ left ventricle خلص، فبتقراها موجبة تاني.",
+        "others": [
+          "B — الـ left ventricle بيعمل الـ S.",
+          "C — الأذين مش في الـ QRS.",
+          "D — العقدة مش بتعمل موجة على الشريط."
+        ]
+      },
+      {
+        "q": "الـ R في V1 أكبر من الـ S أو مساوية لها يعني إيه؟",
+        "opts": [
+          "A. تضخيم البطين الأيمن (right ventricular enlargement).",
+          "B. تضخيم البطين الشمال.",
+          "C. حصار الفرع الشمال.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في V1 لو R أكبر من أو تساوي S يبقى right ventricular enlargement.",
+        "others": [
+          "B — ده R كبيرة في V6.",
+          "C — ده ودنين في V6.",
+          "D — الطبيعي S أكبر من r."
+        ]
+      },
+      {
+        "q": "R كبيرة في V1 مع Q عميقة في V6 تعني إيه؟",
+        "opts": [
+          "A. تضخيم الحاجز (septal hypertrophy).",
+          "B. حصار الفرع الأيمن.",
+          "C. تضخيم البطين الأيمن.",
+          "D. حصار درجة أولى."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو عندك septal hypertrophy، في V1 بيبان في الـ R، وفي V6 بيبان في الـ Q.",
+        "others": [
+          "B — الحصار بيدّي RSR'.",
+          "C — ده R أكبر من S في V1.",
+          "D — الـ PR موضوع تاني."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "ودنين في V1؟",
+        "a": "Right bundle branch block (RSR')."
+      },
+      {
+        "q": "ودنين في V6؟",
+        "a": "Left bundle branch block، مع R عريضة ومشرشرة في V6 وصورة سالبة عريضة في V1."
+      },
+      {
+        "q": "ليه الودنين بيظهروا؟",
+        "a": "الفرع المقفول بيأخر بطين، فالجزء المتأخر بيكتب موجة تانية بعد الأولى."
+      },
+      {
+        "q": "في RBBB، الـ R' من إيه؟",
+        "a": "من تفعيل right ventricle المتأخر والكهرباء ماشية في حيطته ناحية V1."
+      },
+      {
+        "q": "R أكبر من أو يساوي S في V1؟",
+        "a": "Right ventricular enlargement."
+      },
+      {
+        "q": "R كبيرة في V1 وQ عميقة في V6؟",
+        "a": "Septal hypertrophy."
+      }
+    ]
   }
 ]
   }
