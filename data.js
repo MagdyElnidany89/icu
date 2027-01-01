@@ -11720,7 +11720,13 @@ window.APP_DATA.textbooks = {
         "q": "مجموعة مضاد الستافيل؟",
         "a": "Naficillin وOxacillin وDicloxacillin، وتسمى Penicillinase resistant، شغالة على S. aureus وS. epidermidis، وما تنفعش مع MRSA/MRSE."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch8.mp3",
+      "dur": "4:38",
+      "title": "8. Penicillin",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch9",
@@ -11835,7 +11841,13 @@ window.APP_DATA.textbooks = {
         "q": "تركيبات واسع المدى؟",
         "a": "Ticarcillin + clavulanic acid، وPiperacillin + tazobactam، وبكده تغطي موجب وسالب الجرام."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch9.mp3",
+      "dur": "2:47",
+      "title": "9. Extended-spectrum penicillins and beta-lactamase inhibitors",
+      "desc": "الفصل كامل بالصوت"
+    }
   }
 ]
     }]
