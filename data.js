@@ -9644,7 +9644,13 @@ window.APP_DATA.textbooks = {
         "q": "حساب المعدل؟",
         "a": "منتظم: 300 ÷ عدد المربعات الكبيرة بين ضربتين (2 مربع = 150، 3 = 100). وغير منتظم أو كسور: 1500 ÷ عدد المربعات الصغيرة."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch1.mp3",
+      "dur": "2:14",
+      "title": "1. The paper and how to read it",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch2",
@@ -9759,7 +9765,13 @@ window.APP_DATA.textbooks = {
         "q": "right axis deviation معناها؟",
         "a": "في الغالب تضخم البطين الأيمن (right ventricular enlargement)."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch2.mp3",
+      "dur": "1:54",
+      "title": "2. Irregular rate and the axis",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch3",
@@ -9874,7 +9886,13 @@ window.APP_DATA.textbooks = {
         "q": "P غايبة + منتظم؟",
         "a": "بص على QRS: عريض (أكتر من 3 مربعات صغيرة) = VT أو VF. ضيق = SVT أو نظم عقدي، والتفريق بالمعدل."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch3.mp3",
+      "dur": "1:52",
+      "title": "3. The P wave and the rhythm",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch4",
@@ -9989,7 +10007,13 @@ window.APP_DATA.textbooks = {
         "q": "Sawtooth وnodal rhythm؟",
         "a": "Sawtooth = atrial flutter. النظم العقدي معدله بطيء، وده بيفرق بينه وبين التسارع فوق البطيني."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch4.mp3",
+      "dur": "1:58",
+      "title": "4. The PR interval and blocks",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch5",
@@ -10104,7 +10128,13 @@ window.APP_DATA.textbooks = {
         "q": "ليه الـ V1 سالبة؟",
         "a": "لأن left ventricle فيه كهرباء أكتر من right ventricle."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch5.mp3",
+      "dur": "2:32",
+      "title": "5. The QRS letters and the electrodes",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch6",
@@ -10219,7 +10249,13 @@ window.APP_DATA.textbooks = {
         "q": "R كبيرة في V1 وQ عميقة في V6؟",
         "a": "Septal hypertrophy."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch6.mp3",
+      "dur": "2:32",
+      "title": "6. Bundle branch blocks and enlargement",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch7",
@@ -10334,7 +10370,13 @@ window.APP_DATA.textbooks = {
         "q": "wide QRS أكتر من 3 مربعات صغيرة؟",
         "a": "Ventricular tachycardia أو ventricular fibrillation."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch7.mp3",
+      "dur": "2:32",
+      "title": "7. Pathological Q and the lead map",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch8",
@@ -10449,7 +10491,13 @@ window.APP_DATA.textbooks = {
         "q": "موجة T مع تغييرات الـ ST؟",
         "a": "مع ST elevation: hyperacute T. ومع ST depression: T wave inversion."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch8.mp3",
+      "dur": "2:46",
+      "title": "8. ST elevation and ST depression",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch9",
@@ -10564,7 +10612,13 @@ window.APP_DATA.textbooks = {
         "q": "بطء + QRS ضيق + P كتير؟",
         "a": "Mobitz two أو atrial flutter، والفرق بالمعدل."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch9.mp3",
+      "dur": "2:28",
+      "title": "9. The fast strip and the slow strip",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch10",
@@ -10679,7 +10733,13 @@ window.APP_DATA.textbooks = {
         "q": "ST elevation وST depression؟",
         "a": "ارتفاع في كل الـ leads = pericarditis، وفي بعضها = MI أو Prinzmetal. انخفاض في كلها = digitalis، وفي بعضها = angina بعد استبعاد التضخيم والحصار."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/ecg-ch10.mp3",
+      "dur": "3:10",
+      "title": "10. The reading ladder from start to finish",
+      "desc": "الفصل كامل بالصوت"
+    }
   }
 ]
   },
