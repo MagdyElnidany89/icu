@@ -6532,7 +6532,13 @@ window.APP_DATA.textbooks = {
         "q": "أنماط BLUE؟",
         "a": "A+DVT جلطة رئوية، A+لا انزلاق+نقطة رئة استرواح، A+PLAPS التهاب رئوي، A لوحده COPD/ربو، B وذمة رئوية، A/B أو C التهاب رئوي."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch7.mp3",
+      "dur": "5:15",
+      "title": "7. Chest imaging & lung ultrasound",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch8",
@@ -6711,7 +6717,13 @@ window.APP_DATA.textbooks = {
         "q": "خطوات الفك؟",
         "a": "صاحي وكحة فعالة وبلع متقيّم، تفريغ كاف، تصغير أو بدون كاف، غطاء 24-48 ساعة، إزالة وتغطية ومراقبة 24 ساعة، وتغيير الأنبوبة بعد 7-10 أيام."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch8.mp3",
+      "dur": "3:37",
+      "title": "8. Tracheostomy",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch9",
@@ -6890,7 +6902,13 @@ window.APP_DATA.textbooks = {
         "q": "ABCDEF؟",
         "a": "Assess pain، SAT+SBT، Choice of sedation، Delirium، Early mobility، Family engagement."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch9.mp3",
+      "dur": "4:21",
+      "title": "9. Sedation, analgesia & delirium",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch10",
@@ -7069,7 +7087,13 @@ window.APP_DATA.textbooks = {
         "q": "فجوة البول؟",
         "a": "UNa + UK − UCl: سالبة فقد هضمي، موجبة فقد كلوي. والقلوية: كلوريد بول أقل من 20 تستجيب للملح، وأكتر من 20 زيادة قشرانيات أو مدر مستمر."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch10.mp3",
+      "dur": "4:08",
+      "title": "10. ABG in 6 steps",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch11",
@@ -7248,7 +7272,13 @@ window.APP_DATA.textbooks = {
         "q": "متلازمة إعادة التغذية؟",
         "a": "ثيامين 100 مجم قبل التغذية و5-7 أيام، بداية 10-20 سعرة/كجم/يوم، تقدم على 3-5 أيام، وفحص PO4/K/Mg كل 12 ساعة لـ 3 أيام."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch11.mp3",
+      "dur": "9:00",
+      "title": "11. Electrolytes",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch12",
@@ -7427,7 +7457,13 @@ window.APP_DATA.textbooks = {
         "q": "الصيانة اليومية؟",
         "a": "25-30 مل/كجم/يوم ماء، صوديوم 1 ملليمول/كجم، بوتاسيوم 1 ملليمول/كجم، جلوكوز 50-100 جم، مع حساب fluid creep وتجنب النشا."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch12.mp3",
+      "dur": "5:47",
+      "title": "12. Nephrology: AKI & RRT",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch13",
@@ -7695,7 +7731,13 @@ window.APP_DATA.textbooks = {
         "q": "عدوى داخل البطن بعد ضبط المصدر؟",
         "a": "حوالي 4 أيام مضادات حيوية كفاية حسب STOP-IT."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch14.mp3",
+      "dur": "5:28",
+      "title": "14. Infectious diseases in ICU",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch15",
@@ -7818,7 +7860,13 @@ window.APP_DATA.textbooks = {
         "q": "كورسات قصيرة؟",
         "a": "CAP 5 أيام، VAP 7، بكتيريميا سالب جرام غير معقدة 7، عدوى بطن 4 بعد ضبط المصدر، التهاب كلوي حويضي 7."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch15.mp3",
+      "dur": "9:10",
+      "title": "15. Antibiotics: doses, PK/PD, resistant organisms",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch16",
@@ -7949,7 +7997,13 @@ window.APP_DATA.textbooks = {
         "q": "ICH: خفض الضغط وعكس مضادات التجلط؟",
         "a": "انقباضي 150-220 يعني خفض لحوالي 140 (مش أقل من 110) خلال ساعة. وارفارين: PCC رباعي + فيتامين ك 10 مجم. دابيغاتران: إيداروسيزوماب 5 جم. Xa: أنديكسانيت أو PCC 50 وحدة/كجم."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/hyr-ch16.mp3",
+      "dur": "9:38",
+      "title": "16. Neuro ICU",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch17",
