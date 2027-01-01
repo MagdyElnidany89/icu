@@ -10154,6 +10154,121 @@ window.APP_DATA.textbooks = {
         "a": "Septal hypertrophy."
       }
     ]
+  },
+  {
+    "id": "ch7",
+    "n": 7,
+    "en": "Pathological Q and the lead map",
+    "ar": "الـ pathological Q وخريطة الـ leads",
+    "html": "<h4 class=\"sh\">سلم القراءة اللي وصلنا له</h4>\n<ul><li>لو لقيت في <span class=\"tm\">V1</span> ودنين أرنب <span class=\"tm\">RSR'</span>، يبقى حصار الفرع الأيمن <span class=\"tm\">right bundle branch block</span>.</li><li>ولو لقيت الودنين في <span class=\"tm\">V6</span>، يبقى حصار الفرع الشمال <span class=\"tm\">left bundle branch block</span>.</li><li>ولو لقيت في <span class=\"tm\">V1</span> الـ <span class=\"tm\">R</span> أكبر من أو مساوية للـ <span class=\"tm\">S</span>، يبقى تضخيم البطين الأيمن <span class=\"tm\">right ventricular enlargement</span>.</li><li>ولو لقيت في <span class=\"tm\">V6</span> الـ <span class=\"tm\">R</span> أكبر من 5 مربعات كبيرة، يبقى تضخيم البطين الشمال <span class=\"tm\">left ventricular enlargement</span>.</li></ul>\n<h4 class=\"sh\">الـ <span class=\"tm\">pathological Q</span></h4>\n<p>ولو ملقيتش ودنين ولا تضخيم، تدور على حاجة اسمها <span class=\"tm\">pathological Q</span> في كل الـ <span class=\"tm\">leads</span>. والـ <span class=\"tm\">pathological Q</span> ليها تعريفين، وأي واحد فيهم يكفي.</p>\n<ul><li>التعريف الأول: لو الـ <span class=\"tm\">Q</span> هي الـ <span class=\"tm\">QRS</span> كله، يعني الـ <span class=\"tm\">complex</span> كله عبارة عن <span class=\"tm\">Q</span>.</li><li>التعريف التاني: لو عمق الـ <span class=\"tm\">Q</span> أكبر من ثلث الـ <span class=\"tm\">R</span> اللي بعدها.</li></ul>\n<p>ولو لقيت <span class=\"tm\">pathological Q</span>، يبقى عندك احتشاء قديم <span class=\"tm\">old myocardial infarction</span>.</p>\n<h4 class=\"sh\">الـ <span class=\"tm\">pathological Q</span> بتقولك المكان</h4>\n<div class=\"tw\"><table><thead><tr><th>الـ <span class=\"tm\">leads</span></th><th>المعنى</th></tr></thead><tbody><tr><td><b><span class=\"tm\">II</span> و<span class=\"tm\">III</span> و<span class=\"tm\">aVF</span></b></td><td>احتشاء سفلي قديم <span class=\"tm\">old inferior MI</span></td></tr><tr><td><b><span class=\"tm\">V1</span> و<span class=\"tm\">V2</span> و<span class=\"tm\">V3</span> و<span class=\"tm\">V4</span></b></td><td>احتشاء أمامي قديم <span class=\"tm\">old anterior MI</span></td></tr><tr><td><b><span class=\"tm\">V5</span> و<span class=\"tm\">V6</span></b></td><td>احتشاء جانبي قديم <span class=\"tm\">old lateral MI</span></td></tr><tr><td><b><span class=\"tm\">aVL</span></b></td><td>جانبي عالي <span class=\"tm\">high lateral</span></td></tr></tbody></table></div>\n<h4 class=\"sh\">خريطة الـ <span class=\"tm\">leads</span> على حيطان القلب</h4>\n<p>الـ <span class=\"tm\">topographism</span> معناها إنك تعرف كل مجموعة <span class=\"tm\">leads</span> بتمثل حيطة إيه في القلب، وده اللي بيخليك تحدد الاحتشاء فين بالظبط.</p>\n<div class=\"tw\"><table><thead><tr><th>الـ <span class=\"tm\">leads</span></th><th>الحيطة</th></tr></thead><tbody><tr><td><b><span class=\"tm\">II</span> - <span class=\"tm\">III</span> - <span class=\"tm\">aVF</span></b></td><td><span class=\"tm\">inferior</span></td></tr><tr><td><b><span class=\"tm\">I</span> - <span class=\"tm\">aVL</span></b></td><td><span class=\"tm\">high lateral wall</span></td></tr><tr><td><b><span class=\"tm\">V1</span> - <span class=\"tm\">V2</span></b></td><td>الحاجز <span class=\"tm\">septal</span></td></tr><tr><td><b><span class=\"tm\">V3</span> - <span class=\"tm\">V4</span></b></td><td><span class=\"tm\">strict anterior</span></td></tr><tr><td><b><span class=\"tm\">V5</span> - <span class=\"tm\">V6</span></b></td><td><span class=\"tm\">low lateral</span></td></tr><tr><td><b><span class=\"tm\">V1</span> - <span class=\"tm\">V3R</span> - <span class=\"tm\">V6R</span></b></td><td>الحيطة الحرة للبطين الأيمن <span class=\"tm\">RV free wall</span></td></tr><tr><td><b><span class=\"tm\">Louis leads</span></b></td><td>نشاط الأذين <span class=\"tm\">atrial activity</span></td></tr></tbody></table></div>\n<p>وملحوظة مهمة: كهرباء الحيط الخلفي <span class=\"tm\">posterior wall</span> بتتسجل في الـ <span class=\"tm\">leads</span> الأمامية كصورة معكوسة <span class=\"tm\">mirror image</span>، لأن الـ <span class=\"tm\">posterior leads</span> صعب تتسجل عمليا.</p>\n<h4 class=\"sh\">الـ <span class=\"tm\">wide QRS</span></h4>\n<p>ولو ملقيتش <span class=\"tm\">pathological Q</span>، تبص على عرض الـ <span class=\"tm\">QRS</span>. لو العرض أكتر من 3 مربعات صغيرة، يبقى عندك <span class=\"tm\">wide QRS</span>، وده معناه إما تسارع بطيني <span class=\"tm\">ventricular tachycardia</span>، وإما رجفان بطيني <span class=\"tm\">ventricular fibrillation</span>.</p>",
+    "questions": [
+      {
+        "q": "تعريف الـ pathological Q إيه؟",
+        "opts": [
+          "A. عمقها أكبر من ثلث الـ R اللي بعدها، أو إن الـ QRS كله يبقى Q.",
+          "B. أي موجة Q صغيرة في أي lead.",
+          "C. Q أعرض من 5 مربعات كبيرة.",
+          "D. Q في V6 بس."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: ليها تعريفين، إن الـ QRS كله عبارة عن Q، أو إن عمق الـ Q أكبر من ثلث الـ R اللي بعدها.",
+        "others": [
+          "B — الـ Q الطبيعية مسموحة في leads معينة.",
+          "C — العرض ده بيتكلم عن wide QRS.",
+          "D — مفيش علاقة بـ V6 لوحده."
+        ]
+      },
+      {
+        "q": "pathological Q في II وIII وaVF معناها إيه؟",
+        "opts": [
+          "A. احتشاء سفلي قديم (old inferior MI).",
+          "B. احتشاء أمامي قديم.",
+          "C. احتشاء جانبي قديم.",
+          "D. تضخيم البطين الأيمن."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: pathological Q في II وتلاتة وaVF يبقى old inferior MI، لأن التلاتة دول بيمثلوا الـ inferior wall.",
+        "others": [
+          "B — ده في V1 لـ V4.",
+          "C — ده في V5 وV6.",
+          "D — ده R أكبر من S في V1."
+        ]
+      },
+      {
+        "q": "pathological Q في V5 وV6 معناها إيه؟",
+        "opts": [
+          "A. احتشاء جانبي قديم (old lateral MI).",
+          "B. احتشاء سفلي قديم.",
+          "C. احتشاء أمامي قديم.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو لقيت pathological Q في V5 وV6 يبقى old lateral MI.",
+        "others": [
+          "B — ده II وIII وaVF.",
+          "C — ده V1 لـ V4.",
+          "D — الـ pathological Q مش طبيعية."
+        ]
+      },
+      {
+        "q": "الـ leads اللي بتمثل الـ inferior wall هي إيه؟",
+        "opts": [
+          "A. II وIII وaVF.",
+          "B. I وaVL.",
+          "C. V1 وV2.",
+          "D. V5 وV6."
+        ],
+        "ans": "A",
+        "why": "المحاضرة في خريطة الـ leads: II وتلاتة وaVF للـ inferior، وI وaVL للـ high lateral.",
+        "others": [
+          "B — دول high lateral.",
+          "C — دول septal.",
+          "D — دول low lateral."
+        ]
+      },
+      {
+        "q": "عرض الـ QRS أكبر من 3 مربعات صغيرة معناه إيه؟",
+        "opts": [
+          "A. wide QRS، يعني تسارع بطيني أو رجفان بطيني.",
+          "B. wide QRS، يعني حصار درجة أولى.",
+          "C. طبيعي.",
+          "D. atrial flutter."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو العرض أكتر من 3 مربعات صغيرة يبقى wide QRS، وإما ventricular tachycardia وإما ventricular fibrillation.",
+        "others": [
+          "B — الدرجة الأولى في الـ PR.",
+          "C — الطبيعي أقل من 3.",
+          "D — الرفرفة شكلها sawtooth في P."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "pathological Q: التعريفين؟",
+        "a": "إما الـ QRS كله Q، وإما عمق الـ Q أكبر من ثلث الـ R اللي بعدها."
+      },
+      {
+        "q": "pathological Q في II وIII وaVF؟",
+        "a": "Old inferior MI."
+      },
+      {
+        "q": "pathological Q في V1 لـ V4؟",
+        "a": "Old anterior MI."
+      },
+      {
+        "q": "pathological Q في V5 وV6؟",
+        "a": "Old lateral MI."
+      },
+      {
+        "q": "خريطة الـ leads للحيطان؟",
+        "a": "II-III-aVF inferior، I-aVL high lateral، V1-V2 septal، V3-V4 strict anterior، V5-V6 low lateral، V1-V3R-V6R RV free wall."
+      },
+      {
+        "q": "wide QRS أكتر من 3 مربعات صغيرة؟",
+        "a": "Ventricular tachycardia أو ventricular fibrillation."
+      }
+    ]
   }
 ]
   }
