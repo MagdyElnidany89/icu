@@ -9743,6 +9743,121 @@ window.APP_DATA.textbooks = {
         "a": "بص على QRS: عريض (أكتر من 3 مربعات صغيرة) = VT أو VF. ضيق = SVT أو نظم عقدي، والتفريق بالمعدل."
       }
     ]
+  },
+  {
+    "id": "ch4",
+    "n": 4,
+    "en": "The PR interval and blocks",
+    "ar": "الـ PR والحصار",
+    "html": "<h4 class=\"sh\">شكل موجات <span class=\"tm\">P</span> الغريبة</h4>\n<ul><li>لو شكل الموجات زي سن المنشار <span class=\"tm\">sawtooth appearance</span>، فده رفرفة أذينية <span class=\"tm\">atrial flutter</span>.</li><li>ونظم عقدي <span class=\"tm\">nodal rhythm</span> معدله بطيء، وده اللي بيفرق بينه وبين التسارع فوق البطيني.</li></ul>\n<h4 class=\"sh\">الـ <span class=\"tm\">PR interval</span></h4>\n<p>بعد موجة <span class=\"tm\">P</span> بننظر على الـ <span class=\"tm\">PR</span>. والـ <span class=\"tm\">PR</span> هي المسافة من أول موجة <span class=\"tm\">P</span> لأول الـ <span class=\"tm\">QRS</span>. والطبيعي من 3 لـ 5 مربعات صغيرة، يعني من 0.12 لـ 0.20 ثانية. لأن المربع الصغير 0.04 ثانية، فـ 3 × 0.04 يعني 0.12، و5 × 0.04 يعني 0.20.</p>\n<div class=\"tw\"><table><thead><tr><th>الـ <span class=\"tm\">PR</span></th><th>المعنى</th></tr></thead><tbody><tr><td><b>من 3 لـ 5 مربعات صغيرة</b></td><td>طبيعي <span class=\"tm\">normal</span></td></tr><tr><td><b>أطول من 5 مربعات صغيرة</b></td><td><span class=\"tm\">PR prolonged</span>، يعني حصار درجة أولى <span class=\"tm\">first degree heart block</span></td></tr><tr><td><b>أقل من 3 مربعات صغيرة</b></td><td><span class=\"tm\">Wolff-Parkinson-White</span>، يعني <span class=\"tm\">WPW</span></td></tr><tr><td><b>متغير</b> <span class=\"tm\">variable</span></td><td>إما التهاب أذيني متعدد البؤر <span class=\"tm\">multifocal atrial tachycardia</span>، وإما بلوك متغير</td></tr></tbody></table></div>\n<p>ولو الـ <span class=\"tm\">PR</span> متغير، بص على الـ <span class=\"tm\">QRS</span> كمان: لو عريض <span class=\"tm\">wide</span>، يعني أكتر من 3 مربعات صغيرة، فده حصار كامل <span class=\"tm\">complete heart block</span>. ولو ضيق <span class=\"tm\">narrow</span>، فده حصار درجة تانية <span class=\"tm\">second degree heart block</span>.</p>\n<h4 class=\"sh\">حصار الدرجة التانية</h4>\n<p>حصار الدرجة التانية نوعين: <span class=\"tm\">Mobitz one</span> و<span class=\"tm\">Mobitz two</span>، والفرق بينهم في الـ <span class=\"tm\">PR</span>، ففي <span class=\"tm\">Mobitz one</span>، المعروف كمان باسم <span class=\"tm\">Wenckebach</span>، الـ <span class=\"tm\">PR</span> بيطول تدريجيا لحد ما ضربة تضيع. وفي <span class=\"tm\">Mobitz two</span> الـ <span class=\"tm\">PR</span> ثابت.</p>\n<h4 class=\"sh\">ترتيب القراءة كامل</h4>\n<ul><li>النظم <span class=\"tm\">rhythm</span> من الشريط الطويل: منتظم أو غير منتظم، ومحتاج 3 ضربات على الأقل.</li><li>المعدل <span class=\"tm\">rate</span> من المربعات: 300 على المربعات الكبيرة لو منتظم، و1500 على الصغيرة لو فيه كسور، وعدد الضربات في 30 مربع كبير × 10 لو غير منتظم.</li><li>المحور <span class=\"tm\">axis</span> من <span class=\"tm\">I</span> و<span class=\"tm\">aVF</span> أو <span class=\"tm\">III</span>.</li><li>موجة <span class=\"tm\">P</span> والـ <span class=\"tm\">PR</span> من قطبين.</li></ul>",
+    "questions": [
+      {
+        "q": "الـ PR الطبيعي كام؟",
+        "opts": [
+          "A. من 3 لـ 5 مربعات صغيرة، يعني 0.12 لـ 0.20 ثانية.",
+          "B. من 1 لـ 2 مربعات صغيرة.",
+          "C. أكتر من 5 مربعات صغيرة.",
+          "D. مفيش قياس."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: PR normally 3 إلى 5 مربعات صغيرة، يعني 0.12 لـ 0.20 ثانية، لأن المربع 0.04.",
+        "others": [
+          "B — دي قصيرة.",
+          "C — دي prolonged.",
+          "D — له قياس محدد."
+        ]
+      },
+      {
+        "q": "PR أطول من 5 مربعات صغيرة يعني إيه؟",
+        "opts": [
+          "A. حصار درجة أولى (first degree heart block).",
+          "B. WPW.",
+          "C. حصار كامل.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: PR prolonged أكتر من 5 مربعات صغيرة يعني first degree heart block.",
+        "others": [
+          "B — WPW بالـ PR القصير.",
+          "C — الكامل بالـ QRS العريض مع PR متغير.",
+          "D — الطبيعي 3-5."
+        ]
+      },
+      {
+        "q": "PR أقل من 3 مربعات صغيرة معناه؟",
+        "opts": [
+          "A. WPW (Wolff-Parkinson-White).",
+          "B. حصار درجة أولى.",
+          "C. طبيعي.",
+          "D. حصار درجة تانية."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو PR أقل من 3 مربعات صغيرة يبقى WPW.",
+        "others": [
+          "B — العكس.",
+          "C — الطبيعي 3-5.",
+          "D — الدرجة التانية بـ PR متغير."
+        ]
+      },
+      {
+        "q": "PR متغير وQRS عريض؟",
+        "opts": [
+          "A. حصار كامل (complete heart block).",
+          "B. حصار درجة تانية.",
+          "C. WPW.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: PR متغير + QRS wide (أكتر من 3 مربعات صغيرة) = complete heart block. والضيق = second degree.",
+        "others": [
+          "B — الضيق هو اللي درجة تانية.",
+          "C — WPW PR قصير.",
+          "D — مش طبيعي."
+        ]
+      },
+      {
+        "q": "شكل الموجات زي سن المنشار يعني إيه؟",
+        "opts": [
+          "A. رفرفة أذينية (atrial flutter).",
+          "B. رجفان أذيني.",
+          "C. نظم عقدي.",
+          "D. WPW."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: sawtooth appearance يبقى atrial flutter.",
+        "others": [
+          "B — الرجفان بغياب P.",
+          "C — النظم العقدي معدله بطيء.",
+          "D — WPW بالـ PR القصير."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "PR interval: الطبيعي؟",
+        "a": "3-5 مربعات صغيرة = 0.12-0.20 ثانية (المربع الصغير 0.04)."
+      },
+      {
+        "q": "PR أطول من 5؟",
+        "a": "PR prolonged = first degree heart block."
+      },
+      {
+        "q": "PR أقل من 3؟",
+        "a": "WPW (Wolff-Parkinson-White)."
+      },
+      {
+        "q": "PR متغير + QRS عريض؟",
+        "a": "Complete heart block. ولو QRS ضيق: second degree heart block."
+      },
+      {
+        "q": "Mobitz one مقابل two؟",
+        "a": "Mobitz one (Wenckebach): PR بيطول تدريجيا لحد ضربة ضايعة. Mobitz two: PR ثابت."
+      },
+      {
+        "q": "Sawtooth وnodal rhythm؟",
+        "a": "Sawtooth = atrial flutter. النظم العقدي معدله بطيء، وده بيفرق بينه وبين التسارع فوق البطيني."
+      }
+    ]
   }
 ]
   }
