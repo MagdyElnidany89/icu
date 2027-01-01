@@ -1,0 +1,63 @@
+الشابتر الخامس في الكتاب اسمه Respiratory support and ventilation، يعني الدعم التنفسي والتهوية. والشابتر ده هو الترسانة اللي بتشتغل بيها: كل طرق الدعم من الكانيولا الأنفية لحد المتنفس الجائر، وإزاي تختار وتظبط، وإزاي تفطم.
+
+نبدأ بالـ high-flow nasal cannula، يعني الكانيولا الأنفية عالية التدفق. فكرتها إنك بتدي أكسجين بتدفق غازي عالي جدًا، 30 لتر في الدقيقة أو أكتر، ولحد 60 لـ 80 لتر في الدقيقة، بنسبة FiO2 ثابتة من 0.21 لـ 1.0. والتسخين لحرارة 34 لـ 37 درجة والـ humidification، يعني الترطيب، مش رفاهية، دول ضروريين عشان التدفق العالي ده يبقى مريح للعيان.
+
+ومزايا التدفق العالي ستة، وكل واحدة ليها سبب فسيولوجي. أولًا، بيسمح بتوصيل الـ FiO2 المطلوب فعليًا، لأن التدفق بيكون أعلى من الـ inspiratory peak flow بتاع العيان، فمفيش هوا غرفة بيدخل ويخفف الأكسجين. ثانيًا، بيعمل PEEP بسيط غير قابل للتعديل، وأعلى شوية لو الفم مقفول، بمقدار نصف لـ 0.7 سم ماء لكل 10 لتر في الدقيقة من التدفق. ثالثًا، بيقلل work of breathing، وده عن طريق washout للـ dead space في المسلك الهوائي العلوي أثناء الزفير، فبيبقى في غاز جديد بنسبة أكسجين مضبوطة عند بداية كل شهيق. رابعًا، بيقلل respiratory rate، لأن التدفق العالي بيعمل تأثير مقاومة على الزفير فيطوّل الزفير. خامسًا، بيساعد في mucociliary clearance، يعني طرد الإفرازات بالغاز المرطب. وسادسًا، سهل التطبيق، وعادةً بيسبب minimal discomfort مقارنة بالـ non-invasive ventilation.
+
+وإزاي تظبطها؟ التدفق الأولي 40 لـ 60 لتر في الدقيقة، وبعدها تعدل حسب معدل التنفس ومجهود التنفس. والـ FiO2 الأولي 80 لـ 100%، وبعدها تعدل حسب الـ SpO2. وتعيد التقييم على تلات حاجات: الـ SpO2، ومعدل التنفس لو بقى أكتر من 30، وعلامات الـ fatigue، يعني الإجهاد.
+
+وفي حاجة اسمها ROX index، ودي بتقولك الحالة هتنجح ولا هتفشل. بتتحسب SpO2 على FiO2، والناتج يتقسم على معدل التنفس. مثال: 100 على 0.21 يساوي 476، على 15 يساوي 31.7. وتفسيرها: لو ROX أكتر من 4.88 يبقى الـ HFNC ناجحة، ولو أقل من 3.85 يبقى في خطر failure، يعني فشل، وده وقت التفكير في التصعيد.
+
+بعد كده الـ CPAP والـ PEEP. الـ CPAP طريقة تنفسية noninvasive، يعني غير جائرة، بيعيش فيها العيان على مستوى ضغط موجب ثابت أثناء الشهيق والزفير. وممكن تتقدم بمتنفسات الـ ICU أو بدوائر مفتوحة continuous flow.
+
+والـ PEEP مش ليه تأثير مباشر على التهوية، لكن بيساعدها بشكل غير مباشر بخمس ميكانيزمات، وكل واحد له استخدام عملي. الأول: موازنة الحمل الميكانيكي الناتج عن residual end-expiratory alveolar pressure، يعني dynamic hyperinflation أو intrinsic PEEP، وده اللي بيحصل في تدهور الـ COPD. التاني: تقليل الـ atelectasis، يعني انخماص الحويصلات، وده خصوصًا بعد جراحات البطن أو الصدر. التالت: عمل mechanical stent، يعني دعامة ميكانيكية، بتحافظ على انفتاح المسلك الهوائي العلوي، زي حالة obstructive sleep apnea. الرابع: توفير ضغط خارجي threshold يتغلب على critical opening pressure للمسالك الهوائية، زي عيان السمنة. والخامس: تسهيل alveolar recruitment، يعني فتح الحويصلات المغلقة، وده بيحسن الأكسجة في العيان اللي عنده hypoxemia بسبب فقد aerated alveoli، زي الالتهاب الرئوي والـ ARDS.
+
+وفي عيان left ventricular dysfunction، يعني ضعف البطين الشمال، للـ PEEP فوائد إضافية: بيزود الضغط داخل الصدر فبيقلل preload، يعني الرجوع الوريدي، وبيقلل work of breathing. وبيقلل afterload على البطين الشمال، لأن تقلبات الضغط السلبي داخل الصدر اللي بتعملها عضلات التنفس بتقل. والفوايد دي negligible، يعني مهملة، في القلب الطبيعي، لكن PEEP فعّال في cardiogenic pulmonary edema، يعني وذمة رئة قلبية.
+
+ومن عيوب الـ PEEP حاجة مهمة: لو بتستخدمه عشان تحسن الأكسجة، لازم تقدّر تأثيره على work of breathing، لأن excessive PEEP، يعني PEEP مبالغ فيه، بيعمل hyperinflation وبيقلل كفاءة انقباض الحجاب الحاجز. يعني ممكن تحسن الرقم وتتعب العيان.
+
+ومن دواعي الـ CPAP من غير تهوية بضغط موجب: obstructive sleep apnea.
+
+تعالى للـ non-invasive ventilation، يعني NIV. دواعيها الأساسية أربعة: acidotic hypercapnic ventilatory failure، زي تدهور الـ COPD، و mild ARDS، و cardiogenic pulmonary edema، وممكن تستخدم بعد الـ extubation للعيان عالي المخاطر، خصوصًا الـ CO2 retainers، يعني اللي الـ CO2 عنده بيفضل عالي.
+
+وموانعها أربعة: الحاجة الفورية للتنبيب بسبب hypoventilation، أو severe hemodynamic instability، أو severe hypoxemia زي advanced ARDS، أو عدم القدرة على حماية الـ airway من الـ aspiration، وده في عيان وعيه مضطرب أو عنده أعراض bulbar، يعني مشاكل في البلع.
+
+وإزاي تظبط المتنفس للـ NIV؟ في الـ mode قاعدتين. لو في respiratory acidosis، ابدأ BiPAP بـ driving pressure ابتدائي 10 لـ 12 سم ماء، و PEEP 5 سم ماء، و backup RR من 10 لـ 16، وبعدها عدّل الـ driving pressure حسب الـ pH. ولو في hypoxia بس من غير respiratory acidosis، ابدأ CPAP من 5 لـ 10 سم ماء، ولو الـ hypoxia بقى refractory، يعني مش بيستجيب، تصعّد للـ BiPAP.
+
+والـ oxygen: عدّل الـ FiO2 عشان توصل SpO2 أكتر من 94%، أو 88 لـ 92% في chronic CO2 retainers. والـ monitoring: معدل التنفس، وعلامات الـ fatigue، والـ SpO2، والـ pH، ومستوى الوعي، وراحة العيان.
+
+وعلامات الفشل أربعة: سوء الأكسجة، وسوء respiratory acidosis، وفشل CVS أو CNS، وهياج العيان أو عدم تحمله. وهنا note مهم جدًا: الـ NIV الناجحة معناها إنك تقدر تطبق الماسك على العيان 4 لـ 6 ساعات وتفصله 2 لـ 4 ساعات. ولو مش قادر تفصله بانتظام، لازم تنتقل للـ invasive ventilation. يعني مقياس النجاح مش رقم الأكسجين، النجاح إن العيان يقدر يستغنى عن الجهاز فترات.
+
+بعد كده الـ invasive mechanical ventilation، يعني التهوية الجائرة. دواعيها تلاتة: respiratory failure، سواء hypoxemia بـ PaO2 أقل من 60 مم زئبق، أو excessive work of breathing، أو hypercapnia مع acidosis مش بتستجيب للدعم غير الجائر. و airway protection في اضطراب الوعي أو خطر aspiration أو airway obstruction. و profound CVS failure، لتقليل work of breathing وتحسين توصيل الأكسجين.
+
+والشابتر بيعرض the 6-S approach، يعني مقاربة الستة س، وهي قايمة مراجعة للعيان المتنبب في الـ ICU round. الستة بنود هي: Suction، للتأكد من انفتاح الأنبوبة الرغامية والمسالك القريبة، بفحص الـ tidal volume والـ auscultation وعلامات الانسداد. و Saturation، لتقييم كفاية تبادل الغازات بالـ SpO2 وغازات الدم. و Spirometry، لتقييم ميكانيكا الرئة و work of breathing بالـ tidal volume والـ plateau pressure ومعدل التنفس والـ compliance والـ resistance والـ loops. و Synchrony، لاكتشاف عدم التوافق بين العيان والمتنفس بفحص الـ flow والـ pressure waveforms. و Sedation، للوصول لأقل تهدئة ممكنة مع تحمل العيان للمتنفس، بضبط RASS على 0 لـ -1، مع daily sedation vacation ومراجعة الأدوية والجرعات. وأخيرًا SBT، يعني الفطام لما ممكن، بفحص الأهلية وبدء الاختبار والـ extubation لو نجح.
+
+بعد كده تصنيف أنماط التهوية حسب نوع الشهيق، وأربعة أنماط. الأول controlled mandatory ventilation، يعني CMV: ممكن pressure أو volume targeted، وبيقدم نوع واحد من الشهيق هو mandatory، بمعدل ثابت من غير أي فرصة للعيان إنه يبدأ شهيق، لأن مجهود العيان مش محسوس للجهاز. وعيوبه: مش مناسب للعيان غير المشلول بسبب marked asynchrony، وبيحتاج dense sedation، والمدة الطويلة بتعمل diaphragmatic weakness، يعني ضعف الحجاب الحاجز.
+
+التاني assisted controlled ventilation، يعني AC: ممكن pressure أو volume targeted، وبيقدم نوعين من الشهيق، mandatory و assisted. بيضمن حد أدنى من الشهيق في الدقيقة وبيسمح للعيان إنه يبدأ أكتر، وبيضمن دعم كامل لكل شهيق، ومناسب جدًا لعيان الـ respiratory failure. وعيوبه: ممكن يعمل hyperventilation في العيان اللي معدل تنفسه عالي، زي العيان العصبي، وبيحتاج dense sedation، والمدة الطويلة بتعمل diaphragmatic weakness.
+
+التالت synchronized intermittent mandatory ventilation، يعني SIMV: بيقدم تلات أنواع من الشهيق، mandatory و assisted و spontaneous. بيضمن حد أدنى في الدقيقة وبيسمح بشهيق إضافي، وده مناسب للعيان العصبي، لأن العيان لو معدل تنفسه عالي، معظم الشهيق الإضافي هيبقى spontaneous مش assisted، وده بيقلل احتمال الـ hyperventilation. وعيوبه: مش مناسب لعيان الـ respiratory failure اللي عنده work of breathing عالي، وبيحتاج adequate sedation، والمدة الطويلة بتعمل diaphragmatic weakness.
+
+والرابع spontaneous mode، أو pressure support، يعني PS: نوع واحد من الشهيق هو spontaneous، وكل الشهيق بيبدأه العيان، من غير حد أدنى لمعدل التنفس. وده مناسب للعيان اللي حالته بتتحسن واللي مخطط للفطام، وهو أقل الأنماط في احتياج الـ sedation وأحسنها في synchronization، وبيعمل تدريب لعضلات التنفس وبيقلل حدوث diaphragmatic dysfunction. وعيبه: مش مناسب في severe respiratory failure ولا في poor respiratory drive، يعني دافع تنفس ضعيف.
+
+وبعد التصنيف حسب الشهيق، تصنيف حسب الهدف: pressure target ولا volume target. الـ pressure target: ضغط ثابت والـ tidal volume متغير. ميزته إن الضغط ثابت، وده بيقلل barotrauma، وبيعوّض التسريبات الصغيرة، وتوافقه أفضل. وخطره الأساسي hypoventilation لو في زيادة في airway resistance أو نقص في lung compliance. والـ volume target: الـ tidal volume ثابت والضغط متغير. ميزته guaranteed minute ventilation، يعني تهوية دقيقة مضمونة، ومفيد لما تحتاج تحكم دقيق في التهوية زي metabolic acidosis. وخطره الأساسي barotrauma لو في نقص في compliance. والنصيحة العامة: أي هدف تستخدمه، راقب المتغير غير المتحكم فيه، يعني راقب الـ tidal volume لما تستخدم pressure mode، وراقب ضغوط المسلك الهوائي لما تستخدم volume mode.
+
+وبعد كده الجزء العملي الأهم: إزاي تظبط المتنفس حسب المرض. وفي جدولين، واحد للمرض التقييدي وواحد للانسدادي، والفرق بينهم هو الفرق بين إنك تحمي رئة صغيرة وإنك تطلع هوا محبوس.
+
+في restrictive lung disease، يعني المرض التقييدي: المشاكل هي hypoxemia و low compliance اللي بتهيّئ لـ ventilator induced lung injury، يعني إصابة رئوية من المتنفس نفسه. الهدف تحسين الأكسجة وتجنب الـ VILI. والـ tidal volume من 4 لـ 6 مل/كجم، وأقل شوية لو الـ compliance واطية. والـ respiratory rate من 18 لـ 20 في الدقيقة، وأعلى شوية لتعويض الـ tidal volume الواطي. ونسبة I:E 1:2، بوقت شهيق أطول نسبيًا لتحسين الأكسجة. والـ PEEP moderate to high، يعني من 8 لـ 15 سم ماء. والـ FiO2 أقل نسبة ممكنة عشان SpO2 أكتر من 92%. والضغوط: plateau pressure أقل من 30 سم ماء، و driving pressure أقل من 15 سم ماء.
+
+وفي obstructive lung disease، يعني المرض الانسدادي: المشاكل hypoxemia و respiratory acidosis و high airway resistance اللي بتهيّئ لـ air trapping، يعني احتباس الهوا. الهدف تحسين الأكسجة وطرد الـ CO2 وتجنب الـ air trapping. والـ tidal volume من 6 لـ 8 مل/كجم. والـ respiratory rate من 12 لـ 16 في الدقيقة. ونسبة I:E من 1:3 لـ 1:4، بوقت زفير أطول نسبيًا للسماح بالزفير. والـ PEEP low، يعني 5 سم ماء، إلا لو في حاجة لتعويض الـ intrinsic PEEP. والـ FiO2 أقل نسبة ممكنة عشان SpO2 من 88 لـ 92%.
+
+وخد بالك من المفارقة: في التقييدي بتزود معدل التنفس وبتطوّل الشهيق وبتعلي الـ PEEP، وفي الانسدادي بتقلل معدل التنفس وبتطوّل الزفير وبتوطّي الـ PEEP. والسبب إن في التقييدي مشكلتك إن الحويصلات مش بتتفتح، وفي الانسدادي مشكلتك إن الهوا مش بيلاقي وقت يطلع.
+
+وآخر جزء في الشابتر هو الفطام من التهوية الجائرة، وده بيمشي على تلات مراحل.
+
+المرحلة الأولى: أهلية الـ spontaneous awakening trial، يعني محاولة الإفاقة الذاتية. والشروط خمسة: تبادل غازات كافي بـ oxygen saturation أكتر من 92% على FiO2 من 30 لـ 40% و pH طبيعي على أقل إعدادات للمتنفس. ومفيش علامات زيادة work of breathing: معدل تنفس أقل من 30 لـ 35، و rapid shallow breathing index أقل من 100 لـ 105، ومفيش استخدام لعضلات التنفس المساعدة. واستقرار CVS بدون vasopressors أو بجرعة واطية. وتحكم كافي في الـ primary pathology. والـ CNS صعب تقييمه بدقة والعيان مهدأ، لكن المتوقع إنه يبان وعي كويس و cough reflex بعد وقف الـ sedation. والإجراء: وقف الـ sedation وراقب تحمل العيان.
+
+المرحلة التانية: الـ SBT، يعني spontaneous breathing trial، اختبار التنفس الذاتي. والطرق إما pressure support ventilation على أقل الإعدادات، يعني PS من 0 لـ 5 سم ماء و PEEP من 0 لـ 5 سم ماء، أو T-piece. والمدة من 30 لـ 120 دقيقة، والمدة الأطول غير مشجعة لأنها مرتبطة بـ respiratory fatigue و weaning failure. والمراقبة على خمسة محاور: تبادل الغازات بـ oxygen saturation و pH، و work of breathing بمعدل تنفس أقل من 35 ومن غير عضلات مساعدة، و CVS بضغط ونبض مستقرين في حدود 20% من الأساس، و CNS بـ GCS أكتر من 8 بعد وقف التهدئة مع cough reflex كويس. والخامس طرق جديدة: تقييم diaphragmatic excursion بالـ ultrasound، ولو أكتر من 2 سم فالفطام في الأغلب ناجح.
+
+المرحلة التالتة: الـ extubation، يعني نزع الأنبوبة. والطريقة إما على ordinary oxygen mask، أو على non-invasive ventilation، والأخيرة مشجعة في العيان اللي عنده ارتفاع مزمن في الـ CO2 زي الـ COPD. والمراقبة بنفس معايير الفطام. والفشل معناه علامات فشل respiratory أو CVS أو CNS، وساعتها reintubation.
+
+وفي نصايح إضافية أثناء الفطام، ودي اللي بتفرق في الشغل اليومي. الأولى: اعمل cuff leak test في العيان اللي عنده deemed airway edema، يعني وذمة في المسلك الهوائي، ولو النتيجة موجبة أجّل الفطام وادّي steroids ليوم واحد، ويفضل 100 مجم solumedrol كل 6 ساعات. التانية: يفضل تتأكد إن الرئة dry قبل الفطام، بـ lung ultrasound و BNP والـ auscultation وغياب علامات generalized edema و negative fluid balance، ولو في شك في رئة مبللة ادّي diuretics وفكر تأجل الفطام. التالتة والأهم: لو فشل الـ extubation، تروح على طول للـ invasive ventilation، ومتبدأش NIV في عيان عنده فشل واضح بعد الـ extubation. والرابعة: عمرك ما تفطم عيان عنده poor cough reflex، يعني كحة ضعيفة، خصوصًا لو الـ primary pathology عصبي.
+
+وخلاصة الشابتر كله: اختار طريقة الدعم على قد ما العيان محتاج، واظبط المتنفس على شكل المرض مش على شكل الرقم، واعرف إن الفطام مش لحظة واحدة، هو تلات مراحل بمعايير، وأي فشل فيها معناه ترجع خطوة لورا بأمان.

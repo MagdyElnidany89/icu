@@ -1,0 +1,53 @@
+الشابتر الرابع في الكتاب اسمه Management of critical respiratory emergencies، يعني إدارة الطوارئ التنفسية الحرجة. والشابتر ده عملي بالكامل، بيعرض تلات حالات بترتيب خطوات، كل حالة ليها خطوات من الأول للآخر: الربو الحاد الشديد، وتدهور الـ COPD، والـ ARDS.
+
+نبدأ بالـ acute severe asthma، والمعروف كمان بـ status asthmaticus، يعني الربو الحاد الشديد.
+
+الخطوة الأولى: immediate assessment، يعني التقييم الفوري. وهنا بتقيّم شدة الحالة، والأهم: علامات الـ impending respiratory failure، يعني الفشل التنفسي اللي جاي. والعلامات دي سبعة: severe dyspnea أو عدم القدرة على الكلام، و respiratory rate أكتر من 30 في الدقيقة، واستخدام accessory muscles، يعني العضلات المساعدة، و silent chest، يعني صدر ساكت، و SpO2 أقل من 90%، و rising PaCO2 اللي بيعمل respiratory acidosis، يعني ثاني أكسيد كربون بيطلع ويعمل حماض تنفسي، وتغير في mental status، يعني مستوى الوعي.
+
+وخد بالك من حاجتين في القايمة دي. الـ silent chest علامة خطر مش علامة تحسن، لأن معناها إن الهوا مش بيوصل أصلًا، فمفيش صوت يتسمع. والـ rising PaCO2 في الربو علامة متأخرة، لأن العيان في الأول بيزيد معدل التنفس فبيطلع الـ CO2، فلما الـ CO2 يبدأ يطلع، يبقى العيان بيتعب وبيقرب من الفشل.
+
+الخطوة التانية: initial medical therapy، يعني العلاج الطبي الأولي. والأكسجين مستهدف SpO2 من 94 لـ 98%. والـ bronchodilators، يعني موسعات الشعب: nebulized short-acting β2 agonists، وبتتدي بالـ nebulizer بجرعة 2.5 لـ 5 مجم كل 20 دقيقة، أو continuous nebulizer بجرعة 5 لـ 10 مجم في الساعة في الحالات الـ refractory، يعني اللي مش بتستجيب، أو metered-dose inhaler، يعني بخاخ محدد الجرعة، من 4 لـ 10 بخات في الساعة. وممكن نضيف ipratropium bromide في الهجمات الشديدة بجرعة 0.5 مجم كل 20 دقيقة. والـ systemic corticosteroids، يعني كورتيزون جهازي: IV methylprednisolone أو oral prednisone.
+
+الخطوة التالتة: adjunctive therapies، يعني علاجات مساعدة، وبتستخدم لو الاستجابة للعلاج الأولي مش كافية. وتلات حاجات: IV magnesium sulfate بجرعة 2 جم، و ketamine للـ sedation والـ bronchodilation، يعني تهدئة وتوسيع شعب، و epinephrine لو في شك في anaphylaxis، يعني تحسس مفرط.
+
+الخطوة الرابعة: escalation of respiratory support، يعني تصعيد الدعم التنفسي. وهنا نقطة مهمة: الـ non-invasive ventilation في الربو عادةً not effective، يعني مش فعّالة، وممكن تتجرب بحذر في العيان المتعاون بس. ودواعي التنبيب أربعة: refractory hypoxemia، يعني نقص أكسجين مش بيستجيب، أو respiratory acidosis، أو respiratory exhaustion، يعني إجهاد تنفسي، أو تغير في mental status، أو hemodynamic instability، يعني عدم استقرار في الدورة الدموية.
+
+الخطوة الخامسة: mechanical ventilation strategy، ودي أهم خطوة في الربو، لأن الغلط فيها بيقتل العيان. الهدف الأساسي prevent dynamic hyperinflation، يعني منع فرط الانتفاخ الديناميكي، واللي معناه إن الهوا بيدخل ومش بيطلع، فالرئة بتنتفخ زيادة والضغط جواها بيعلى، والعيان ممكن يعمل pneumothorax أو يهبط ضغطه. والإعدادات اللي بتحقق الهدف ده: tidal volume من 6 لـ 8 مل/كجم، و low respiratory rate، يعني معدل تنفس واطي، و long expiratory time، يعني وقت زفير طويل، بنسبة I:E لحد 1:4، يعني وقت الزفير أربع أضعاف الشهيق، و minimal external PEEP، يعني أقل PEEP خارجي، وقبول permissive hypercapnia، يعني تسمح بالـ CO2 إنه يبقى عالي، بشرط إن الـ pH يبقى 7.20 أو أكتر. وممكن تحتاج deep sedation، يعني تهدئة عميقة، وأحيانًا neuromuscular blockade، يعني شلل عضلي دوائي.
+
+وخد بالك: الـ permissive hypercapnia مش إهمال، دي قرار واعي إنك تفضل تشيل CO2 عالي شوية بدل ما تزود معدل التنفس وتعمل hyperinflation يقتل العيان. والشرط الوحيد إن الـ pH مينزلش تحت 7.20.
+
+الخطوة السادسة: rescue therapies، يعني علاجات الإنقاذ، وبتستخدم في الحالات الـ refractory. وحاجتين: continuous ketamine infusion، و extracorporeal membrane oxygenation، يعني الـ ECMO.
+
+تعالى بقى للحالة التانية: acute exacerbation of COPD، والمعروفة بـ AECOPD، يعني تدهور حاد في الانسداد الرئوي المزمن.
+
+الخطوة الأولى: initial assessment. والعلامات اللي بتقول إن التدهور شديد خمسة: marked dyspnea، وزيادة work of breathing، و hypoxemia، و hypercapnia مع respiratory acidosis، وتغير في mental status.
+
+الخطوة التانية: initial medical therapy. وهنا الفرق الكبير عن الربو: الأكسجين controlled، يعني مضبوط، مستهدف SpO2 من 88 لـ 92%، والـ higher SpO2، يعني النسبة الأعلى، لازم تتجنب. ليه؟ لأن عيان الـ COPD بيعتمد على hypoxic drive، يعني الأكسجين الواطي هو اللي بيخليه يتنفس، فلو رفعت الأكسجين عالي ممكن يقل معدل تنفسه ويحبس CO2.
+
+والـ bronchodilators في الـ COPD: short-acting β2 agonists زي salbutamol، بالـ nebulizer بجرعة 2.5 مجم كل 20 دقيقة لتلات جرعات، وبعدها 2.5 مجم كل 4 ساعات، أو بالـ metered-dose inhaler من 2 لـ 4 بخات كل 20 دقيقة وبعدها كل 4 ساعات. و short-acting anticholinergics زي ipratropium بجرعة 0.5 مجم كل 4 لـ 6 ساعات. والـ systemic corticosteroids: prednisone 40 مجم يوميًا لمدة 5 أيام.
+
+الخطوة التالتة: antibiotics، يعني مضادات حيوية. ودواعيها تلاتة: زيادة sputum purulence، يعني قيح البلغم، مع dyspnea، أو زيادة حجم البلغم، أو لو العيان احتاج mechanical ventilation. والميكروبات الشائعة تلاتة: Haemophilus influenzae، و Streptococcus pneumoniae، و Moraxella catarrhalis.
+
+الخطوة الرابعة: non-invasive ventilation، وهي first-line support، يعني دعم الخط الأول في الـ AECOPD، وده فرق تاني عن الربو. دواعيها: respiratory acidosis بـ pH 7.35 أو أقل مع PaCO2 أكتر من 45، أو severe dyspnea مع زيادة work of breathing. وموانعها: عدم القدرة على حماية الـ airway، أو severe agitation، يعني هياج شديد، أو hemodynamic instability.
+
+الخطوة الخامسة: indications for intubation، يعني دواعي التنبيب: فشل الـ NIV في تصحيح الـ hypoxemia أو الـ respiratory acidosis أو زيادة work of breathing، أو عيان uncooperative، يعني غير متعاون، أو unconscious، يعني فاقد الوعي، أو cardiopulmonary arrest.
+
+الخطوة السادسة: mechanical ventilation strategy. والهدف minimize air trapping و dynamic hyperinflation، يعني تقليل احتباس الهوا وفرط الانتفاخ. والمبادئ: low respiratory rate، و tidal volume من 6 لـ 8 مل/كجم، و prolonged expiratory time، يعني وقت زفير مطوّل، و moderate external PEEP، يعني PEEP خارجي متوسط، وقبول permissive hypercapnia بشرط pH 7.20 أو أكتر.
+
+وخد بالك من فرق صغير لكن مهم بين الحالتين في الإعدادات: في الربو الـ PEEP minimal، وفي الـ COPD الـ PEEP moderate. والسبب إن الـ COPD عنده auto-PEEP أصلًا، والـ PEEP الخارجي المتوسط بيساعد على تقليل مجهود الشهيق من غير ما يزود الانتفاخ.
+
+الحالة التالتة والأخيرة: management of ARDS، يعني إدارة متلازمة الضائقة التنفسية الحادة. والشابتر بيعرضها كمسار من خمس خطوات، كل خطوة بتسأل سؤال وبتاخدك لمكان.
+
+الخطوة الأولى: initiate basic management، يعني ابدأ الإدارة الأساسية، ودي في Box 1. لو العيان improving، يعني بيتحسن، تفضل ماشي وتخطط لتقليل الدعم. ولو not improving، يعني مش بيتحسن، تسأل السؤال التاني.
+
+الـ Box 1: basic management فيه ستة بنود. conservative fluid management، يعني إدارة سوائل متحفظة. و tidal volume من 4 لـ 8 مل/كجم مع plateau pressure أقل من 30 سم ماء. و driving pressure أقل من 15 سم ماء. وضبط الـ PEEP بجداول PEEP/FiO2 أو بـ lung mechanics، يعني ميكانيكا الرئة. وفي asymmetrical consolidation، يعني تكثف غير متماثل، تفكر تنيم العيان على الـ dependent position، يعني على الناحية النايمة، للرئة السليمة.
+
+الخطوة التانية: asynchrony؟ يعني هل في عدم توافق بين العيان والمتنفس؟ لو أيوه، تروح للـ Box 2. والـ Box 2 بادئ بـ deep sedation، وبعدها علاج حسب النوع: auto-trigger، يعني المتنفس بيفتح لوحده، تعالجه بفحص الـ sensitivity وتنظيف الإفرازات. و ineffective trigger، يعني شهيق غير فعّال، تفحص الـ sensitivity والـ auto-PEEP. و double triggering، يعني شهيقين ورا بعض، تزيد الـ tidal volume أو وقت الشهيق. و air hunger، يعني جوع للهوا، تختار variable flow أو autoflow أو تزود تدفق الشهيق.
+
+الخطوة التالتة: severe ARDS؟ والمعيار هنا PF ratio أقل من 150 أو pH أقل من 7.25. لو لأ، تفضل ماشي على المسار العادي. ولو أيوه، تفكر في non-parenchymal pathology، يعني مشكلة خارج النسيج نفسه، زي pulmonary embolism أو مشكلة في الـ airway.
+
+الخطوة الرابعة: additional therapies، يعني علاجات إضافية، ودي الـ Box 3. والـ Box 3 فيه ستة بنود. الـ prone position، يعني تنويم العيان على بطنه، من 16 لـ 20 ساعة في اليوم، وبيتوقف لما PF ratio يبقى أكتر من 150 على FiO2 0.6 أو أقل و PEEP 10 أو أقل في وضع الاستلقاء. والـ paralysis، يعني شلل عضلي دوائي، في حالات marked asynchrony رغم الـ deep sedation، ومش روتيني، ويبدأ boluses ولو مش كافي يتحول لـ infusion، ويحاول يوقفه في خلال 48 ساعة. والـ higher PEEP، يعني PEEP أعلى من جدول PEEP/FiO2 بـ 4 لـ 6 سم ماء، ممكن يتجرب ومش في الـ guidelines. وزيادة نسبة I:E ممكن تتجرب ومش في الـ guidelines. والـ lung recruitment manoeuvre، يعني مناورة فتح الرئة، اتوصت ضده في ESICM 2023. والـ inhaled nitric oxide، يعني أكسيد نيتريك مستنشق، يتجرب لو PF ratio أقل من 100 وكل العلاجات التانية فشلت.
+
+وبعد الـ additional therapy، لو improving تتابع وتخطط لتقليل الدعم. ولو not improving، الخطوة الخامسة: criteria for ECMO، يعني معايير الـ ECMO، وهي PF ratio أقل من 80 لمدة 6 ساعات، أو PF ratio أقل من 50 لمدة 3 ساعات.
+
+وخلاصة الشابتر كله: تلات حالات، ونفس المبدأ في التلاتة، إنك تعرف مشكلة العيان الحالية وتسأل سؤال واحد صح. في الربو، الهدف منع الـ dynamic hyperinflation، ومعدل تنفس واطي ووقت زفير طويل. في الـ COPD، الهدف أكسجين مضبوط من 88 لـ 92% و NIV من الأول. وفي الـ ARDS، الهدف حماية الرئة بـ tidal volume صغير و driving pressure واطي، ولو الحالة شديدة، تنويم على البطن، وبعدها ECMO لو المعايير اتطابقت.

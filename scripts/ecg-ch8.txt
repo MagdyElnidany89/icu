@@ -1,0 +1,32 @@
+تخطيط القلب، الدكتور محمد الشافعي. الفصل الثامن: ارتفاع الـ ST وانخفاضه.
+
+الـ ST segment فين.
+الـ ST segment لازم يبقى على نفس خط الـ PR، يعني على خط واحد. فلو لقيته طلع فوق الخط ده، يبقى عندك ارتفاع ST elevation. ولو نزل تحت الخط، يبقى انخفاض ST depression.
+
+اللي بيعمل ST elevation.
+التهاب الغشاء المحيط بالقلب pericarditis: بيرفع الـ ST في كل الـ leads.
+الاحتشاء myocardial infarction: بيرفعه في بعض الـ leads.
+الذبحة المتغيرة Prinzmetal's angina: كمان في بعض الـ leads.
+فالفرق الأول: الـ pericarditis في كل الـ leads، والاحتشاء والذبحة في بعض الـ leads. والفرق بين الاحتشاء والذبحة: إنزيمات القلب cardiac enzymes بتطلع عالية في الاحتشاء، وفي الذبحة بتفضل طبيعية. وكمان التوقيت: الذبحة بتقعد حوالي 20 دقيقة، فلو عدّت نص ساعة والـ ECG لسه مرفوع، يبقى احتشاء.
+
+اللي بيعمل ST depression.
+الديجيتال digitalis: بينزل الـ ST في كل الـ leads.
+نقص البوتاسيوم hypokalemia: بينزله كمان. والـ pericarditis ممكن ينزله.
+الذبحة angina والاحتشاء myocardial infarction: في بعض الـ leads.
+تضخيم القلب cardiac hypertrophy وحصار الفروع bundle branch block: برضه في بعض الـ leads.
+فلو الـ ST depression في كل الـ leads، يبقى ديجيتال digitalis. وشكله بيكون نازل منحدر sagging. أما hypokalemia فبتتعرف بتحليل البوتاسيوم في الدم serum potassium، وpericarditis بتتعرف سريريا بألم وخزي sticky pain.
+
+الانخفاض اللي في بعض الـ leads.
+لو الـ ST depression في بعض الـ leads بس، فقبل ما تقول ذبحة، شوف الحصار والتضخيم الأول، لأنهم بيعملوا تغييرات تانية secondary changes.
+الحالة والـ ST depression فين.
+حصار الفرع الأيمن right bundle branch block وفي V1 وV2 وV3، يعني الـ leads بتاعة البطين الأيمن.
+تضخيم البطين الأيمن right ventricular hypertrophy وفي V1 وV2 وV3، وبيتسمى strain pattern.
+تضخيم البطين الشمال left ventricular enlargement وفي V4 وV5 وV6.
+والقاعدة: لو لقيت ودنين أرنب في V1، متنساش تبص على الـ ST، لأن انخفاضه ساعتها نتيجة للحصار مش إسكيميا في الحيطة الأمامية. ولو لقيت R أكبر من 5 مربعات كبيرة في V6، يبقى تضخيم بطين شمال، وتبص على V4 لـ V6 تلاقي الانخفاض.
+ولو مفيش تضخيم ولا حصار، والـ ST depression موجود، يبقى ده إسكيميا ischemia، يعني ذبحة angina.
+
+موجة الـ T معاهم.
+مع ارتفاع الـ ST، موجة الـ T بتطلع عالية وحادة hyperacute T.
+ومع انخفاض الـ ST، موجة الـ T بتنعكس T wave inversion.
+
+كده الفصل الثامن خلص.

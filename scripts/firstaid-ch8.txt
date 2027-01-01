@@ -1,0 +1,67 @@
+الشابتر الثامن في الكتاب اسمه Disturbed consciousness level، يعني اضطراب مستوى الوعي. والشابتر ده بيتكلم عن عيان واصل وهو مش واعي، أو وعيه متغير، وده من أكتر الحاجات اللي بتقابلك في الـ ICU. والـ disturbance in consciousness حالة طارئة محتاجة تقييم سريع وتثبيت وتشخيص، وبتتراوح من confusion وdisorientation لحد stupor وcoma. وفيه أمراض وخلل وظيفي كتير ممكن تسبب DCL، فالتشخيص الأولي لازم يشمل تقييم كذا عضو مش بس brain imaging. وده أول درس في الشابتر: الوعي بيتأثر بكل حاجة تقريبًا، فلو رحت على المخ على طول ممكن تسيب سبب بسيط وقاتل وراك.
+
+والأسباب بتتقسم أربع مجموعات. الأولى structural، يعني anatomical، وفيها hemorrhage، وتشمل extradural وsubdural وsubarachnoid وintra-axial، وmasses زي tumors وcontusions وacute hydrocephalus. والتانية cerebral perfusion problems، وفيها cerebrovascular stroke وbrain edema. والتالتة functional causes، وفيها seizures والأسباب الأيضية: sepsis وglucose وliver وkidney وelectrolytes وendocrine وacid-base problems وtemperature abnormalities وpost-concussion in trauma. والرابعة inflammatory causes، وتشمل infectious زي meningitis وencephalitis، وnon-infectious زي vasculitis وauto-immune encephalitis.
+
+وفي ملاحظة مهمة: في حالة الـ trauma تدور على الأسباب المسطّرة بس، أما في الحالات non-traumatic فكل الأسباب ممكنة ما عدا extradural hemorrhage وpostconcussion.
+
+والأهداف الأساسية أثناء الإدارة اتنين: منع المضاعفات القاتلة، وأساسًا airway obstruction وaspiration، واكتشاف الأمراض القابلة للعكس، زي extradural hemorrhage وacute hydrocephalus وmetabolic problems وcerebrovascular stroke. والسبب إن دول بالظبط اللي حالتهم بتتغير لو اكتشفتهم في الوقت.
+
+والمسار المتدرج لإدارة الـ DCL الحاد بيبدأ بـ Maintain ABCs. وبعدها Consider the critical medical reversible problems، ومختصرة في كلمة DON'T. الـ D معناها Dextrose لو فيه شك في hypoglycemia أو سكر غير معروف. الـ O معناها Oxygen لو فيه hypoxia. الـ N معناها Naloxone بجرعة 0.4 لـ 2 مجم لو فيه شك في opioid overdose. والـ T معناها Thiamine 100 مجم قبل الجلوكوز في العيان الـ alcoholic والـ malnourished. وترتيب الـ thiamine قبل الجلوكوز مقصود، عشان ما تزودش استهلاك الثيامين في عيان ناقص أصلًا.
+
+وبعدها Instant laboratory investigations: أهم تحليل في أول دقايق هو random blood sugar، ومعاه blood gases وelectrolytes وliver & kidney functions وsepsis markers. وبعدها Urgent non-contrast brain CT، وهو حجر الأساس في التشخيص، لأنه بيكتشف أغلب أسباب الـ DCL الـ correctable organic، يعني bleeding وbrain edema وhydrocephalus.
+
+ولو الـ CT brain كان طبيعي: في الحالات non-traumatic فكر في metabolic pathologies وbrainstem pathologies والجلطات المبكرة؛ وفي الحالات traumatic فكر في post-concussion brain insult. وبعدها Toxicology screening في البول والدم.
+
+وأهم أولويات التشخيص في الدقايق الأولى: في الحالات non-traumatic الـ hypoglycemia، لأنها بتقتل بسرعة وسهلة الاكتشاف والعلاج، والـ cerebrovascular stroke، لأنها بتتعالج كويس لو اتشخصت في الـ golden hours، والـ acute hydrocephalus، لأنها طوارئ جراحة أعصاب. وفي الحالات traumatic: extradural hemorrhage وbrain edema.
+
+وفي ملاحظة على الأولويات: الـ urgent مش دايمًا هو الأخطر. الـ urgent هو المرض اللي serious + reversible؛ ولو المرض خطير لكن مش سهل علاجه، فاكتشافه مش هيغيّر نتيجة العيان. والفرق ده بيفرق في ترتيب شغلك في أول عشر دقايق.
+
+بعد الوعي نيجي للجلطة الدماغية. الاكتشاف المبكر مهم لأنها treatable pathology في أول ساعات. والـ ischemic stroke بتتعالج حسب الوقت المنقضي من البداية: revascularization بـ thrombolytics في أول 4.5 ساعة، وبـ endovascular intervention في أول 24 ساعة. والرقمين دول هما اللي بيحددوا مسار العيان قبل أي حاجة تانية.
+
+والـ BE-FAST mnemonic بتساعد في الاكتشاف: الـ B Balance، يعني فقد توازن أو تناسق حاد. الـ E Eyes، يعني تشوش أو ازدواج في الرؤية. الـ F Facial weakness or asymmetry. الـ A Arm or leg weakness. الـ S Speech difficulty. والـ T Time is brain، يعني الوقت هو المخ، وده اللي بيخلي الشك في الجلطة يستدعي تصرف فوري.
+
+وإمتى العيان ياخد thrombolytic therapy؟ لو الشروط دي متوفرة: تشخيص ischemic stroke مؤكد سريريًا وبالتصوير، ووقت البداية معروف وفي نافذة 4.5 ساعة، والـ CT استبعد hemorrhage وmass lesions، والـ absolute contraindications مستبعدة زي bleeding diathesis والجراحة الحديثة، والضغط أقل من 185/110 مم زئبق، ولازم ينزل قبل الـ thrombolytics لو أعلى من كده.
+
+وبعد كده ورقة أدوية الجلطة الإسكيمية، وهي ستة بنود. الأول Antiplatelet therapy، وبيتاخد لو مش هيعمل thrombolysis، أو بعد 24 ساعة من الـ thrombolysis، وبعد ما الـ CT يستبعد أي hemorrhage. والدواء Aspirin تحميل 160 لـ 325 مجم فم أو عن طريق NG tube مرة واحدة، وصيانة 75 لـ 150 مجم يوميًا. ولو الـ aspirin ممنوع، Clopidogrel تحميل 300 مجم ثم 75 مجم يوميًا.
+
+التاني VTE prophylaxis: low-dose LMWH زي enoxaparin 40 مجم تحت الجلد يوميًا، أو unfractionated heparin 5000 وحدة تحت الجلد كل 8 لـ 12 ساعة، وتبدأ بعد 24 ساعة من الـ thrombolysis أو فورًا لو مفيش خطر نزيف.
+
+التالت Statin therapy: high-intensity statin زي atorvastatin 40 لـ 80 مجم فم يوميًا بغض النظر عن نسبة الكوليسترول الأساسية، إلا لو ممنوع، لأنه بيدي فايدة خفض الدهون وتثبيت اللويحة مع بعض.
+
+الرابع Blood pressure control، وبس لو أعلى من حدود محددة: continuous IV antihypertensives لو الضغط أكتر من 220/120 مم زئبق في العيان اللي من غير reperfusion therapy، أو أكتر من 185/110 في العيان اللي قبل tPA. والأدوية الشائعة labetalol وnicardipine وclevidipine. وانتباه: تجنب الهبوط المفاجئ في الضغط للحفاظ على cerebral perfusion.
+
+الخامس Glycemic control: insulin infusion وريد أو نظام تحت الجلد لإبقاء السكر من 140 لـ 180 مجم/دل، ومفيش oral hypoglycemics في مرحلة الـ ICU.
+
+والسادس Supportive & symptom-based drugs: paracetamol للحرارة لو أكتر من 37.5 درجة، وosmotherapy، يعني mannitol أو hypertonic saline، لـ cerebral edema لو محتاج، وproton pump inhibitor لو العيان على dual antiplatelets أو anticoagulation أو معرض لخطر stress ulcer.
+
+وفي important note عن الـ cardioembolic strokes، وهي 40% من كل الجلطات الإسكيمية: الـ full anticoagulation مطلوب لمنع التكرار، لكن ممكن يعمل hemorrhagic transformation حسب حجم الاحتشاء. فأكثر ممارسة مقبولة إنك تبدأ بـ antiplatelets وبعدها تنتقل لـ full anticoagulation في خلال 10 لـ 14 يوم من بداية الجلطة.
+
+بعد الجلطة نيجي لارتفاع ضغط المخ. وكل الأدلة الحالية بتقترح إدارة increased intracranial pressure على tiers، يعني مستويات أو طبقات، وكل ما توصل مستوى أعلى كل ما كان التدخل أكبر وأخطر.
+
+الـ Initial assessment & monitoring: الأولويات الطارئة هي تأمين airway وbreathing وcirculation، والحفاظ على hemodynamic stability وnormothermia، وتأمين المسلك الهوائي في العيان الـ comatose. والمراقبة: invasive monitoring هي الـ gold standard، وخصوصًا external ventricular drain، اللي بيسمح كمان بتصريف CSF.
+
+Tier 0 هو التدابير الأساسية، وفيه تلات حاجات. Positioning: ارفع رأس السرير 30 درجة، وخلي الرقبة في وضع neutral لتجنب انسداد وريدي، وفك الـ cervical collar لو موجود. Avoid hypotension لتحسين cerebral perfusion pressure، ولو العيان أصلًا hypertensive ومحتاج تحكم، استخدم أدوية قصيرة المفعول زي labetalol أو esmolol. وSeizure prophylaxis في الحالات عالية الخطورة زي severe traumatic brain injury.
+
+Tier 1 هو العلاج الطبي الأول، وفيه حاجتين. Hyperosmolar therapy: Mannitol 0.25 لـ 1 جم/كجم bolus مع مراقبة osmolarity بحيث تكون 320 mOsm/kg أو أقل، أو hypertonic saline 3% كـ bolus أو infusion بجرعة 2 لـ 5 مل/كجم، والجرعة المعتادة للبالغ 150 لـ 250 مل، مع هدف sodium حوالي 145 لـ 155 meq/L. والحاجة التانية CSF drainage عن طريق الـ EVD لخفض الـ ICP ومراقبته، وفعال بشكل خاص لو فيه hydrocephalus أو mass effect.
+
+Tier 2 هو التصعيد المتوسط، وفيه أربع اختيارات. Mild hyperventilation: خفض PaCO2 لفترة قصيرة لـ 30 لـ 35 مم زئبق، بحد أقصى 24 ساعة، لإحداث vasoconstriction، مع مراقبة cerebral oxygenation عن قرب لو ممكن بسبب خطر ischemia. وIntensify sedation: تعميق التهدئة زي propofol infusion لتقليل cerebral metabolic demand، مع مراقبة الضغط بحذر وإدارة hypotension لو حصل. وHypothermia من 32 لـ 34 درجة، ممكن تساعد في خفض الـ ICP، ولو مش ممكن فالحد الأدنى تتجنب الحمى. وBarbiturates مع EEG monitoring خيار تاني، ومحجوزة للـ refractory ICP بسبب خطر cardiovascular suppression.
+
+Tier 3 هو العلاج الجراحي الإنقاذي. Decompressive surgery، يعني resection or evacuation للـ mass lesions لو موجودة زي hematoma وabscess وtense pneumocephalus. وDecompressive craniectomy، يعني إزالة جزء من قبة الجمجمة للسماح بتورم المخ، وده بيقلل الـ ICP فورًا، ولازم تكون كبيرة بدرجة كافية، يعني 12 × 15 سم أو أكتر. ومضاعفاتها hydrocephalus وhygroma وinfection.
+
+وبعد كده Monitoring & weaning: لما الـ ICP يتضبط أكتر من 24 ساعة، قلل barbiturates وsedation وhyperosmolar therapy بالتدريج، وشيل ICP monitor بعد حوالي 72 ساعة من الاستقرار. والـ cranioplasty، يعني إرجاع الـ bone flap، بتتخطط، والأفضل بين 15 لـ 90 يوم بعد الـ craniectomy.
+
+وآخر موضوع في الشابتر هو حالة الصرع المستمر. الـ status epilepticus طوارئ عصبية ناتجة عن فشل آليات إنهاء النوبة أو بدء آليات بتؤدي لنوبات مطولة. وعمليًا بتتعرف كـ continuous seizure activity لمدة 5 دقايق أو أكتر، أو نوبات متكررة بدون رجوع الوعي للأساس بينهم.
+
+والتقسيم أربع أنواع. Convulsive SE: نوبات generalized tonic-clonic لمدة 5 دقايق أو أكتر أو متكررة بدون رجوع للأساس. Non-convulsive SE: نشاط نوبي مستمر بدون أعراض حركية بارزة، وغالبًا بيتكشف بالـ EEG. Refractory SE: نوبات مستمرة رغم first-line، يعني benzodiazepine، وsecond-line، يعني antiseizure drug، بشكل كافي. وSuper-refractory SE: نوبات مستمرة 24 ساعة أو أكتر بعد بدء anesthetic therapy أو بترجع عند سحبها.
+
+والجدول الزمني للعلاج هو أهم جزء في الموضوع، وفيه أربع مراحل. أول 5 لـ 10 دقايق: first line antiseizure therapy، والـ benzodiazepines أول اختيار، وأي واحد من: Lorazepam 0.1 مجم/كجم وريد بحد أقصى 4 مجم، أو Midazolam 0.2 مجم/كجم عضل أو أنف أو وريد بحد أقصى 10 مجم، أو Diazepam 0.15 لـ 0.2 مجم/كجم وريد أو شرجي بحد أقصى 10 لـ 20 مجم. وتكرر مرة واحدة لو مفيش استجابة في 5 لـ 10 دقايق، مع بدء full continuous monitoring.
+
+من 10 لـ 20 دقيقة: second line antiepileptic loading لو النوبات استمرت بعد الـ benzodiazepines، وواحد من: Levetiracetam 40 لـ 60 مجم/كجم وريد بحد أقصى 4.5 جم، أو Fosphenytoin 20 مجم PE/كجم وريد بحد أقصى 1500 مجم PE، أو Valproate 40 لـ 60 مجم/كجم وريد بحد أقصى 3000 مجم.
+
+من 20 لـ 40 دقيقة: refractory status epilepticus. أمّن المسلك الهوائي مع intubation لو لسه، وcontinuous EEG monitoring لو ممكن، واعمل coma بـ continuous infusion لواحد من: Midazolam بجرعة 0.1 لـ 0.4 مجم/كجم في الساعة، أو Propofol، ابدأ 1 لـ 2 مجم/كجم وعدّل لحد 4 لـ 10 مجم/كجم في الساعة، أو Ketamine، وده خصوصًا لو العيان hypotensive أو في الحالات الـ refractory، ابدأ 1 مجم/كجم في الساعة وعدّل لحد 5 مجم/كجم في الساعة.
+
+ومن 40 لـ 60 دقيقة: super-refractory status epilepticus. حسّن أهداف الـ continuous EEG، وفكر في thiopental أو pentobarbital infusion، وإضافة ketamine، وimmunotherapy لو فيه شك في سبب autoimmune. واطلب مساعدة expert neurologist.
+
+وفي Parallel actions and investigations أثناء كده: blood glucose وelectrolytes وCa/Mg/Phos، وABG وlactate، ومستويات antiepileptic drugs لو العيان معروف عنده صرع، وtoxicology screening وinfection screening، وCT/MRI brain بعد الاستقرار.
+
+وخلاصة الشابتر إن الوعي مش عضو واحد، هو حصيلة المخ والدورة والأيض والعدوى مع بعض. فالترتيب الصح: ABC، وبعدها DON'T، وبعدها سكر وغازات وأملاح، وبعدها CT بدون صبغة، ولو الـ CT طبيعي تدور في الأيض وجذع المخ والجلطات المبكرة. والجلطة ليها ساعتين بتتحسب بالظبط، 4.5 ساعة للـ thrombolytics و24 ساعة للـ endovascular. والـ ICP بيتدارى على أربع مستويات من وضعية السرير لحد استئصال جزء من الجمجمة. والـ status epilepticus بيتدارى بساعة على الورق: بنزوديازيبين في أول 10 دقايق، ودواء تاني في العشرين اللي بعدهم، وتخدير كامل بعد نص ساعة، ولو لسه مستمر يبقى الحالة محتاجة استشاري أعصاب.

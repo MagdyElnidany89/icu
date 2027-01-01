@@ -1,0 +1,21 @@
+تخطيط القلب، الدكتور محمد الشافعي. الفصل التاسع: الشريط السريع والشريط البطيء.
+
+شريط سريع ومنتظم tachycardia.
+لو الشريط جالك تسارع منتظم، بص على الـ QRS الأول، وبعده على موجة الـ P.
+لو الـ QRS مشوه deformed، يبقى تسارع بطيني ventricular tachycardia، ومش هتعرف تقرا حاجة تانية.
+ولو الـ QRS ضيق وطبيعي narrow normal، بص على الـ P: لو لقيتها واحدة single، يبقى تسارع جيبي sinus tachycardia، يعني كل P وراها QRS بس بسرعة.
+ولو لقيت الـ P كتير multiple والسنان المنشارية ظاهرة، يبقى رفرفة أذينية atrial flutter.
+ولو لقيت أي حاجة تانية غير دي، يبقى تسارع فوق البطيني supraventricular tachycardia.
+
+شريط بطيء ومنتظم bradycardia.
+الـ regular bradycardia ليها خمس أسباب: تسارع جيبي بطيء sinus bradycardia، وحصار درجة أولى first degree heart block، وMobitz two، وحصار الدرجة التالتة third degree heart block، والنظم العقدي nodal rhythm.
+لو الـ QRS مشوه deformed، فمفيش غير حصار الدرجة التالتة third degree heart block، وفيه انفصال بين الأذين والبطين AV dissociation.
+ولو الـ QRS ضيق وطبيعي، بص على الـ P: لو واحدة، يبقى sinus bradycardia أو first degree heart block، والفرق إن الدرجة الأولى عندها PR طويل بس just prolonged PR interval.
+ولو الـ P كتير، يبقى Mobitz two أو atrial flutter، والفرق في المعدل: Mobitz two معاه بطء bradycardia، والـ atrial flutter معاه سرعة tachycardia.
+ولو أي حاجة تانية، يبقى النظم العقدي nodal rhythm، يعني العقدة الأذينية البطينية بقت هي المنظم pacemaker، والـ P بتبقى معكوسة inverted أو غايبة absent.
+
+طريقة التفكير على أي شريط.
+على أي long strip: علّق على النظم rhythm الأول، وبعده المعدل rate. وبعدين بص على الـ QRS، وبعده على الـ P، وبعده على الـ ST segment. كده بتشخص من غير ما تلف حوالين نفسك.
+ولو الشريط اللي جالك مش طويل، دوّر على أي lead فيه 3 ضربات على الأقل، لأن من غيرهم مش هتعرف تحكم على النظم.
+
+كده الفصل التاسع خلص.

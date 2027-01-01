@@ -1,0 +1,33 @@
+الشابتر الاتناشر في الكتاب اسمه Nutrition in critically ill patients، يعني التغذية في مرضى العناية المركزة. والفكرة الأساسية في الشابتر إن التغذية في الـ ICU مش رفاهية ولا حاجة تتأجل لبعد ما العيان يستقر، هي علاج، وليه توقيت وجرعات وموانع، والأهم إن المعي نفسه ليه دور مناعي وفسيولوجي مش مجرد أنبوبة بتوصّل أكل.
+
+نبدأ بطرق التغذية، وهي تلاتة. الأول الـ oral، الأكل عن طريق الفم. والتاني الـ enteral nutrition، عن طريق nasogastric tubes، أو feeding gastrostomy، أو feeding jejunostomy. والتالت الـ parenteral nutrition، وإما total parenteral nutrition، أو partial، يعني supplementary، nutrition جنب الطريق الفموي أو المعوي.
+
+والمقاربة العامة للتغذية والسوائل في العناية بتتفكر كسلسلة قرارات. الخطوة الأولى: لو العيان يقدر ياخد أكل فموي، ابدأ oral feeding. والتانية: لو مش قادر ياخد فموي، ابدأ enteral feeding لو ممكن. والتالتة: لو الـ enteral مش ممكن والعيان malnourished، ابدأ parenteral nutrition. والرابعة: لو الـ enteral مش ممكن والعيان مش malnourished، ادّي non-nutritional intravenous fluids، يعني balanced crystalloids وجلوكوز 5%. والخامسة: لو العيان عدّى 3-7 أيام على سوائل وريدية غير غذائية ولسه مش قادر يوصل احتياجه الكامل عن طريق الفم أو المعي، ابدأ parenteral nutrition.
+
+والسادسة وهي قاعدة مهمة: في كل الحالات، الاحتياج الغذائي الكامل لازم يتوصل له خلال 3-7 أيام، ومش من أول يوم. والفكرة إن الجسم ما يستحملش الحمل الكامل من أول لحظة، فالزيادة بتكون بالتدريج. والسابعة: لو اتدت crystalloids غير غذائية، خد بالك من تلات حاجات. أولًا، أغلب سوائل الـ maintenance تكون low sodium content، يعني جلوكوز 5% أو 10%، والسوائل الغنية بالصوديوم، الـ crystalloids، ما تزيدش عن 1 لتر في اليوم. وتانيًا، لما تكتب crystalloids استخدم balanced solutions، زي Ringer's lactate أو acetate، بدل normal saline، لتجنب hyperchloremic metabolic acidosis وإصابة الكلى. وتالتًا، الاستثناءات اللي فيها نفضّل normal saline على الـ balanced هي عيان neurocritical، لتجنب brain edema، وعيان metabolic alkalosis.
+
+والتامنة: لو العيان عنده high output fistula أو فقد كبير في سوائل الـ GIT، زي الـ ileus، تعويض الفقد ده يكون بـ sodium-rich crystalloids، ومش بمحاليل الجلوكوز.
+
+بعد كده التوقيت، وإمتى نبدأ التغذية. التغذية الفموية أو المعوية تبدأ مبكرًا، خلال 24-48 ساعة، لما يكون ممكن، في كل العيانين. والـ supplemental أو total parenteral nutrition تتضاف لو العيان مش بياخد احتياجه الغذائي الكامل عن طريق المعي خلال 3-7 أيام، إلا لو كان severely malnourished فتبدأ بدري.
+
+والموانع المطلقة للتغذية المعوية سبعة. الأول: uncontrolled shock، يعني هبوط مستمر في الضغط مع vasopressors بجرعات عالية أو متزايدة. والتاني: uncontrolled life-threatening hypoxemia أو hypercapnia أو acidosis. والتالت: bowel ischemia أو obstruction. والرابع: active gastrointestinal bleeding. والخامس: abdominal compartment syndrome. والسادس: high output intestinal fistula لما مفيش وصول موثوق للتغذية تحت الفتحة، يعني distal feeding access. والسابع: لو حجم الـ gastric aspirate أكتر من 500 مل/6 ساعات.
+
+وفي المقابل فيه حالات بيتحجب فيها الأكل من غير داعي، وده خلافًا لتوصيات ESPEN، يعني European Society for Clinical Nutrition and Metabolism. وهالحالات خمسة: بعد جراحة أو إصابة في الجهاز الهضمي من غير obstruction أو ischemia أو شك في استمرارية الـ GIT؛ وبعد جراحة الشريان الأورطي، الـ aortic surgery؛ وacute pancreatitis؛ ولما يكون مفيش bowel sounds بالسمع؛ والعيانين على ECMO. والنقطة العملية هنا إن غياب الـ bowel sounds لوحده مش سبب توقف التغذية، وإن الـ pancreatitis الحاد مش مانع للتغذية المعوية.
+
+وبعد كده الطاقة، الـ Energy. ابدأ بـ hypocaloric feeding، وبعدها زوّد لحد ما توصل الاحتياج الكامل خلال 3 أيام. ولو متاح، استخدم indirect calorimetry لتحديد احتياج السعرات؛ ولو مش متاح استخدم predictive equations، يعني 25-30 kcal/kg/day. وكمية الجلوكوز، في الـ parenteral، أو الكاربوهيدرات، في الـ enteral، ما تزيدش عن 5 جم/كجم/يوم، والدهون ما تزيدش عن 1.5 جم/كجم/يوم. وخد بالك، صفحة 89 في الكتاب مكتوب فيها 5 g/day، والرقم ده غلطة مطبعية في الوحدة، والصح 5 جم/كجم/يوم.
+
+والبروتينات: ابدأ بـ 0.8 جم/كجم وزوّد بالتدريج لحد 1.3 جم/كجم/يوم. والفرق بين الطاقة والبروتين إن البروتين هو اللي بيبني، فبيتحمل الزيادة التدريجية أسرع، لكن برضه مش من أول يوم.
+
+وبعد كده طرق الوصول للتغذية المعوية. في الـ short term: nasogastric tube، وده الـ standard، أو nasojejunal tube لو فيه gastric intolerance. وفي الـ long term، يعني أكتر من 4 أسابيع: percutaneous gastrostomy أو jejunostomy.
+
+والـ post-pyloric feeding، يعني التغذية بعد الـ pylorus، ليها تلات دواعي: recurrent aspiration، يعني شفط متكرر؛ وpersistent feeding intolerance رغم استخدام الـ prokinetics؛ وsevere gastroparesis. والفكرة إن الأكل يعدّي المعدة اللي مش متحملة، فيقل خطر الشفط.
+
+ومضاعفات وأضرار التغذية المعوية أربع مجموعات. Metabolic: سوء التحكم في السكر، يعني poor glycemic control، وrefeeding syndrome. Infectious: aspiration pneumonia. Mechanical: clogged tube، وmisplacement. GIT intolerance: diarrhea، وconstipation، وvomiting، وdysmotility.
+
+ومضاعفات وأضرار التغذية الوريدية ستة. Catheter-related: infections، وcatheter malposition، وthrombosis، وpneumothorax. Metabolic: hyperglycemia، واضطرابات electrolytes وacid-base. Nutritional: نقص أو سمية الـ micronutrients، يعني trace elements وvitamins. Costly. Not physiologic: فقدان سلامة الـ gut integrity وزيادة خطر bacterial translocation. Cholestasis: steatosis، وtransaminitis، وgallbladder sludge أو stones.
+
+وآخر موضوع في الشابتر هو متلازمة إعادة التغذية، الـ refeeding syndrome. التعريف: اضطراب أيضي ممكن يكون قاتل، بيحصل بعد رجوع التغذية، وخصوصًا الكاربوهيدرات، في العيانين الـ malnourished. والـ pathophysiology: اندفاع مفاجئ في الأنسولين بيخلي phosphate وpotassium وmagnesium يدخلوا جوه الخلية، وده بيؤدي لـ ATP depletion وcardiac and respiratory failure. والـ high-risk patients: starvation أو قعدة طويلة في العناية مع underfeeding، وchronic alcoholism، وlow BMI. والـ diagnostic hallmark هو hypophosphatemia، وهو أكتر marker حساس.
+
+والوقاية تلات حاجات: متابعة قريبة وتصحيح للإلكتروليتات في أول أسبوع وخصوصًا serum phosphate؛ وthiamine 100 مجم/يوم في أول 7-10 أيام؛ وبدء التغذية بالتدريج في العيان اللي كان ناقص تغذية لفترة طويلة.
+
+وخلاصة الشابتر أربع رسائل. استخدم المعي، the gut، كل ما يكون ممكن. وفرّق بين الموانع الحقيقية والموانع الزائفة للتغذية المعوية. والتغذية الوريدية مش مستعجلة في العيان اللي تغذيته كويسة. والـ supplemental PN ممكن يتفكر فيه بعد يوم 3-7، ومش قبل كده.

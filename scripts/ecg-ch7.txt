@@ -1,0 +1,37 @@
+تخطيط القلب، الدكتور محمد الشافعي. الفصل السابع: الـ pathological Q وخريطة الـ leads.
+
+سلم القراءة اللي وصلنا له.
+لو لقيت في V1 ودنين أرنب RSR'، يبقى حصار الفرع الأيمن right bundle branch block.
+ولو لقيت الودنين في V6، يبقى حصار الفرع الشمال left bundle branch block.
+ولو لقيت في V1 الـ R أكبر من أو مساوية للـ S، يبقى تضخيم البطين الأيمن right ventricular enlargement.
+ولو لقيت في V6 الـ R أكبر من 5 مربعات كبيرة، يبقى تضخيم البطين الشمال left ventricular enlargement.
+
+الـ pathological Q.
+ولو ملقيتش ودنين ولا تضخيم، تدور على حاجة اسمها pathological Q في كل الـ leads. والـ pathological Q ليها تعريفين، وأي واحد فيهم يكفي.
+التعريف الأول: لو الـ Q هي الـ QRS كله، يعني الـ complex كله عبارة عن Q.
+التعريف التاني: لو عمق الـ Q أكبر من ثلث الـ R اللي بعدها.
+ولو لقيت pathological Q، يبقى عندك احتشاء قديم old myocardial infarction.
+
+الـ pathological Q بتقولك المكان.
+الـ leads والمعنى.
+II وIII وaVF واحتشاء سفلي قديم old inferior MI.
+V1 وV2 وV3 وV4 واحتشاء أمامي قديم old anterior MI.
+V5 وV6 واحتشاء جانبي قديم old lateral MI.
+aVL وجانبي عالي high lateral.
+
+خريطة الـ leads على حيطان القلب.
+الـ topographism معناها إنك تعرف كل مجموعة leads بتمثل حيطة إيه في القلب، وده اللي بيخليك تحدد الاحتشاء فين بالظبط.
+الـ leads والحيطة.
+II - III - aVF وinferior.
+I - aVL وhigh lateral wall.
+V1 - V2 والحاجز septal.
+V3 - V4 وstrict anterior.
+V5 - V6 وlow lateral.
+V1 - V3R - V6R والحيطة الحرة للبطين الأيمن RV free wall.
+Louis leads ونشاط الأذين atrial activity.
+وملحوظة مهمة: كهرباء الحيط الخلفي posterior wall بتتسجل في الـ leads الأمامية كصورة معكوسة mirror image، لأن الـ posterior leads صعب تتسجل عمليا.
+
+الـ wide QRS.
+ولو ملقيتش pathological Q، تبص على عرض الـ QRS. لو العرض أكتر من 3 مربعات صغيرة، يبقى عندك wide QRS، وده معناه إما تسارع بطيني ventricular tachycardia، وإما رجفان بطيني ventricular fibrillation.
+
+كده الفصل السابع خلص.

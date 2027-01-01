@@ -1,0 +1,39 @@
+الشابتر العاشر في الكتاب اسمه Acid-base disorders and interpretation of blood gases، يعني اضطرابات الـ acid-base وتفسير الـ blood gases. والـ arterial blood gas أداة تشخيصية سريعة لتقييم الـ acid-base والـ ventilatory والـ oxygenation status، والمسار المنظم فيها بيديك نظرة شاملة على الـ mixed disorders، وبيساعدك تحدد السبب الأساسي وتوجّه العلاج. والفكرة إن الـ ABG مش رقم تقراه وخلاص، هو أربع خطوات بالترتيب، ولو مشيت عليهم مش هتغلط.
+
+الخطوة الأولى: افحص الـ pH، والطبيعي من 7.35 لـ 7.45. لو pH أقل من 7.35 يبقى acidemia، ولو pH أكتر من 7.45 يبقى alkalemia.
+
+الخطوة التانية: افحص الـ CO2 عشان تحدد الاضطراب الأساسي. القاعدة بسيطة: لو الـ CO2 بيتحرك في نفس اتجاه الـ pH فالاضطراب الأساسي metabolic، ولو بيتحرك في الاتجاه المعاكس فالاضطراب الأساسي respiratory. والسبب إن الـ CO2 هو المكوّن التنفسي، فأي حركة فيه بتعكس الرئة، وأي حركة في الـ bicarbonate بتعكس الأيض.
+
+الخطوة التالتة: افحص الـ expected compensation عشان تحدد الـ mixed disorders. لو القيم المقاسة خرجت عن حدود التعويض المتوقع، فتشك في mixed disorder. والجداول بتحدد التعويض المتوقع لكل اضطراب: في الـ metabolic acidosis الـ expected PaCO2 = (1.5 × HCO3) + 8 ± 2، ولو الـ actual CO2 أعلى من المتوقع يبقى فيه concomitant respiratory acidosis، حتى لو الـ CO2 أصلًا واطي، ولو الـ actual CO2 أقل من المتوقع يبقى فيه concomitant respiratory alkalosis.
+
+وفي الـ metabolic alkalosis الـ expected PaCO2 = (0.7 × HCO3) + 20 ± 5.
+
+وفي الـ respiratory acidosis: في الحالة acute كل 10 مم زئبق زيادة في الـ CO2 فوق 40 مم زئبق بيقابلها زيادة 1 mmol/L في الـ HCO3، وفي الحالة chronic كل 10 مم زئبق زيادة بتقابلها زيادة 3 لـ 4 mmol/L في الـ HCO3. ولو الـ actual HCO3 أعلى من المتوقع يبقى فيه concomitant metabolic alkalosis، حتى لو الـ HCO3 أصلًا عالي.
+
+وفي الـ respiratory alkalosis: في الحالة acute كل 10 مم زئبق نقص في الـ CO2 تحت 40 مم زئبق بيقابلها نقص 2 mmol/L في الـ HCO3، وفي الحالة chronic كل 10 مم زئبق نقص بتقابلها نقص 4 لـ 5 mmol/L في الـ HCO3. ولو الـ actual HCO3 أقل من المتوقع يبقى فيه concomitant metabolic acidosis.
+
+الخطوة الرابعة: حساب الـ anion gap في حالة الـ metabolic acidosis. الحساب: anion gap = (Na + K) − (Cl + HCO3). والقيمة الطبيعية أقل من 12 mmol/L. وبيتحسب في الـ metabolic acidosis. ودلالته إن الـ elevated anion gap بيعكس تراكم unmeasured anions زي lactate أو ketones، أما الـ normal anion gap acidosis فبيعكس فقد الـ bicarbonate.
+
+وفيه نقطتين بيغلط فيهم الناس. الأولى تأثير الـ hypoalbuminemia: كل 1 جم/لتر نقص في الـ albumin بيقلل الـ anion gap بحوالي 0.25 mmol/L، فاستخدم المعادلة المصححة: corrected anion gap = anion gap − [0.25 (40 − serum albumin)]. وانتباه: استخدم serum albumin بالـ g/L مش بالـ mg/dL، لأن الأول عشرة أضعاف التاني. والتانية تأثير الـ hypophosphatemia، فممكن تحتاج تصحيح إضافي بإضافة 1.5 × [phosphate] mmol/L للقيمة.
+
+وعيوب الـ anion gap أربعة: الأول reduced anions، يعني hypoalbuminemia، وهي شائعة في المرض الحرج، وبتقلل الـ anion gap وتخفي elevated AG. والتاني unmeasured cations زي lithium وhyperglobulinemia بتقلل الـ anion gap. والتالت hypercalcemia وhypermagnesemia بتقلل الـ anion gap. والرابع إن أغلب أسباب الـ acid-base disorders بتتشخص سريريًا من غير حاجة لمعادلات معقدة.
+
+وبعد الـ anion gap يجي الـ gap-gap، أو delta-delta، وبيستخدم لتقييم الـ mixed acid-base disorders في العيان اللي عنده metabolic acidosis. وGap-Gap = change in anion gap (AG − 12) / change in HCO3 (24 − HCO3). والتفسير: لو الناتج حوالي 1 يبقى pure high-anion-gap metabolic acidosis؛ ولو أكتر من 1.2 يبقى فيه concurrent metabolic alkalosis أو chronic respiratory acidosis، والـ HCO3 أعلى من المتوقع؛ ولو أقل من 0.8 يبقى فيه additional normal-anion-gap metabolic acidosis، والـ HCO3 أقل من المتوقع. والقيمة السريرية إنه بيساعد تكشف hidden mixed acid-base disorders اللي مش واضحة من الـ pH أو الـ bicarbonate لوحدهم، وده بيوجه تشخيص وعلاج أدق.
+
+بعد كده الاضطرابات بالتفصيل. الأول الـ metabolic acidosis: التشخيص low pH مع low HCO3. والأنواع: high anion gap، وأسبابه sepsis، وlactic acidosis بسبب circulatory failure، وrenal impairment، وDKA، وmethanol، وsalicylates، وpropylene glycol، وisoniazid/iron، وethylene glycol. وnormal anion gap، وأسبابه diarrhea، وrenal tubular acidosis، وearly renal failure، وureteric diversions.
+
+والإدارة: عالج السبب، يعني insulin في الـ DKA، وfluids/oxygen في الـ lactic acidosis، وdialysis في الفشل الكلوي والسموم. والـ IV bicarbonate لو الـ pH أقل من 7.2 والسبب مش سهل تصحيحه بسرعة. والجرعة بتختلف حسب شدة الـ acidosis واستجابة العيان، والبداية المعتادة 50 meq، وتتكرر كل 6 لـ 12 ساعة وتزيد حسب الاستجابة، وممكن تتصاعد لحد continuous infusion. وأهم side effect للـ IV bicarbonate هو زيادة serum sodium، وممكن كمان يزود الـ PCO2، وده بيحتاج ventilatory status كافي لطرده.
+
+والتاني الـ metabolic alkalosis: التشخيص high pH مع high HCO3. والأسباب: chloride-responsive، زي vomiting وgastric suction وdiuretics؛ وchloride-resistant، زي primary hyperaldosteronism وCushing's وsevere hypokalemia. والإدارة: normal saline وتعويض potassium في الحالات الـ chloride-responsive؛ وعلاج السبب الـ endocrine في الحالات الـ chloride-resistant؛ وفي الحالات الـ refractory acetazolamide أو dialysis.
+
+والتالت الـ respiratory acidosis: التشخيص low pH مع high PaCO2. والأسباب في الحالة الحادة: hypoventilation بسبب respiratory depression أو أمراض neuromuscular حادة أو upper airway obstruction، والأمراض الشديدة في الـ lower airway، يعني acute severe asthma وacute COPD exacerbation. وفي الحالة المزمنة: COPD وobesity hypoventilation وأمراض neuromuscular المزمنة. والإدارة: أمّن المسلك الهوائي وحسّن التهوية، وفكر في وسايل أكتر توغلًا، يعني NIV أو invasive MV في الحالات الشديدة، وعالج السبب بـ reversal of drugs وbronchodilators وsecretion clearance.
+
+والرابع الـ respiratory alkalosis: التشخيص high pH مع low PaCO2. والأسباب: hypoxemia بسبب أمراض lung parenchymal أو pleural، ودي بتعمل tachypnea وhyperventilation، زي PE وpneumonia وhigh altitude؛ وأمراض الـ CNS اللي بتعمل hyperventilation، زي stroke وtrauma وanxiety وfever وsepsis وpregnancy؛ وiatrogenic، يعني high minute ventilation في العيان اللي على mechanical ventilation. والإدارة: oxygen للـ hypoxemia، وعلاج pain وfever وanxiety وinfection، وتعديل إعدادات الـ ventilator بتقليل الـ minute ventilation لو السبب iatrogenic.
+
+وفي N.B. مهم جدًا: الـ respiratory alkalosis بتحصل في حالات الـ hypoxemia بسبب أمراض في الـ lung parenchyma أو الـ pleura، ومش بسبب الـ hypoventilation ولا أمراض المسالك الهوائية الشديدة؛ لأن الأخيرة عادةً بتعمل respiratory acidosis. والنقطة دي بتفرق في التفكير السريري، لأن العيان اللي بيتهيّج بسرعة ممكن يكون عنده نقص أكسجين، والعيان اللي بيهوي ببطء رايح في اتجاه العكس.
+
+وبعد الاضطرابات المفردة نيجي للـ mixed disorders. التشخيص: تعويض الاضطراب الأساسي بينحرف عن المعادلة المتوقعة، أو وجود normal pH مع abnormal CO2 وHCO3. والأمثلة: sepsis أو salicylate poisoning، وده metabolic acidosis + respiratory alkalosis؛ وCOPD on diuretics، وده respiratory acidosis + metabolic alkalosis.
+
+وآخر حاجة مبادئ الإدارة الأساسية في كل اضطرابات الـ acid-base، وهي أربعة. الأول عالج السبب أولًا، يعني DKA وsepsis وhypoventilation وhypoxemia. والتاني ادعم الفسيولوجيا: حافظ على oxygen delivery والـ perfusion والـ electrolytes. والتالت تجنب الـ overshoot، لأن التصحيح الزيادة ممكن يكون خطر زي الاضطراب الأساسي نفسه. والرابع استخدم الـ dialysis في اضطرابات الـ metabolic المستعصية أو toxin ingestion.
+
+وخلاصة الشابتر إن الـ ABG بيتقرأ بأربع خطوات بالترتيب: pH، ثم اتجاه الـ CO2، ثم التعويض المتوقع، ثم الـ anion gap والـ gap-gap لو فيه metabolic acidosis. ولو مشيت على الترتيب ده، الاضطراب المركب مش هيخفى عليك، والتصحيح هيبقى على قدر الحاجة مش أكتر، لأن التصحيح الزيادة خطر زي المرض نفسه.

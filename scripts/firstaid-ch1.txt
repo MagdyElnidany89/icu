@@ -1,0 +1,25 @@
+الشابتر الأول في الكتاب اسمه Introduction to critical care medicine، يعني مقدمة في طب الرعاية المركزة. وفكرته إنه يحدد لنا إحنا بنعمل إيه في الـ ICU، وإمتى العيان مكانه هنا.
+
+أول حاجة، إيه هو الـ critical care medicine؟ هو تشخيص وإدارة الـ vital organ failure، يعني فشل الأعضاء الحيوية، والحالات اللي بتهدد الحياة. والحالات دي محتاجة تلات حاجات مع بعض: دعم للـ acute physiological derangements، يعني الاختلالات الفسيولوجية الحادة، ومراقبة مستمرة، ومستوى عالي من الـ nursing care، يعني التمريض.
+
+وخد بالك من الفرق، الـ critical care مش تخصص أعضاء زي القلب أو الكلى، هو تخصص فشل أعضاء. أي عضو يفشل، بيدخل في شغلك.
+
+بعد كده الشابتر بيحدد أهداف الـ critical care في أربع نقط. الأولى الـ early recognition، يعني التعرف المبكر، ودي أهمهم، لأن كثير من مضاعفات الـ ICU بتتجنب أصلاً بالتعرف المبكر والعلاج الشديد والـ prophylaxis، يعني الوقاية. التانية الـ physiological support، يعني دعم الأعضاء اللي واقفة: ventilation للتنفس الصناعي، وvasopressors لضغط الدم، وdialysis للكلى. التالتة الـ monitoring، متابعة مستمرة، بس مش بالآلات لوحدها، بالـ clinical judgment، يعني حكمك السريري، ومعاه الأدوات المتقدمة. والرابعة الـ multidisciplinary care، يعني شغل فريق: intensivists وnurses وrespiratory therapists وpharmacists والأخصائيين.
+
+وهنا الشابتر بيحط قاعدة مهمة. إدارة العيان الحرج فيها شقين. الشق الأول إدارة الـ primary pathology، يعني المرض الأساسي اللي جاب المشكلة، زي cardiac pathology أو surgical pathology، ودي دور الطبيب الأساسي. والشق التاني إدارة الـ vital organ failure، زي respiratory failure وCVS failure، يعني فشل الجهاز التنفسي والدورة الدموية، ودي دور الـ intensivist. الشقين شغلانة واحدة، بس مش دور واحد، والغلط إن حد ياخد دور حد.
+
+طيب، إمتى العيان يدخل الـ ICU؟ الشابتر بيعدّد بنود. أول بند الـ respiratory failure، فشل تنفسي. وعلاماته فشل في الـ gas oxygenation، يعني الأكسجين مش داخل للدم، أو respiratory acidosis، يعني حمضية تنفسية، أو زيادة الـ work of breathing، يعني مجهود التنفس، أو airway مش مضمون.
+
+تاني بند الـ hemodynamic instability، يعني عدم استقرار الدورة الدموية: circulatory shock، أو اضطراب نظم متقدم، أو حالات قلبية نشطة زي coronary syndromes والـ infective endocarditis.
+
+تالت بند الـ severe ongoing sepsis، خصوصاً لو الـ septic focus مش متحدد، يعني مصدر العدوى مش معروف، أو لسه ما اتشالش، زي surgical pathology معقدة.
+
+رابع بند الـ acute neurological emergencies: coma، وstroke، وconvulsions، خصوصاً لو الـ upper airway مش مضمون، يعني معرض للانسداد أو للـ aspiration، أو في تدخل كبير جاي زي cath lab أو جراحة.
+
+خامس بند الـ postoperative monitoring، يعني متابعة بعد العمليات. وهنا نقطة مهمة: مفيش تعريف واحد موحد لدخول الـ ICU بعد الجراحات. الموضوع بيعتمد على الـ local protocols، ومستوى الرعاية في الأقسام العادية، والـ surgical والـ anesthetic course، وتوفر أسرّة الـ ICU. بس في عمليات بتدخل بشكل روتيني: cardiac وmajor thoracic surgeries، وaortic وcarotid surgeries، وmajor head and neck surgeries، وoesophageal وpancreatic resection، والـ transplantation. وفيه كمان مرضى عالي المخاطر، اللي عندهم خطر organ failure أثناء أو بعد العملية، زي poor systolic function، أو uncontrolled arrhythmias، أو severe valvular lesions، أو critical cardiac ischemia، أو baseline hypoxemia.
+
+بعد كده الشابتر بيوصف يوم العمل في الـ ICU، وده مفيد جداً لأنه بيوريك الشغل على الأرض. اليوم بيبدأ بـ morning handover من فريق الليل، يعني تسليم. بعدين تحديد مهام اليوم والمشاكل اللي محتاجة انتباه في الـ round. بعدين الـ multidisciplinary rounds: مراجعة الـ vitals والـ labs والـ imaging، وحل أي organ failure غير متشخص، يعني توصل للسبب وتحط خطة، وتعديل خطة العلاج: ventilation وfluids وnutrition وdrugs، وde-escalation لأي دعم أو تدخل مش محتاجه، وأخيراً إيه اللي محتاج عشان العيان يخرج من الـ ICU. وبعد كده reassessments على فترات منتظمة، خصوصاً بعد نتائج تحاليل جديدة. واليوم بيقفل بـ evening handoff وتخطيط، ومراجعة الـ ins and outs وتعديل السوائل على أساسها.
+
+وآخر حاجة، تلات pearls للـ ICU physicians. الأولى: ماتجريش ورا كل رقم، عالج العيان مش الأرقام. التانية: ماتسيبش أي organ failure من غير تشخيص. والتالتة: حاول تربط كل أو أغلب مشاكل العيان بـ primary pathology واحدة، لأن في الغالب سبب واحد لمعظم المشاكل.
+
+ودي خلاصة الشابتر الأول: الـ ICU بيتعامل مع فشل الأعضاء، بأربع أهداف، وبشريكين في الإدارة، وبمعايير واضحة للدخول، وبيوم عمل منظم، وتلات قواعد بتمشي عليها.
