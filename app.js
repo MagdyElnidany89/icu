@@ -990,7 +990,7 @@
       plist = tbPlayers(book, c);
       phtml = playerHtml(plist[0].lesson);
     }
-    var out = tbHead(c.n + '. ' + c.en, c.ar) + phtml + '<div class="ptxt md">' + c.html + '</div>';
+    var out = tbHead(c.n + '. ' + c.en, c.ar) + phtml + pdfHtml(c) + '<div class="ptxt md">' + c.html + '</div>';
     var qs = c.questions || [];
     qs.forEach(function (q, i) {
       out += '<details class="ptext"><summary>س' + (i + 1) + '. ' + esc(q.q) + '</summary>' +
