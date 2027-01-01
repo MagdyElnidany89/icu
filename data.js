@@ -10873,7 +10873,13 @@ window.APP_DATA.textbooks = {
         "q": "أهم عرض جانبي؟",
         "a": "QT prolongation، فاسأل عن أي مضاد تاني بيطوّل الـ QT."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch1.mp3",
+      "dur": "1:48",
+      "title": "1. Macrolides",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch2",
@@ -10988,7 +10994,13 @@ window.APP_DATA.textbooks = {
         "q": "ممنوعاتها؟",
         "a": "الحمل والأطفال (الغضاريف)، ومع antacids، ومع theophylline، والشمس."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch2.mp3",
+      "dur": "2:58",
+      "title": "2. Quinolones",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch3",
@@ -11103,7 +11115,13 @@ window.APP_DATA.textbooks = {
         "q": "C. difficile؟",
         "a": "العلاج الأول فانكومايسين بالفم، والكليندامايسين بينافس الميترونيدازول على الاهوائيات بأعراض جانبية أقل."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch3.mp3",
+      "dur": "2:11",
+      "title": "3. Metronidazole and C. difficile",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch4",
@@ -11218,7 +11236,13 @@ window.APP_DATA.textbooks = {
         "q": "استخداماتها ومشاكلها؟",
         "a": "تنفسي علوي وجلد ونزلات معوية وبول. مشاكلها: Steven Johnson ونقص كرات بيضاء وصفيحات وحساسية."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch4.mp3",
+      "dur": "1:48",
+      "title": "4. Sulfa drugs",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch5",
@@ -11333,7 +11357,13 @@ window.APP_DATA.textbooks = {
         "q": "المشكلة المميزة والجرعة؟",
         "a": "التهاب رئوي خلالي (interstitial pneumonitis). متوفر 100 مجم مرتين يوميا."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch5.mp3",
+      "dur": "1:43",
+      "title": "5. Nitrofurantoin",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch6",
@@ -11448,7 +11478,13 @@ window.APP_DATA.textbooks = {
         "q": "مشاكله؟",
         "a": "ototoxicity مع الأمينوجليكوزيدات، ومتلازمة الرجل الأحمر (طفح حمامي في الوجه والرقبة) وحلها تبطيء التسريب."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch6.mp3",
+      "dur": "1:48",
+      "title": "6. Glycopeptides and vancomycin",
+      "desc": "الفصل كامل بالصوت"
+    }
   },
   {
     "id": "ch7",
@@ -11563,7 +11599,13 @@ window.APP_DATA.textbooks = {
         "q": "الإرتابينيم؟",
         "a": "ضعيف على pseudomonas وacinetobacter، لكن جرعة واحدة يوميا."
       }
-    ]
+    ],
+    "audio": {
+      "src": "audio/abxsec-ch7.mp3",
+      "dur": "1:49",
+      "title": "7. Carbapenems",
+      "desc": "الفصل كامل بالصوت"
+    }
   }
 ]
     }]
