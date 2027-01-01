@@ -10269,6 +10269,121 @@ window.APP_DATA.textbooks = {
         "a": "Ventricular tachycardia أو ventricular fibrillation."
       }
     ]
+  },
+  {
+    "id": "ch8",
+    "n": 8,
+    "en": "ST elevation and ST depression",
+    "ar": "ارتفاع الـ ST وانخفاضه",
+    "html": "<h4 class=\"sh\">الـ <span class=\"tm\">ST segment</span> فين</h4>\n<p>الـ <span class=\"tm\">ST segment</span> لازم يبقى على نفس خط الـ <span class=\"tm\">PR</span>، يعني على خط واحد. فلو لقيته طلع فوق الخط ده، يبقى عندك ارتفاع <span class=\"tm\">ST elevation</span>. ولو نزل تحت الخط، يبقى انخفاض <span class=\"tm\">ST depression</span>.</p>\n<h4 class=\"sh\">اللي بيعمل <span class=\"tm\">ST elevation</span></h4>\n<ul><li>التهاب الغشاء المحيط بالقلب <span class=\"tm\">pericarditis</span>: بيرفع الـ <span class=\"tm\">ST</span> في كل الـ <span class=\"tm\">leads</span>.</li><li>الاحتشاء <span class=\"tm\">myocardial infarction</span>: بيرفعه في بعض الـ <span class=\"tm\">leads</span>.</li><li>الذبحة المتغيرة <span class=\"tm\">Prinzmetal's angina</span>: كمان في بعض الـ <span class=\"tm\">leads</span>.</li></ul>\n<p>فالفرق الأول: الـ <span class=\"tm\">pericarditis</span> في كل الـ <span class=\"tm\">leads</span>، والاحتشاء والذبحة في بعض الـ <span class=\"tm\">leads</span>. والفرق بين الاحتشاء والذبحة: إنزيمات القلب <span class=\"tm\">cardiac enzymes</span> بتطلع عالية في الاحتشاء، وفي الذبحة بتفضل طبيعية. وكمان التوقيت: الذبحة بتقعد حوالي 20 دقيقة، فلو عدّت نص ساعة والـ <span class=\"tm\">ECG</span> لسه مرفوع، يبقى احتشاء.</p>\n<h4 class=\"sh\">اللي بيعمل <span class=\"tm\">ST depression</span></h4>\n<ul><li>الديجيتال <span class=\"tm\">digitalis</span>: بينزل الـ <span class=\"tm\">ST</span> في كل الـ <span class=\"tm\">leads</span>.</li><li>نقص البوتاسيوم <span class=\"tm\">hypokalemia</span>: بينزله كمان. والـ <span class=\"tm\">pericarditis</span> ممكن ينزله.</li><li>الذبحة <span class=\"tm\">angina</span> والاحتشاء <span class=\"tm\">myocardial infarction</span>: في بعض الـ <span class=\"tm\">leads</span>.</li><li>تضخيم القلب <span class=\"tm\">cardiac hypertrophy</span> وحصار الفروع <span class=\"tm\">bundle branch block</span>: برضه في بعض الـ <span class=\"tm\">leads</span>.</li></ul>\n<p>فلو الـ <span class=\"tm\">ST depression</span> في كل الـ <span class=\"tm\">leads</span>، يبقى ديجيتال <span class=\"tm\">digitalis</span>. وشكله بيكون نازل منحدر <span class=\"tm\">sagging</span>. أما <span class=\"tm\">hypokalemia</span> فبتتعرف بتحليل البوتاسيوم في الدم <span class=\"tm\">serum potassium</span>، و<span class=\"tm\">pericarditis</span> بتتعرف سريريا بألم وخزي <span class=\"tm\">sticky pain</span>.</p>\n<h4 class=\"sh\">الانخفاض اللي في بعض الـ <span class=\"tm\">leads</span></h4>\n<p>لو الـ <span class=\"tm\">ST depression</span> في بعض الـ <span class=\"tm\">leads</span> بس، فقبل ما تقول ذبحة، شوف الحصار والتضخيم الأول، لأنهم بيعملوا تغييرات تانية <span class=\"tm\">secondary changes</span>.</p>\n<div class=\"tw\"><table><thead><tr><th>الحالة</th><th>الـ <span class=\"tm\">ST depression</span> فين</th></tr></thead><tbody><tr><td><b>حصار الفرع الأيمن <span class=\"tm\">right bundle branch block</span></b></td><td>في <span class=\"tm\">V1</span> و<span class=\"tm\">V2</span> و<span class=\"tm\">V3</span>، يعني الـ <span class=\"tm\">leads</span> بتاعة البطين الأيمن</td></tr><tr><td><b>تضخيم البطين الأيمن <span class=\"tm\">right ventricular hypertrophy</span></b></td><td>في <span class=\"tm\">V1</span> و<span class=\"tm\">V2</span> و<span class=\"tm\">V3</span>، وبيتسمى <span class=\"tm\">strain pattern</span></td></tr><tr><td><b>تضخيم البطين الشمال <span class=\"tm\">left ventricular enlargement</span></b></td><td>في <span class=\"tm\">V4</span> و<span class=\"tm\">V5</span> و<span class=\"tm\">V6</span></td></tr></tbody></table></div>\n<p>والقاعدة: لو لقيت ودنين أرنب في <span class=\"tm\">V1</span>، متنساش تبص على الـ <span class=\"tm\">ST</span>، لأن انخفاضه ساعتها نتيجة للحصار مش إسكيميا في الحيطة الأمامية. ولو لقيت <span class=\"tm\">R</span> أكبر من 5 مربعات كبيرة في <span class=\"tm\">V6</span>، يبقى تضخيم بطين شمال، وتبص على <span class=\"tm\">V4</span> لـ <span class=\"tm\">V6</span> تلاقي الانخفاض.</p>\n<p>ولو مفيش تضخيم ولا حصار، والـ <span class=\"tm\">ST depression</span> موجود، يبقى ده إسكيميا <span class=\"tm\">ischemia</span>، يعني ذبحة <span class=\"tm\">angina</span>.</p>\n<h4 class=\"sh\">موجة الـ <span class=\"tm\">T</span> معاهم</h4>\n<ul><li>مع ارتفاع الـ <span class=\"tm\">ST</span>، موجة الـ <span class=\"tm\">T</span> بتطلع عالية وحادة <span class=\"tm\">hyperacute T</span>.</li><li>ومع انخفاض الـ <span class=\"tm\">ST</span>، موجة الـ <span class=\"tm\">T</span> بتنعكس <span class=\"tm\">T wave inversion</span>.</li></ul>",
+    "questions": [
+      {
+        "q": "ST elevation في كل الـ leads معناه إيه؟",
+        "opts": [
+          "A. pericarditis.",
+          "B. myocardial infarction.",
+          "C. Prinzmetal's angina.",
+          "D. حصار فرع."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ pericarditis بيرفع الـ ST في كل الـ leads، والاحتشاء والذبحة في بعض الـ leads.",
+        "others": [
+          "B — ده في بعض الـ leads.",
+          "C — ده في بعض الـ leads كمان.",
+          "D — الحصار بيعمل ST depression."
+        ]
+      },
+      {
+        "q": "إزاي تفرق بين الذبحة والاحتشاء؟",
+        "opts": [
+          "A. إنزيمات القلب عالية في الاحتشاء، والتوقيت: الذبحة بتقعد حوالي 20 دقيقة.",
+          "B. الـ ST elevation في الاتنين زي بعض بالظبط.",
+          "C. الاحتشاء في كل الـ leads.",
+          "D. الذبحة بترفع الـ PR."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: cardiac enzymes عالية في infarction، ولو عدّت نص ساعة والـ ECG لسه مرفوع يبقى infarction لأن angina بتقعد حوالي 20 دقيقة.",
+        "others": [
+          "B — مش مقياس للتفريق.",
+          "C — الاحتشاء في بعض الـ leads.",
+          "D — مفيش علاقة بالـ PR."
+        ]
+      },
+      {
+        "q": "ST depression في كل الـ leads بشكله المنحدر معناه إيه؟",
+        "opts": [
+          "A. تأثير الديجيتال (digitalis effect).",
+          "B. ذبحة.",
+          "C. حصار فرع أيمن.",
+          "D. احتشاء قديم."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ digitalis بينزل الـ ST في كل الـ leads وشكله sagging.",
+        "others": [
+          "B — الذبحة في بعض الـ leads.",
+          "C — الحصار بينزل الـ ST في V1 لـ V3.",
+          "D — الاحتشاء القديم بيتعرف بالـ pathological Q."
+        ]
+      },
+      {
+        "q": "ST depression في V1 وV2 وV3 مع ودنين أرنب في V1؟",
+        "opts": [
+          "A. تغييرات ثانوية لحصار الفرع الأيمن، مش إسكيميا أمامية.",
+          "B. ذبحة.",
+          "C. احتشاء أمامي حاد.",
+          "D. ديجيتال."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو لقيت RBBB في V1 متنساش تبص على ST، لأن انخفاضه نتيجة للحصار وبيتسمى secondary changes أو strain pattern.",
+        "others": [
+          "B — الذبحة لما مفيش حصار ولا تضخيم.",
+          "C — الاحتشاء الحاد بيرفع الـ ST.",
+          "D — الديجيتال بينزل الـ ST في كل الـ leads."
+        ]
+      },
+      {
+        "q": "ST depression في V4 وV5 وV6 مع R كبيرة في V6؟",
+        "opts": [
+          "A. تغييرات ثانوية لتضخيم البطين الشمال.",
+          "B. ديجيتال.",
+          "C. حصار فرع أيمن.",
+          "D. pericarditis."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ left ventricular enlargement بيعمل ST depression في V4 وV5 وV6، وده secondary changes.",
+        "others": [
+          "B — الديجيتال في كل الـ leads.",
+          "C — الحصار الأيمن في V1 لـ V3.",
+          "D — الـ pericarditis بيرفع الـ ST."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "ST elevation: الأسباب؟",
+        "a": "Pericarditis (كل الـ leads)، myocardial infarction وPrinzmetal's angina (بعض الـ leads)."
+      },
+      {
+        "q": "إزاي تفرق angina من infarction؟",
+        "a": "Cardiac enzymes عالية في infarction، وangina بتقعد حوالي 20 دقيقة فلو عدّت نص ساعة يبقى infarction."
+      },
+      {
+        "q": "ST depression في كل الـ leads؟",
+        "a": "Digitalis، وشكله sagging. وhypokalemia وpericarditis كمان."
+      },
+      {
+        "q": "ST depression في V1 لـ V3؟",
+        "a": "حصار فرع أيمن أو تضخيم بطين أيمن (strain pattern)."
+      },
+      {
+        "q": "ST depression في V4 لـ V6؟",
+        "a": "تضخيم البطين الشمال (secondary changes)."
+      },
+      {
+        "q": "موجة T مع تغييرات الـ ST؟",
+        "a": "مع ST elevation: hyperacute T. ومع ST depression: T wave inversion."
+      }
+    ]
   }
 ]
   }
