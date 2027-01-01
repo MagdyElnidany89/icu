@@ -9246,6 +9246,137 @@ window.APP_DATA.textbooks = {
            "a": "ثيامين 200-500 مجم وريد تلات مرات يوميا قبل الجلوكوز، ثم ديازيبام 10-20 مجم وريد كل 5-10 دقائق حسب CIWA-Ar."
          }
        ]
+     },
+{
+       "id": "ch27",
+       "n": 27,
+       "en": "Key numbers & glossary",
+       "ar": "الأرقام المهمة والمسرد",
+       "html": "<p><i>مراجعة سريعة</i></p>\n<h4 class=\"sh\">27.1 الأرقام المهمة في صفحة واحدة</h4>\n<div class=\"tw\"><table><thead><tr><th>الموضوع</th><th>الرقم</th></tr></thead><tbody><tr><td><b>سوائل التعفن</b></td><td>30 مل/كجم أو أكتر في 3 ساعات، بلوري متوازن</td></tr><tr><td><b>مضادات التعفن</b></td><td>في الصدمة: ساعة أو أقل · تعفن محتمل: 3 ساعات أو أقل</td></tr><tr><td><b>متوسط الضغط</b></td><td>65، زائد أو ناقص 5 · والعمر 65 أو أكتر: 60 لـ 65</td></tr><tr><td><b>إضافة فازوبريسين</b></td><td>بعد نورأدرينالين 0.25 لـ 0.5 · وفازوبريسين 0.03 وحدة/دقيقة</td></tr><tr><td><b>هيدروكورتيزون</b></td><td>200 مجم/يوم، يعني 50 مجم كل 6 ساعات</td></tr><tr><td><b>نورأدرينالين</b></td><td>0.05 لـ 0.5 ميكروجرام/كجم/دقيقة · و8 مجم في 50 مل يعني 160 ميكروجرام/مل</td></tr><tr><td><b>دوبوتامين</b></td><td>2.5 لـ 20 ميكروجرام/كجم/دقيقة</td></tr><tr><td><b>أدرينالين</b></td><td>في التوقف: 1 مجم كل 3 لـ 5 دقائق · وفي التأق: 0.5 مجم عضل</td></tr><tr><td><b>أميودارون في التوقف</b></td><td>300 مجم ثم 150 مجم</td></tr><tr><td><b>أميودارون للرجفان أو التسارع البطيني</b></td><td>300 مجم في ساعة للرجفان · و150 مجم في 10 دقائق للتسارع، ثم 1 مجم/دقيقة لمدة 6 ساعات</td></tr><tr><td><b>أدينوزين</b></td><td>6 ثم 12 مجم دفع سريع، و3 مجم في القسطرة المركزية أو زرع القلب</td></tr><tr><td><b>الصدمة الكهربية</b></td><td>الرجفان الأذيني 200 جول أو أكتر · والرفرفة والتسارع فوق البطيني 200 جول معقول · والتسارع البطيني 100 جول</td></tr><tr><td><b>مضاد التجلط قبل الصدمة للرجفان</b></td><td>لو 24 ساعة أو أكتر: 3 أسابيع مضاد فموي أو إيكو عبر المريء حسب ESC 2024</td></tr><tr><td><b>التهوية</b></td><td>حجم مدّي 6 مل/كجم من الوزن المتوقع · ضغط نهاية شهيق 30 أو أقل · ضغط دفع 15 أو أقل</td></tr><tr><td><b>ARDS</b></td><td>شديد بنسبة P/F 100 أو أقل · وانبطاح لو أقل من 150 لمدة 12 لـ 16 ساعة أو أكتر</td></tr><tr><td><b>اختبار التنفس</b></td><td>ضغط دعم 5 لـ 8 وPEEP 5 أو أقل، لمدة 30 لـ 120 دقيقة · وRSBI أقل من 105</td></tr><tr><td><b>ضغط كاف الفتحة الرغامية</b></td><td>20 لـ 30 سم ماء</td></tr><tr><td><b>هدف التهدئة</b></td><td>RASS من سالب 2 لـ صفر · وديكسميديتوميدين 0.2 لـ 1.4 ميكروجرام/كجم/ساعة</td></tr><tr><td><b>PRIS</b></td><td>بروبوفول أكتر من 4 مجم/كجم/ساعة لمدة أكتر من 48 ساعة</td></tr><tr><td><b>معادلة Winter</b></td><td>PaCO2 = 1.5 × HCO3 + 8 زائد أو ناقص 2</td></tr><tr><td><b>فجوة أنيونات</b></td><td>صوديوم ناقص (كلوريد + بيكربونات)، وتزيد 2.5 لكل 1 جم/دل نقص ألبومين</td></tr><tr><td><b>أمبولة كلوريد بوتاسيوم 15%</b></td><td>10 مل يعني 20 ملليمول</td></tr><tr><td><b>معدل بوتاسيوم وريد</b></td><td>طرفي 10 ملليمول/ساعة · مركزي 20 ملليمول/ساعة</td></tr><tr><td><b>فرط البوتاسيوم</b></td><td>جلوكونات كالسيوم 10% تلاتين مل · إنسولين 10 وحدات مع 25 جم جلوكوز · سالبوتامول 10 لـ 20 مجم · سيكلوسيليكات صوديوم 10 جم تلات مرات يوميا</td></tr><tr><td><b>نقص صوديوم شديد</b></td><td>ملح 3% مية وخمسين مل على 20 دقيقة، مرتين لـ تلات · والزيادة القصوى 10 في 24 ساعة، و8 في عالي الخطر</td></tr><tr><td><b>سلفات الماغنيسيوم</b></td><td>2 جم وريد · و1 جم يعني 4 ملليمول</td></tr><tr><td><b>الدرجة الأولى من الفشل الكلوي الحاد</b></td><td>كرياتينين يزيد 0.3 مجم/دل في 48 ساعة، أو 1.5 ضعف في 7 أيام · وبول أقل من 0.5 لمدة 6 ساعات</td></tr></tbody></table></div>\n<h4 class=\"sh\">27.2 مسرد الاختصارات</h4>\n<p>المسرد كامل زي الصفحة، مرتب أبجديا بالاختصار، والشرح بالإنجليزي زي الأصل.</p>\n<div class=\"tw\"><table><thead><tr><th>الاختصار</th><th>المعنى</th></tr></thead><tbody><tr><td><b>AAN</b></td><td>American Academy of Neurology</td></tr><tr><td><b>ABA</b></td><td>American Burn Association</td></tr><tr><td><b>ABCDE</b></td><td>Airway, Breathing, Circulation, Disability, Exposure</td></tr><tr><td><b>ABG</b></td><td>arterial blood gas</td></tr><tr><td><b>ACEi / ARB</b></td><td>ACE inhibitor / angiotensin receptor blocker</td></tr><tr><td><b>ACG</b></td><td>American College of Gastroenterology</td></tr><tr><td><b>ACLF</b></td><td>acute-on-chronic liver failure</td></tr><tr><td><b>ACS</b></td><td>acute coronary syndrome</td></tr><tr><td><b>ADAMTS13</b></td><td>von Willebrand factor-cleaving protease</td></tr><tr><td><b>AF</b></td><td>atrial fibrillation</td></tr><tr><td><b>AFE</b></td><td>amniotic fluid embolism</td></tr><tr><td><b>AG</b></td><td>anion gap</td></tr><tr><td><b>AHA</b></td><td>American Heart Association</td></tr><tr><td><b>AKD</b></td><td>acute kidney disease</td></tr><tr><td><b>AKI</b></td><td>acute kidney injury</td></tr><tr><td><b>ALF</b></td><td>acute liver failure</td></tr><tr><td><b>ANC</b></td><td>absolute neutrophil count of the Liver</td></tr><tr><td><b>APACHE</b></td><td>Acute Physiology and Chronic Health Evaluation extracorporeal CPR</td></tr><tr><td><b>APP</b></td><td>abdominal perfusion pressure</td></tr><tr><td><b>APRV</b></td><td>airway pressure release ventilation oxygenation</td></tr><tr><td><b>ARC</b></td><td>augmented renal clearance</td></tr><tr><td><b>ARDS</b></td><td>acute respiratory distress syndrome haematoma</td></tr><tr><td><b>ATLS</b></td><td>Advanced Trauma Life Support</td></tr><tr><td><b>ATS</b></td><td>American Thoracic Society</td></tr><tr><td><b>AUC</b></td><td>area under the curve carbapenemase</td></tr><tr><td><b>AVNRT</b></td><td>AV nodal re-entrant tachycardia</td></tr><tr><td><b>AVRT</b></td><td>AV re-entrant tachycardia</td></tr><tr><td><b>BE</b></td><td>base excess</td></tr><tr><td><b>BiPAP</b></td><td>bilevel positive airway pressure</td></tr><tr><td><b>BLUE</b></td><td>Bedside Lung Ultrasound in</td></tr><tr><td><b>BPS</b></td><td>Behavioral Pain Scale</td></tr><tr><td><b>BTF</b></td><td>Brain Trauma Foundation</td></tr><tr><td><b>CAM-ICU</b></td><td>Confusion Assessment Method for the ICU</td></tr><tr><td><b>CAP</b></td><td>community-acquired pneumonia</td></tr><tr><td><b>CAUTI</b></td><td>catheter-associated urinary tract infection</td></tr><tr><td><b>CCB</b></td><td>calcium channel blocker</td></tr><tr><td><b>CHB</b></td><td>complete heart block strength score)</td></tr><tr><td><b>CICO</b></td><td>cannot intubate, cannot oxygenate Poisoning workgroup</td></tr><tr><td><b>CIWA-Ar</b></td><td>Clinical Institute Withdrawal sensitive Staph. aureus Assessment for Alcohol</td></tr><tr><td><b>CK</b></td><td>creatine kinase</td></tr><tr><td><b>CLABSI</b></td><td>central line-associated bloodstream infection</td></tr><tr><td><b>CMV</b></td><td>cytomegalovirus</td></tr><tr><td><b>CO</b></td><td>cardiac output Scale</td></tr><tr><td><b>COHb</b></td><td>carboxyhaemoglobin</td></tr><tr><td><b>CPAP</b></td><td>continuous positive airway pressure Consciousness, Oxygenation, Respiratory</td></tr><tr><td><b>CPOT</b></td><td>Critical-Care Pain Observation Tool rate score</td></tr><tr><td><b>CPP</b></td><td>cerebral perfusion pressure</td></tr><tr><td><b>CRAB</b></td><td>carbapenem-resistant Acinetobacter baumannii</td></tr><tr><td><b>CRBSI</b></td><td>catheter-related bloodstream infection</td></tr><tr><td><b>CRE</b></td><td>carbapenem-resistant Enterobacterales</td></tr><tr><td><b>CRRT</b></td><td>continuous renal replacement therapy</td></tr><tr><td><b>CRS</b></td><td>cytokine release syndrome</td></tr><tr><td><b>CRT</b></td><td>capillary refill time</td></tr><tr><td><b>CURB-65</b></td><td>Confusion, Urea, Respiratory rate, BP, age ≥65</td></tr><tr><td><b>CVC / CVP</b></td><td>central venous catheter / pressure</td></tr><tr><td><b>DAPT</b></td><td>dual antiplatelet therapy</td></tr><tr><td><b>DAS</b></td><td>Difficult Airway Society</td></tr><tr><td><b>DC</b></td><td>direct current (cardioversion)</td></tr><tr><td><b>DIC</b></td><td>disseminated intravascular coagulation</td></tr><tr><td><b>DKA</b></td><td>diabetic ketoacidosis</td></tr><tr><td><b>DNACPR</b></td><td>do not attempt cardiopulmonary resuscitation</td></tr><tr><td><b>DO2</b></td><td>oxygen delivery</td></tr><tr><td><b>DOAC</b></td><td>direct oral anticoagulant</td></tr><tr><td><b>DTR</b></td><td>difficult-to-treat resistance</td></tr><tr><td><b>DWI / FLAIR</b></td><td>diffusion-weighted / fluid- attenuated MRI</td></tr><tr><td><b>EASL</b></td><td>European Association for the Study</td></tr><tr><td><b>ECLS / ECPR</b></td><td>extracorporeal life support / positive airway pressure</td></tr><tr><td><b>ECMO</b></td><td>extracorporeal membrane</td></tr><tr><td><b>EDH / SDH</b></td><td>extradural / subdural</td></tr><tr><td><b>eFAST</b></td><td>extended focused assessment with Outcomes</td></tr><tr><td><b>eFONA</b></td><td>emergency front-of-neck access</td></tr><tr><td><b>EN / PN</b></td><td>enteral / parenteral nutrition</td></tr><tr><td><b>ERCP</b></td><td>endoscopic retrograde cholangiopancreatography</td></tr><tr><td><b>ESBL</b></td><td>extended-spectrum β-lactamase</td></tr><tr><td><b>ESC</b></td><td>European Society of Cardiology</td></tr><tr><td><b>ESICM</b></td><td>European Society of Intensive Care</td></tr><tr><td><b>ESKD</b></td><td>end-stage kidney disease</td></tr><tr><td><b>ESPEN</b></td><td>European Society for Clinical</td></tr><tr><td><b>ETCO2</b></td><td>end-tidal carbon dioxide</td></tr><tr><td><b>EVD</b></td><td>external ventricular drain</td></tr><tr><td><b>EVL</b></td><td>endoscopic variceal ligation</td></tr><tr><td><b>EVLWI</b></td><td>extravascular lung water index</td></tr><tr><td><b>EVT</b></td><td>endovascular thrombectomy</td></tr><tr><td><b>EXTRIP</b></td><td>Extracorporeal Treatments in</td></tr><tr><td><b>FFP</b></td><td>fresh frozen plasma</td></tr><tr><td><b>FiO2</b></td><td>fraction of inspired oxygen</td></tr><tr><td><b>GEDVI</b></td><td>global end-diastolic volume index</td></tr><tr><td><b>GINA</b></td><td>Global Initiative for Asthma</td></tr><tr><td><b>GOLD</b></td><td>Global Initiative for Chronic</td></tr><tr><td><b>GTN</b></td><td>glyceryl trinitrate</td></tr><tr><td><b>HACOR</b></td><td>Heart rate, Acidosis,</td></tr><tr><td><b>HAP / VAP</b></td><td>hospital- / ventilator-associated</td></tr><tr><td><b>Hb</b></td><td>haemoglobin</td></tr><tr><td><b>HBOT</b></td><td>hyperbaric oxygen therapy</td></tr><tr><td><b>HE</b></td><td>hepatic encephalopathy score</td></tr><tr><td><b>HELLP</b></td><td>Haemolysis, Elevated Liver enzymes, Low Platelets</td></tr><tr><td><b>HFNO</b></td><td>high-flow nasal oxygen</td></tr><tr><td><b>HFrEF</b></td><td>heart failure with reduced ejection fraction</td></tr><tr><td><b>HHS</b></td><td>hyperosmolar hyperglycaemic state</td></tr><tr><td><b>HIT</b></td><td>heparin-induced thrombocytopenia</td></tr><tr><td><b>HRS</b></td><td>hepatorenal syndrome</td></tr><tr><td><b>HVPG</b></td><td>hepatic venous pressure gradient</td></tr><tr><td><b>IABP</b></td><td>intra-aortic balloon pump</td></tr><tr><td><b>IAH / IAP</b></td><td>intra-abdominal hypertension / pressure</td></tr><tr><td><b>iCa</b></td><td>ionised calcium</td></tr><tr><td><b>ICANS</b></td><td>immune effector cell-associated neurotoxicity syndrome</td></tr><tr><td><b>ICH</b></td><td>intracerebral haemorrhage</td></tr><tr><td><b>ICP</b></td><td>intracranial pressure</td></tr><tr><td><b>ICU-AW</b></td><td>ICU-acquired weakness</td></tr><tr><td><b>IDSA</b></td><td>Infectious Diseases Society of America</td></tr><tr><td><b>IJ</b></td><td>internal jugular (vein)</td></tr><tr><td><b>IO</b></td><td>intraosseous</td></tr><tr><td><b>IPAP / EPAP</b></td><td>inspiratory / expiratory</td></tr><tr><td><b>IPC</b></td><td>intermittent pneumatic compression</td></tr><tr><td><b>IVC</b></td><td>inferior vena cava</td></tr><tr><td><b>IVIG</b></td><td>intravenous immunoglobulin</td></tr><tr><td><b>KDIGO</b></td><td>Kidney Disease: Improving Global sonography in trauma</td></tr><tr><td><b>KPC</b></td><td>Klebsiella pneumoniae</td></tr><tr><td><b>LMWH</b></td><td>low-molecular-weight heparin</td></tr><tr><td><b>LUS</b></td><td>lung ultrasound</td></tr><tr><td><b>LVO</b></td><td>large-vessel occlusion</td></tr><tr><td><b>LVOT</b></td><td>left ventricular outflow tract</td></tr><tr><td><b>MAP</b></td><td>mean arterial pressure Emergency Medicine</td></tr><tr><td><b>MBL</b></td><td>metallo-β-lactamase</td></tr><tr><td><b>MCA</b></td><td>middle cerebral artery</td></tr><tr><td><b>MDR</b></td><td>multidrug-resistant Nutrition and Metabolism</td></tr><tr><td><b>MELD</b></td><td>Model for End-stage Liver Disease</td></tr><tr><td><b>MH</b></td><td>malignant hyperthermia</td></tr><tr><td><b>MIC</b></td><td>minimum inhibitory concentration</td></tr><tr><td><b>MIP / MEP</b></td><td>maximal inspiratory / expiratory pressure</td></tr><tr><td><b>MRC</b></td><td>Medical Research Council (muscle</td></tr><tr><td><b>MRSA / MSSA</b></td><td>methicillin-resistant / -</td></tr><tr><td><b>MTP</b></td><td>massive transfusion protocol</td></tr><tr><td><b>NAC</b></td><td>N-acetylcysteine</td></tr><tr><td><b>NDM</b></td><td>New Delhi metallo-β-lactamase</td></tr><tr><td><b>NEWS</b></td><td>National Early Warning Score Obstructive Lung Disease</td></tr><tr><td><b>NIHSS</b></td><td>National Institutes of Health Stroke</td></tr><tr><td><b>NIV</b></td><td>non-invasive ventilation</td></tr><tr><td><b>NMB</b></td><td>neuromuscular blockade</td></tr><tr><td><b>NMS</b></td><td>neuroleptic malignant syndrome</td></tr><tr><td><b>NSBB</b></td><td>non-selective β-blocker pneumonia</td></tr><tr><td><b>NSTE-ACS</b></td><td>non-ST-elevation ACS</td></tr><tr><td><b>NTSP</b></td><td>National Tracheostomy Safety Project</td></tr><tr><td><b>NUTRIC</b></td><td>Nutrition Risk in the Critically Ill</td></tr><tr><td><b>OAC</b></td><td>oral anticoagulant</td></tr><tr><td><b>ODS</b></td><td>osmotic demyelination syndrome</td></tr><tr><td><b>OSA</b></td><td>obstructive sleep apnoea</td></tr><tr><td><b>P/F</b></td><td>PaO2/FiO2 ratio</td></tr><tr><td><b>PAC</b></td><td>pulmonary artery catheter</td></tr><tr><td><b>PADIS</b></td><td>Pain, Agitation, Delirium, Immobility, Sleep</td></tr><tr><td><b>PBW</b></td><td>predicted body weight</td></tr><tr><td><b>PC / VC</b></td><td>pressure control / volume control</td></tr><tr><td><b>PCC</b></td><td>prothrombin complex concentrate</td></tr><tr><td><b>PCI</b></td><td>percutaneous coronary intervention</td></tr><tr><td><b>PDT</b></td><td>percutaneous dilatational tracheostomy</td></tr><tr><td><b>PE</b></td><td>pulmonary embolism</td></tr><tr><td><b>PEA</b></td><td>pulseless electrical activity pulmonary oedema</td></tr><tr><td><b>PEEP</b></td><td>positive end-expiratory pressure</td></tr><tr><td><b>PF4</b></td><td>platelet factor 4</td></tr><tr><td><b>PiCCO</b></td><td>pulse index continuous cardiac output</td></tr><tr><td><b>PICS</b></td><td>post-intensive care syndrome</td></tr><tr><td><b>PJP</b></td><td>Pneumocystis jirovecii pneumonia</td></tr><tr><td><b>PLAPS</b></td><td>posterolateral alveolar and/or pleural syndrome</td></tr><tr><td><b>PLR</b></td><td>passive leg raise Consensus Conference</td></tr><tr><td><b>PMN</b></td><td>polymorphonuclear cells</td></tr><tr><td><b>POCUS</b></td><td>point-of-care ultrasound ventilation</td></tr><tr><td><b>PPH</b></td><td>postpartum haemorrhage</td></tr><tr><td><b>Pplat</b></td><td>plateau pressure</td></tr><tr><td><b>PPV</b></td><td>pulse pressure variation</td></tr><tr><td><b>PRIS</b></td><td>propofol infusion syndrome</td></tr><tr><td><b>PRVC</b></td><td>pressure-regulated volume control</td></tr><tr><td><b>PSV</b></td><td>pressure support ventilation</td></tr><tr><td><b>PTU</b></td><td>propylthiouracil</td></tr><tr><td><b>PTX</b></td><td>pneumothorax</td></tr><tr><td><b>RASS</b></td><td>Richmond Agitation–Sedation Scale</td></tr><tr><td><b>REBOA</b></td><td>resuscitative endovascular balloon occlusion of the aorta</td></tr><tr><td><b>ROSC</b></td><td>return of spontaneous circulation</td></tr><tr><td><b>ROX</b></td><td>SpO2/FiO2 ÷ respiratory rate index</td></tr><tr><td><b>RRT</b></td><td>renal replacement therapy excursion</td></tr><tr><td><b>RSBI</b></td><td>rapid shallow breathing index</td></tr><tr><td><b>RSI</b></td><td>rapid sequence induction</td></tr><tr><td><b>RTA</b></td><td>renal tubular acidosis</td></tr><tr><td><b>RUSH</b></td><td>Rapid Ultrasound in Shock</td></tr><tr><td><b>SAH</b></td><td>subarachnoid haemorrhage</td></tr><tr><td><b>SAT / SBT</b></td><td>spontaneous awakening / breathing trial</td></tr><tr><td><b>SBP</b></td><td>spontaneous bacterial peritonitis (or systolic BP)</td></tr><tr><td><b>SCAPE</b></td><td>sympathetic crashing acute portosystemic shunt</td></tr><tr><td><b>SCCM</b></td><td>Society of Critical Care Medicine</td></tr><tr><td><b>ScvO2</b></td><td>central venous oxygen saturation</td></tr><tr><td><b>SDD</b></td><td>selective digestive decontamination</td></tr><tr><td><b>SE</b></td><td>status epilepticus</td></tr><tr><td><b>SGA</b></td><td>supraglottic airway</td></tr><tr><td><b>SIADH</b></td><td>syndrome of inappropriate ADH secretion</td></tr><tr><td><b>SIBICC</b></td><td>Seattle International Brain Injury</td></tr><tr><td><b>SIMV</b></td><td>synchronised intermittent mandatory</td></tr><tr><td><b>SNAP</b></td><td>Scottish and Newcastle Antiemetic</td></tr><tr><td><b>SOFA</b></td><td>Sequential Organ Failure Assessment</td></tr><tr><td><b>SSC</b></td><td>Surviving Sepsis Campaign</td></tr><tr><td><b>STEMI</b></td><td>ST-elevation myocardial infarction</td></tr><tr><td><b>SV / SVV</b></td><td>stroke volume / stroke volume variation</td></tr><tr><td><b>SVR</b></td><td>systemic vascular resistance</td></tr><tr><td><b>SVT</b></td><td>supraventricular tachycardia</td></tr><tr><td><b>SZC</b></td><td>sodium zirconium cyclosilicate</td></tr><tr><td><b>TACO</b></td><td>transfusion-associated circulatory overload</td></tr><tr><td><b>TAPSE</b></td><td>tricuspid annular plane systolic</td></tr><tr><td><b>TBI</b></td><td>traumatic brain injury</td></tr><tr><td><b>TBSA</b></td><td>total body surface area</td></tr><tr><td><b>TBW</b></td><td>total body water</td></tr><tr><td><b>TCA</b></td><td>tricyclic antidepressant</td></tr><tr><td><b>TDM</b></td><td>therapeutic drug monitoring</td></tr><tr><td><b>TEG / ROTEM</b></td><td>thromboelastography / rotational thromboelastometry</td></tr><tr><td><b>TEVAR</b></td><td>thoracic endovascular aortic repair</td></tr><tr><td><b>TIPS</b></td><td>transjugular intrahepatic</td></tr><tr><td><b>TLS</b></td><td>tumour lysis syndrome</td></tr><tr><td><b>TMP-SMX</b></td><td>trimethoprim-sulfamethoxazole</td></tr><tr><td><b>TNK</b></td><td>tenecteplase</td></tr><tr><td><b>TOE</b></td><td>transoesophageal echocardiography</td></tr><tr><td><b>TRALI</b></td><td>transfusion-related acute lung injury</td></tr><tr><td><b>TTP</b></td><td>thrombotic thrombocytopenic purpura</td></tr><tr><td><b>TXA</b></td><td>tranexamic acid</td></tr><tr><td><b>UFH</b></td><td>unfractionated heparin</td></tr><tr><td><b>UKKA</b></td><td>UK Kidney Association</td></tr><tr><td><b>UO</b></td><td>urine output</td></tr><tr><td><b>VC</b></td><td>vital capacity Pre-treatment (12-h NAC)</td></tr><tr><td><b>VExUS</b></td><td>venous excess ultrasound score</td></tr><tr><td><b>VL</b></td><td>videolaryngoscope</td></tr><tr><td><b>VT</b></td><td>tidal volume or ventricular tachycardia</td></tr><tr><td><b>VTE</b></td><td>venous thromboembolism</td></tr><tr><td><b>VTI</b></td><td>velocity–time integral</td></tr><tr><td><b>WPW</b></td><td>Wolff–Parkinson–White</td></tr><tr><td><b>WSACS</b></td><td>World Society of the Abdominal Compartment Syndrome</td></tr></tbody></table></div>",
+       "questions": [
+         {
+           "q": "إيه هدف متوسط الضغط في التعفن، وإيه استثناء كبار السن؟",
+           "opts": [
+             "A. 65 زائد أو ناقص 5، والعمر 65 أو أكتر 60-65.",
+             "B. 80 لكل المرضى.",
+             "C. 50.",
+             "D. 100."
+           ],
+           "ans": "A",
+           "why": "الأرقام: MAP 65 (±5)؛ >=65 y: 60-65.",
+           "others": [
+             "B — أعلى من الهدف.",
+             "C — أقل من الهدف.",
+             "D — غير واقعي."
+           ]
+         },
+         {
+           "q": "إيه حجم السوائل في التعفن؟",
+           "opts": [
+             "A. 30 مل/كجم أو أكتر في 3 ساعات، بلوري متوازن.",
+             "B. 10 مل/كجم.",
+             "C. 100 مل/كجم.",
+             "D. مفيش سوائل."
+           ],
+           "ans": "A",
+           "why": "الأرقام: Sepsis fluids >=30 mL/kg in 3 h, balanced crystalloid.",
+           "others": [
+             "B — ناقص.",
+             "C — إفراط.",
+             "D — السوائل أساسية."
+           ]
+         },
+         {
+           "q": "إيه معدل البوتاسيوم الوريدي الطرفي والمركزي؟",
+           "opts": [
+             "A. طرفي 10 ملليمول/ساعة، ومركزي 20 ملليمول/ساعة.",
+             "B. 40 للطرفي.",
+             "C. 5 للاتنين.",
+             "D. مفيش حد أقصى."
+           ],
+           "ans": "A",
+           "why": "الأرقام: IV K rate: peripheral 10 mmol/h، central 20 mmol/h.",
+           "others": [
+             "B — أعلى من الآمن طرفيا.",
+             "C — بطيء.",
+             "D — فيه حدود."
+           ]
+         },
+         {
+           "q": "إعدادات التهوية الآمنة؟",
+           "opts": [
+             "A. VT 6 مل/كجم من الوزن المتوقع، Pplat 30 أو أقل، ضغط دفع 15 أو أقل.",
+             "B. VT 12 مل/كجم.",
+             "C. Pplat 45.",
+             "D. ضغط دفع 25."
+           ],
+           "ans": "A",
+           "why": "الأرقام: VT 6 mL/kg PBW · Pplat <=30 · ΔP <=15.",
+           "others": [
+             "B — أعلى من الحماية.",
+             "C — عالي.",
+             "D — أعلى من الحد."
+           ]
+         },
+         {
+           "q": "هدف التهدئة في العناية؟",
+           "opts": [
+             "A. RASS من -2 لـ 0، وديكسميديتوميدين 0.2-1.4 ميكروجرام/كجم/ساعة.",
+             "B. RASS -5.",
+             "C. RASS +2.",
+             "D. مفيش هدف."
+           ],
+           "ans": "A",
+           "why": "الأرقام: Sedation target RASS -2 to 0؛ dexmed 0.2-1.4 mcg/kg/h.",
+           "others": [
+             "B — تهدئة عميقة غير لازمة.",
+             "C — هيجان.",
+             "D — فيه هدف."
+           ]
+         }
+       ],
+       "cards": [
+         {
+           "q": "سوائل ومضادات التعفن: الأرقام؟",
+           "a": "سوائل 30 مل/كجم في 3 ساعات بلوري متوازن. مضاد حيوي في الصدمة خلال ساعة، والتعفن المحتمل خلال 3 ساعات."
+         },
+         {
+           "q": "رافعات الضغط: الأرقام؟",
+           "a": "نورأدرينالين 0.05-0.5 ميكروجرام/كجم/دقيقة (8 مجم/50 مل = 160 ميكروجرام/مل)، فازوبريسين 0.03 وحدة/دقيقة، دوبوتامين 2.5-20."
+         },
+         {
+           "q": "هيدروكورتيزون في الصدمة؟",
+           "a": "200 مجم/يوم، يعني 50 مجم كل 6 ساعات."
+         },
+         {
+           "q": "أميودارون وأدينوزين؟",
+           "a": "أميودارون: التوقف 300 ثم 150 مجم. الرجفان 300 مجم/ساعة، التسارع البطيني 150 مجم/10 دقائق ثم 1 مجم/دقيقة 6 ساعات. أدينوزين 6 ثم 12 مجم دفع سريع."
+         },
+         {
+           "q": "التهوية وARDS؟",
+           "a": "VT 6 مل/كجم PBW، Pplat ≤30، ΔP ≤15. ARDS شديد P/F ≤100، وانبطاح لو أقل من 150 لمدة 12-16 ساعة."
+         },
+         {
+           "q": "اختبار التنفس وضغط الكاف؟",
+           "a": "SBT: PS 5-8/PEEP ≤5 لمدة 30-120 دقيقة، RSBI أقل من 105. كاف الفتحة الرغامية 20-30 سم ماء."
+         },
+         {
+           "q": "الكهارل: أرقام سريعة؟",
+           "a": "أمبولة KCl 15% 10 مل = 20 ملليمول. طرفي 10 ملليمول/ساعة، مركزي 20. MgSO4 2 جم، و1 جم = 4 ملليمول."
+         },
+         {
+           "q": "فرط البوتاسيوم ونقص الصوديوم؟",
+           "a": "فرط: كالسيوم 30 مل، إنسولين 10 وحدات + 25 جم جلوكوز، سالبوتامول 10-20 مجم، SZC 10 جم تلات مرات. نقص صوديوم: 3% 150 مل/20 دقيقة، والزيادة ≤10/24 ساعة (8 في عالي الخطر)."
+         },
+         {
+           "q": "معادلة Winter وفجوة الأنيونات؟",
+           "a": "Winter: PaCO2 = 1.5 × HCO3 + 8 ± 2. فجوة الأنيونات: Na − (Cl + HCO3)، وتزيد 2.5 لكل 1 جم/دل نقص ألبومين."
+         },
+         {
+           "q": "تعريف الدرجة الأولى من AKI؟",
+           "a": "كرياتينين يزيد 0.3 مجم/دل في 48 ساعة أو 1.5 ضعف في 7 أيام، أو بول أقل من 0.5 مل/كجم/ساعة لمدة 6 ساعات."
+         }
+       ]
      }
     ]
    }
