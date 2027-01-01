@@ -9628,6 +9628,121 @@ window.APP_DATA.textbooks = {
         "a": "في الغالب تضخم البطين الأيمن (right ventricular enlargement)."
       }
     ]
+  },
+  {
+    "id": "ch3",
+    "n": 3,
+    "en": "The P wave and the rhythm",
+    "ar": "موجة P والنظم",
+    "html": "<h4 class=\"sh\">خلاصة المحور</h4>\n<ul><li>انحراف المحور للشمال <span class=\"tm\">left axis deviation</span> بيبقى مع تضخم البطين الأيسر <span class=\"tm\">left ventricular enlargement</span> أو حصار الفرع الأيسر <span class=\"tm\">left bundle branch block</span>.</li><li>وانحراف المحور لليمين <span class=\"tm\">right axis deviation</span> بيبقى مع تضخم البطين الأيمن <span class=\"tm\">right ventricular enlargement</span> أو حصار الفرع الأيمن <span class=\"tm\">right bundle branch block</span>.</li></ul>\n<h4 class=\"sh\">بعد المحور: موجة <span class=\"tm\">P</span></h4>\n<p>بعد النظم والمعدل والمحور، بننظر على القطبين اللي بنعلق عليهم في حاجتين: موجة <span class=\"tm\">P</span> والـ <span class=\"tm\">PR</span>. وموجة <span class=\"tm\">P</span> الطبيعية شكلها 2.5 × 2.5 مربع صغير، يعني طولها 2.5 مربع صغير وارتفاعها 2.5 مربع صغير.</p>\n<div class=\"tw\"><table><thead><tr><th>الشكل</th><th>المعنى</th></tr></thead><tbody><tr><td><b>عريضة</b>، أكتر من 2.5 مربع صغير بالعرض، وأكتر من 3 مربعات صغيرة في العرض</td><td><span class=\"tm\">P mitrale</span>، وده علامة تضخم الأذين الأيسر <span class=\"tm\">left atrial enlargement</span></td></tr><tr><td><b>طويلة</b>، طولها أكتر من 2.5 مربع صغير</td><td><span class=\"tm\">P pulmonale</span>، وده علامة تضخم الأذين الأيمن <span class=\"tm\">right atrial enlargement</span></td></tr><tr><td><b>مزدوجة الاتجاه</b> <span class=\"tm\">biphasic</span> في <span class=\"tm\">V1</span></td><td>الجزء الأول بيمثل الأذين الأيمن والجزء التاني بيمثل الأذين الأيسر، وده طبيعي، لأن عقدة <span class=\"tm\">SA</span> في الأذين الأيمن فبتنشطه الأول</td></tr></tbody></table></div>\n<p>وفي <span class=\"tm\">V1</span> الموجة <span class=\"tm\">P</span> بتطلع <span class=\"tm\">biphasic</span>، فلو الجزء الموجب فيها أكبر، يعني الجزء الأول، يبقى تضخم أذين أيمن. ولو الجزء السالب أكبر، يعني الجزء التاني، يبقى تضخم أذين أيسر.</p>\n<h4 class=\"sh\">لو موجة <span class=\"tm\">P</span> مش موجودة</h4>\n<ul><li>موجة <span class=\"tm\">P</span> غايبة <span class=\"tm\">absent</span> والنظم غير منتظم <span class=\"tm\">irregular</span>، يعني رجفان أذيني <span class=\"tm\">AF</span>.</li><li>وموجة <span class=\"tm\">P</span> غايبة والنظم منتظم <span class=\"tm\">regular</span>، فبص على الـ <span class=\"tm\">QRS</span>: لو عريض <span class=\"tm\">wide</span>، يعني أكتر من 3 مربعات صغيرة، فده تسارع بطيني <span class=\"tm\">ventricular tachycardia</span> أو رجفان بطيني <span class=\"tm\">ventricular fibrillation</span>. ولو ضيق <span class=\"tm\">narrow</span>، فده تسارع فوق بطيني <span class=\"tm\">supraventricular tachycardia</span> أو نظم عقدي <span class=\"tm\">nodal rhythm</span>، والتفريق بينهم بالمعدل <span class=\"tm\">rate</span>، فالتسارع فوق البطيني بتبقى سرعته عالية.</li></ul>",
+    "questions": [
+      {
+        "q": "انحراف المحور للشمال بيرتبط بإيه؟",
+        "opts": [
+          "A. تضخم البطين الأيسر أو حصار الفرع الأيسر.",
+          "B. تضخم البطين الأيمن أو حصار الفرع الأيمن.",
+          "C. رجفان أذيني.",
+          "D. تضخم الأذين الأيسر."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: LAD مع left ventricular enlargement أو left bundle branch block، وRAD مع right ventricular enlargement أو right bundle branch block.",
+        "others": [
+          "B — ده لليمين.",
+          "C — ده بيتحدد بغياب P.",
+          "D — ده بيتحدد بشكل P."
+        ]
+      },
+      {
+        "q": "موجة P الطبيعية أبعادها كام؟",
+        "opts": [
+          "A. 2.5 × 2.5 مربع صغير.",
+          "B. 5 × 5 مربعات صغيرة.",
+          "C. مربع كبير.",
+          "D. 0.5 × 0.5."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ P wave الطبيعية شكلها 2.5 × 2.5 مربع صغير، طول وارتفاع.",
+        "others": [
+          "B — كبيرة.",
+          "C — كبيرة جدا.",
+          "D — صغيرة جدا."
+        ]
+      },
+      {
+        "q": "موجة P عريضة أكتر من 2.5 مربع صغير بالعرض، معناها إيه؟",
+        "opts": [
+          "A. P mitrale، علامة تضخم الأذين الأيسر.",
+          "B. P pulmonale، تضخم أذين أيمن.",
+          "C. طبيعية.",
+          "D. رجفان أذيني."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: العريضة أكتر من 2.5 بالعرض أو أكتر من 3 مربعات صغيرة = P mitrale = left atrial enlargement.",
+        "others": [
+          "B — دي الطويلة.",
+          "C — مش طبيعية.",
+          "D — الرجفان P غايبة."
+        ]
+      },
+      {
+        "q": "في V1 موجة P مزدوجة الاتجاه والجزء السالب أكبر، معناها؟",
+        "opts": [
+          "A. تضخم أذين أيسر، لأن الجزء التاني بيمثل الأذين الأيسر.",
+          "B. تضخم أذين أيمن.",
+          "C. طبيعي دايما.",
+          "D. رجفان أذيني."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الجزء الأول يمثل الأذين الأيمن والثاني الأيسر، فلو السالب أكبر يبقى left atrial enlargement.",
+        "others": [
+          "B — لو الموجب أكبر.",
+          "C — biphasic طبيعي، بس الأكبر بيدي المعنى.",
+          "D — الرجفان P غايبة."
+        ]
+      },
+      {
+        "q": "P غايبة والنظم منتظم والـ QRS عريض، إيه الاحتمالات؟",
+        "opts": [
+          "A. تسارع بطيني أو رجفان بطيني.",
+          "B. رجفان أذيني.",
+          "C. تسارع فوق بطيني.",
+          "D. نظم عقدي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: QRS عريض يعني أكتر من 3 مربعات صغيرة = VT أو VF. والضيق يعني SVT أو nodal.",
+        "others": [
+          "B — الرجفان غير منتظم.",
+          "C — الضيق هو اللي SVT.",
+          "D — الضيق كمان."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "LAD وRAD: الأسباب؟",
+        "a": "LAD: تضخم البطين الأيسر أو حصار الفرع الأيسر. RAD: تضخم البطين الأيمن أو حصار الفرع الأيمن."
+      },
+      {
+        "q": "موجة P الطبيعية؟",
+        "a": "2.5 × 2.5 مربع صغير (طول × ارتفاع)."
+      },
+      {
+        "q": "P mitrale مقابل P pulmonale؟",
+        "a": "P mitrale: عريضة أكتر من 2.5 بالعرض (أو 3 مربعات صغيرة) = تضخم أذين أيسر. P pulmonale: طويلة أكتر من 2.5 = تضخم أذين أيمن."
+      },
+      {
+        "q": "P في V1؟",
+        "a": "biphasic: الجزء الأول أذين أيمن والثاني أيسر. موجب أكبر = أذين أيمن، سالب أكبر = أذين أيسر."
+      },
+      {
+        "q": "P غايبة + غير منتظم؟",
+        "a": "رجفان أذيني AF."
+      },
+      {
+        "q": "P غايبة + منتظم؟",
+        "a": "بص على QRS: عريض (أكتر من 3 مربعات صغيرة) = VT أو VF. ضيق = SVT أو نظم عقدي، والتفريق بالمعدل."
+      }
+    ]
   }
 ]
   }
