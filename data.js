@@ -11606,6 +11606,236 @@ window.APP_DATA.textbooks = {
       "title": "7. Carbapenems",
       "desc": "الفصل كامل بالصوت"
     }
+  },
+  {
+    "id": "ch8",
+    "n": 8,
+    "en": "Penicillin",
+    "ar": "البنسلين",
+    "html": "<p>الحلقة التامنة هي البنسلين <span class=\"tm\">Penicillin</span>. خلّيك معايا واحدة واحدة في الموضوع ده، لأن الحكاية أصلا كانت صدفة، وهي اللي فتحت باب المضادات الحيوية كلها.</p>\n<h4 class=\"sh\">الحكاية</h4>\n<p>العالم ألكسندر فلمنج سنة 1928 كان بيشتغل على بكتيريا الستافيلوكوكس، وساب أطباقه وسافر أجازة أسبوعين. ولما رجع لقي إن البكتيريا اللي حوالي فطر معين ماتت، لأن درجة حرارة الغرفة كانت 28 درجة، وهي الدرجة اللي الفطر بيطلع فيها. أما درجة حرارة الجسم 37 فهي الدرجة اللي البكتيريا بتنمو فيها على طول.</p>\n<p>وده كان بداية نقطة تحول في تاريخ الجنس البشري.</p>\n<h4 class=\"sh\">بيشتغل إزاي؟</h4>\n<p>البنسلين بيتحدد بـ <span class=\"tm\">beta lactam</span>، والخصائص دي هي اللي بتحدد صفاته في صراعه مع البكتيريا. وهو بيضرب غلاف الخلية البكتيرية <span class=\"tm\">bacterial cell envelope</span> ببساطة عن طريق إنه بيمسك في بروتين خاص بيه موجود في طبقة الببتيدوجليكان <span class=\"tm\">peptidoglycan</span> اللي بين جدار الخلية <span class=\"tm\">cell wall</span> والغشاء الداخلي <span class=\"tm\">cell membrane (inner)</span>. وأهم بروتين بيمسكه اسمه بروتين ربط البنسلين <span class=\"tm\">Penicillin binding protein PBPs</span>.</p>\n<h4 class=\"sh\">البكتيريا عملت إيه؟ ست خطط للهروب</h4>\n<p>لما فلمنج اخترع البنسلين، البكتيريا وقفت شوية، وبعدين بدأت تاخد مناعة منه. وده اللي خلى الزمايل في ما تش الستة يبنوا خطة اسمها <span class=\"tm\">P</span>، يعني ستة حاجات بتبدأ بحرف الـ <span class=\"tm\">P</span>، عشان نتغلب على مقاومة البكتيريا:</p>\n<ul><li>الاختراق <span class=\"tm\">penetration</span>: في بكتيريا البنسلين ما بيعديش جدارها أصلا، زي اللانمطية <span class=\"tm\">atypical bacteria</span> زي الريكيتسيا والليجيونيلا، وكذلك الـ <span class=\"tm\">porins</span> في جدار كثير من سالب الجرام ما بيسيبش البنسلين يعدي.</li><li>مضخة الطرد <span class=\"tm\">efflux pump</span>: بعد ما البنسلين يدخل، البكتيريا بتضخه بره الخلية قبل ما يوصل للتركيز القاتل <span class=\"tm\">MIC</span>. وأشهر مثال على كده الزائفة <span class=\"tm\">P. aeurogenosa</span>.</li><li>إنزيم البنسلينيز <span class=\"tm\">penicillinase</span>: بكتيريا بتطلع إنزيم بيتا لاكتاميز <span class=\"tm\">beta lactamase</span> بيكسر حلقة البيتا لاكتام اللي في البنسلين. وده موجود في النيسيريا <span class=\"tm\">Neisseria</span> وغالبية الهيموفيلس <span class=\"tm\">Haemophilus</span> ومعظم المعويات <span class=\"tm\">enteric</span>.</li><li>تغيير بروتين الربط <span class=\"tm\">PBPs</span>: بعض البكتيريا بتغيّر تركيب البروتين اللي البنسلين بيمسك فيه، فالبنسلين ما يعرفش يشتغل.</li><li>الببتيدوجليكان <span class=\"tm\">peptidoglycan</span>: بعض الأنواع ما بتعملش ببتيدوجليكان أصلا، فالمضاد ما بيلاقيش حاجة يشتغل عليها.</li></ul>\n<p>وبسبب النقطة الأولى بالذات، البنسلين شغال أحسن على موجب الجرام منه على سالب الجرام. في موجب الجرام طبقة الببتيدوجليكان على الناحية الخارجية، أما في سالب الجرام زي الإيكولاي والشيجيلا والبروتيس والسالمونيلا فأغلبها جوه.</p>\n<h4 class=\"sh\">فأنواع البنسلين بقت أربعة</h4>\n<p>عشان كده عملوا أنواع جديدة، كل نوع بيحل مشكلة من الستة: البنسلين الطبيعي <span class=\"tm\">natural penicillin</span>، وبنسلين مضاد الستافيل <span class=\"tm\">antistaphylococcal penicillin</span>، والأمينوبنسلين <span class=\"tm\">amino penicillin</span>، وواسع المدى <span class=\"tm\">broad spectrum penicillin</span>.</p>\n<h4 class=\"sh\">البنسلين الطبيعي</h4>\n<p>وفيه أربع أنواع:</p>\n<ul><li><span class=\"tm\">Penicillin G (benzyl penicillin)</span>: بيتكسر بحمض المعدة <span class=\"tm\">gastric acidity</span>، وعشان كده بيتاخد حقن بس. وملحوظة الملف: مافيش منه حساسية، وبالتالي مافيش اختبار حساسية. ووحدته مليون وحدة <span class=\"tm\">1000000 unit/vial</span>.</li><li><span class=\"tm\">Penicillin V (phenoxymethyl penicillin)</span>: العكس تماما، ما بيتكسرش بحمض المعدة، فبيتاخد بالفم <span class=\"tm\">oral</span>، وما بيتاخدش وريد.</li><li><span class=\"tm\">procaine penicillin</span>: استخدامه نادر اليومين دول، بيعمل حساسية مفرطة، وما بيتاخدش غير عضل، ويلزمه اختبار حساسية.</li><li><span class=\"tm\">Benthazine penicillin</span>: ده روح كل المضادات الحيوية، بيستخرج مباشرة من الفطر نفسه، وما تنساش دوره في حمى الروماتيزم <span class=\"tm\">rheumatic fever</span>.</li></ul>\n<h4 class=\"sh\">البنسلين الطبيعي بيغطي إيه؟</h4>\n<p>شغال على موجب الجرام، وبعض اللاهوائيات <span class=\"tm\">anaerobic</span>، وبعض اللولبيات <span class=\"tm\">spirochetes</span>، وبعض سالب الجرام. لكن على سالب الجرام أصلا ما بيشتغلش.</p>\n<h4 class=\"sh\">بنسلين مضاد الستافيل</h4>\n<p>البكتيريا ما بقتش تسكت، وطورت ستافيلوكوكس مقاوم، وكان لازم نطور البنسلين. وأول حاجة فكرنا فيها هي إننا نتغلب على مشكلة الستافيل المقاوم، فعملنا مجموعة <span class=\"tm\">Antistaphylococcal penicillin</span>.</p>\n<p>وفيها ثلاثة أنواع: <span class=\"tm\">Naficillin</span> و<span class=\"tm\">Oxacillin</span> و<span class=\"tm\">Dicloxacillin</span>. وليها اسم تاني هو <span class=\"tm\">Penicillinase resistant</span>، لأنها بتقاوم إنزيم البيتا لاكتاميز اللي بيكسر البنسلين.</p>\n<p>وعشان كده بتدي نتائج ممتازة مع الستافيلوكوكس أوريوس <span class=\"tm\">Staphylococcus aureus</span> والستافيلوكوكس إبيدرميديس <span class=\"tm\">Staphylococcus epidermidis</span>.</p>\n<p>لكن خلي بالك: ما تقدرش تعمل حاجة مع <span class=\"tm\">MRSA</span> ولا <span class=\"tm\">MRSE</span>، والسبب إن النوعين دول الـ <span class=\"tm\">PBPs</span> بتاعتهم ما بتقدرش تربط بيه. وتغطيتها للسترتبتوكوكس <span class=\"tm\">streptococci</span> أقل من البنسلين الطبيعي.</p>",
+    "questions": [
+      {
+        "q": "إزاي اكتشف فلمنج البنسلين؟",
+        "opts": [
+          "A. بالصدفة: ساب أطباق الستافيلوكوكس وسافر، والفطر نما عند 28 درجة فقتل البكتيريا حواليه.",
+          "B. كان بيبحث عن مضاد فطري.",
+          "C. عزل الإنزيم من الكلى.",
+          "D. صنعه كيميائيا في المعمل."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول ساب أطباقه وسافر أجازة أسبوعين، والفطر نما عند 28 درجة، فالبكتيريا حواليه ماتت.",
+        "others": [
+          "B — مش ده المذكور.",
+          "C — مش ده.",
+          "D — مش ده."
+        ]
+      },
+      {
+        "q": "البنسلين بيمسك في إيه بالظبط؟",
+        "opts": [
+          "A. بروتين في طبقة الببتيدوجليكان بين الجدار والغشاء الداخلي اسمه PBP.",
+          "B. الحمض النووي.",
+          "C. الريبوسوم.",
+          "D. الغشاء الخارجي للفطر."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول بيمسك بروتين في طبقة peptidoglycan بين cell wall وcell membrane، وأهمه Penicillin binding protein.",
+        "others": [
+          "B — دي الكينولونات.",
+          "C — مش المذكور.",
+          "D — مش فطري."
+        ]
+      },
+      {
+        "q": "إيه أشهر مثال على مضخة الطرد؟",
+        "opts": [
+          "A. Pseudomonas aeruginosa.",
+          "B. E. coli.",
+          "C. Listeria.",
+          "D. C. difficile."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول البكتيريا بتضخ البنسلين بره الخلية قبل ما يوصل للـ MIC، وأشهر مثال P. aeurogenosa.",
+        "others": [
+          "B — مش المثال المذكور.",
+          "C — مش المذكور.",
+          "D — مش المذكور."
+        ]
+      },
+      {
+        "q": "إيه الفرق بين Penicillin G وPenicillin V؟",
+        "opts": [
+          "A. G بيتكسر بحمض المعدة فيتاخد حقن، وV ما بيتكسرش فيتاخد بالفم.",
+          "B. الاتنين بالفم.",
+          "C. V بيتكسر فيتاخد وريد.",
+          "D. مفيش فرق."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول G بيتكسر بحمض المعدة فبيتاخد حقن، وV العكس تماما فبيتاخد oral وما بيتاخدش وريد.",
+        "others": [
+          "B — G مش بالفم.",
+          "C — V ما بيتاخدش وريد.",
+          "D — فيه فرق واضح."
+        ]
+      },
+      {
+        "q": "ليه مجموعة مضاد الستافيل ما تنفعش مع MRSA؟",
+        "opts": [
+          "A. لأن الـ PBPs بتاعتهم ما بتقدرش تربط بالدواء.",
+          "B. لأنها بتتكسر في المعدة.",
+          "C. لأنها ما بتوصلش للدم.",
+          "D. لأنها بتشتغل على سالب الجرام بس."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول ما تقدرش تعمل حاجة مع MRSA وMRSE لأن النوعين دول PBPs بتاعتهم ما بتقدرش تربط بيه.",
+        "others": [
+          "B — مش ده السبب.",
+          "C — مش ده.",
+          "D — العكس، هي لموجب الجرام."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "قصة الاكتشاف؟",
+        "a": "فلمنج 1928: أطباق ستافيلوكوكس سابها وسافر، الفطر نما عند 28 درجة وقتل البكتيريا حواليه، والبكتيريا بتنمو عند 37."
+      },
+      {
+        "q": "الميكانيزم؟",
+        "a": "يمسك بروتين في طبقة الببتيدوجليكان بين الجدار والغشاء الداخلي، وأهمه PBP."
+      },
+      {
+        "q": "خطط هروب البكتيريا؟",
+        "a": "الاختراق (اللانمطية والـ porins)، مضخة الطرد (Pseudomonas)، البنسلينيز (Neisseria وHaemophilus والمعويات)، تغيير الـ PBPs، ونقص الببتيدوجليكان."
+      },
+      {
+        "q": "أنواع البنسلين الأربعة؟",
+        "a": "Natural وAntistaphylococcal وAminopenicillin وBroad spectrum."
+      },
+      {
+        "q": "أنواع البنسلين الطبيعي؟",
+        "a": "G حقن (بيتكسر بالحمض)، V بالفم، Procaine عضل مع اختبار حساسية، وBenthazine لحمى الروماتيزم."
+      },
+      {
+        "q": "مجموعة مضاد الستافيل؟",
+        "a": "Naficillin وOxacillin وDicloxacillin، وتسمى Penicillinase resistant، شغالة على S. aureus وS. epidermidis، وما تنفعش مع MRSA/MRSE."
+      }
+    ]
+  },
+  {
+    "id": "ch9",
+    "n": 9,
+    "en": "Extended-spectrum penicillins and beta-lactamase inhibitors",
+    "ar": "البنسلينات واسعة المدى ومثبطات البيتا لاكتاميز",
+    "html": "<p>آخر حلقة في الملف هي الحلقة اللي بتجاوب على السؤال الكبير: البنسلين ما بيشتغلش على سالب الجرام، فنروح فين؟</p>\n<h4 class=\"sh\">الحل الأول: مجموعة الأمينو</h4>\n<p>الزق في حلقة البيتا لاكتام <span class=\"tm\">beta lactam ring</span> مجموعة أمينو <span class=\"tm\">amino group</span>. وبكده الجزء ده يبقى أكتر قابل للذوبان في الماء <span class=\"tm\">more hydrophilic</span>، فيعدي بسهولة، ونقدر نشتغل على سالب الجرام <span class=\"tm\">Gram -ve bacteria</span> زي السالمونيلا <span class=\"tm\">S. enterica</span> والإيكولاي <span class=\"tm\">E. coli</span> والشيجيلا <span class=\"tm\">Shigella</span>.</p>\n<p>وكده عندنا نوعين: الأموكسيسيلين <span class=\"tm\">Amoxicillin</span> والأمبيسيلين <span class=\"tm\">Ampicillin</span>.</p>\n<h4 class=\"sh\">بس الفرحة ما تمتش</h4>\n<p>اللي بيطلع بيتا لاكتاميز <span class=\"tm\">beta lactamase</span> ممكن يكسر الأمينوبنسلين، لكن ما نغلقهاش، إحنا نحط معاه مثبطات بيتا لاكتاميز <span class=\"tm\">beta lactamase inhibitors</span>.</p>\n<p>والفكرة بسيطة جدا: المثبط شبه حلقة البيتا لاكتام، فالإنزيم بيمسكه ويسيبه، وبكده يروح للدواء بدل المضاد.</p>\n<p>أمثلة صح:</p>\n<ul><li><span class=\"tm\">Amoxicillin + clavulanic acid = Augmantin</span></li><li><span class=\"tm\">Ampicillin + sulbactam = Unacyn</span></li></ul>\n<p>والنتايج بكده أفضل وأحسن، لكن السؤال لسه: مافيش حاجة تشتغل على كله؟</p>\n<h4 class=\"sh\">الحل الأخير: واسع المدى</h4>\n<p>وصلنا للمرحلة الأخيرة: بنسلين بيشتغل على كله، وهو واسع المدى <span class=\"tm\">Broad spectrum penicillin</span>، وفيه ثلاثة أنواع: <span class=\"tm\">Ticarcillin</span> و<span class=\"tm\">Carbenicillin</span> و<span class=\"tm\">Piperacillin</span>.</p>\n<p>التلاتة فيهم سلسلة جانبية قطبية <span class=\"tm\">side polar chain</span> عملناها، وخلّتها تعدي مسام سالب الجرام <span class=\"tm\">porins</span> بسهولة، وكمان تقدر تستحمل بنسلينيز سالب الجرام.</p>\n<p>لكنها بتأثر على موجب الجرام <span class=\"tm\">Gram +ve bacteria</span> أقل، فما تعتمدش عليها لوحدها، استخدم نفس الفكرة معاها:</p>\n<ul><li><span class=\"tm\">Ticarcillin + clavulanic acid</span></li><li><span class=\"tm\">Piperacillin + tazobactam</span></li></ul>\n<p>وكده تغطي موجب الجرام وسالب الجرام في نفس الوقت.</p>\n<h4 class=\"sh\">الخلاصة: قانون عام</h4>\n<ul><li>البنسلين الطبيعي <span class=\"tm\">natural penicillin</span>: مالهاش دور في سالب الجرام، ما عدا بعض الحالات زي النيسيريا الميننجيتيس <span class=\"tm\">N. meningitides</span> والهيموفيلس <span class=\"tm\">H. influenzae</span>.</li><li>بنسلين مضاد الستافيل <span class=\"tm\">antistaphylococcal penicillin</span>: مالهاش دور خالص في سالب الجرام.</li><li>الأمينوبنسلين <span class=\"tm\">amino penicillin</span>: نفس الحكاية، ما بتشتغلش على سالب الجرام ما عدا النيسيريا الميننجيتيس والهيموفيلس، بالإضافة لأنواع سالب الجرام اللي ما بتطلعش بيتا لاكتاميز زي الإيكولاي والسالمونيلا والشيجيلا.</li><li>واسع المدى <span class=\"tm\">extended spectrum penicillin</span>: بيشتغل على عصويات سالب الجرام <span class=\"tm\">Gram -ve bacilli</span> بما فيها الزائفة <span class=\"tm\">P. aeurogenosa</span>.</li><li>وواسع المدى مع مثبطات البيتا لاكتاميز <span class=\"tm\">extended spectrum penicillin + beta lactamase inhibitors</span>: بيشتغل على غالبية سالب الجرام وكذلك موجب الجرام.</li></ul>",
+    "questions": [
+      {
+        "q": "إيه اللي خلى الأمينوبنسلين يشتغل على سالب الجرام؟",
+        "opts": [
+          "A. إضافة مجموعة أمينو على حلقة البيتا لاكتام فبقى أكثر قابلية للذوبان في الماء ويعدي.",
+          "B. إضافة حلقة بنزين.",
+          "C. رفع الجرعة.",
+          "D. خلطه بالسالين."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول الزق في beta lactam ring مجموعة amino group، فبقى more hydrophilic وعدى، فاشتغل على E. coli وShigella وS. enterica.",
+        "others": [
+          "B — مش ده.",
+          "C — مش ده.",
+          "D — مش ده."
+        ]
+      },
+      {
+        "q": "إيه فكرة مثبطات البيتا لاكتاميز؟",
+        "opts": [
+          "A. المثبط شبه حلقة البيتا لاكتام فالإنزيم بيمسكه ويسيب المضاد.",
+          "B. المثبط بيكسر الإنزيم.",
+          "C. المثبط يقلل امتصاص الدواء.",
+          "D. المثبط يقتل البكتيريا لوحده."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول فكرة عملها بسيطة: شبه الـ beta lactam ring، فالإنزيم يدخل يمسك المثبط بدل المضاد.",
+        "others": [
+          "B — مش ده الوصف.",
+          "C — مش ده.",
+          "D — مش ده."
+        ]
+      },
+      {
+        "q": "إيه مثال صح على تركيبة مع مثبط بيتا لاكتاميز؟",
+        "opts": [
+          "A. Amoxicillin + clavulanic acid = Augmantin.",
+          "B. Penicillin G + water.",
+          "C. Ampicillin + paracetamol.",
+          "D. Ticarcillin + saline."
+        ],
+        "ans": "A",
+        "why": "الملف بيذكر Amoxicillin + clavulanic acid = Augmantin، وAmpicillin + sulbactam = Unacyn.",
+        "others": [
+          "B — مش تركيبة.",
+          "C — مش مثبط.",
+          "D — مش مثبط."
+        ]
+      },
+      {
+        "q": "إيه ميزة وعيب واسع المدى؟",
+        "opts": [
+          "A. السلسلة القطبية تخليه يعدي الـ porins ويستحمل بنسلينيز سالب الجرام، لكن تأثيره على موجب الجرام أقل.",
+          "B. بيشتغل على موجب الجرام بس.",
+          "C. ما بيعديش الـ porins.",
+          "D. مفيش عيوب."
+        ],
+        "ans": "A",
+        "why": "الملف بيقول side polar chain خلتهم يعدوا porins ويستحملوا penicillinase، لكنهم بيأثروا على موجب الجرام أقل، فيستخدموا مع مثبطات.",
+        "others": [
+          "B — العكس.",
+          "C — بيعديها.",
+          "D — فيه عيب واضح."
+        ]
+      },
+      {
+        "q": "البنسلين الطبيعي على سالب الجرام؟",
+        "opts": [
+          "A. مالوش دور، ما عدا N. meningitides وH. influenzae في بعض الحالات.",
+          "B. شغال على كل سالب الجرام.",
+          "C. شغال على الزائفة.",
+          "D. شغال على الأسينيتوباكتر."
+        ],
+        "ans": "A",
+        "why": "الخلاصة في الملف: natural penicillin مالهاش دور في سالب الجرام ما عدا بعض الحالات زي N. meningitides وH. influenzae.",
+        "others": [
+          "B — لأ.",
+          "C — دي في واسع المدى.",
+          "D — لأ."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "إزاي نغطي سالب الجرام بالبنسلين؟",
+        "a": "بإضافة مجموعة أمينو على حلقة البيتا لاكتام، فبقى more hydrophilic ويعدي، وده الأمينوبنسلين: Amoxicillin وAmpicillin."
+      },
+      {
+        "q": "مشكلة الأمينوبنسلين؟",
+        "a": "البيتا لاكتاميز بيكسره، فبيتحط مع مثبطات بيتا لاكتاميز."
+      },
+      {
+        "q": "فكرة المثبط؟",
+        "a": "شبه حلقة البيتا لاكتام، فالإنزيم بيمسكه ويسيب المضاد."
+      },
+      {
+        "q": "أمثلة التركيبات؟",
+        "a": "Amoxicillin + clavulanic acid = Augmantin، وAmpicillin + sulbactam = Unacyn."
+      },
+      {
+        "q": "واسع المدى وأنواعه؟",
+        "a": "Ticarcillin وCarbenicillin وPiperacillin، بسلسلة قطبية تعدي الـ porins وتستحمل البنسلينيز، مع تأثير أقل على موجب الجرام."
+      },
+      {
+        "q": "تركيبات واسع المدى؟",
+        "a": "Ticarcillin + clavulanic acid، وPiperacillin + tazobactam، وبكده تغطي موجب وسالب الجرام."
+      }
+    ]
   }
 ]
     }]
