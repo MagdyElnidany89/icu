@@ -10384,6 +10384,236 @@ window.APP_DATA.textbooks = {
         "a": "مع ST elevation: hyperacute T. ومع ST depression: T wave inversion."
       }
     ]
+  },
+  {
+    "id": "ch9",
+    "n": 9,
+    "en": "The fast strip and the slow strip",
+    "ar": "الشريط السريع والشريط البطيء",
+    "html": "<h4 class=\"sh\">شريط سريع ومنتظم <span class=\"tm\">tachycardia</span></h4>\n<p>لو الشريط جالك تسارع منتظم، بص على الـ <span class=\"tm\">QRS</span> الأول، وبعده على موجة الـ <span class=\"tm\">P</span>.</p>\n<ul><li>لو الـ <span class=\"tm\">QRS</span> مشوه <span class=\"tm\">deformed</span>، يبقى تسارع بطيني <span class=\"tm\">ventricular tachycardia</span>، ومش هتعرف تقرا حاجة تانية.</li><li>ولو الـ <span class=\"tm\">QRS</span> ضيق وطبيعي <span class=\"tm\">narrow normal</span>، بص على الـ <span class=\"tm\">P</span>: لو لقيتها واحدة <span class=\"tm\">single</span>، يبقى تسارع جيبي <span class=\"tm\">sinus tachycardia</span>، يعني كل <span class=\"tm\">P</span> وراها <span class=\"tm\">QRS</span> بس بسرعة.</li><li>ولو لقيت الـ <span class=\"tm\">P</span> كتير <span class=\"tm\">multiple</span> والسنان المنشارية ظاهرة، يبقى رفرفة أذينية <span class=\"tm\">atrial flutter</span>.</li><li>ولو لقيت أي حاجة تانية غير دي، يبقى تسارع فوق البطيني <span class=\"tm\">supraventricular tachycardia</span>.</li></ul>\n<h4 class=\"sh\">شريط بطيء ومنتظم <span class=\"tm\">bradycardia</span></h4>\n<p>الـ <span class=\"tm\">regular bradycardia</span> ليها خمس أسباب: تسارع جيبي بطيء <span class=\"tm\">sinus bradycardia</span>، وحصار درجة أولى <span class=\"tm\">first degree heart block</span>، و<span class=\"tm\">Mobitz two</span>، وحصار الدرجة التالتة <span class=\"tm\">third degree heart block</span>، والنظم العقدي <span class=\"tm\">nodal rhythm</span>.</p>\n<ul><li>لو الـ <span class=\"tm\">QRS</span> مشوه <span class=\"tm\">deformed</span>، فمفيش غير حصار الدرجة التالتة <span class=\"tm\">third degree heart block</span>، وفيه انفصال بين الأذين والبطين <span class=\"tm\">AV dissociation</span>.</li><li>ولو الـ <span class=\"tm\">QRS</span> ضيق وطبيعي، بص على الـ <span class=\"tm\">P</span>: لو واحدة، يبقى <span class=\"tm\">sinus bradycardia</span> أو <span class=\"tm\">first degree heart block</span>، والفرق إن الدرجة الأولى عندها <span class=\"tm\">PR</span> طويل بس <span class=\"tm\">just prolonged PR interval</span>.</li><li>ولو الـ <span class=\"tm\">P</span> كتير، يبقى <span class=\"tm\">Mobitz two</span> أو <span class=\"tm\">atrial flutter</span>، والفرق في المعدل: <span class=\"tm\">Mobitz two</span> معاه بطء <span class=\"tm\">bradycardia</span>، والـ <span class=\"tm\">atrial flutter</span> معاه سرعة <span class=\"tm\">tachycardia</span>.</li><li>ولو أي حاجة تانية، يبقى النظم العقدي <span class=\"tm\">nodal rhythm</span>، يعني العقدة الأذينية البطينية بقت هي المنظم <span class=\"tm\">pacemaker</span>، والـ <span class=\"tm\">P</span> بتبقى معكوسة <span class=\"tm\">inverted</span> أو غايبة <span class=\"tm\">absent</span>.</li></ul>\n<h4 class=\"sh\">طريقة التفكير على أي شريط</h4>\n<p>على أي <span class=\"tm\">long strip</span>: علّق على النظم <span class=\"tm\">rhythm</span> الأول، وبعده المعدل <span class=\"tm\">rate</span>. وبعدين بص على الـ <span class=\"tm\">QRS</span>، وبعده على الـ <span class=\"tm\">P</span>، وبعده على الـ <span class=\"tm\">ST segment</span>. كده بتشخص من غير ما تلف حوالين نفسك.</p>\n<p>ولو الشريط اللي جالك مش طويل، دوّر على أي <span class=\"tm\">lead</span> فيه 3 ضربات على الأقل، لأن من غيرهم مش هتعرف تحكم على النظم.</p>",
+    "questions": [
+      {
+        "q": "تسارع منتظم، QRS ضيق، و P كتير بسنان منشارية. التشخيص؟",
+        "opts": [
+          "A. atrial flutter.",
+          "B. sinus tachycardia.",
+          "C. ventricular tachycardia.",
+          "D. nodal rhythm."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في التسارع المنتظم الضيق، لو الـ P multiple والسنان المنشارية ظاهرة يبقى atrial flutter.",
+        "others": [
+          "B — دي P واحدة.",
+          "C — دي QRS مشوه.",
+          "D — دي في البطء."
+        ]
+      },
+      {
+        "q": "تسارع منتظم مع QRS مشوه. التشخيص؟",
+        "opts": [
+          "A. ventricular tachycardia.",
+          "B. supraventricular tachycardia.",
+          "C. sinus tachycardia.",
+          "D. atrial flutter."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في التسارع، لو الـ QRS deformed يبقى ventricular tachycardia ومش هتقرا حاجة تانية.",
+        "others": [
+          "B — دي QRS ضيق.",
+          "C — دي QRS ضيق و P واحدة.",
+          "D — دي P multiple."
+        ]
+      },
+      {
+        "q": "بطء منتظم مع QRS مشوه. التشخيص؟",
+        "opts": [
+          "A. third degree heart block مع AV dissociation.",
+          "B. sinus bradycardia.",
+          "C. first degree heart block.",
+          "D. Mobitz two."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في الـ regular bradycardia، لو الـ QRS deformed فمفيش غير third degree heart block.",
+        "others": [
+          "B — QRS ضيق.",
+          "C — QRS ضيق مع PR طويل.",
+          "D — QRS ضيق مع P كتير."
+        ]
+      },
+      {
+        "q": "بطء منتظم، QRS ضيق، و P واحدة. التشخيص؟",
+        "opts": [
+          "A. sinus bradycardia أو first degree heart block.",
+          "B. atrial flutter.",
+          "C. third degree heart block.",
+          "D. ventricular tachycardia."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: P واحدة في البطء يبقى sinus bradycardia أو first degree heart block، والفرق إن الدرجة الأولى PR طويل بس.",
+        "others": [
+          "B — دي P multiple.",
+          "C — دي QRS مشوه.",
+          "D — دي تسارع."
+        ]
+      },
+      {
+        "q": "إزاي تفرق Mobitz two من atrial flutter على شريط بطيء؟",
+        "opts": [
+          "A. بالمعدل: Mobitz two معاه bradycardia، والـ atrial flutter معاه tachycardia.",
+          "B. بالـ QRS: واحد عريض والتاني ضيق.",
+          "C. بالـ ST segment.",
+          "D. بالـ axis."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الاتنين P multiple، والفرق في المعدل، Mobitz two bradycardia وatrial flutter tachycardia.",
+        "others": [
+          "B — الاتنين QRS ضيق.",
+          "C — الـ ST مش بيفرق بينهم.",
+          "D — المحور مالوش علاقة."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "تسارع + QRS مشوه؟",
+        "a": "Ventricular tachycardia."
+      },
+      {
+        "q": "تسارع + QRS ضيق + P واحدة؟",
+        "a": "Sinus tachycardia."
+      },
+      {
+        "q": "تسارع + QRS ضيق + P كتير؟",
+        "a": "Atrial flutter."
+      },
+      {
+        "q": "بطء + QRS مشوه؟",
+        "a": "Third degree heart block مع AV dissociation."
+      },
+      {
+        "q": "بطء + QRS ضيق + P واحدة؟",
+        "a": "Sinus bradycardia أو first degree heart block (PR طويل بس)."
+      },
+      {
+        "q": "بطء + QRS ضيق + P كتير؟",
+        "a": "Mobitz two أو atrial flutter، والفرق بالمعدل."
+      }
+    ]
+  },
+  {
+    "id": "ch10",
+    "n": 10,
+    "en": "The reading ladder from start to finish",
+    "ar": "ترتيب القراءة من الأول للآخر",
+    "html": "<p>ده ترتيب القراءة كامل بالترتيب اللي المحاضرة مشّت عليه، من أول الشريط لآخر موجة. امشي عليه ومش هتتوه.</p>\n<h4 class=\"sh\">1. النظم <span class=\"tm\">rhythm</span></h4>\n<p>من الشريط الطويل <span class=\"tm\">long strip</span>: منتظم <span class=\"tm\">regular</span> ولا غير منتظم <span class=\"tm\">irregular</span>، ومحتاج 3 ضربات على الأقل.</p>\n<h4 class=\"sh\">2. المعدل <span class=\"tm\">rate</span></h4>\n<ul><li>لو النظم منتظم: 300 على عدد المربعات الكبيرة بين ضربتين، أو 1500 على عدد المربعات الصغيرة.</li><li>ولو غير منتظم: عدد الضربات في 30 مربع كبير × 10.</li></ul>\n<h4 class=\"sh\">3. المحور <span class=\"tm\">axis</span></h4>\n<ul><li>بص على <span class=\"tm\">lead I</span> و<span class=\"tm\">aVF</span> أو <span class=\"tm\">III</span>.</li><li>لو <span class=\"tm\">I</span> موجبة و<span class=\"tm\">aVF</span> موجبة، يبقى المحور طبيعي <span class=\"tm\">normal axis</span>.</li><li>ولو <span class=\"tm\">I</span> موجبة و<span class=\"tm\">aVF</span> سالبة، يبقى انحراف شمال <span class=\"tm\">left axis deviation</span>.</li><li>ولو <span class=\"tm\">I</span> سالبة و<span class=\"tm\">aVF</span> موجبة، يبقى انحراف يمين <span class=\"tm\">right axis deviation</span>.</li></ul>\n<h4 class=\"sh\">4. موجة <span class=\"tm\">P</span></h4>\n<ul><li>الطبيعي 2.5 في 2.5.</li><li>لو طويلة، يبقى <span class=\"tm\">P pulmonale</span>، يعني تضخيم الأذين الأيمن <span class=\"tm\">right atrial enlargement</span>.</li><li>ولو عريضة، يبقى <span class=\"tm\">P mitral</span>، يعني تضخيم الأذين الشمال <span class=\"tm\">left atrial enlargement</span>.</li><li>ولو شاكك، روح على <span class=\"tm\">V1</span>، ولو لقيتها سن منشار <span class=\"tm\">sawtooth</span>، يبقى رفرفة أذينية <span class=\"tm\">atrial flutter</span>.</li><li>ولو غايبة <span class=\"tm\">absent</span>، شوف النظم: غير منتظم يبقى رجفان أذيني <span class=\"tm\">AF</span>، ومنتظم يبقى بص على الـ <span class=\"tm\">QRS</span>: عريض يعني <span class=\"tm\">ventricular tachycardia</span> أو <span class=\"tm\">ventricular fibrillation</span>، وضيق يعني تسارع فوق البطيني أو نظم عقدي.</li></ul>\n<h4 class=\"sh\">5. الـ <span class=\"tm\">PR interval</span></h4>\n<ul><li>الطبيعي من 3 لـ 5 مربعات صغيرة.</li><li>أطول من 5: حصار درجة أولى <span class=\"tm\">first degree heart block</span>.</li><li>أقل من 3: <span class=\"tm\">WPW</span>.</li><li>متغير: لو الـ <span class=\"tm\">QRS</span> عريض يبقى حصار كامل <span class=\"tm\">complete heart block</span>، ولو ضيق يبقى حصار درجة تانية <span class=\"tm\">second degree heart block</span>.</li></ul>\n<h4 class=\"sh\">6. الـ <span class=\"tm\">QRS</span></h4>\n<ul><li>ودنين أرنب في <span class=\"tm\">V1</span> يبقى حصار فرع أيمن، وفي <span class=\"tm\">V6</span> يبقى حصار فرع شمال.</li><li>الـ <span class=\"tm\">R</span> أكبر من أو مساوية للـ <span class=\"tm\">S</span> في <span class=\"tm\">V1</span> يبقى تضخيم بطين أيمن.</li><li>والـ <span class=\"tm\">R</span> أكبر من 5 مربعات كبيرة في <span class=\"tm\">V6</span> يبقى تضخيم بطين شمال.</li><li>و<span class=\"tm\">pathological Q</span> في أي <span class=\"tm\">leads</span> يبقى احتشاء قديم، والمكان بيتحدد من الـ <span class=\"tm\">leads</span> نفسها.</li><li>وعرض أكتر من 3 مربعات صغيرة يبقى <span class=\"tm\">wide QRS</span>، يعني تسارع أو رجفان بطيني.</li></ul>\n<h4 class=\"sh\">7. الـ <span class=\"tm\">ST segment</span> وموجة <span class=\"tm\">T</span></h4>\n<div class=\"tw\"><table><thead><tr><th>اللي شفته</th><th>المعنى</th></tr></thead><tbody><tr><td><b>ارتفاع في كل الـ <span class=\"tm\">leads</span></b></td><td><span class=\"tm\">pericarditis</span></td></tr><tr><td><b>ارتفاع في بعض الـ <span class=\"tm\">leads</span></b></td><td>احتشاء <span class=\"tm\">myocardial infarction</span> أو ذبحة متغيرة <span class=\"tm\">Prinzmetal's angina</span></td></tr><tr><td><b>انخفاض في كل الـ <span class=\"tm\">leads</span></b></td><td>ديجيتال <span class=\"tm\">digitalis</span> بشكل منحدر <span class=\"tm\">sagging</span></td></tr><tr><td><b>انخفاض في بعض الـ <span class=\"tm\">leads</span></b></td><td>ذبحة <span class=\"tm\">angina</span> بعد استبعاد التضخيم وحصار الفروع</td></tr><tr><td><b>مع الارتفاع</b></td><td>موجة <span class=\"tm\">T</span> عالية حادة <span class=\"tm\">hyperacute T</span></td></tr><tr><td><b>مع الانخفاض</b></td><td>انعكاس موجة <span class=\"tm\">T</span> <span class=\"tm\">T wave inversion</span></td></tr></tbody></table></div>\n<p>ولو الشريط تسارع أو بطء منتظم، فالفصل اللي قبله فيه شجرة القرار بتاعتهم: بص على الـ <span class=\"tm\">QRS</span> الأول، وبعده على الـ <span class=\"tm\">P</span>.</p>",
+    "questions": [
+      {
+        "q": "إيه أول حاجة تحكم عليها في أي ECG؟",
+        "opts": [
+          "A. النظم (rhythm) من الشريط الطويل.",
+          "B. الـ ST segment.",
+          "C. المحور.",
+          "D. موجة T."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الترتيب بيبدأ بالنظم من الشريط الطويل، ومحتاج 3 ضربات على الأقل.",
+        "others": [
+          "B — دي آخر حاجة.",
+          "C — بتيجي بعد المعدل.",
+          "D — بتيجي مع الـ ST."
+        ]
+      },
+      {
+        "q": "lead I موجبة وaVF سالبة معناه إيه؟",
+        "opts": [
+          "A. انحراف المحور للشمال (left axis deviation).",
+          "B. انحراف المحور لليمين.",
+          "C. محور طبيعي.",
+          "D. حصار فرع."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: I موجبة وaVF سالبة يبقى left axis deviation، والاتنين موجبين يبقى normal، وI سالبة وaVF موجبة يبقى right axis deviation.",
+        "others": [
+          "B — دي I سالبة وaVF موجبة.",
+          "C — دي الاتنين موجبين.",
+          "D — الحصار بيتقرا في QRS."
+        ]
+      },
+      {
+        "q": "موجة P عريضة معناها إيه؟",
+        "opts": [
+          "A. تضخيم الأذين الشمال (P mitral).",
+          "B. تضخيم الأذين الأيمن.",
+          "C. رفرفة أذينية.",
+          "D. طبيعي."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: P عريضة يبقى P mitral يعني left atrial enlargement، وP طويلة يبقى P pulmonale يعني right atrial enlargement.",
+        "others": [
+          "B — دي P طويلة.",
+          "C — دي سن منشار.",
+          "D — الطبيعي 2.5 في 2.5."
+        ]
+      },
+      {
+        "q": "P غايبة والنظم غير منتظم. التشخيص؟",
+        "opts": [
+          "A. رجفان أذيني (AF).",
+          "B. رفرفة أذينية.",
+          "C. نظم عقدي.",
+          "D. حصار كامل."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: P absent مع rhythm irregular يبقى AF، ولو النظم منتظم تبص على QRS.",
+        "others": [
+          "B — الرفرفة فيها P بشكل سن منشار.",
+          "C — النظم العقدي منتظم.",
+          "D — الحصار الكامل PR متغير مع QRS عريض."
+        ]
+      },
+      {
+        "q": "انخفاض الـ ST في كل الـ leads بشكل منحدر معناه إيه؟",
+        "opts": [
+          "A. تأثير الديجيتال.",
+          "B. ذبحة.",
+          "C. احتشاء حاد.",
+          "D. حصار فرع أيمن."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ digitalis بينزل الـ ST في كل الـ leads وشكله sagging.",
+        "others": [
+          "B — الذبحة في بعض الـ leads.",
+          "C — الاحتشاء الحاد بيرفع الـ ST.",
+          "D — الحصار بينزل الـ ST في V1 لـ V3 بس."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "ترتيب القراءة؟",
+        "a": "Rhythm ثم rate ثم axis ثم P ثم PR ثم QRS ثم ST وT."
+      },
+      {
+        "q": "المحور من إيه؟",
+        "a": "Lead I وaVF أو III: موجبين = طبيعي، I موجب وaVF سالب = left، I سالب وaVF موجب = right."
+      },
+      {
+        "q": "P طويلة وP عريضة؟",
+        "a": "طويلة = P pulmonale (right atrial enlargement). عريضة = P mitral (left atrial enlargement)."
+      },
+      {
+        "q": "P غايبة؟",
+        "a": "غير منتظم = AF. منتظم = بص على QRS: عريض VT أو VF، ضيق SVT أو nodal."
+      },
+      {
+        "q": "PR متغير؟",
+        "a": "QRS عريض = complete heart block. QRS ضيق = second degree."
+      },
+      {
+        "q": "ST elevation وST depression؟",
+        "a": "ارتفاع في كل الـ leads = pericarditis، وفي بعضها = MI أو Prinzmetal. انخفاض في كلها = digitalis، وفي بعضها = angina بعد استبعاد التضخيم والحصار."
+      }
+    ]
   }
 ]
   }
