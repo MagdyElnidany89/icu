@@ -9924,6 +9924,121 @@ window.APP_DATA.textbooks = {
         "a": "Sawtooth = atrial flutter. النظم العقدي معدله بطيء، وده بيفرق بينه وبين التسارع فوق البطيني."
       }
     ]
+  },
+  {
+    "id": "ch5",
+    "n": 5,
+    "en": "The QRS letters and the electrodes",
+    "ar": "حروف الـ QRS والقطب",
+    "html": "<h4 class=\"sh\">حروف الـ <span class=\"tm\">QRS</span> الثلاثة</h4>\n<ul><li>أول موجة سالبة بعد موجة <span class=\"tm\">P</span> هي الـ <span class=\"tm\">Q wave</span>، وأول موجة موجبة بعد الـ <span class=\"tm\">P</span> هي الـ <span class=\"tm\">R wave</span>، وأول موجة سالبة بعد الـ <span class=\"tm\">R</span> هي الـ <span class=\"tm\">S wave</span>.</li><li>والـ <span class=\"tm\">QRS</span> كله هو اللي بيحكي عن كهرباء البطينين، ومدته الطبيعية أقل من 3 مربعات صغيرة.</li></ul>\n<h4 class=\"sh\">قاعدة القطب</h4>\n<p>القاعدة اللي بنقرا بيها كل حاجة: لو الكهرباء ماشية ناحية الـ <span class=\"tm\">electrode</span>، الجهاز بيقراها موجبة <span class=\"tm\">positive</span>. ولو ماشية بعيد عنه، بيقراها سالبة <span class=\"tm\">negative</span>. مفيش قاعدة تانية غير دي.</p>\n<h4 class=\"sh\">مسار الكهرباء في القلب</h4>\n<ul><li>الكهرباء بتبدأ في العقدة الجيبية <span class=\"tm\">SA node</span>، وبعدها العقدة الأذينية البطينية <span class=\"tm\">AV node</span>.</li><li>ومن الـ <span class=\"tm\">AV node</span> بتنزل على حزمة هيس <span class=\"tm\">bundle of His</span>، وبعدها الفرعين <span class=\"tm\">right bundle branch</span> و<span class=\"tm\">left bundle branch</span>.</li><li>وأول حاجة بتتفعل هي الحاجز <span class=\"tm\">septum</span>، والكهرباء فيه ماشية من الشمال لليمين <span class=\"tm\">from left to right</span>، لأن الـ <span class=\"tm\">left bundle branch</span> هو اللي بيفعّله الأول.</li><li>وبعد كده البطينين بيتفعلوا في نفس الوقت تقريبا، والـ <span class=\"tm\">right ventricle</span> أقرب للـ <span class=\"tm\">V1</span>، فالـ <span class=\"tm\">V1</span> بيحس باليمين الأول.</li></ul>\n<h4 class=\"sh\">الـ <span class=\"tm\">V1</span> الطبيعي</h4>\n<p>عشان الـ <span class=\"tm\">left ventricle</span> فيه كهرباء أكتر من الـ <span class=\"tm\">right ventricle</span>، صورة الـ <span class=\"tm\">V1</span> العامة سالبة، وشكلها <span class=\"tm\">rS</span>. الحرف الصغير <span class=\"tm\">r</span> بيمثل الـ <span class=\"tm\">septum</span> والـ <span class=\"tm\">right ventricle</span>، والـ <span class=\"tm\">S</span> الكبيرة بتمثل الـ <span class=\"tm\">left ventricle</span>.</p>\n<ul><li>أي مشكلة في الـ <span class=\"tm\">right ventricle</span> أو في الـ <span class=\"tm\">septum</span> هتبان في الـ <span class=\"tm\">r</span>.</li><li>وأي مشكلة في الـ <span class=\"tm\">left ventricle</span> هتبان في الـ <span class=\"tm\">S</span>.</li></ul>\n<h4 class=\"sh\">الـ <span class=\"tm\">V6</span> الطبيعي</h4>\n<p>في <span class=\"tm\">V6</span> بنقراها بالعكس. الكهرباء بتوصل الـ <span class=\"tm\">septum</span> وهي ماشية بعيد عن الـ <span class=\"tm\">V6</span>، فبتقراها سالبة، يعني <span class=\"tm\">Q</span>. وبعدها الـ <span class=\"tm\">left ventricle</span> هو الأقرب، فبتقراها موجبة، يعني <span class=\"tm\">R</span>. وبعدها الـ <span class=\"tm\">right ventricle</span>، فبتقراها سالبة، يعني <span class=\"tm\">S</span>.</p>\n<div class=\"tw\"><table><thead><tr><th>الحرف</th><th>في <span class=\"tm\">V1</span> بيمثل</th><th>في <span class=\"tm\">V6</span> بيمثل</th></tr></thead><tbody><tr><td><b><span class=\"tm\">Q</span></b></td><td>مش ظاهر في الطبيعي</td><td>الـ <span class=\"tm\">septum</span></td></tr><tr><td><b><span class=\"tm\">R</span></b></td><td>الـ <span class=\"tm\">septum</span> والـ <span class=\"tm\">right ventricle</span></td><td>الـ <span class=\"tm\">left ventricle</span></td></tr><tr><td><b><span class=\"tm\">S</span></b></td><td>الـ <span class=\"tm\">left ventricle</span></td><td>الـ <span class=\"tm\">right ventricle</span></td></tr></tbody></table></div>\n<p>ولو لقيت في <span class=\"tm\">V1</span> شكل ودنين أرنب <span class=\"tm\">RSR'</span> بدل الـ <span class=\"tm\">rS</span>، يبقى فيه حصار في فرع من الفروع، وده موضوع الفصل اللي بعده.</p>",
+    "questions": [
+      {
+        "q": "في V1 الطبيعي شكل الـ QRS إيه؟",
+        "opts": [
+          "A. rS: حرف r صغير وبعده S كبيرة.",
+          "B. RSR' زي ودنين أرنب.",
+          "C. qR.",
+          "D. موجة واحدة كبيرة."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ V1 الطبيعي منظره rS، والـ r بتمثل septum وright ventricle والـ S بتمثل left ventricle.",
+        "others": [
+          "B — ده حصار الفرع الأيمن.",
+          "C — ده شكل V6.",
+          "D — مش شكل الـ QRS الطبيعي."
+        ]
+      },
+      {
+        "q": "الـ r في V1 بتمثل إيه؟",
+        "opts": [
+          "A. الـ septum والـ right ventricle.",
+          "B. الـ left ventricle لوحده.",
+          "C. الـ left atrium.",
+          "D. الـ AV node."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في V1 الـ r بتمثل septum وright ventricle، والـ S بتمثل left ventricle.",
+        "others": [
+          "B — دي الـ S.",
+          "C — الأذين بيتقرا في P مش في QRS.",
+          "D — العقدة مش بتعمل موجة على الشريط."
+        ]
+      },
+      {
+        "q": "الكهرباء لو ماشية بعيد عن الـ electrode، الجهاز بيقراها إيه؟",
+        "opts": [
+          "A. سالبة (negative).",
+          "B. موجبة (positive).",
+          "C. صفر.",
+          "D. خط مستقيم isoelectric."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: لو الكهرباء رايحة ناحية الـ electrode يقراها positive، ولو رايحة بعيد عنه يقراها negative.",
+        "others": [
+          "B — دي لما تيجي ناحيته.",
+          "C — مش صفر، بتتسجل موجة.",
+          "D — الـ isoelectric هي الخط بين الموجات."
+        ]
+      },
+      {
+        "q": "في V6 الـ Q بتمثل إيه؟",
+        "opts": [
+          "A. الـ septum.",
+          "B. الـ left ventricle.",
+          "C. الـ right ventricle.",
+          "D. الـ right atrium."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: في V6 الـ Q بتمثل septum، والـ R بتمثل left ventricle، والـ S بتمثل right ventricle.",
+        "others": [
+          "B — دي الـ R.",
+          "C — دي الـ S.",
+          "D — الأذين في موجة P."
+        ]
+      },
+      {
+        "q": "ليه صورة الـ V1 الطبيعية سالبة؟",
+        "opts": [
+          "A. لأن الـ left ventricle فيه كهرباء أكتر من الـ right ventricle.",
+          "B. لأن الـ right ventricle فيه كهرباء أكتر.",
+          "C. لأن الـ septum مش بيتفعل.",
+          "D. لأن الـ V1 بيقيس الأذين."
+        ],
+        "ans": "A",
+        "why": "المحاضرة: الـ left ventricle فيه كهرباء أكتر، فالصورة العامة للـ V1 تبقى سالبة rS.",
+        "others": [
+          "B — لو ده حصل تبقى الصورة موجبة زي right ventricular enlargement.",
+          "C — الـ septum بيتفعل الأول من الشمال لليمين.",
+          "D — الـ V1 قطب صدري بيقيس البطينين."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "الـ Q والـ R والـ S؟",
+        "a": "Q: أول موجة سالبة بعد P. R: أول موجة موجبة بعد P. S: أول موجة سالبة بعد R."
+      },
+      {
+        "q": "قاعدة الـ electrode؟",
+        "a": "الكهرباء ناحية الـ electrode = positive، وبعيد عنه = negative."
+      },
+      {
+        "q": "مسار الكهرباء؟",
+        "a": "SA node ثم AV node ثم bundle of His ثم الفرعين، وأول حاجة بتتفعل هي septum من الشمال لليمين."
+      },
+      {
+        "q": "الـ V1 الطبيعي؟",
+        "a": "rS: الـ r = septum وright ventricle، والـ S = left ventricle. الصورة العامة سالبة."
+      },
+      {
+        "q": "الـ V6 الطبيعي؟",
+        "a": "Q = septum، R = left ventricle، S = right ventricle."
+      },
+      {
+        "q": "ليه الـ V1 سالبة؟",
+        "a": "لأن left ventricle فيه كهرباء أكتر من right ventricle."
+      }
+    ]
   }
 ]
   }
