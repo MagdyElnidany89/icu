@@ -16693,6 +16693,194 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch8.pdf"
+  },
+  {
+    "id": "ch9",
+    "n": 9,
+    "en": "The General ICU scheme: daily care orders and the primary survey",
+    "ar": "نظام العناية: أوامر الرعاية والمسح الأولي",
+    "html": "<p>من نصيحة الكاتب للصغار: الشغل في بداية حياتك هيكون أسطمبات علاجية، ومن خلال شغلك المستمر هتكتسب خبرات كتير جداً، والورق ده ماهو إلا مجرد مساعدة. وكل ما تشتغل أكتر هيعلي مستواك، وفي التخصص ده اللي بيعيش ياما بيشوف، واللي استقبل حالة مشى زي اللي ما استقبلش. سرير العناية المركزة (حكومة أو برايفت) لعنة وبيمدّي أو لغة الفرانجية سكن، وما تقولش لا لعيان الناس غلابة ومحتاجة تتعالج.</p><p>وأي مريض هيدخل العناية المركزة: بُصّ في النظر هو حالته (قلب، سكر، صدرية، مخ وأعصاب، عمليات، الخ)، وهيكتب له مجموعة من العلاجات المشتركة اللي أنا بسميها \"الرعاية\" <span class=\"tm\">Care</span>.</p><h4 class=\"sh\">1. الوقاية من الجلطات وقرح الفراش <span class=\"tm\">DVT & Bed Sores Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Clexane <b class=\"num\">40</b> مجم أمبول</td><td>تحت جلد البطن / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Bivacine ؟</td><td>بخاخة لقرح الفراش / <b class=\"num\">4</b> مرات يومياً</td></tr><tr><td>Dovaly ؟ شراب</td><td>شراب طبي للقدمين</td></tr></tbody></table></div><h4 class=\"sh\">2. الرعاية من العدوى <span class=\"tm\">Infection Care</span></h4><div class=\"tw\"><table><thead><tr><th>المجموعة</th><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td><span class=\"tm\">Gm −</span></td><td>Cefotax</td><td><b class=\"num\">1</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td><span class=\"tm\">Gm −</span></td><td>Ceftriaxone</td><td><b class=\"num\">2</b> جم فيال وريد / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td><span class=\"tm\">Gm −</span></td><td>كيفايد ؟</td><td><b class=\"num\">1</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td><span class=\"tm\">Gm +</span></td><td>يوناسين ؟</td><td><b class=\"num\">1.5</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td><span class=\"tm\">Gm +</span></td><td>يونيكتام ؟</td><td><b class=\"num\">1.5</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td><span class=\"tm\">Anaerobe</span></td><td>Flagyl</td><td><b class=\"num\">500</b> مجم زجاجة وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td><span class=\"tm\">Quinolones</span></td><td>Tavanic</td><td><b class=\"num\">500</b> مجم فيال وريد / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td><span class=\"tm\">Quinolones</span></td><td>الف سيف ؟</td><td><b class=\"num\">500</b> مجم فيال وريد / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td><span class=\"tm\">Atypical</span></td><td>Zithromax</td><td><b class=\"num\">500</b> مجم أقراص، <b class=\"num\">2</b> قرص يومياً لمدة <b class=\"num\">3</b> أيام</td></tr><tr><td><span class=\"tm\">Atypical</span></td><td>Klacid</td><td><b class=\"num\">250</b> مجم أقراص، <b class=\"num\">2</b> قرص يومياً لمدة <b class=\"num\">3</b> أيام</td></tr><tr><td><span class=\"tm\">Anti-Viral</span></td><td>Acyclovir</td><td>أقراص (قرص يومياً)</td></tr></tbody></table></div><h4 class=\"sh\">3. رعاية الصدر <span class=\"tm\">Chest Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Atrovent</td><td>جلسة / كل <b class=\"num\">2 – 4 – 6 – 8</b> ساعات</td></tr><tr><td>Farcolin</td><td>جلسة / كل <b class=\"num\">2 – 4 – 6 – 8</b> ساعات</td></tr><tr><td>بالميكورت ؟</td><td>جلسة / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>Acetylcysteine</td><td>فوار / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Toplexil</td><td>شراب / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>فينادون ؟</td><td>شراب / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Aminophylline</td><td><b class=\"num\">250 – 500</b> مجم أمبول + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12 – 24</b> ساعة</td></tr><tr><td>Magnesium sulphate</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12 – 24</b> ساعة</td></tr><tr><td>Dexamethasone</td><td>أمبول وريد مخفف / كل <b class=\"num\">8 – 12 – 24</b> ساعة</td></tr><tr><td>Solu-Cortef</td><td><b class=\"num\">100</b> مجم فيال وريد / كل <b class=\"num\">6 – 8</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">4. رعاية الجهاز الهضمي <span class=\"tm\">GIT Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Zantac</td><td>أمبول وريد مخفف / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>Pantazol</td><td><b class=\"num\">40</b> مجم فيال / كل <b class=\"num\">12 – 24</b> ساعة</td></tr><tr><td>برمبران ؟</td><td>أمبول وريد مخفف / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>كورتجين ؟</td><td>أمبول وريد مخفف / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>Zofran</td><td><b class=\"num\">4.8</b> مجم أمبول + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>فلوكسابريد ؟</td><td>قرص / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Daktarin</td><td>أورال جل دهان للفم / <b class=\"num\">4</b> مرات يومياً</td></tr></tbody></table></div><h4 class=\"sh\">5. رعاية الكبد والمرارة <span class=\"tm\">Liver & Biliary Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>حقنة شرجية (لاكتيولوز + Flagyl + ماء)</td><td>كل <b class=\"num\">2 – 4 – 6 – 8 – 12 – 24</b> ساعة</td></tr><tr><td>Lactulose</td><td>شراب (<b class=\"num\">15</b> سم) / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Flagyl</td><td>شراب (<b class=\"num\">15</b> سم) / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Hepamerz</td><td>أمبول + <b class=\"num\">100</b> سم جلوكوز <b class=\"num\">5 %</b> / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Konakion</td><td><b class=\"num\">10</b> مجم أمبول، وأقراص / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Dicynone وكابرون ؟</td><td>أمبول / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Silymarin ؟</td><td>أكياس فوار / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Ursofalk</td><td>أقراص / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>اوروفانك ؟</td><td>أقراص / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>جلوكوز <b class=\"num\">10 %</b></td><td>وريد (<b class=\"num\">30</b> نقطة / دقيقة) / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>أمينو أسيد وريدي ؟</td><td><b class=\"num\">500</b> سم وريد خلال <b class=\"num\">4</b> ساعات / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>بلازما</td><td>وحدة وريد / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>كيس دم</td><td>بعد عمل عينة الفصيلة والتوافق / كل <b class=\"num\">12 – 24</b> ساعة</td></tr></tbody></table></div><h4 class=\"sh\">6. رعاية المخ والأعصاب <span class=\"tm\">Neurology Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Nootropil</td><td><b class=\"num\">1 – 2</b> أمبول وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>سو مازينا ؟</td><td>أمبول وريد + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12 – 24</b> ساعة</td></tr><tr><td>Cerebrolysin</td><td>أمبول وريد + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12 – 24</b> ساعة</td></tr><tr><td>B-complex</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>ادينتوسين فورت ؟</td><td>أمبول عضل / يومياً أو يوماً بعد يوم</td></tr><tr><td>PK-Merz</td><td><b class=\"num\">500</b> سم خلال <b class=\"num\">4</b> ساعات / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>PK-Merz</td><td>أقراص / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>ايبانوتين ؟</td><td><b class=\"num\">100</b> و<b class=\"num\">250</b> مجم أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Cinnarizine ؟</td><td><b class=\"num\">25</b> مجم قرص / كل <b class=\"num\">12 – 24</b> ساعة</td></tr></tbody></table></div><h4 class=\"sh\">7. السوائل والتغذية <span class=\"tm\">Fluid & Nutrition Care</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء أو المحلول</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td><b class=\"num\">500</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>وريد / كل <b class=\"num\">8 – 12 – 24</b> ساعة</td></tr><tr><td><b class=\"num\">500</b> سم Ringer</td><td>وريد / كل <b class=\"num\">8 – 12 – 24</b> ساعة</td></tr><tr><td>أمينو أسيد وريدي ؟</td><td><b class=\"num\">500</b> سم وريد بطيء / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>نيفروستريل ؟</td><td><b class=\"num\">500</b> سم وريد بطيء / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Intralipid</td><td><b class=\"num\">500</b> سم وريد بطيء خلال <b class=\"num\">4</b> ساعات يومياً</td></tr><tr><td>SMOF Lipid ؟</td><td>زجاجة <b class=\"num\">25 – 50 %</b> وريد بطيء خلال <b class=\"num\">4</b> ساعات يومياً</td></tr><tr><td>Addamel</td><td>أمبول على المحلول يومياً</td></tr><tr><td>تغذية عن طريق الأنبوب الأنفي</td><td><b class=\"num\">200</b> سم خلال ساعتين، وراحة من <b class=\"num\">2</b> م إلى <b class=\"num\">8</b> صباحاً</td></tr></tbody></table></div><h4 class=\"sh\">8. رعاية التمريض <span class=\"tm\">Nurse Care</span></h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>التوقيت أو التفصيل</th></tr></thead><tbody><tr><td>العلامات الحيوية (ن.ض.ح)</td><td>كل ساعتين</td></tr><tr><td>خريطة سوائل</td><td>يومياً</td></tr><tr><td>سكر عشوائي</td><td>كل <b class=\"num\">6</b> ساعات، ويعطى إنسولين مائي حسب الجدول: من <b class=\"num\">150</b> ← <b class=\"num\">5</b> وحدات، و<b class=\"num\">200</b> ← <b class=\"num\">10</b> وحدات، و<b class=\"num\">250</b> ← <b class=\"num\">15</b> وحدة، و<b class=\"num\">300</b> ← <b class=\"num\">20</b> وحدة، و<b class=\"num\">350</b> ← <b class=\"num\">400</b> يبلغ الطبيب</td></tr><tr><td>تقليب المريض</td><td>بصفة مستمرة</td></tr><tr><td>جلسات علاج طبيعي</td><td>للصدر</td></tr></tbody></table></div><p>طبعاً أنت مش هتكتب كل ده، أنت بتختار بناءً على هل الوضع يستدعي أو لا وحسب طبيعة الحالة، وبيكون تركيزك على فئة علاجية واحدة دوناً عن الأخرى.</p><h4 class=\"sh\">المسح الأولي عند دخول أي مريض <span class=\"tm\">Primary Survey</span></h4><p>أي مريض بغض النظر هو إيه، عشان ما تتغشش رتّب أولوياتك: تقرير جالك، وأنت قبلت تدخل المريض، أو حالة هتيجي ليك وأنت ما تعرفش أي معلومات كتيرة عنها، جهّز العدة بتاعتك كويس وترتيبها وعليها:</p><div class=\"tw\"><table><thead><tr><th>الحرف</th><th>المطلوب تجهيزه</th></tr></thead><tbody><tr><td>A</td><td><span class=\"tm\">Airway</span>، laryngoscope، endotracheal tubes، Ryle</td></tr><tr><td>B</td><td><span class=\"tm\">Oxygen mask</span>، nasal catheter، neck collar</td></tr><tr><td>C</td><td><span class=\"tm\">Cannula</span>، CVP، <span class=\"tm\">IV Fluids</span>، urinary catheter</td></tr><tr><td>D</td><td><span class=\"tm\">positive inotropes</span>، sedation، muscle relaxant</td></tr><tr><td>E</td><td><span class=\"tm\">Exposure</span>، <span class=\"tm\">X-rays</span></td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>مع كل ما سبق</th><th>التفصيل</th></tr></thead><tbody><tr><td>العلامات الحيوية</td><td><span class=\"tm\">Vital Signs</span> (<span class=\"tm\">B.P</span>، <span class=\"tm\">Pulse</span>، <span class=\"tm\">RR</span>، <span class=\"tm\">TP</span>، <span class=\"tm\">U.O.P</span>)</td></tr><tr><td>سكر عشوائي</td><td><span class=\"tm\">RBS</span> (<span class=\"tm\">random blood sugar</span>)</td></tr><tr><td>رسم قلب</td><td><span class=\"tm\">ECG</span> عند الدخول</td></tr><tr><td>تحاليل عاجلة</td><td><span class=\"tm\">Urgent investigation</span> (دلالات القلب <span class=\"tm\">Cardiac biomarkers</span>، الهيموغلوبين، الكرياتينين واليوريا، وأشعة تلفزيونية أو مقطعية)</td></tr></tbody></table></div><p>الأسماء التجارية المكتوب جنبها علامة (؟) مكتوبة بالعربي في الورقة والاسم اللاتيني فيها غير مؤكد، فلازم تتأكد منه من الأصل قبل الاستخدام.</p>",
+    "questions": [
+      {
+        "q": "إيه أول حاجة في رعاية الوقاية من الجلطات وقرح الفراش؟",
+        "opts": [
+          "A. Clexane 40 مجم أمبول تحت جلد البطن كل 24 ساعة.",
+          "B. هيبارين وريد كل 6 ساعات.",
+          "C. أسبرين 300 مجم.",
+          "D. لا شيء."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1- DVT & Bed sores care — Clexane 40 مجم أمبول تحت جلد البطن / 24 ساعة، وبيفاسين بخاخة لقرح الفراش 4 مرات يومياً.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — مش في الورقة.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة الـ Ceftriaxone في رعاية العدوى؟",
+        "opts": [
+          "A. 2 جم فيال وريد كل 24 ساعة.",
+          "B. 1 جم كل 12 ساعة.",
+          "C. 500 مجم كل 8 ساعات.",
+          "D. 2 جم عضل كل 12 ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة تحت Gm−: سيفوتاكس 1 جم فيال وريد / 12 ساعة، وسيفترياكسون 2 جم فيال وريد / 24 ساعة، وكيفايد 1 جم فيال وريد / 12 ساعة.",
+        "others": [
+          "B — دي جرعة Cefotax.",
+          "C — مش في الورقة.",
+          "D — الطريق وريد."
+        ]
+      },
+      {
+        "q": "دواء الـ Anaerobe وجرعته؟",
+        "opts": [
+          "A. Flagyl 500 مجم زجاجة وريد كل 8 ساعات.",
+          "B. Flagyl 500 مجم أقراص كل 24 ساعة.",
+          "C. Zithromax 500 مجم كل 8 ساعات.",
+          "D. Tavanic 500 مجم كل 12 ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Anaerobe — فلاجيل 500 مجم زجاجة وريد / 8 ساعات. والفلاجيل شراب 15 سم كل 8 ساعات في رعاية الكبد.",
+        "others": [
+          "B — الطريق زجاجة وريد.",
+          "C — ده Atypical.",
+          "D — ده Quinolones."
+        ]
+      },
+      {
+        "q": "جرعة Zithromax في مجموعة الـ Atypical؟",
+        "opts": [
+          "A. 500 مجم أقراص، قرصين يومياً لمدة 3 أيام.",
+          "B. 250 مجم قرص واحد لمدة 7 أيام.",
+          "C. 500 مجم فيال وريد كل 24 ساعة.",
+          "D. 1 جم مرة واحدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Atypical — زيثروماكس 500 مجم أقراص 2 قرص يومياً لمدة 3 أيام، وكلاسيد 250 مجم أقراص 2 قرص يومياً لمدة 3 أيام.",
+        "others": [
+          "B — دي جرعة Klacid مختلفة.",
+          "C — الورقة أقراص.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "جلسة الأتروفنت والفاركولين بتتكرر إزاي؟",
+        "opts": [
+          "A. كل 2 – 4 – 6 – 8 ساعات.",
+          "B. مرة واحدة يومياً.",
+          "C. كل 12 ساعة فقط.",
+          "D. كل ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة في Chest Care: جلسة أتروفنت 2-4-6-8 ساعات، وجلسة فاركولين 2-4-6-8 ساعات، وجلسة بالميكورت 8-12 ساعة.",
+        "others": [
+          "B — غلط.",
+          "C — دي بالميكورت.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "جرعة الأمينوفيلين في رعاية الصدر؟",
+        "opts": [
+          "A. 250 – 500 مجم أمبول + 100 سم محلول ملح كل 12 – 24 ساعة.",
+          "B. 1 جم أمبول وريد مباشر.",
+          "C. 5 مجم/كجم كل 6 ساعات.",
+          "D. 100 مجم أمبول عضل."
+        ],
+        "ans": "A",
+        "why": "الورقة: مينوفيلين 250-500 مجم أمبول + 100 سم م.م / 12-24 ساعة، وماغنسيوم سلفات أمبول + 100 سم م.م / 12-24 ساعة.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — الورقة بجرعة مطلقة.",
+          "D — الطريق وريد."
+        ]
+      },
+      {
+        "q": "حقنة الشرجية في رعاية الكبد مكونة من إيه وبتتكرر إزاي؟",
+        "opts": [
+          "A. لاكتيولوز + Flagyl + ماء، كل 2 – 4 – 6 – 8 – 12 – 24 ساعة.",
+          "B. لاكتيولوز فقط كل 12 ساعة.",
+          "C. ماء فقط.",
+          "D. Flagyl وريد كل 8 ساعات."
+        ],
+        "ans": "A",
+        "why": "الورقة: حقنة شرجية (لاكتيولوز+فلاجيل+ماء) / 2-4-6-8-12-24 ساعة، ولاكتيولوز شراب 15 سم / 8 ساعات، وفلاجيل شراب 15 سم / 8 ساعات.",
+        "others": [
+          "B — ناقصة.",
+          "C — ناقصة.",
+          "D — ده مش الحقنة الشرجية."
+        ]
+      },
+      {
+        "q": "جدول الإنسولين المائي حسب السكر العشوائي؟",
+        "opts": [
+          "A. من 150 ← 5 وحدات، 200 ← 10 وحدات، 250 ← 15 وحدة، 300 ← 20 وحدة، 350 ← يبلغ الطبيب.",
+          "B. 10 وحدات ثابتة لكل الحالات.",
+          "C. من 200 ← 2 وحدات فقط.",
+          "D. لا يعطى إنسولين في العناية."
+        ],
+        "ans": "A",
+        "why": "الورقة في Nurse Care: قياس سكر عشوائي / 6 ساعات ويعطى إنسولين مائي حسب الجدول بدءاً من 150 ← (5 وحدات) 200 ← (10 وحدات) 250 ← (15 وحدة) 300 ← (20 وحدة) 350 ← يبلغ الطبيب.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "وقاية الجلطات وقرح الفراش؟",
+        "a": "Clexane 40 مجم تحت جلد البطن كل 24 ساعة، وبيفاسين بخاخة لقرح الفراش 4 مرات يومياً، وشراب طبي للقدمين."
+      },
+      {
+        "q": "أدوية Gm− في رعاية العدوى؟",
+        "a": "Cefotax 1 جم وريد كل 12 ساعة، Ceftriaxone 2 جم وريد كل 24 ساعة، وكيفايد 1 جم وريد كل 12 ساعة (الاسم اللاتيني غير مؤكد)."
+      },
+      {
+        "q": "أدوية Gm+ والـ Anaerobe؟",
+        "a": "Gm+: يوناسين ويونيكتام 1.5 جم فيال وريد كل 12 ساعة. Anaerobe: Flagyl 500 مجم زجاجة وريد كل 8 ساعات."
+      },
+      {
+        "q": "الـ Quinolones والـ Atypical؟",
+        "a": "Tavanic 500 مجم فيال وريد كل 24 ساعة، والف سيف 500 مجم فيال وريد كل 24 ساعة، وZithromax 500 مجم قرصين يومياً 3 أيام، وKlacid 250 مجم قرصين يومياً 3 أيام."
+      },
+      {
+        "q": "جلسات رعاية الصدر؟",
+        "a": "Atrovent وFarcolin كل 2-4-6-8 ساعات، وبالميكورت كل 8-12 ساعة، وAcetylcysteine فوار وToplexil شراب كل 8 ساعات."
+      },
+      {
+        "q": "الأمينوفيلين والماغنسيوم والستيرويد في رعاية الصدر؟",
+        "a": "Aminophylline 250-500 مجم أمبول + 100 سم محلول ملح كل 12-24 ساعة، وMagnesium sulphate أمبول + 100 سم محلول ملح كل 12-24 ساعة، وDexamethasone وريد مخفف كل 8-12-24 ساعة، وSolu-Cortef 100 مجم فيال كل 6-8 ساعات."
+      },
+      {
+        "q": "رعاية الجهاز الهضمي؟",
+        "a": "Zantac أمبول مخفف كل 8-12 ساعة، وPantazol 40 مجم فيال كل 12-24 ساعة، وZofran 4.8 مجم أمبول + 100 سم محلول ملح كل 24 ساعة، وDaktarin أورال جل 4 مرات يومياً."
+      },
+      {
+        "q": "أدوية الغيبوبة الكبدية في رعاية الكبد؟",
+        "a": "حقنة شرجية من لاكتيولوز وFlagyl وماء كل 2-4-6-8-12-24 ساعة، ولاكتيولوز شراب 15 سم وFlagyl شراب 15 سم كل 8 ساعات، وHepamerz أمبول + 100 سم جلوكوز 5 % كل 12 ساعة."
+      },
+      {
+        "q": "أدوية النزيف والمرارة في رعاية الكبد؟",
+        "a": "Konakion 10 مجم كل 24 ساعة، وDicynone وكابرون أمبول كل 8 ساعات، وUrsofalk واوروفانك أقراص كل 8 ساعات، وبلازما وحدة كل 8-12 ساعة، وكيس دم بعد الفصيلة والتوافق كل 12-24 ساعة."
+      },
+      {
+        "q": "رعاية الأعصاب؟",
+        "a": "Nootropil 1-2 أمبول وريد كل 8 ساعات، وCerebrolysin أمبول + 100 سم محلول ملح كل 12-24 ساعة، وB-complex أمبول كل 24 ساعة، وPK-Merz 500 سم خلال 4 ساعات كل 24 ساعة وأقراص كل 12 ساعة."
+      },
+      {
+        "q": "السوائل والتغذية؟",
+        "a": "500 سم محلول ملح 0.9 % و500 سم Ringer كل 8-12-24 ساعة، وIntralipid 500 سم خلال 4 ساعات يومياً، وAddamel أمبول على المحلول يومياً، وتغذية بالأنبوب الأنفي 200 سم خلال ساعتين وراحة من 2 م إلى 8 صباحاً."
+      },
+      {
+        "q": "العلامات الحيوية والمسح الأولي ABCDE؟",
+        "a": "العلامات الحيوية كل ساعتين وخريطة سوائل يومياً وسكر عشوائي كل 6 ساعات. وABCDE: Airway مع laryngoscope وendotracheal tubes وRyle، وBreathing بـOxygen mask وnasal catheter وneck collar، وCirculation بـCannula وCVP وIV Fluids وurinary catheter، وDisability بـpositive inotropes وsedation وmuscle relaxant، وExposure وX-rays."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch9.pdf"
   }
 ]
 },
