@@ -18361,6 +18361,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch17.pdf"
+  },
+  {
+    "id": "ch18",
+    "n": 18,
+    "en": "Water and sodium: hyponatremia by tonicity",
+    "ar": "الماء والصوديوم ونقص الصوديوم",
+    "html": "<p>الماء والصوديوم <span class=\"tm\">Water & Sodium</span>: نقص الصوديوم <span class=\"tm\">Hyponatremia</span> هو في الأساس مشكلة ميزان ماء <span class=\"tm\">water Balance</span>. الصوديوم الطبيعي من <b class=\"num\">135</b> إلى <b class=\"num\">145</b> مللي مكافئ / لتر، والحسابات والأسموزية والهرمونات، وبعدها أنواع نقص الصوديوم الثلاثة حسب الأسموزية، وكل نوع وأسبابه، وقاعدة العلاج.</p><h4 class=\"sh\">الحسابات</h4><div class=\"tw\"><table><thead><tr><th>القانون</th><th>التفصيل</th></tr></thead><tbody><tr><td>الأسموزية <span class=\"tm\">Osmolality</span></td><td><b class=\"num\">2Na</b> + الجلوكوز بالمجم ÷ <b class=\"num\">18</b> + اليوريا <span class=\"tm\">BUN</span> بالمجم ÷ <b class=\"num\">2.8</b> = <b class=\"num\">285</b> مللي مول / لتر</td></tr><tr><td>التركيز الفعال <span class=\"tm\">Tonicity</span></td><td><b class=\"num\">2Na</b> + الجلوكوز بالمجم ÷ <b class=\"num\">18</b></td></tr><tr><td>ملاحظة</td><td>اليوريا <span class=\"tm\">BUN</span> بتتحرك بحرية، فالزيادة أو النقصان فيها مالوش تأثير على التركيز الفعال</td></tr></tbody></table></div><h4 class=\"sh\">هرمونان مهمان <span class=\"tm\">Two Hormones</span></h4><div class=\"tw\"><table><thead><tr><th>الهرمون</th><th>المصدر والوظيفة</th></tr></thead><tbody><tr><td><span class=\"tm\">ADH</span></td><td>من الغدة النخامية الخلفية <span class=\"tm\">post pituitary</span>، ويحفز الأنبوب الجامع <span class=\"tm\">collecting tubule</span> على إعادة امتصاص الماء</td></tr><tr><td><span class=\"tm\">Aldosterone</span></td><td>من قشرة الكظرية <span class=\"tm\">Adrenal cortex</span>، ويعمل على الأنبوب الملتوي البعيد <span class=\"tm\">D.C.T</span> لإعادة امتصاص الصوديوم والماء، وإفراز الهيدروجين والبوتاسيوم</td></tr></tbody></table></div><h4 class=\"sh\">الصورة الكبيرة: الماء بيتوزع إزاي</h4><p>الخط العرضي في الرسم هو الحجم أو كمية السائل، والخط الطولي هو تركيز الصوديوم. لو افترضنا إن واحد شرب مية، معناها إنه في كمية سائل هتضاف للرسم، لكن في الحقيقة ده مش بيحصل، لأن في ثقوب بين الخلايا بتسمح بحركة ذرات الماء لداخل الخلايا، وهيكون الناتج النهائي هو توسع الحجم السائل في الجسم كله. والرسم هيتوسع في الاتجاهين يمين وشمال، وتركيز الصوديوم في الناحيتين هينزل برضه بنسبة بسيطة، لأن كمية الماء اتوزعت بالنسبة الفسيولوجية <b class=\"num\">70 %</b> داخل الخلايا و<b class=\"num\">30 %</b> خارجها.</p><p>ولمزيد من التوضيح: نسبة حجم السوائل داخل وخارج الخلايا هي <b class=\"num\">2 : 1</b>، وبعد ما شربنا كمية مية زيادة اتوزعت بنفس النسبة. وده اللي بيحصل بالضبط لما تضيف للعيان محلول جلوكوز <b class=\"num\">5 %</b>، عشان كده عملوا محلول الملح <b class=\"num\">0.9 %</b>، لأنه بيخلي حجم السوائل داخل الأوعية الدموية يتوسع ولو على الأقل لفترة محددة، على ما نقدر نسعف المريض بما هو أفضل من كدة.</p><h4 class=\"sh\">أنواع نقص الصوديوم حسب الأسموزية</h4><div class=\"tw\"><table><thead><tr><th>النوع</th><th>الأسباب</th></tr></thead><tbody><tr><td>متماثل <span class=\"tm\">Isotonic</span></td><td>غالباً خطأ معملي <span class=\"tm\">lab error</span> بسبب ارتفاع الدهون الثلاثية <span class=\"tm\">Hypertriglyceridemia</span> أو ارتفاع البروتين <span class=\"tm\">Hyperproteinemia</span></td></tr><tr><td>عالي الأسموزية <span class=\"tm\">Hypertonic</span></td><td>سكر مرتفع <span class=\"tm\">High Glucose</span>: مانيتول <span class=\"tm\">Mannitol</span>، حماض كيتوني <span class=\"tm\">DKA</span>، إيثيلين جليكول <span class=\"tm\">Ethylene Glycol</span></td></tr><tr><td>منخفض الأسموزية <span class=\"tm\">Hypotonic</span></td><td><b class=\"num\">90 %</b> من الحالات: نقص حجم <span class=\"tm\">hypovolemic</span>، زيادة حجم <span class=\"tm\">hypervolemia</span>، أو حجم طبيعي <span class=\"tm\">Isovolemic</span>، وكل نوع إما كلوي <span class=\"tm\">Renal</span> أو غير كلوي <span class=\"tm\">non-Renal</span></td></tr></tbody></table></div><h4 class=\"sh\">نقص الصوديوم المتماثل <span class=\"tm\">Isotonic Hypo-Natremia</span></h4><p>غالباً خطأ معملي بسبب مستوى عالٍ من الدهون <span class=\"tm\">FATS</span> (أحماض دهنية حرة ودهون ثلاثية) أو مستوى عالٍ من البروتينات (زي الجلوبيولين المناعي العالي في المايلوما المتعددة <span class=\"tm\">multiple myeloma</span>).</p><p>الصورة دي بتمثل اللي ماشي جوه البويزة: دم + بلازما تحتوي (صوديوم + بروتين + دهون). في جهازين بيقيسوا الصوديوم، واحد بيقيس في المية والتاني بيقيس في البلازما، والأخير ده هو اللي بيحصل منه الغلط لو المريض عنده نسبة الدهون في جسمه مرتفعة أو في ارتفاع في نسبة البروتينات.</p><h4 class=\"sh\">نقص الصوديوم عالي الأسموزية <span class=\"tm\">Hypertonic Hypo-Natremia</span></h4><p>التركيز الفعال أكثر من <b class=\"num\">285</b> مللي أسمول / لتر. وحجم السائل خارج الخلايا <span class=\"tm\">ECF</span> بيزيد لأن الماء بيتحرك من داخل الخلايا <span class=\"tm\">ICF</span> إلى خارجها، لكن الصوديوم في الحجم الجديد الزائد نسبياً منخفض.</p><p>العلاج: عالج السبب مش الصوديوم، يعني لو الحالة حماض كيتوني إدّي محلول ملح عادي، وتعرف إنك صححت السبب من المعادلة: (<span class=\"tm\">Glucose</span> − <b class=\"num\">100</b> ÷ <b class=\"num\">60</b>) + الصوديوم المقاس = الصوديوم المصحح <span class=\"tm\">Corrected Na</span>.</p><h4 class=\"sh\">نقص الصوديوم منخفض الأسموزية <span class=\"tm\">Hypotonic hyponatremia</span></h4><p>التركيز الفعال أقل من <b class=\"num\">285</b> مللي أسمول / لتر.</p><div class=\"tw\"><table><thead><tr><th>الحجم</th><th>غير كلوي <span class=\"tm\">Non-Renal</span></th><th>كلوي <span class=\"tm\">Renal</span></th></tr></thead><tbody><tr><td>حجم منخفض <span class=\"tm\">Low Volume</span></td><td>قيء <span class=\"tm\">Vomiting</span></td><td>مدرات <span class=\"tm\">Diuretics</span>، ونقص الألدوستيرون <span class=\"tm\">Aldosterone deficiency</span></td></tr><tr><td>حجم عالي <span class=\"tm\">High Volume</span></td><td>تليف كبدي <span class=\"tm\">Cirrhosis</span>، هبوط قلب احتقاني <span class=\"tm\">Cong.Ht.F</span>، متلازمة نسيجية <span class=\"tm\">Nephrotic S.</span></td><td>إصابة كلوية حادة <span class=\"tm\">AKI</span></td></tr><tr><td>حجم طبيعي <span class=\"tm\">Normal Volume</span></td><td><span class=\"tm\">SIADH</span> (ورم نخامي، صدمة بالجهاز العصبي المركزي، إفراز خارجي <span class=\"tm\">Ectopic</span>)، وقصور درقية <span class=\"tm\">Hypo-Thyroid</span>، وكورتيكوستيرويدات <span class=\"tm\">Corticosteroids</span></td><td>—</td></tr></tbody></table></div><h4 class=\"sh\">التفرقة بين الكلوي وغير الكلوي</h4><div class=\"tw\"><table><thead><tr><th>صوديوم البول <span class=\"tm\">Na_u</span></th><th>التفسير</th></tr></thead><tbody><tr><td>أكثر من <b class=\"num\">20</b> مللي مكافئ / لتر</td><td>كلوي <span class=\"tm\">Renal</span></td></tr><tr><td>أقل من <b class=\"num\">10</b> مللي مكافئ / لتر</td><td>غير كلوي <span class=\"tm\">Non-Renal</span></td></tr></tbody></table></div><h4 class=\"sh\">شرح الحالات الستة في الرسم</h4><p>الكلام اللي هكتبه ده على قد معلوماتي وفهمي، ولكم حق التعديل، لأني مش علامة ويغلط عادي، والتفسيرات دي ماهي إلا اجتهادات مني على قدر فهمي البسيط للموضوع:</p><div class=\"tw\"><table><thead><tr><th>الحالة</th><th>التفسير</th></tr></thead><tbody><tr><td>A</td><td>واحد بيفقد من سوائل ال <span class=\"tm\">ECF</span> ولكن بدون ما يخسر صوديوم، عشان كده مش بيحصل أي انتقال <span class=\"tm\">Shift</span> بين الأماكن <span class=\"tm\">ECF & ICF</span>، وغالباً لأن غشاء الخلية <span class=\"tm\">Cell membrane</span> غير منفذ للماء <span class=\"tm\">impermeable for water</span>.</td></tr><tr><td>B</td><td>بصراحة مش عارف.</td></tr><tr><td>C</td><td>واحد عمال يرجّع أو بياخد لازكس أو مدرات بول، وبيخسر صوديوم أكتر من السوائل، وبالتالي الحجم الكلي للسوائل في الجسم كله قل، لكن ال <span class=\"tm\">ICF</span> مش خسرت الصوديوم، فبيتسحب سوائل من ال <span class=\"tm\">ECF</span> لحد ما تركيز الصوديوم بين الاتنين يبقى متساوي، فتوقف حركة المية بينهم.</td></tr><tr><td>D</td><td>احتمال يكون واحد بينزف وبيخسر سوائل، واحنا فضلنا نديله محلول ملح لحد ما تمكنّا من تعويض الفاقد داخل الخلايا وخارجها.</td></tr><tr><td>E</td><td>واحد عنده جلوكوز عالي في جسمه نتيجة مانيتول أو غيبوبة سكر، وال <span class=\"tm\">ECF Osmolality</span> عالية جداً، فسحبت المية من جوه الخلايا <span class=\"tm\">ICF</span> لحد ما تساوت نسبة الأسموزية في المكانين، فتوقفت حركة السوائل بينهم.</td></tr><tr><td>F</td><td>واحد بيحتجز سوائل ما فيهاش ملح، فتركيز الصوديوم بيقل في جسمه، لكن حجم أو كمية المية بتتوسع في الاتجاهين جوه وبره الخلايا <span class=\"tm\">ICF and ECF</span>. وده بتشوفه في واحد فضلنا نديله جلوكوز <b class=\"num\">5 %</b>، أو مريض عنده <span class=\"tm\">SIADH</span>، أو مريض بياخد كورتيكوستيرويدات <span class=\"tm\">Corticosteroids</span>، أو مريض قصور درقية <span class=\"tm\">Hypothyroid</span>.</td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "قانون الأسموزية Osmolality؟",
+        "opts": [
+          "A. 2Na + الجلوكوز ÷ 18 + اليوريا ÷ 2.8.",
+          "B. Na + الجلوكوز فقط.",
+          "C. 2Na فقط.",
+          "D. اليوريا × 2.8."
+        ],
+        "ans": "A",
+        "why": "الورقة: Osmolality = 2Na + Glucose in mg/18 + BUN in mg/2.8 = 285 mmol/L. والتركيز الفعال Tonicity = 2Na + Glucose in mg/18.",
+        "others": [
+          "B — ناقص.",
+          "C — ده التركيز الفعال بدون الجلوكوز.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "ليه اليوريا BUN مالهاش تأثير على التركيز الفعال؟",
+        "opts": [
+          "A. لأنها بتتحرك بحرية فبتعدي الغشاء بلا فرق.",
+          "B. لأنها سامة.",
+          "C. لأنها ترتفع دايماً.",
+          "D. لأنها مرتبطة بالصوديوم."
+        ],
+        "ans": "A",
+        "why": "الورقة: BUN moves freely so much or less, it has no effect.",
+        "others": [
+          "B — مش السبب.",
+          "C — مش السبب.",
+          "D — مش السبب."
+        ]
+      },
+      {
+        "q": "وظيفة ADH؟",
+        "opts": [
+          "A. من النخامية الخلفية ويحفز الأنبوب الجامع على إعادة امتصاص الماء.",
+          "B. من قشرة الكظرية ويعيد امتصاص الصوديوم.",
+          "C. يفرز البوتاسيوم.",
+          "D. يخفض السكر."
+        ],
+        "ans": "A",
+        "why": "الورقة: ADH (post pituitary + stimulate collecting tubule to reabsorb water)، و Aldosterone (Adrenal cortex + D.C.T reabsorbs Na&H2O and Secret H&K).",
+        "others": [
+          "B — دي الألدوستيرون.",
+          "C — الألدوستيرون يفرز H و K.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "نقص الصوديوم المتماثل Isotonic أسبابه؟",
+        "opts": [
+          "A. خطأ معملي بسبب ارتفاع الدهون الثلاثية أو البروتين.",
+          "B. حماض كيتوني.",
+          "C. مانيتول.",
+          "D. SIADH."
+        ],
+        "ans": "A",
+        "why": "الورقة: Isotonic — Mostly lab error due to Hypertriglyceridemia, Hyperproteinemia.",
+        "others": [
+          "B — ده Hypertonic.",
+          "C — ده Hypertonic.",
+          "D — ده Hypotonic."
+        ]
+      },
+      {
+        "q": "نقص الصوديوم عالي الأسموزية أسبابه؟",
+        "opts": [
+          "A. سكر مرتفع: مانيتول، DKA، إيثيلين جليكول.",
+          "B. القيء.",
+          "C. تليف كبدي.",
+          "D. ارتفاع الدهون."
+        ],
+        "ans": "A",
+        "why": "الورقة: Hypertonic — High Glucose: Mannitol, DKA, Ethylene Glycol.",
+        "others": [
+          "B — ده Hypotonic قليل الحجم.",
+          "C — ده Hypotonic عالي الحجم.",
+          "D — ده Isotonic."
+        ]
+      },
+      {
+        "q": "معادلة الصوديوم المصحح؟",
+        "opts": [
+          "A. (Glucose − 100) ÷ 60 + الصوديوم المقاس.",
+          "B. الصوديوم × 2.",
+          "C. الصوديوم + 10.",
+          "D. Glucose ÷ 18."
+        ],
+        "ans": "A",
+        "why": "الورقة: (Glucose − 100 / 60) + measures Na = Corrected Na، والعلاج: عالج السبب مش الصوديوم، زي ما في DKA تدّي محلول ملح عادي.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — جزء من الأسموزية."
+        ]
+      },
+      {
+        "q": "التفرقة بين نقص الصوديوم الكلوي وغير الكلوي؟",
+        "opts": [
+          "A. صوديوم البول أكثر من 20 = كلوي، وأقل من 10 = غير كلوي.",
+          "B. صوديوم البول أكثر من 100 = كلوي.",
+          "C. بالضغط فقط.",
+          "D. بالسكر."
+        ],
+        "ans": "A",
+        "why": "الورقة: DD between Renal and Non-Renal: {Na_u} > 20 mg/L Renal، {Na_u} < 10 mg/L Non-Renal.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "نقص الصوديوم منخفض الأسموزية بحجم طبيعي أسبابه؟",
+        "opts": [
+          "A. SIADH وقصور درقية وكورتيكوستيرويدات.",
+          "B. القيء.",
+          "C. التليف الكبدي.",
+          "D. المدرات."
+        ],
+        "ans": "A",
+        "why": "الورقة: Normal Volume — SIADH (pituitary tumor, CNS trauma, Ectopic), Hypo-Thyroid, Corticosteroids.",
+        "others": [
+          "B — قليل الحجم.",
+          "C — عالي الحجم غير كلوي.",
+          "D — قليل الحجم كلوي."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "الصوديوم الطبيعي؟",
+        "a": "135 – 145 مللي مكافئ / لتر."
+      },
+      {
+        "q": "قانون الأسموزية والتركيز الفعال؟",
+        "a": "Osmolality = 2Na + Glucose÷18 + BUN÷2.8 = 285. Tonicity = 2Na + Glucose÷18، واليوريا مالهاش تأثير لأنها بتتحرك بحرية."
+      },
+      {
+        "q": "هرمونا الماء والصوديوم؟",
+        "a": "ADH من النخامية الخلفية يحفز الأنبوب الجامع على إعادة امتصاص الماء. Aldosterone من قشرة الكظرية يعمل على D.C.T لإعادة امتصاص الصوديوم والماء وإفراز H و K."
+      },
+      {
+        "q": "توزيع الماء في الجسم؟",
+        "a": "70 % داخل الخلايا و30 % خارجها، ونسبة الحجم 2:1، والماء بتتوزع بنفس النسبة، وده سبب إن جلوكوز 5 % مش بيوسع الأوعية زي محلول الملح 0.9 %."
+      },
+      {
+        "q": "أنواع نقص الصوديوم حسب الأسموزية؟",
+        "a": "Isotonic: خطأ معملي (دهون ثلاثية أو بروتين عالي). Hypertonic: سكر عالي (مانيتول، DKA، إيثيلين جليكول). Hypotonic: 90 % من الحالات (نقص أو زيادة أو طبيعي الحجم، كلوي أو غير كلوي)."
+      },
+      {
+        "q": "سبب نقص الصوديوم المتماثل؟",
+        "a": "خطأ معملي من ارتفاع الدهون (FFA و TGs) أو البروتين (hyper-Ig في المايلوما)، لأن الجهاز بيقيس الصوديوم في المية والتاني في البلازما."
+      },
+      {
+        "q": "علاج نقص الصوديوم عالي الأسموزية؟",
+        "a": "عالج السبب مش الصوديوم: في DKA إدّي محلول ملح عادي، والصوديوم المصحح = (Glucose − 100)÷60 + الصوديوم المقاس."
+      },
+      {
+        "q": "جدول نقص الصوديوم منخفض الأسموزية؟",
+        "a": "قليل الحجم: قيء (غير كلوي) ومدرات أو نقص ألدوستيرون (كلوي). عالي الحجم: تليف كبدي وهبوط قلب ومتلازمة نسيجية (غير كلوي) وإصابة كلوية حادة (كلوي). طبيعي الحجم: SIADH وقصور درقية وكورتيكوستيرويدات."
+      },
+      {
+        "q": "صوديوم البول للتفرقة؟",
+        "a": "أكثر من 20 = كلوي، وأقل من 10 = غير كلوي."
+      },
+      {
+        "q": "تفسير حالة F في الرسم؟",
+        "a": "واحد بيحتجز سوائل ما فيهاش ملح، فالصوديوم بيقل والماء بتتوسع جوه وبره الخلايا: جلوكوز 5 %، SIADH، كورتيكوستيرويدات، أو قصور درقية."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch18.pdf"
   }
 ]
 },
