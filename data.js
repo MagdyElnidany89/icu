@@ -18721,6 +18721,366 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch19.pdf"
+  },
+  {
+    "id": "ch20",
+    "n": 20,
+    "en": "Acute poisoning and antidotes",
+    "ar": "التسمم الحاد والمضادات",
+    "html": "<p>التسمم الحاد <span class=\"tm\">Acute Poisoning</span>: أسطمبة عامة لأغلب السموم، والعلامات اللي تدلك على نوع السم، وجرعة المضاد لكل سم على حدة.</p><h4 class=\"sh\">أسطمبة عامة لأغلب السموم</h4><div class=\"tw\"><table><thead><tr><th>الخطوة</th><th>التفصيل</th></tr></thead><tbody><tr><td>1</td><td>احمي مجرى الهواء، وركّب كانيولات، وحط أكسجين للعيان</td></tr><tr><td>2</td><td>استعمل فحم نشط <span class=\"tm\">Activated Charcoal</span> <b class=\"num\">50</b> جرام + <b class=\"num\">200</b> سم ماء / كل <b class=\"num\">6</b> ساعات</td></tr><tr><td>3</td><td>حاول تفحص العيان في محاولة لتخمين السبب</td></tr></tbody></table></div><h4 class=\"sh\">علامات تدلك على السم</h4><div class=\"tw\"><table><thead><tr><th>العلامة</th><th>السموم المحتملة</th></tr></thead><tbody><tr><td>تثبيط تنفسي <span class=\"tm\">Respiratory depression</span></td><td><span class=\"tm\">Opiate</span>، <span class=\"tm\">benzodiazepine</span></td></tr><tr><td>غيبوبة <span class=\"tm\">Coma</span></td><td><span class=\"tm\">Opiate</span>، <span class=\"tm\">benzodiazepine</span></td></tr><tr><td>سكر مرتفع <span class=\"tm\">Hyperglycemia</span></td><td><span class=\"tm\">Organophosphates</span>، <span class=\"tm\">theophylline</span></td></tr><tr><td>سكر منخفض <span class=\"tm\">Hypoglycemia</span></td><td><span class=\"tm\">Insulin</span>، أدوية السكر الفموية <span class=\"tm\">Oral hypoglycemic</span>، كحول <span class=\"tm\">Alcohol</span></td></tr><tr><td>حدقة ضيقة <span class=\"tm\">Constricted Pupil</span></td><td><span class=\"tm\">opiate</span>، <span class=\"tm\">Organophosphate</span></td></tr><tr><td>حدقة واسعة <span class=\"tm\">Dilated Pupil</span></td><td><span class=\"tm\">Cocaine</span>، <span class=\"tm\">tricyclic</span></td></tr></tbody></table></div><h4 class=\"sh\">الجرعة المضادة <span class=\"tm\">The Antidote</span></h4><div class=\"tw\"><table><thead><tr><th>السم</th><th>المضاد والجرعة</th></tr></thead><tbody><tr><td>1- البنزوديازيبين <span class=\"tm\">Benzodiazepine</span></td><td>فلومازينيل <span class=\"tm\">Flumazenil</span> (لتوقف التنفس): <b class=\"num\">200</b> ميكروجرام في <b class=\"num\">15</b> ثانية ← <b class=\"num\">100</b> ميكروجرام في <b class=\"num\">60</b> ثانية، ثم <b class=\"num\">500</b> ميكروجرام على مدى <b class=\"num\">5</b> دقائق حتى <b class=\"num\">2</b> مجم</td></tr><tr><td>2- حاصرات بيتا <span class=\"tm\">B-Blocker</span></td><td>أتروبين حتى <b class=\"num\">3</b> مجم وريد، وجلوكاجون <b class=\"num\">2 – 10</b> مجم بلعة + دكستروز <b class=\"num\">5 %</b> ← تسريب (<b class=\"num\">50</b> ميكروجرام / كجم / ساعة)</td></tr><tr><td>3- أول أكسيد الكربون <span class=\"tm\">Carbon monoxide</span></td><td>أبعده عن المصدر + أعطِ أكسجين <b class=\"num\">100 %</b></td></tr><tr><td>4- الحديد <span class=\"tm\">Iron</span></td><td>ديفروكسامين <span class=\"tm\">desferrioxamine</span>، المريض هيحتاج <b class=\"num\">80</b> مجم / كجم / يوم، والجرعة المحسوبة تُعطى بمعدل <b class=\"num\">15</b> مجم / كجم / ساعة</td></tr><tr><td>5- مضادات التخثر الفموية <span class=\"tm\">Oral anti-coagulation</span></td><td>فيتامين <span class=\"tm\">K</span> <b class=\"num\">5</b> مجم وريد ببطء + بلازما مجمدة طازجة <span class=\"tm\">F.F.P</span></td></tr><tr><td>6- الأفيونات <span class=\"tm\">Opiate</span></td><td>نالوكسون <span class=\"tm\">Naloxone</span> <b class=\"num\">0.5 – 2</b> مجم وريد، تتكرر كل <b class=\"num\">2</b> دقيقة حتى <b class=\"num\">10</b> مجم (الجرعة القصوى). وبعدها ميثادون <span class=\"tm\">methadone</span> <b class=\"num\">10 – 30</b> مجم أقراص / كل <b class=\"num\">12</b> ساعة لتجنب أعراض الانسحاب</td></tr><tr><td>7- مبيدات الفوسفات العضوي <span class=\"tm\">Organophosphate Insecticides</span></td><td>احمي نفسك ← أتروبين <b class=\"num\">2</b> مجم كل <b class=\"num\">10</b> دقائق لحد الوصول للأتروبنة الكاملة <span class=\"tm\">Full Atropinization</span> (جلد جاف، ونبض أكثر من <b class=\"num\">70</b>/دقيقة، وحدقة متسعة). والمضاد: توكسوجونين <span class=\"tm\">Toxogonine</span> <b class=\"num\">2</b> أمبول على <b class=\"num\">100</b> مل خلال <b class=\"num\">30</b> دقيقة، ثم <b class=\"num\">6</b> أمبولات تسريب في المحلول على مدى <b class=\"num\">24</b> ساعة</td></tr><tr><td>8- عضة ثعبان <span class=\"tm\">Snake Bite</span></td><td>العلامات: انخفاض ضغط + إسهال وقيء <span class=\"tm\">D&V</span> + شلل بيمتد للجهة القريبة <span class=\"tm\">Paralysis spreading proximal</span> خلال <b class=\"num\">4</b> ساعات من العضة. والعلاج: مضاد السم <span class=\"tm\">Anti-Venom</span> <b class=\"num\">10</b> مل خلال <b class=\"num\">15</b> دقيقة + إجراءات مساندة</td></tr></tbody></table></div><p>العلامات المميزة للفوسفات العضوي في الورقة: إفراز لعاب <span class=\"tm\">Salivation</span>، ودموع <span class=\"tm\">Lacrimation</span>، وتبول <span class=\"tm\">Urination</span>، وإسهال <span class=\"tm\">Diarrhea</span>.</p>",
+    "questions": [
+      {
+        "q": "الأسطمبة العامة لأغلب السموم؟",
+        "opts": [
+          "A. تأمين المجرى الهوائي وكانيولات وأكسجين، فحم نشط 50 جرام + 200 سم ماء كل 6 ساعات، ومحاولة تفحص العيان لتخمين السبب.",
+          "B. غسيل معدة لكل مريض.",
+          "C. مدرات بول فقط.",
+          "D. لا شيء."
+        ],
+        "ans": "A",
+        "why": "الورقة: اسطمبة عامة لأغلب السموم — احمي مجرى الهواء وركب كانيولات وحط أكسجين، استعمل فحم نشط 50 جرام + 200 سم ماء / 6 ساعات، وحاول تفحص العيان في محاولة لتخمين السبب.",
+        "others": [
+          "B — مش في الأسطمبة.",
+          "C — مش في الأسطمبة.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "حدقة ضيقة في التسمم تدل على؟",
+        "opts": [
+          "A. الأفيونات والفوسفات العضوي.",
+          "B. الكوكايين ومضادات الاكتئاب ثلاثية الحلقات.",
+          "C. الكحول.",
+          "D. الثيوفيلين."
+        ],
+        "ans": "A",
+        "why": "الورقة: Constricted Pupil: opiate, Organophosphate. و Dilated Pupil: Cocaine, tricyclic.",
+        "others": [
+          "B — دي حدقة واسعة.",
+          "C — دي سكر منخفض.",
+          "D — دي سكر مرتفع."
+        ]
+      },
+      {
+        "q": "جرعة فلومازينيل في تسمم البنزوديازيبين؟",
+        "opts": [
+          "A. 200 ميكروجرام في 15 ثانية ثم 100 في 60 ثانية ثم 500 على 5 دقائق حتى 2 مجم.",
+          "B. 5 مجم مرة واحدة.",
+          "C. 10 مجم كل ساعة.",
+          "D. 1 مجم عضل."
+        ],
+        "ans": "A",
+        "why": "الورقة: Flumazenil (for respiratory arrest) 200Mic in 15 second → 100 Mic in 60 sec. THEN 500Mic over 5 Min up to 2 Mg.",
+        "others": [
+          "B — عالي.",
+          "C — عالي.",
+          "D — الطريق وريد."
+        ]
+      },
+      {
+        "q": "مضاد تسمم حاصرات بيتا؟",
+        "opts": [
+          "A. أتروبين حتى 3 مجم وريد + جلوكاجون 2-10 مجم بلعة + دكستروز 5 % تسريب 50 ميكروجرام/كجم/ساعة.",
+          "B. نالوكسون.",
+          "C. فلومازينيل.",
+          "D. ديفروكسامين."
+        ],
+        "ans": "A",
+        "why": "الورقة: B-Blocker: Atropine up to 3 mg IV، Glucagon 2-10 mg bolus + dextrose 5 % → infusion (At 50Mic\\Kg\\hour).",
+        "others": [
+          "B — للأفيونات.",
+          "C — للبنزوديازيبين.",
+          "D — للحديد."
+        ]
+      },
+      {
+        "q": "جرعة النالوكسون في تسمم الأفيونات؟",
+        "opts": [
+          "A. 0.5 – 2 مجم وريد تتكرر كل دقيقتين حتى 10 مجم.",
+          "B. 10 مجم مرة واحدة.",
+          "C. 0.1 مجم عضل كل 12 ساعة.",
+          "D. 5 مجم تسريب."
+        ],
+        "ans": "A",
+        "why": "الورقة: Opiate: Naloxone .5-2 mg IV repeats every 2 min up to 10 mg، وبعد الجرعة القصوى ميثادون 10-30 مجم أقراص كل 12 ساعة لتجنب أعراض الانسحاب.",
+        "others": [
+          "B — دي الجرعة القصوى.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "علامات الأتروبنة الكاملة في تسمم الفوسفات العضوي؟",
+        "opts": [
+          "A. جلد جاف ونبض أكثر من 70/دقيقة وحدقة متسعة.",
+          "B. عرق غزير ونبض بطيء.",
+          "C. حدقة ضيقة.",
+          "D. إسهال مستمر."
+        ],
+        "ans": "A",
+        "why": "الورقة: Protect your self → Atropine 2mg every 10 min till reaching Full Atropinization (Dry Skin, HR>70/min, Pupil Dilate). والمضاد Toxogonine 2amp على 100 مل خلال 30 دقيقة ثم 6 أمبولات على 24 ساعة.",
+        "others": [
+          "B — دي علامات التسمم نفسه.",
+          "C — دي علامات التسمم.",
+          "D — دي علامات التسمم."
+        ]
+      },
+      {
+        "q": "مضاد الحديد وجرعته؟",
+        "opts": [
+          "A. ديفروكسامين 80 مجم/كجم/يوم تُعطى بمعدل 15 مجم/كجم/ساعة.",
+          "B. فيتامين K 5 مجم.",
+          "C. أتروبين 2 مجم.",
+          "D. فحم نشط فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: Iron: desferrioxamine, the patient will need 80 mg\\kg\\day، Calculated dose will be given at 15mg\\kg\\hour.",
+        "others": [
+          "B — لمضادات التخثر.",
+          "C — للفوسفات العضوي.",
+          "D — ناقص."
+        ]
+      },
+      {
+        "q": "عضة ثعبان: العلامات والعلاج؟",
+        "opts": [
+          "A. انخفاض ضغط وإسهال وقيء وشلل يمتد للجهة القريبة خلال 4 ساعات، والعلاج مضاد السم 10 مل خلال 15 دقيقة.",
+          "B. حمى وطفح فقط.",
+          "C. تشنجات فقط.",
+          "D. لا علامات."
+        ],
+        "ans": "A",
+        "why": "الورقة: Snake Bite — C/P: Hypotension + D&V + Paralysis spreading proximal Within 4 hours of bite. Anti-Venom 10ml over 15 min + supportive measures.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — مش في الورقة.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "الأسطمبة العامة للتسمم؟",
+        "a": "تأمين المجرى الهوائي وكانيولات وأكسجين، فحم نشط 50 جرام + 200 سم ماء كل 6 ساعات، وتفحص العيان لتخمين السبب."
+      },
+      {
+        "q": "علامات السموم؟",
+        "a": "تثبيط تنفسي وغيبوبة: أفيونات وبنزوديازيبين. سكر مرتفع: فوسفات عضوي وثيوفيلين. سكر منخفض: إنسولين وسكريات فموية وكحول. حدقة ضيقة: أفيونات وفوسفات عضوي. حدقة واسعة: كوكايين وثلاثية الحلقات."
+      },
+      {
+        "q": "فلومازينيل؟",
+        "a": "مضاد البنزوديازيبين لتوقف التنفس: 200 ميكروجرام في 15 ثانية، ثم 100 ميكروجرام في 60 ثانية، ثم 500 ميكروجرام على 5 دقائق حتى 2 مجم."
+      },
+      {
+        "q": "تسمم حاصرات بيتا؟",
+        "a": "أتروبين حتى 3 مجم وريد، وجلوكاجون 2-10 مجم بلعة + دكستروز 5 % تسريب 50 ميكروجرام/كجم/ساعة."
+      },
+      {
+        "q": "أول أكسيد الكربون والحديد؟",
+        "a": "أول أكسيد الكربون: أبعد المريض عن المصدر وأعطِ أكسجين 100 %. والحديد: ديفروكسامين 80 مجم/كجم/يوم تُعطى بمعدل 15 مجم/كجم/ساعة."
+      },
+      {
+        "q": "مضادات التخثر الفموية؟",
+        "a": "فيتامين K 5 مجم وريد ببطء + بلازما مجمدة طازجة F.F.P."
+      },
+      {
+        "q": "تسمم الأفيونات؟",
+        "a": "نالوكسون 0.5-2 مجم وريد كل دقيقتين حتى 10 مجم، وبعدها ميثادون 10-30 مجم أقراص كل 12 ساعة لتجنب الانسحاب."
+      },
+      {
+        "q": "الفوسفات العضوي؟",
+        "a": "علامات: لعاب ودموع وتبول وإسهال. احمي نفسك، وأتروبين 2 مجم كل 10 دقائق حتى الأتروبنة الكاملة (جلد جاف، نبض أكثر من 70، حدقة متسعة). والمضاد توكسوجونين 2 أمبول على 100 مل خلال 30 دقيقة ثم 6 أمبولات على 24 ساعة."
+      },
+      {
+        "q": "عضة الثعبان؟",
+        "a": "انخفاض ضغط وإسهال وقيء وشلل يمتد للجهة القريبة خلال 4 ساعات، والعلاج مضاد السم 10 مل خلال 15 دقيقة + إجراءات مساندة."
+      },
+      {
+        "q": "متى تعطي الفحم النشط؟",
+        "a": "50 جرام + 200 سم ماء كل 6 ساعات، ضمن الأسطمبة العامة لأغلب السموم."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch20.pdf"
+  },
+  {
+    "id": "ch21",
+    "n": 21,
+    "en": "Analgesia and sedation",
+    "ar": "التسكين والتهدئة",
+    "html": "<p>التسكين والتهدئة <span class=\"tm\">Analgesia & Sedation</span> في العناية: الأفيونات وجرعاتها، ومضادات الالتهاب غير الستيرويدية، والبنزوديازيبين، ومجموعة أدوية أخرى بتفاصيل الفروق بين كل دواء وأخيه.</p><h4 class=\"sh\">1- الأفيونات <span class=\"tm\">Opiate</span></h4><p>مسكنات قوية تعمل على مستقبلات الأفيون <span class=\"tm\">opioid receptors</span>. أعراضها الجانبية: نشوة <span class=\"tm\">euphoria</span>، تثبيط تنفسي <span class=\"tm\">respiratory depression</span>، تضييق الحدقة <span class=\"tm\">pupillary Constriction</span>، إمساك <span class=\"tm\">Constipation</span>، واحتباس بول <span class=\"tm\">urinary retention</span>.</p><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>جرعة التحميل</th><th>التسريب</th><th>القوة</th><th>الذوبان في الدهن</th><th>إطلاق الهيستامين</th><th>الفشل الكلوي</th></tr></thead><tbody><tr><td>مورفين <span class=\"tm\">Morphine</span></td><td><b class=\"num\">5</b> مجم وريد بلعة</td><td><b class=\"num\">1 – 5</b> مجم / ساعة</td><td>X</td><td>X</td><td>+V</td><td>قلل الجرعة إلى <b class=\"num\">50 %</b></td></tr><tr><td>فنتانيل <span class=\"tm\">Fentanyl</span></td><td><b class=\"num\">50</b> ميكروجرام</td><td><b class=\"num\">50</b> ميكروجرام / ساعة</td><td><b class=\"num\">100</b>X</td><td><b class=\"num\">600</b>X</td><td>−V</td><td>قلل الجرعة إلى <b class=\"num\">50 %</b></td></tr><tr><td>ميبيريدين <span class=\"tm\">Meperidine</span> (بيثيدين <b class=\"num\">100</b> مجم أمبول)</td><td><b class=\"num\">25</b> مجم وريد (جرعة صغيرة)</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td></tr></tbody></table></div><p>ميزة الميبيريدين: يوقف الرجفة <span class=\"tm\">shivering</span> في المريض بعد العمليات.</p><p>الفرق العملي: الفنتانيل أقوى <b class=\"num\">100</b> مرة وأكثر ذوبانًا في الدهن <b class=\"num\">600</b> مرة، ولا يطلق هيستامين، ومورفين يطلق هيستامين. وكلاهما يُنصف في الفشل الكلوي.</p><h4 class=\"sh\">2- غير الأفيونات <span class=\"tm\">Non-Opiate</span></h4><p>تعمل بتثبيط مسار الأكسجيناز الحلقي <span class=\"tm\">cyclooxygenase pathway</span>، ومثالها الكيتورولاك <span class=\"tm\">Ketorolac</span>.</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>القوة</td><td>موبيك <span class=\"tm\">Mobic</span> أقوى <b class=\"num\">300</b> مرة من الأسبرين</td></tr><tr><td>التكافؤ</td><td><b class=\"num\">30</b> مجم عضل تعادل <b class=\"num\">10</b> مجم مورفين</td></tr><tr><td>العضل</td><td>يبدأ بعد <b class=\"num\">1</b> ساعة، يصل للقمة بعد <b class=\"num\">2</b> ساعة، ويستمر <b class=\"num\">6</b> ساعات</td></tr><tr><td>أكبر من <b class=\"num\">65</b> سنة أو خلل كلوي</td><td><b class=\"num\">15</b> مجم وريد، أو <b class=\"num\">30</b> مجم عضل</td></tr><tr><td>أقل من <b class=\"num\">65</b> سنة</td><td><b class=\"num\">30</b> مجم وريد، أو <b class=\"num\">60</b> مجم عضل</td></tr></tbody></table></div><h4 class=\"sh\">3- البنزوديازيبينات <span class=\"tm\">Benzodiazepines</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة</th><th>المدة</th></tr></thead><tbody><tr><td>ميدازولام <span class=\"tm\">Midazolam</span> (دورميكوم <span class=\"tm\">Dormicum</span>)</td><td><b class=\"num\">0.1</b> مجم / كجم وريد تحميل وصيانة</td><td><b class=\"num\">2</b> ساعة</td></tr><tr><td>ديازيبام <span class=\"tm\">Diazepam</span> (نيوريل <span class=\"tm\">Neuril</span>)</td><td><b class=\"num\">0.5</b> مجم / كجم وريد</td><td><b class=\"num\">4</b> ساعات</td></tr></tbody></table></div><p>ملاحظة مهمة: السمية من البروبيلين جليكول <span class=\"tm\">propylene Glycol</span>، وهي المادة القاعدية في الدواء. أعراضها: انخفاض ضغط <span class=\"tm\">hypotension</span>، وبطء نبض <span class=\"tm\">bradycardia</span>، وحماض أيضي <span class=\"tm\">metabolic acidosis</span>.</p><h4 class=\"sh\">4- أدوية أخرى <span class=\"tm\">Others</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة</th><th>الاستخدام</th></tr></thead><tbody><tr><td>بروبوفول <span class=\"tm\">Propofol</span> (ديبريڤان <span class=\"tm\">Deprivan</span>)</td><td>تحميل <b class=\"num\">0.25 – 1</b> مجم / كجم وريد بلعة، وصيانة <b class=\"num\">25 – 75</b> ميكروجرام / كجم / دقيقة</td><td>مفيد لمريض على جهاز تنفس ومقيّد بالسرير وعايز تهده شوية عشان يستفيد بقدر كافٍ من جهاز التنفس</td></tr><tr><td>هالوبيريدول <span class=\"tm\">Haloperidol</span> <b class=\"num\">5</b> مجم أمبول</td><td>وريد</td><td>ينوّم المريض من <b class=\"num\">4</b> إلى <b class=\"num\">6</b> ساعات</td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "أعراض الأفيونات الجانبية؟",
+        "opts": [
+          "A. نشوة وتثبيط تنفسي وتضييق حدقة وإمساك واحتباس بول.",
+          "B. اتساع حدقة وإسهال.",
+          "C. ارتفاع ضغط وتسرع قلب.",
+          "D. لا أعراض."
+        ],
+        "ans": "A",
+        "why": "الورقة: Opiate — SE: euphoria, respiratory depression, pupillary Constriction, Constipation, urinary retention.",
+        "others": [
+          "B — عكس ذلك.",
+          "C — مش في الورقة.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة تحميل وتسريب المورفين؟",
+        "opts": [
+          "A. 5 مجم وريد بلعة، وتسريب 1-5 مجم/ساعة.",
+          "B. 50 ميكروجرام وتسريب 50 ميكروجرام/ساعة.",
+          "C. 25 مجم وريد.",
+          "D. 0.1 مجم/كجم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Morphine → Loading dose 5 mg IV bolus and Infusion 1-5 mg/hour.",
+        "others": [
+          "B — دي الفنتانيل.",
+          "C — دي الميبيريدين.",
+          "D — دي الميدازولام."
+        ]
+      },
+      {
+        "q": "قوة الفنتانيل وذوبانه في الدهن مقارنة بالمورفين؟",
+        "opts": [
+          "A. أقوى 100 مرة وأكثر ذوبانًا 600 مرة.",
+          "B. أقوى 10 مرات وأقل ذوبانًا.",
+          "C. نفس القوة.",
+          "D. أضعف من المورفين."
+        ],
+        "ans": "A",
+        "why": "الورقة: Fentanyl — Potency 100X، Lipid soluble 600X، Histamine release −V، In renal failure reduce dose to 50 %.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "تعديل جرعة الأفيونات في الفشل الكلوي؟",
+        "opts": [
+          "A. تُنصف إلى 50 %.",
+          "B. تُضاعف.",
+          "C. لا تغيير.",
+          "D. تُوقف تمامًا."
+        ],
+        "ans": "A",
+        "why": "الورقة: في المورفين والفنتانيل كلاهما In renal failure reduce dose to 50 %.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "ميزة الميبيريدين؟",
+        "opts": [
+          "A. يوقف الرجفة في المريض بعد العمليات.",
+          "B. لا يسبب إمساكًا.",
+          "C. يعمل على مستقبلات مختلفة.",
+          "D. يُستخدم كبديل للبنزوديازيبين."
+        ],
+        "ans": "A",
+        "why": "الورقة: Meperidine (Bethidine 100 mg Ampoule) Low dose 25 mg IV، Advantage: Stop shivering in post-operative patient.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "30 مجم كيتورولاك عضل تعادل؟",
+        "opts": [
+          "A. 10 مجم مورفين.",
+          "B. 30 مجم مورفين.",
+          "C. 5 مجم مورفين.",
+          "D. لا تعادل شيئًا."
+        ],
+        "ans": "A",
+        "why": "الورقة: Mobic 300 time potent than Aspirin and 30 mg IM equivalent to 10 mg morphine.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة الكيتورولاك فيمن هو أكبر من 65 سنة أو عنده خلل كلوي؟",
+        "opts": [
+          "A. 15 مجم وريد أو 30 مجم عضل.",
+          "B. 30 مجم وريد أو 60 مجم عضل.",
+          "C. 60 مجم عضل فقط.",
+          "D. 5 مجم وريد."
+        ],
+        "ans": "A",
+        "why": "الورقة: >65 years or renal dysfunction: 15mg IV, 30mg IM. و<65 years 30mg IV, 60mg IM.",
+        "others": [
+          "B — دي جرعة الأصغر من 65.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "سمية البنزوديازيبين مصدرها إيه وعلاماتها؟",
+        "opts": [
+          "A. البروبيلين جليكول المادة القاعدية في الدواء: انخفاض ضغط وبطء نبض وحماض أيضي.",
+          "B. المادة الفعالة نفسها: ارتفاع ضغط.",
+          "C. الكحول الموجود في الأمبول.",
+          "D. لا سمية."
+        ],
+        "ans": "A",
+        "why": "الورقة: N.B: Toxicity → propylene Glycol مادة قاعدية في الدواء، C/P: hypotension, bradycardia, metabolic acidosis.",
+        "others": [
+          "B — غلط.",
+          "C — مش في الورقة.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "أفيونات: أعراضها؟",
+        "a": "نشوة، تثبيط تنفسي، تضييق حدقة، إمساك، احتباس بول."
+      },
+      {
+        "q": "مورفين؟",
+        "a": "تحميل 5 مجم وريد بلعة، تسريب 1-5 مجم/ساعة، يطلق هيستامين، يُنصف في الفشل الكلوي."
+      },
+      {
+        "q": "فنتانيل؟",
+        "a": "تحميل 50 ميكروجرام، تسريب 50 ميكروجرام/ساعة، أقوى 100 مرة، ذوبان دهني 600 مرة، لا يطلق هيستامين، يُنصف في الفشل الكلوي."
+      },
+      {
+        "q": "ميبيريدين؟",
+        "a": "بيثيدين 100 مجم أمبول، جرعة صغيرة 25 مجم وريد، ميزته إيقاف الرجفة بعد العمليات."
+      },
+      {
+        "q": "كيتورولاك؟",
+        "a": "يثبط الأكسجيناز الحلقي، موبيك أقوى 300 مرة من الأسبرين، 30 مجم عضل تعادل 10 مجم مورفين، يبدأ بعد ساعة وقمة بعد ساعتين ويستمر 6 ساعات."
+      },
+      {
+        "q": "جرعات كيتورولاك؟",
+        "a": "أكبر من 65 سنة أو خلل كلوي: 15 مجم وريد أو 30 مجم عضل. أقل من 65: 30 مجم وريد أو 60 مجم عضل."
+      },
+      {
+        "q": "ميدازولام وديازيبام؟",
+        "a": "ميدازولام 0.1 مجم/كجم وريد تحميل وصيانة ومدة 2 ساعة. ديازيبام 0.5 مجم/كجم وريد ومدة 4 ساعات."
+      },
+      {
+        "q": "سمية البنزوديازيبين؟",
+        "a": "من البروبيلين جليكول المادة القاعدية في الدواء: انخفاض ضغط وبطء نبض وحماض أيضي."
+      },
+      {
+        "q": "بروبوفول؟",
+        "a": "ديبريڤان: تحميل 0.25-1 مجم/كجم وريد بلعة، صيانة 25-75 ميكروجرام/كجم/دقيقة، مفيد لمريض على جهاز تنفس محتاج يرتاح من مجهود التنفس."
+      },
+      {
+        "q": "هالوبيريدول؟",
+        "a": "5 مجم أمبول وريد، ينوّم المريض 4-6 ساعات."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch21.pdf"
   }
 ]
 },
