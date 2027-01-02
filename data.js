@@ -15180,6 +15180,219 @@ window.APP_DATA.textbooks = {
  }
 ,
 {
+ "id": "icuunit",
+ "en": "ICU Unit Notes",
+ "ar": "نوتس العناية",
+ "parts": [
+  {
+   "id": "learning",
+   "en": "Learning",
+   "ar": "التعلم",
+   "ready": true
+  },
+  {
+   "id": "teaching",
+   "en": "Teaching",
+   "ar": "التعليم",
+   "ready": false
+  }
+ ],
+ "chapters": [
+  {
+    "id": "ch1",
+    "n": 1,
+    "en": "Chest pain in the ER, ACS and thrombolysis",
+    "ar": "ألم الصدر والمتلازمة الإكلينية الحادة",
+    "html": "<p>أول باب في الكتاب هو القلب. وأول حاجة في القلب هي العيان اللي جاي يستقبل الطوارئ وعنده ألم في صدره. والمشكلة إن <b class=\"num\">2 – 4 %</b> من العيانين دول بيرجعوا بيوتهم وعندهم فعلاً جلطة في القلب، فالتقييم هنا هو اللي بينقذهم أو يضيّعهم.</p><h4 class=\"sh\">ألم الصدر في الاستقبال</h4><p>لازم تفهم إن <b class=\"num\">2 – 4 %</b> من هؤلاء المرضى بيرجعوا بيوتهم ويكون عندهم فعلاً جلطة في القلب، وعشان كده لازم تقدر تقيّم هل مصدر الألم قلبي ولا سبب تاني.</p><h4 class=\"sh\">الألم الصدري النموذجي</h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>الوصف</th></tr></thead><tbody><tr><td>الموضع <span class=\"tm\">Site</span></td><td>خلف القص أو تحته <span class=\"tm\">retrosternal – sub sternal</span></td></tr><tr><td>الانتشار <span class=\"tm\">Radiate</span></td><td>الرقبة، الفك، الكتف، وبين الكتفين <span class=\"tm\">interscapular</span></td></tr><tr><td>طبيعة الألم <span class=\"tm\">Ch.Ch</span></td><td>ثقل، حرقان، ضغط <span class=\"tm\">Heaviness , Burning , Squeezing</span></td></tr><tr><td>المثير <span class=\"tm\">Provoke</span></td><td>المجهود، الراحة، التمرين <span class=\"tm\">Stress , at rest , exercise</span></td></tr><tr><td>المدة <span class=\"tm\">Duration</span></td><td>أكثر من <b class=\"num\">30</b> دقيقة وحتى ساعات</td></tr><tr><td>المصاحبات <span class=\"tm\">Associations</span></td><td>عرق، قيء، إغماء، خفقان، شحوب <span class=\"tm\">Sweating , Vomiting , Syncope , Palpitation , pallor</span></td></tr></tbody></table></div><h4 class=\"sh\">سكور تيمي <span class=\"tm\">TIMI Score</span></h4><p><b class=\"num\">7</b> متغيرات، كل واحد بنقطة.</p><div class=\"tw\"><table><thead><tr><th>المتغير</th><th>النقطة</th></tr></thead><tbody><tr><td>السن أكثر من <b class=\"num\">65</b> سنة</td><td><b class=\"num\">1</b></td></tr><tr><td>ثلاث عوامل خطورة أو أكثر لأمراض القلب</td><td><b class=\"num\">1</b></td></tr><tr><td>تاريخ معروف لمرض شرايين القلب <span class=\"tm\">Known CAD</span></td><td><b class=\"num\">1</b></td></tr><tr><td>نوبات ذبحة متعددة في <b class=\"num\">24</b> ساعة</td><td><b class=\"num\">1</b></td></tr><tr><td>استعمال أسبرين في الأسبوع الأخير</td><td><b class=\"num\">1</b></td></tr><tr><td>تغيّرات في رسم القلب <span class=\"tm\">ECG changes</span></td><td><b class=\"num\">1</b></td></tr><tr><td>دلالات قلب مرتفعة <span class=\"tm\">Elevated Cardiac biomarkers</span></td><td><b class=\"num\">1</b></td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>المجموع</th><th>القرار</th></tr></thead><tbody><tr><td><b class=\"num\">5</b> – <b class=\"num\">6</b> – <b class=\"num\">7</b></td><td>خطورة عالية <span class=\"tm\">High Risk</span> : حجز بالمستشفى <span class=\"tm\">Admission</span></td></tr><tr><td><b class=\"num\">3</b> – <b class=\"num\">4</b></td><td>خطورة متوسطة <span class=\"tm\">Intermediate Risk</span> : وحدة مراقبة <span class=\"tm\">Monitored Unit</span></td></tr><tr><td><b class=\"num\">1</b> – <b class=\"num\">2</b></td><td>خطورة منخفضة <span class=\"tm\">Low Risk</span> : وحدة ألم الصدر <span class=\"tm\">Chest pain Unit</span></td></tr></tbody></table></div><h4 class=\"sh\">الفحص السريري</h4><ul><li>عام <span class=\"tm\">General</span>: شحوب، تعرّق، تسارع قلب <span class=\"tm\">TackyCardia</span>، هبوط ضغط <span class=\"tm\">Hypotention</span>، احتقان أوردة الرقبة، ارتفاع ضغط الوريد الوداجي <span class=\"tm\">Increased JVP</span>.</li><li>موضعي <span class=\"tm\">Local</span>: جالوب ثالث <span class=\"tm\">Gallop S3</span>، خراخر قاعدية ثنائية <span class=\"tm\">Bilatral basal crackles</span>.</li></ul><p>دي حالة سيئة بنتيجة عكسية عالية جداً على المريض.</p><h4 class=\"sh\">دلالات القلب <span class=\"tm\">Cardiac Biomarkers</span></h4><p>تُعمل على الأقل بعد <b class=\"num\">8</b> ساعات من بداية ألم الصدر.</p><div class=\"tw\"><table><thead><tr><th>الدلالة</th><th>الرقم والملاحظة</th></tr></thead><tbody><tr><td><span class=\"tm\">CK-MB</span></td><td>القياسات المتسلسلة حساسية <b class=\"num\">92 %</b> ونوعية <b class=\"num\">98 %</b></td></tr><tr><td><span class=\"tm\">Troponin T</span></td><td>أكثر من <b class=\"num\">0.1 ng/ml</b></td></tr><tr><td><span class=\"tm\">Troponin I</span></td><td>أكثر من <b class=\"num\">0.4 ng/ml</b>، ومرتبط بوفيات أعلى في مرضى ال <span class=\"tm\">UA</span> و<span class=\"tm\">NSTEMI</span></td></tr></tbody></table></div><h4 class=\"sh\">تشخيص المتلازمة الإكليلية الحادة <span class=\"tm\">ACS</span></h4><p>لتشخيص هذا المريض يلزمك اثنين من ثلاثة كالآتي:</p><ul><li>ألم صدري نموذجي + عوامل خطورة (تدخين، سكري <span class=\"tm\">DM</span>، ضغط <span class=\"tm\">HTN</span>، سمنة، تاريخ جلطة أو قسطرة أو وصلة شرايين تاجية).</li><li>دلالات القلب.</li><li>تغيّرات رسم القلب.</li></ul><h4 class=\"sh\">الجلطة المرتفعة المقطع <span class=\"tm\">STEMI</span></h4><p>التعريف: ارتفاع مقطع <span class=\"tm\">ST</span> في مجاورات متصلة + ألم صدري نموذجي + إنزيمات (تروبونين موجب و<span class=\"tm\">CK-MB</span> مرتفع).</p><p>في هذا المريض غالباً ألم الصدر ورسم الإنزيمات يكفي للتشخيص، وأحياناً نعرف مسبقاً أن الإنزيمات إيجابية، ولكن الهدف من سحب الإنزيمات يكون متابعة حدوث أي مضاعفات.</p><p>العلاج: إما قسطرة أولية <span class=\"tm\">1ry PCI</span> أو إذابة الجلطة <span class=\"tm\">Thrombolysis</span>، حسب توفّر الإمكانيات في المستشفى اللي أنت فيها.</p><p>في أول <b class=\"num\">3</b> ساعات تكون فرصة نجاح القسطرة أو العقار المذيب للجلطة متساوية، وبالتالي استخدام الاثنين في الكفاءة متساوي. ولكن بعد <b class=\"num\">3</b> ساعات إلى <b class=\"num\">6</b> ساعات، وفي بعض المستشفيات اعتُبرت <b class=\"num\">12</b> ساعة، فرصة نجاح القسطرة أفضل بكثير من العقار المذيب للجلطة طالما كانت الإمكانيات متوفرة لعملها.</p><p>إذا جاء المريض خلال <b class=\"num\">12</b> ساعة من بداية ألم الصدر، والألم لسه موجود، والرسم فيه تغيّرات، وكانت التغيّرات تشمل الجدار الأمامي الجانبي <span class=\"tm\">Antero-lateral wall</span>، أو كان المريض في صدمة قلبية <span class=\"tm\">Cardiogenic Shock</span>، في الحالة دي ياخد العقار المذيب للجلطة، وقد يكون ده أمله الأخير.</p><h4 class=\"sh\">دواعي إذابة الجلطة <span class=\"tm\">Indication for Thrombolysis</span></h4><ul><li>ارتفاع مقطع <span class=\"tm\">ST</span> بمقدار <b class=\"num\">1 mm</b> أو أكثر في مجاورين متصلين أو أكثر.</li><li>ظهور جديد لـ <span class=\"tm\">LBBB</span> مع أعراض جلطة قلبية حادة.</li></ul><p>ال <span class=\"tm\">LBBB</span> في الأساس شكله في الرسم عبارة عن موجة <span class=\"tm\">QS</span> طويلة نازلة، وتحت الطالع منها ارتفاع <span class=\"tm\">ST</span> يكون ثانوي وطبيعي مع ال <span class=\"tm\">LBBB</span>. ولو ما فيش عندك <span class=\"tm\">LBBB</span> جديد في الرسم، فقاعدة ال <span class=\"tm\">Rule of 5</span>:</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>النقاط</th></tr></thead><tbody><tr><td>ارتفاع في مقطع <span class=\"tm\">ST</span> في <span class=\"tm\">Lead II</span> أكثر من <b class=\"num\">1</b> مل في نفس اتجاه <span class=\"tm\">QRS</span> (<span class=\"tm\">concordant</span>)</td><td><b class=\"num\">5</b></td></tr><tr><td>ارتفاع في <span class=\"tm\">ST</span> في <span class=\"tm\">Lead III</span> و<span class=\"tm\">AVF</span> أكثر من <b class=\"num\">5</b> مل في عكس اتجاه <span class=\"tm\">QRS</span> (<span class=\"tm\">discordant</span>)</td><td><b class=\"num\">2</b></td></tr><tr><td>هبوط في <span class=\"tm\">ST</span> في <span class=\"tm\">V1 , V2 , V3</span> أكثر من <b class=\"num\">1</b> مل (متوافق مع <span class=\"tm\">QRS</span>)</td><td><b class=\"num\">3</b></td></tr></tbody></table></div><p>لو النقاط <b class=\"num\">3</b> أو أكثر، فالحساسية فوق <b class=\"num\">90</b> % والنوعية أكثر من <b class=\"num\">80</b> %.</p><h4 class=\"sh\">موانع إذابة الجلطة</h4><div class=\"tw\"><table><thead><tr><th>النوع</th><th>الموانع</th></tr></thead><tbody><tr><td>موانع مطلقة <span class=\"tm\">Absolute</span></td><td>تاريخ نزيف داخل الجمجمة، قرحة معوية نشطة، جلطة دماغية إقفارية في آخر <b class=\"num\">3</b> شهور، ورم داخل الجمجمة، تسلّخ الأورطى <span class=\"tm\">Aortic Dissection</span> (ويُقاس الضغط في الذراعين)</td></tr><tr><td>موانع نسبية <span class=\"tm\">Relative</span></td><td>ضغط مرتفع أكثر من <b class=\"num\">180 / 110</b>، نزيف حديث في آخر شهر، إنعاش قلبي مطوّل <span class=\"tm\">Prolonged CPR</span>، استخدام مضادات التخثر <span class=\"tm\">Anticoagulation</span>، حمل <span class=\"tm\">Pregnancy</span>، تعرّض سابق للاستربتوكينيز في <b class=\"num\">5</b> أيام (تكوين أجسام مضادة = تفاعل)</td></tr></tbody></table></div><h4 class=\"sh\">قبل إعطاء ال <span class=\"tm\">Streptokinase</span></h4><ul><li>رسم قلب قبل إعطاء العقار.</li><li>في الورقة كوكتيل أمبولات قبل العقار (زانتاك + أمبولين آخرين) في وريد مخفّف، وأسماء الأمبولين في الورقة غير واضحة، راجع الأصل قبل الاستعمال ولا تخمّن.</li><li>يُحل عقار الاستربتوكينيز <b class=\"num\">1,500,000</b> وحدة على <b class=\"num\">100</b> سم محلول ملح <b class=\"num\">0.9 %</b>، ويُعطى وريدياً بطيء خلال <b class=\"num\">30</b> دقيقة بمعدل <b class=\"num\">30</b> نقطة في الدقيقة.</li><li>تجنّب عربية الصدمة الكهربائية <span class=\"tm\">DC Shock</span> جنبك، واقعد جنب العيان وتابعه وما تسيبوش.</li><li>اعمل رسم قلب آخر بعد <b class=\"num\">90</b> دقيقة من الاستربتوكينيز.</li></ul><h4 class=\"sh\">علامات نجاح إعادة التروية <span class=\"tm\">Successful reperfusion</span></h4><ul><li>زوال ألم الصدر.</li><li>انخفاض مقطع <span class=\"tm\">ST</span> أكثر من <b class=\"num\">50 %</b> من المستوى الأساسي.</li><li>اضطرابات نظم بطينية سريعة عابرة <span class=\"tm\">Transient accelerated idio-ventricular arrhythmias</span>.</li></ul><p>الخطوط الجديدة: يُقال إنه قبل إعطاء الاستربتوكينيز يُعطى <b class=\"num\">30</b> وحدة كلكسان في الكانيولا للمريض، ويُعطى المريض <b class=\"num\">4</b> أقراص أسبرين يُمضغها و<b class=\"num\">4</b> أقراص بلافيكس الأصلية. والاستربتوكينيز مرة واحدة في العمر كله.</p><h4 class=\"sh\">فايدة رسم القلب والوصول للشريان المسبب <span class=\"tm\">Culprit vessel</span></h4><p>أغلب المرضى ما بيتعملهمش قسطرة، فتصوير الشرايين التاجية يكون مهدف للي بيعمل القسطرة، وال <span class=\"tm\">operator</span> بتاع ال <span class=\"tm\">multi-vessel disease</span> هو اللي يحدد الشريان المسبب من ال <span class=\"tm\">demography</span>. وأنا من الرسم بقدر أستدل على ال <span class=\"tm\">Culprit vessel</span>، لأن كل مجموعة <span class=\"tm\">leads</span> في الرسم بتشوف جدار معين، وتغيّرات ال <span class=\"tm\">ST</span> بتورينا الشريان اللي مسدود أو ضيّق، على معلوماتنا من ال <span class=\"tm\">anatomy of Coronaries</span>.</p><div class=\"tw\"><table><thead><tr><th>الشريان</th><th>موضع الانسداد</th><th>ما يظهر في الرسم</th></tr></thead><tbody><tr><td>أمامي قريب <span class=\"tm\">Proximal LAD</span></td><td>قبل أول فرع حاجزي <span class=\"tm\">Proximal to 1st Septal</span></td><td>ارتفاع <span class=\"tm\">V1-6 , I AVL</span> وربما <span class=\"tm\">BBB</span></td></tr><tr><td>أمامي متوسط <span class=\"tm\">Mid LAD</span></td><td>قبل الفرع القطري الكبير <span class=\"tm\">Proximal to larg Diagonal</span></td><td>ارتفاع <span class=\"tm\">V1-6 , I AVL</span></td></tr><tr><td>أمامي بعيد <span class=\"tm\">Distal LAD</span></td><td>بعد الفرع القطري الكبير <span class=\"tm\">Distal to larg Diagonal</span></td><td>ارتفاع <span class=\"tm\">V1-4</span> أو <span class=\"tm\">I AVL , V5-6</span></td></tr><tr><td>سفلي متوسط إلى كبير <span class=\"tm\">Moderator to Larg Inferior</span></td><td>قريب <span class=\"tm\">RCA</span> أو <span class=\"tm\">LCx</span></td><td>ارتفاع <span class=\"tm\">II , III , AVF</span></td></tr><tr><td>+ خلفي <span class=\"tm\">+ Posterior</span></td><td>تكملة للسفلي</td><td>ارتفاع <span class=\"tm\">V1 , V3R , V4R</span></td></tr><tr><td>+ جانبي <span class=\"tm\">+ Lateral</span></td><td>تكملة للسفلي</td><td>ارتفاع <span class=\"tm\">V5-6</span></td></tr><tr><td>+ بطين أيمن <span class=\"tm\">+ Right Ventricle</span></td><td>تكملة للسفلي</td><td><span class=\"tm\">R>S V1,V2</span></td></tr><tr><td>سفلي صغير <span class=\"tm\">Small Inferior</span></td><td>بعيد <span class=\"tm\">Distal RCA</span> أو <span class=\"tm\">LCx</span></td><td>ارتفاع <span class=\"tm\">II , III , AVF</span> فقط</td></tr></tbody></table></div><h4 class=\"sh\">مين بيغذي إيه: <span class=\"tm\">RCA</span> و<span class=\"tm\">LCx</span></h4><ul><li>أغلب الناس بيكون عندهم ال <span class=\"tm\">Rt. Coronary Dominant</span>، فيتغذى على <span class=\"tm\">Blood Supply</span> من ال <span class=\"tm\">Right Coronary</span> بنسبة تقريباً <b class=\"num\">60 %</b>. ومجموعة عندهم التغذية من ال <span class=\"tm\">Lt.Circumflex</span> بنسبة <b class=\"num\">20 %</b>، ويُسمّون ال <span class=\"tm\">LCx Dominant</span>. ويظل فيه مجموعة بتاخد التغذية من الشريانين، وبعض طب اسمه ال <span class=\"tm\">PDA</span> (الشريان النازل الخلفي).</li><li>الناس اللي ال <span class=\"tm\">right ventricle</span> بيتغذى عندهم من ال <span class=\"tm\">RCA</span>: <span class=\"tm\">right ventricle MI</span> بيجيلهم بسبب انسداد الشريان اللي اسمه <span class=\"tm\">Acute Marginal Artery</span>، ولازم تفهمه لأن الحالات دي بيكون لها تعامل خاص في العلاجات والتعامل مع المضاعفات.</li><li>الناس اللي ال <span class=\"tm\">LCx</span> هو اللي بيغذي عندهم: <span class=\"tm\">Posterior wall MI</span> بيجيلهم بسبب انسداد الشريان اللي اسمه <span class=\"tm\">Obtuse Marginal</span>، والجلطة في الجدار الخلفي متوسطة أو كبيرة، والمريض عرضه بيدخل في المضاعفات أكتر.</li></ul><h4 class=\"sh\">المضاعفات بحسب الشريان</h4><ul><li>ال <span class=\"tm\">RCA</span> هو اللي في أغلب الناس بيغذي ال <span class=\"tm\">Conducting system</span> (<span class=\"tm\">SAN , AVN</span>)، وبالتالي الجلطة السفلية <span class=\"tm\">Inferior MI</span> نتيجة تضرر ال <span class=\"tm\">RCA</span> يكون عرضها أكتر للمضاعفات الكهربائية <span class=\"tm\">Electrical Complication</span> زي انسداد القلب <span class=\"tm\">Ht.block</span>.</li><li>الناس اللي الجلطة بتجيلها أمامية <span class=\"tm\">Anterior MI</span> أو أمامية جانبية <span class=\"tm\">Antero-lateral MI</span> بيكونوا أكثر عرضة للمضاعفات الميكانيكية <span class=\"tm\">Mechanical Complication</span>، لأن جزء كبير من جدار القلب انضرب، فبتدخل في هبوط القلب <span class=\"tm\">Ht.Failure</span> أو صدمة <span class=\"tm\">Shock</span>.</li></ul><h4 class=\"sh\">ليه بنحجز مريض ال <span class=\"tm\">ACS</span> في العناية؟</h4><p>عشان نتابعه، لأن فرصته في الدخول في المضاعفات <span class=\"tm\">Complication</span> ثلاثة أنواع:</p><div class=\"tw\"><table><thead><tr><th>النوع</th><th>الأمثلة</th></tr></thead><tbody><tr><td>ميكانيكي <span class=\"tm\">Mechanical</span></td><td>هبوط القلب <span class=\"tm\">Ht failure</span>، ثقب الحاجز البطيني <span class=\"tm\">VSD</span>، ثقب الأذين والبطين <span class=\"tm\">ASD</span>، صدمة قلبية <span class=\"tm\">Cardiogenic shock</span>، تمزق الجدار الحر <span class=\"tm\">rapture free wall</span></td></tr><tr><td>كهربائي <span class=\"tm\">Electrical</span></td><td>انسداد القلب <span class=\"tm\">Ht.Block</span>، اضطرابات النظم <span class=\"tm\">Arrhythmias</span>، ضربات بطينية مبكرة <span class=\"tm\">PVCs</span></td></tr><tr><td>إقفاري <span class=\"tm\">Ischemic</span></td><td>إعادة الجلطة <span class=\"tm\">re-infarction</span>، ذبحة بعد الجلطة <span class=\"tm\">post MI angina</span>، خلل العضلة الحليمية <span class=\"tm\">papillary muscle dysfunction</span> (قصور المترال الحاد <span class=\"tm\">acute MR</span>)</td></tr></tbody></table></div><p>بالنسبة لنوع آخر من المضاعفات: فاكر لما قلنا إن ال <span class=\"tm\">troponin</span> بيظل موجب لمدة أسبوعين تقريباً، ولذلك يصعب الاعتماد عليه في تقييم حدوث نقص التروية <span class=\"tm\">ischemia</span>؟ بعكس ال <span class=\"tm\">CK-MB</span> اللي بيوصل ال <span class=\"tm\">Peak</span> خلال <b class=\"num\">24</b> ساعة ويبدأ ينزل من تاني. غير إن المعامل دايماً بيتطلعله رقم، فلو المريض اشتكى أو تعبان وأنت شكيت إنه حصل نقص تروية، تاني اسحب ال <span class=\"tm\">CK-MB</span> فقط، ولو ارتفع تاني يبقى فعلاً <span class=\"tm\">re-infarction</span>.</p>",
+    "questions": [
+      {
+        "q": "كام في المية من مرضى ألم الصدر بيرجعوا بيوتهم وعندهم جلطة قلب فعلاً؟",
+        "opts": [
+          "A. 2 – 4 %.",
+          "B. 10 – 15 %.",
+          "C. 20 %.",
+          "D. أقل من 1 %."
+        ],
+        "ans": "A",
+        "why": "الورقة: لازم تفهم أن 2 – 4 % من هؤلاء المرضى بيروحوا بيوتهم ويكون عندهم فعلاً جلطة في القلب، وعشان كده لازم تقيّم هل مصدر الألم قلبي ولا سبب تاني.",
+        "others": [
+          "B — أعلى من المكتوب.",
+          "C — أعلى من المكتوب.",
+          "D — أقل من المكتوب."
+        ]
+      },
+      {
+        "q": "سكور TIMI فيه كام متغير؟",
+        "opts": [
+          "A. 7 متغيرات، كل واحد بنقطة.",
+          "B. 5 متغيرات.",
+          "C. 10 متغيرات.",
+          "D. 3 متغيرات."
+        ],
+        "ans": "A",
+        "why": "الورقة: TIMI Score سبعة متغيرات وكل واحد بنقطة، ومجموع 5-6-7 خطورة عالية، 3-4 متوسطة، 1-2 منخفضة.",
+        "others": [
+          "B — ناقص.",
+          "C — زيادة.",
+          "D — ناقص."
+        ]
+      },
+      {
+        "q": "دلالات القلب تُسحب بعد بداية ألم الصدر بكام ساعة على الأقل؟",
+        "opts": [
+          "A. 8 ساعات.",
+          "B. ساعتين.",
+          "C. 24 ساعة.",
+          "D. 48 ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Cardiac Biomarkers تُعمل على الأقل بعد 8 ساعات من بداية ألم الصدر.",
+        "others": [
+          "B — بدري.",
+          "C — متأخر.",
+          "D — متأخر جداً."
+        ]
+      },
+      {
+        "q": "تحديد الـ STEMI في الرسم؟",
+        "opts": [
+          "A. ارتفاع ST بمقدار 1 mm أو أكثر في مجاورين متصلين أو أكثر.",
+          "B. هبوط ST في مجاور واحد.",
+          "C. موجة T مقلوبة فقط.",
+          "D. أي تغيّر في الرسم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Indication for Thrombolysis — ارتفاع مقطع ST بمقدار 1 mm أو أكثر في مجاورين متصلين أو أكثر، أو ظهور جديد لـ LBBB مع أعراض جلطة حادة.",
+        "others": [
+          "B — مش كفاية.",
+          "C — مش كفاية.",
+          "D — مش أي تغيّر."
+        ]
+      },
+      {
+        "q": "في أول 3 ساعات من الألم، القسطرة والـ Thrombolysis؟",
+        "opts": [
+          "A. فرصة نجاحهما متساوية.",
+          "B. القسطرة أفضل بكثير.",
+          "C. الـ Thrombolysis أفضل.",
+          "D. ممنوع الاثنين."
+        ],
+        "ans": "A",
+        "why": "الورقة: في أول 3 ساعات فرصة نجاح القسطرة أو العقار المذيب للجلطة متساوية، وبعد 3 إلى 6 ساعات (و12 ساعة في بعض المستشفيات) فرصة القسطرة أفضل بكثير طالما الإمكانيات متوفرة.",
+        "others": [
+          "B — بعد 3-6 ساعات.",
+          "C — مش صح.",
+          "D — مش صح."
+        ]
+      },
+      {
+        "q": "جرعة وإعطاء الـ Streptokinase؟",
+        "opts": [
+          "A. 1,500,000 وحدة على 100 سم محلول ملح 0.9 % وريدياً خلال 30 دقيقة بمعدل 30 نقطة/دقيقة.",
+          "B. 500,000 وحدة بلعة واحدة.",
+          "C. 1,500,000 وحدة عضل.",
+          "D. 100,000 وحدة على 500 سم في ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: يُحل عقار الاستربتوكينيز 1,500,000 وحدة على 100 سم محلول ملح 0.9 % ويُعطى وريدياً بطيء خلال 30 دقيقة بمعدل 30 نقطة في الدقيقة، مع رسم قلب آخر بعد 90 دقيقة.",
+        "others": [
+          "B — غلط.",
+          "C — الطريق غلط.",
+          "D — الجرعة غلط."
+        ]
+      },
+      {
+        "q": "علامات نجاح إعادة التروية؟",
+        "opts": [
+          "A. زوال الألم، انخفاض ST أكثر من 50 % من الأساس، اضطرابات نظم بطينية سريعة عابرة.",
+          "B. ارتفاع ST أكثر من 50 %.",
+          "C. ارتفاع الحرارة.",
+          "D. زوال الألم فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: Successful reperfusion — 1 زوال ألم الصدر، 2 انخفاض مقطع ST أكثر من 50 % من المستوى الأساسي، 3 اضطرابات نظم بطينية سريعة عابرة.",
+        "others": [
+          "B — بالعكس.",
+          "C — مش علامة نجاح.",
+          "D — ناقص."
+        ]
+      },
+      {
+        "q": "ليه بنسحب CK-MB بدل التروبونين لو شكينا في جلطة جديدة؟",
+        "opts": [
+          "A. لأن التروبونين يظل موجب أسبوعين تقريباً، والـ CK-MB يوصل الذروة خلال 24 ساعة وينزل، فارتفاعه تاني يعني re-infarction.",
+          "B. لأن التروبونين غير دقيق.",
+          "C. لأن CK-MB أرخص.",
+          "D. لأن CK-MB يظل موجب أسبوعين."
+        ],
+        "ans": "A",
+        "why": "الورقة: troponin يظل موجب لمدة أسبوعين تقريباً فيصعب الاعتماد عليه في تقييم نقص التروية، بعكس CK-MB اللي بيوصل الذروة خلال 24 ساعة وينزل، فلو ارتفع تاني يبقى فعلاً re-infarction.",
+        "others": [
+          "B — مش السبب.",
+          "C — مش السبب.",
+          "D — بالعكس."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "ألم الصدر النموذجي: الموضع والانتشار؟",
+        "a": "خلف القص أو تحته retrosternal – sub sternal، وينتشر للرقبة والفك والكتف وبين الكتفين interscapular."
+      },
+      {
+        "q": "ألم الصدر النموذجي: الطبيعة والمدة والمصاحبات؟",
+        "a": "ثقل أو حرقان أو ضغط، ومدة أكثر من 30 دقيقة وحتى ساعات، ومعه عرق وقيء وإغماء وخفقان وشحوب."
+      },
+      {
+        "q": "سكور TIMI: المتغيرات السبعة؟",
+        "a": "سن أكثر من 65، ثلاثة عوامل خطورة أو أكثر، تاريخ CAD، نوبات ذبحة متعددة في 24 ساعة، أسبرين في الأسبوع الأخير، تغيّرات ECG، دلالات قلب مرتفعة."
+      },
+      {
+        "q": "قرار سكور TIMI؟",
+        "a": "5-6-7 خطورة عالية حجز، 3-4 متوسطة وحدة مراقبة، 1-2 منخفضة وحدة ألم الصدر."
+      },
+      {
+        "q": "الفحص السريري في ألم الصدر؟",
+        "a": "عام: شحوب وتعرّق وتسارع قلب وهبوط ضغط واحتقان أوردة الرقبة وارتفاع JVP. موضعي: Gallop S3 وخراخر قاعدية ثنائية."
+      },
+      {
+        "q": "دلالات القلب وأرقامها؟",
+        "a": "تُسحب بعد 8 ساعات على الأقل: CK-MB حساسية 92 % ونوعية 98 %، Troponin T أكثر من 0.1 ng/ml، Troponin I أكثر من 0.4 ng/ml."
+      },
+      {
+        "q": "تشخيص ACS؟",
+        "a": "اثنين من ثلاثة: ألم نموذجي مع عوامل خطورة، دلالات القلب، تغيّرات رسم القلب."
+      },
+      {
+        "q": "تعريف STEMI وعلاجه؟",
+        "a": "ارتفاع ST في مجاورات متصلة + ألم نموذجي + إنزيمات، والعلاج 1ry PCI أو Thrombolysis حسب الإمكانيات."
+      },
+      {
+        "q": "قاعدة Rule of 5 في LBBB؟",
+        "a": "ارتفاع ST في Lead II أكثر من 1 مل متوافق = 5 نقاط، ارتفاع في III و AVF أكثر من 5 مل متعارض = 2، هبوط في V1-V3 أكثر من 1 مل = 3، و3 نقاط أو أكثر حساسية فوق 90 % ونوعية أكثر من 80 %."
+      },
+      {
+        "q": "الموانع المطلقة لإذابة الجلطة؟",
+        "a": "نزيف داخل الجمجمة، قرحة معوية نشطة، جلطة إقفارية في آخر 3 شهور، ورم داخل الجمجمة، تسلّخ الأورطى."
+      },
+      {
+        "q": "الموانع النسبية لإذابة الجلطة؟",
+        "a": "ضغط أكثر من 180/110، نزيف حديث في شهر، CPR مطوّل، مضادات تخثر، حمل، تعرّض سابق للاستربتوكينيز في 5 أيام."
+      },
+      {
+        "q": "RCA و LCx: مين بيغذي إيه؟",
+        "a": "RCA dominant في 60 % تقريباً، LCx dominant في 20 %، وPDA هو الشريان النازل الخلفي. انسداد Acute Marginal في RV MI، وObtuse Marginal في Posterior wall MI."
+      },
+      {
+        "q": "مضاعفات ACS الثلاثة؟",
+        "a": "ميكانيكي (هبوط قلب، VSD، ASD، صدمة، تمزق جدار حر)، كهربائي (Ht.Block، Arrhythmias، PVCs)، إقفاري (re-infarction، ذبحة بعد الجلطة، خلل العضلة الحليمية)."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch1.pdf"
+  }
+]
+},
+{
   "id": "icudrugs",
   "en": "ICU Drugs",
   "ar": "أدوية العناية",
