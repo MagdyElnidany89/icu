@@ -406,7 +406,7 @@ h2.sec:first-child{margin-top:8px}
 .tb .ptxt.md ul{list-style:none;padding-inline-start:22px}
 .tb .ptxt.md ul li{position:relative}
 .tb .ptxt.md ul li::before{content:"•";color:var(--gold);position:absolute;inset-inline-start:-18px}
-.tb .ptxt.md .tm{color:#9FD3FF;font-weight:400;unicode-bidi:isolate}
+.tb .ptxt.md .tm{color:#9FD3FF;font-weight:400;unicode-bidi:isolate;white-space:normal;overflow-wrap:break-word}
 .tb .ptxt.md b,.tb .ptxt.md b.num{color:#9FD3FF;font-weight:400;unicode-bidi:isolate}
 .tb .ptxt.md b.num{color:#fff;font-weight:800}
 .tb .ptxt.md table{width:100%;border-collapse:collapse;margin:0 0 14px;font-size:15px}
