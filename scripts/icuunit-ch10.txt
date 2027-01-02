@@ -1,0 +1,72 @@
+ الفصل العاشر: المسح الأولي ونزيف الجهاز الهضمي.
+الموضوع ده اسمه Primary Survey: شخص عمل حادثة طريق أو عمل وجالك القسم أو الاستقبال، اعمل المسح الأولي. ودي طريقة الكلام مع المريض خطوة خطوة، وهي اللي بتتدرّب عليها.
+سؤال المريض وتكليمه هو أول اختبار للمجرى الهوائي: لو رد عليك بكلام مفهوم، يبقى المجرى الهوائي سليم غالباً.
+
+سكربت المسح الأولي The ER Script.
+الهدف والدكتور والمريض.
+التعريف بالنفس وDr: Hello Mr., I am doctor... From the ER department وPt: Hello.
+اختبار المجرى الهوائي بالكلام: (he can talk! airway mostly intact).
+القصبة الهوائية في مكانها + تثبيت الرقبة: Dr: I need to feel the wind pipe (centralized not shifted). Now, put a neck collar for the patient with sand bags.
+جس الصدر: تورم أو فرقعة أو كسور ضلوع: Dr: I need to feel your chest with my hands. Ok! Look for swelling or crepitus! Fracture ribs.
+الطرق: استرواح صدري: Dr: I need to percuss your chest! Pneumothorax.
+السمع: دخول هواء جيد: Dr: I need to listen to your chest! Good air entry.
+أكسجين عالي التدفق: Dr: Can I put this O2 mask for you! High Flow oxygen.
+النبض والضغط + قنيتين كبيرتين + عينة دم: Dr: I will check your pulse! Nurse what is the Bl.P & HR. 90 / 60 oOh! Ok two wide bore cannulas & take blood sample. Where is the source of bleeding???.
+جس البطن: ألم أو تيبس، والطرق: مصمتة أو متحركة: Dr: I need to feel your tummy! Tenderness, Rigidity. Can I percuss your tummy! Dullness, Shift dullness.
+الضغط على الحوض وDr: I will put pressure on your Hips. Ok وPt: OoOh Dr please No.
+حزام الحوض + قسطرة بول لاستثناء إصابة المثانة: Dr: I am sorry! Put pelvic binder! Insert urinary catheter. Exclude bladder injury.
+جس الساقين وDr: I will feel your legs. Ok وPt: OoOh Dr please no.
+الفحص الكامل للساقين والنبض الطرفي والإحساس: Dr: I do apologize for this! Look, Feel, Palpate both LL. Can you shake your toes? Do you feel this needle? I will feel your pulse (distal pulsation).
+الإنهاء: مسكنات، نداء الأكبر، أشعة وموجات صوتية: Dr: I have finished (give analgesia, Call seniors, X-rays, US).
+تمام كده. الترتيب اللي اتكلمنا فيه هو اللي بيحميك: المجرى الهوائي بالكلام، والرقبة، والصدر، والأكسجين، والقنيتين والدم، والبطن، والحوض والمثانة، والساقين والنبض الطرفي، وبعدين المسكنات والأشعة والأكبر منك.
+
+حالات الكبد والمرارة Liver & Biliary Cases.
+1. تقيؤ دم أو براز أسود Hematemesis & Melena (تفكيك وعائي في مريض كبدي vascular decompensating in hepatic patient).
+قرحة هضمية PU: 55 %.
+التهاب مريء Esophagitis: 35 %.
+دوالي Varices: 13 %.
+ورم خبيث وتشوهات ومتلازمة مالوري فايس Mallory Weiss syndrome: 5 %.
+التاريخ H/O: هجمات مشابهة سابقة، ربط بالرباط المطاطي band ligation، دم أحمر طازج.
+الأعراض والعلامات C/P: يرقان، شحوب، استسقاء، وذمة الطرفين السفليين، بول غامق.
+التحاليل: ألبومين منخفض، بيليروبين مرتفع، أنيميا.
+
+أولاً: الطوارئ.
+أنبوب رايل Ryle: وغسيل معوي بماء بارد أو محلول ملح + أدرينالين.
+حقنة شرجية: حقنة شرجية لتنزيل الدم المحتبس في الأمعاء (الكلمة في الأصل غير واضحة).
+قنيات وقسطرة: تركيب كانيولات وقسطرة بول ومحاليل، ولو الضغط واقف: دوبامين.
+ضغط الدم: تسجيل ضغط الدم باستمرار.
+الضغط الوريدي المركزي CVP: غالباً تركيبه أفضل عشان تعرف تتحكم في المحاليل.
+عينات: نسحب عينات الدم عشان التحاليل (الهيموغلوبين أهم حاجة).
+
+ملخص العلاج.
+Ceftriaxone: 1 جم فيال وريد / كل 12 ساعة.
+Flagyl: 500 مجم زجاجة وريد / كل 12 ساعة.
+Konakion: أمبول وريد مخفف / كل 24 ساعة.
+Dicynone وكابرون: أمبول وريد مخفف / كل 8 ساعات.
+وحدة بلازما: وريد / كل 8 ساعات.
+وحدة دم: بعد عمل عينة الفصيلة والتوافق / كل 12 ساعة.
+Pantazol: 40 مجم فيال + 100 سم محلول ملح / كل 12 ساعة.
+غسيل معوي بماء بارد: كل 4 – 6 ساعات.
+حقنة شرجية بماء بارد: كل 6 – 8 ساعات (بشرط ألا يقل الضغط عن 100 / 70).
+Hepamerz: 3 أمبولات + 250 سم جلوكوز 5 % الآن، ثم أمبول + 100 سم جلوكوز 5 % / كل 12 ساعة.
+Nootropil: أمبول وريد / كل 8 ساعات.
+Dopamine: 2 أمبول + 200 سم محلول ملح بمعدل 10 – 20 نقطة / دقيقة.
+وضع المريض: بدرجة 45 درجة على ماسك أكسجين 5 لتر / دقيقة متقطع.
+العلامات الحيوية: كل ساعتين.
+قياس CVP: كل 4 ساعات.
+خريطة سوائل: يومياً.
+بالفم: لا شيء.
+سكر عشوائي: كل 6 ساعات، ويعطى إنسولين مائي حسب الجدول.
+متابعة: حدوث غيبوبة أو استمرار النزيف.
+
+دليل SIGN في نزيف الجهاز الهضمي العلوي والسفلي.
+1- الإنعاش بالسوائل Fluid Resuscitation: لو الفقد المتوقع في الدم أكثر من 30 %: أعط كولويد أو كريستالويد لحد ما يوصل الدم. ولو الفقد أكثر من 30 % (انخفاض الضغط، سرعة قلب وتنفس عالية) ابدأ نقل الدم DCL.
+2- العلاج الدوائي المبكر: مثبط مضخة البروتون PPI (Pantazol أو Omeprazole) 80 مجم بلعة ثم تسريب 8 مجم / ساعة لمدة 72 ساعة.
+3- المنظار العاجل Urgent Endoscopy: في النزيف النشط خلال 24 ساعة.
+4- استئصال الملوية البوابية H. pylori: للمريض الموجب: علاج لمدة أسبوع ثم اختبار النفس للتأكد، مع الاستمرار على PPI لمدة 3 أسابيع.
+5- إيقاف: NSAID، Aspirin، Clopidogrel، وWarfarin لحد ما المريض يخف ويبقى في داعي لاستخدامها.
+6- المضاد الحيوي: لا فرق بين Norfloxacillin وCeftriaxone.
+7- مضاد وعائي لدوالي النزيف Vaso Active Agent: Terlipressin 1 مجم مرتين يومياً، وSomatostatin 250 ميكروجرام بلعة ثم 250 تسريب / ساعة لمدة 72 ساعة.
+8- الوقاية Prevention: منظار + Propranolol.
+
+كده الفصل العاشر خلص.

@@ -16881,6 +16881,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch9.pdf"
+  },
+  {
+    "id": "ch10",
+    "n": 10,
+    "en": "The primary survey and upper GI bleeding",
+    "ar": "المسح الأولي ونزيف الجهاز الهضمي",
+    "html": "<p>الموضوع ده اسمه <span class=\"tm\">Primary Survey</span>: شخص عمل حادثة طريق أو عمل وجالك القسم أو الاستقبال، اعمل المسح الأولي. ودي طريقة الكلام مع المريض خطوة خطوة، وهي اللي بتتدرّب عليها.</p><p>سؤال المريض وتكليمه هو أول اختبار للمجرى الهوائي: لو رد عليك بكلام مفهوم، يبقى المجرى الهوائي سليم غالباً.</p><h4 class=\"sh\">سكربت المسح الأولي <span class=\"tm\">The ER Script</span></h4><div class=\"tw\"><table><thead><tr><th>الهدف</th><th>الدكتور</th><th>المريض</th></tr></thead><tbody><tr><td>التعريف بالنفس</td><td><span class=\"tm\">Dr</span>: Hello Mr., I am doctor... From the <span class=\"tm\">ER</span> department.</td><td><span class=\"tm\">Pt</span>: Hello</td></tr><tr><td>اختبار المجرى الهوائي بالكلام</td><td></td><td>(he can talk! <span class=\"tm\">airway</span> mostly intact)</td></tr><tr><td>القصبة الهوائية في مكانها + تثبيت الرقبة</td><td><span class=\"tm\">Dr</span>: I need to feel the wind pipe (<span class=\"tm\">centralized</span> not shifted). Now, put a neck collar for the patient with sand bags.</td><td></td></tr><tr><td>جس الصدر: تورم أو فرقعة أو كسور ضلوع</td><td><span class=\"tm\">Dr</span>: I need to feel your chest with my hands. Ok! Look for swelling or <span class=\"tm\">crepitus</span>! <span class=\"tm\">Fracture ribs</span>.</td><td></td></tr><tr><td>الطرق: استرواح صدري</td><td><span class=\"tm\">Dr</span>: I need to percuss your chest! <span class=\"tm\">Pneumothorax</span>.</td><td></td></tr><tr><td>السمع: دخول هواء جيد</td><td><span class=\"tm\">Dr</span>: I need to listen to your chest! <span class=\"tm\">Good air entry</span>.</td><td></td></tr><tr><td>أكسجين عالي التدفق</td><td><span class=\"tm\">Dr</span>: Can I put this <span class=\"tm\">O2 mask</span> for you! <span class=\"tm\">High Flow oxygen</span>.</td><td></td></tr><tr><td>النبض والضغط + قنيتين كبيرتين + عينة دم</td><td><span class=\"tm\">Dr</span>: I will check your pulse! Nurse what is the <span class=\"tm\">Bl.P & HR</span>. <b class=\"num\">90 / 60</b> oOh! Ok two wide bore cannulas & take blood sample. Where is the source of bleeding???</td><td></td></tr><tr><td>جس البطن: ألم أو تيبس، والطرق: مصمتة أو متحركة</td><td><span class=\"tm\">Dr</span>: I need to feel your tummy! <span class=\"tm\">Tenderness</span>, <span class=\"tm\">Rigidity</span>. Can I percuss your tummy! <span class=\"tm\">Dullness</span>, <span class=\"tm\">Shift dullness</span>.</td><td></td></tr><tr><td>الضغط على الحوض</td><td><span class=\"tm\">Dr</span>: I will put pressure on your Hips. Ok.</td><td><span class=\"tm\">Pt</span>: OoOh Dr please No.</td></tr><tr><td>حزام الحوض + قسطرة بول لاستثناء إصابة المثانة</td><td><span class=\"tm\">Dr</span>: I am sorry! Put <span class=\"tm\">pelvic binder</span>! Insert <span class=\"tm\">urinary catheter</span>. Exclude <span class=\"tm\">bladder injury</span>.</td><td></td></tr><tr><td>جس الساقين</td><td><span class=\"tm\">Dr</span>: I will feel your legs. Ok.</td><td><span class=\"tm\">Pt</span>: OoOh Dr please no.</td></tr><tr><td>الفحص الكامل للساقين والنبض الطرفي والإحساس</td><td><span class=\"tm\">Dr</span>: I do apologize for this! <span class=\"tm\">Look, Feel, Palpate</span> both <span class=\"tm\">LL</span>. Can you shake your toes? Do you feel this needle? I will feel your pulse (<span class=\"tm\">distal pulsation</span>).</td><td></td></tr><tr><td>الإنهاء: مسكنات، نداء الأكبر، أشعة وموجات صوتية</td><td><span class=\"tm\">Dr</span>: I have finished (give <span class=\"tm\">analgesia</span>, Call seniors, <span class=\"tm\">X-rays</span>, <span class=\"tm\">US</span>).</td><td></td></tr></tbody></table></div><p>تمام كده. الترتيب اللي اتكلمنا فيه هو اللي بيحميك: المجرى الهوائي بالكلام، والرقبة، والصدر، والأكسجين، والقنيتين والدم، والبطن، والحوض والمثانة، والساقين والنبض الطرفي، وبعدين المسكنات والأشعة والأكبر منك.</p><h4 class=\"sh\">حالات الكبد والمرارة <span class=\"tm\">Liver & Biliary Cases</span></h4><p>1. تقيؤ دم أو براز أسود <span class=\"tm\">Hematemesis & Melena</span> (تفكيك وعائي في مريض كبدي <span class=\"tm\">vascular decompensating in hepatic patient</span>).</p><div class=\"tw\"><table><thead><tr><th>السبب</th><th>النسبة</th></tr></thead><tbody><tr><td>قرحة هضمية <span class=\"tm\">PU</span></td><td><b class=\"num\">55 %</b></td></tr><tr><td>التهاب مريء <span class=\"tm\">Esophagitis</span></td><td><b class=\"num\">35 %</b></td></tr><tr><td>دوالي <span class=\"tm\">Varices</span></td><td><b class=\"num\">13 %</b></td></tr><tr><td>ورم خبيث وتشوهات ومتلازمة مالوري فايس <span class=\"tm\">Mallory Weiss syndrome</span></td><td><b class=\"num\">5 %</b></td></tr></tbody></table></div><ul><li>التاريخ <span class=\"tm\">H/O</span>: هجمات مشابهة سابقة، ربط بالرباط المطاطي <span class=\"tm\">band ligation</span>، دم أحمر طازج.</li><li>الأعراض والعلامات <span class=\"tm\">C/P</span>: يرقان، شحوب، استسقاء، وذمة الطرفين السفليين، بول غامق.</li><li>التحاليل: ألبومين منخفض، بيليروبين مرتفع، أنيميا.</li></ul><h4 class=\"sh\">أولاً: الطوارئ</h4><div class=\"tw\"><table><thead><tr><th>الإجراء</th><th>التفصيل</th></tr></thead><tbody><tr><td>أنبوب رايل <span class=\"tm\">Ryle</span></td><td>وغسيل معوي بماء بارد أو محلول ملح + أدرينالين</td></tr><tr><td>حقنة شرجية</td><td>حقنة شرجية لتنزيل الدم المحتبس في الأمعاء (الكلمة في الأصل غير واضحة)</td></tr><tr><td>قنيات وقسطرة</td><td>تركيب كانيولات وقسطرة بول ومحاليل، ولو الضغط واقف: دوبامين</td></tr><tr><td>ضغط الدم</td><td>تسجيل ضغط الدم باستمرار</td></tr><tr><td>الضغط الوريدي المركزي <span class=\"tm\">CVP</span></td><td>غالباً تركيبه أفضل عشان تعرف تتحكم في المحاليل</td></tr><tr><td>عينات</td><td>نسحب عينات الدم عشان التحاليل (الهيموغلوبين أهم حاجة)</td></tr></tbody></table></div><h4 class=\"sh\">ملخص العلاج</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Ceftriaxone</td><td><b class=\"num\">1</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Flagyl</td><td><b class=\"num\">500</b> مجم زجاجة وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Konakion</td><td>أمبول وريد مخفف / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Dicynone وكابرون</td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>وحدة بلازما</td><td>وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>وحدة دم</td><td>بعد عمل عينة الفصيلة والتوافق / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Pantazol</td><td><b class=\"num\">40</b> مجم فيال + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>غسيل معوي بماء بارد</td><td>كل <b class=\"num\">4 – 6</b> ساعات</td></tr><tr><td>حقنة شرجية بماء بارد</td><td>كل <b class=\"num\">6 – 8</b> ساعات (بشرط ألا يقل الضغط عن <b class=\"num\">100 / 70</b>)</td></tr><tr><td>Hepamerz</td><td><b class=\"num\">3</b> أمبولات + <b class=\"num\">250</b> سم جلوكوز <b class=\"num\">5 %</b> الآن، ثم أمبول + <b class=\"num\">100</b> سم جلوكوز <b class=\"num\">5 %</b> / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Nootropil</td><td>أمبول وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Dopamine</td><td><b class=\"num\">2</b> أمبول + <b class=\"num\">200</b> سم محلول ملح بمعدل <b class=\"num\">10 – 20</b> نقطة / دقيقة</td></tr><tr><td>وضع المريض</td><td>بدرجة <b class=\"num\">45</b> درجة على ماسك أكسجين <b class=\"num\">5</b> لتر / دقيقة متقطع</td></tr><tr><td>العلامات الحيوية</td><td>كل ساعتين</td></tr><tr><td>قياس <span class=\"tm\">CVP</span></td><td>كل <b class=\"num\">4</b> ساعات</td></tr><tr><td>خريطة سوائل</td><td>يومياً</td></tr><tr><td>بالفم</td><td>لا شيء</td></tr><tr><td>سكر عشوائي</td><td>كل <b class=\"num\">6</b> ساعات، ويعطى إنسولين مائي حسب الجدول</td></tr><tr><td>متابعة</td><td>حدوث غيبوبة أو استمرار النزيف</td></tr></tbody></table></div><h4 class=\"sh\">دليل <span class=\"tm\">SIGN</span> في نزيف الجهاز الهضمي العلوي والسفلي</h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>1- الإنعاش بالسوائل <span class=\"tm\">Fluid Resuscitation</span></td><td>لو الفقد المتوقع في الدم أكثر من <b class=\"num\">30 %</b>: أعط كولويد أو كريستالويد لحد ما يوصل الدم. ولو الفقد أكثر من <b class=\"num\">30 %</b> (انخفاض الضغط، سرعة قلب وتنفس عالية) ابدأ نقل الدم <span class=\"tm\">DCL</span>.</td></tr><tr><td>2- العلاج الدوائي المبكر</td><td>مثبط مضخة البروتون <span class=\"tm\">PPI</span> (Pantazol أو Omeprazole) <b class=\"num\">80</b> مجم بلعة ثم تسريب <b class=\"num\">8</b> مجم / ساعة لمدة <b class=\"num\">72</b> ساعة</td></tr><tr><td>3- المنظار العاجل <span class=\"tm\">Urgent Endoscopy</span></td><td>في النزيف النشط خلال <b class=\"num\">24</b> ساعة</td></tr><tr><td>4- استئصال الملوية البوابية <span class=\"tm\">H. pylori</span> </td><td>للمريض الموجب: علاج لمدة أسبوع ثم اختبار النفس للتأكد، مع الاستمرار على <span class=\"tm\">PPI</span> لمدة <b class=\"num\">3</b> أسابيع</td></tr><tr><td>5- إيقاف</td><td><span class=\"tm\">NSAID</span>، <span class=\"tm\">Aspirin</span>، <span class=\"tm\">Clopidogrel</span>، و<span class=\"tm\">Warfarin</span> لحد ما المريض يخف ويبقى في داعي لاستخدامها</td></tr><tr><td>6- المضاد الحيوي</td><td>لا فرق بين <span class=\"tm\">Norfloxacillin</span> و<span class=\"tm\">Ceftriaxone</span></td></tr><tr><td>7- مضاد وعائي لدوالي النزيف <span class=\"tm\">Vaso Active Agent</span></td><td><span class=\"tm\">Terlipressin</span> <b class=\"num\">1</b> مجم مرتين يومياً، و<span class=\"tm\">Somatostatin</span> <b class=\"num\">250</b> ميكروجرام بلعة ثم <b class=\"num\">250</b> تسريب / ساعة لمدة <b class=\"num\">72</b> ساعة</td></tr><tr><td>8- الوقاية <span class=\"tm\">Prevention</span></td><td>منظار + <span class=\"tm\">Propranolol</span></td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "إزاي تعرف إن المجرى الهوائي سليم في المسح الأولي؟",
+        "opts": [
+          "A. المريض رد عليك بكلام مفهوم.",
+          "B. المريض عنده صوت صفير.",
+          "C. الأشعة طلعت سليمة.",
+          "D. الضغط طبيعي."
+        ],
+        "ans": "A",
+        "why": "الورقة: Pt: Hello (he can talk! air way mostly intact). فالكلام أول اختبار للمجرى الهوائي.",
+        "others": [
+          "B — دي علامة خطر.",
+          "C — مش الأول.",
+          "D — مش الأول."
+        ]
+      },
+      {
+        "q": "أول حاجة تعملها للرقبة في المسح الأولي؟",
+        "opts": [
+          "A. تحس القصبة الهوائية في مكانها وتعمل كولار رقبة مع أكياس رمل.",
+          "B. تحرّك رقبة المريض لفحص المدى.",
+          "C. تطلب أشعة رقبة قبل أي حاجة.",
+          "D. ترفع الرأس لتحت."
+        ],
+        "ans": "A",
+        "why": "الورقة: I need to feel the wind pipe (centralized not shifted). Now, put a neck collar for the patient with sand bags.",
+        "others": [
+          "B — خطر.",
+          "C — مش الأول.",
+          "D — خطر."
+        ]
+      },
+      {
+        "q": "لما الضغط يطلع 90/60 في المسح الأولي، تعمل إيه؟",
+        "opts": [
+          "A. قنيتين كبيرتين وعينة دم، وتسأل عن مصدر النزيف.",
+          "B. تعطي دوبامين فوراً.",
+          "C. تطلب دم قبل القنيات.",
+          "D. ترفع الساقين فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: 90\\60 oOh! Ok two wide bore cannulas & take blood sample. Where is the source of bleeding???",
+        "others": [
+          "B — مش الأول في الورقة.",
+          "C — لازم قنية الأول.",
+          "D — مش المطلوب."
+        ]
+      },
+      {
+        "q": "أشهر سبب لتقيؤ الدم أو البراز الأسود في المريض الكبدي؟",
+        "opts": [
+          "A. القرحة الهضمية 55 %.",
+          "B. دوالي المرئ 55 %.",
+          "C. التهاب المريء 55 %.",
+          "D. الورم الخبيث 55 %."
+        ],
+        "ans": "A",
+        "why": "الورقة: Causes: 55 % PU، 35 % esophagitis، 13 % varices، 5 % malignancy and malformation and Mallory Weiss syndrome.",
+        "others": [
+          "B — الدوالي 13 %.",
+          "C — 35 %.",
+          "D — 5 %."
+        ]
+      },
+      {
+        "q": "جرعة الـ PPI في نزيف الجهاز الهضمي حسب دليل SIGN؟",
+        "opts": [
+          "A. 80 مجم بلعة ثم تسريب 8 مجم/ساعة لمدة 72 ساعة.",
+          "B. 40 مجم مرة يومياً.",
+          "C. 20 مجم مرتين يومياً.",
+          "D. 120 مجم مرة واحدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: PPI (pantazol, omeprazole) 80 mg bolus then infusion 8 mg/hour for 72 hours. وفي كلام الكتب: بنتازول 80 مجم الآن وريد ثم تسريب مستمر 8 مجم/ساعة (فيال 40 مجم + 50 سم محلول ملح بمعدل 10 سم/ساعة).",
+        "others": [
+          "B — ضعيفة.",
+          "C — ضعيفة.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "مضاد الوعاء المستخدم لنزيف الدوالي وجرعته؟",
+        "opts": [
+          "A. Terlipressin 1 مجم مرتين يومياً، وسوماتوستاتين 250 ميكروجرام بلعة ثم 250 تسريب/ساعة لمدة 72 ساعة.",
+          "B. دوبامين 2 أمبول في 200 سم.",
+          "C. أوكتريوتيد 50 ميكروجرام مرة واحدة.",
+          "D. بروبرانولول وريد."
+        ],
+        "ans": "A",
+        "why": "الورقة: Vaso Active Agent for Variceal Bleeding — Terlipressin 1 mg twice/daily، somatostatin 250 microgram bolus then 250 infusion/hour for 72 hours. والوقاية: منظار + Propranolol.",
+        "others": [
+          "B — ده لوقف الضغط.",
+          "C — مش في الورقة.",
+          "D — البروبرانولول للوقاية فموياً."
+        ]
+      },
+      {
+        "q": "إمتى تعمل المنظار في النزيف النشط؟",
+        "opts": [
+          "A. خلال 24 ساعة.",
+          "B. خلال أسبوع.",
+          "C. بعد استقرار المريض شهر.",
+          "D. بعد نقل 5 وحدات دم."
+        ],
+        "ans": "A",
+        "why": "الورقة: 3-Urgent Endoscopy: In active bleeding within 24 hours.",
+        "others": [
+          "B — متأخر.",
+          "C — متأخر جداً.",
+          "D — مش شرط في الورقة."
+        ]
+      },
+      {
+        "q": "الحقنة الشرجية بماء بارد بتتعمل كل قد إيه وبأي شرط؟",
+        "opts": [
+          "A. كل 6 – 8 ساعات وبشرط ألا يقل الضغط عن 100/70.",
+          "B. كل ساعة بدون شرط.",
+          "C. مرة واحدة في اليوم.",
+          "D. كل 12 ساعة مع دوبامين."
+        ],
+        "ans": "A",
+        "why": "الورقة: حقنة شرجية بماء بارد / 8-6 ساعات (بحيث لا يقل الضغط عن 100\\70).",
+        "others": [
+          "B — خطر.",
+          "C — قليل.",
+          "D — مش في الورقة."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "أول اختبار للمجرى الهوائي؟",
+        "a": "كلام المريض: لو رد عليك بكلام مفهوم فالمجرى الهوائي سليم غالباً (he can talk! airway mostly intact)."
+      },
+      {
+        "q": "ترتيب المسح الأولي في السكربت؟",
+        "a": "تعريف بالنفس، كلام، القصبة الهوائية وكولار الرقبة، جس وطرق وسمع الصدر، ماسك أكسجين عالي التدفق، النبض والضغط وقنيتان كبيرتان وعينة دم، جس وطرق البطن، الضغط على الحوض وحزام الحوض وقسطرة بول، الساقان والنبض الطرفي، ثم مسكنات وأشعة ونداء الأكبر."
+      },
+      {
+        "q": "أسباب تقيؤ الدم والبراز الأسود ونسبها؟",
+        "a": "قرحة هضمية 55 %، التهاب مريء 35 %، دوالي 13 %، وورم خبيث وتشوهات ومالوري فايس 5 %."
+      },
+      {
+        "q": "علامات المريض الكبدي النازف؟",
+        "a": "يرقان، شحوب، استسقاء، وذمة الطرفين السفليين، بول غامق، وألبومين منخفض وبيليروبين مرتفع وأنيميا."
+      },
+      {
+        "q": "أول إجراءات الطوارئ في النزيف الهضمي؟",
+        "a": "أنبوب Ryle وغسيل بماء بارد أو محلول ملح وأدرينالين، وحقنة شرجية لتنزيل الدم، وكانيولات وقسطرة بول ومحاليل، وتسجيل الضغط، وCVP، وعينات دم."
+      },
+      {
+        "q": "روشتة النزيف الهضمي؟",
+        "a": "Ceftriaxone 1 جم وريد كل 12 ساعة، Flagyl 500 مجم زجاجة كل 12 ساعة، Konakion أمبول كل 24 ساعة، Dicynone وكابرون كل 8 ساعات، Pantazol 40 مجم + 100 سم محلول ملح كل 12 ساعة، وبلازما كل 8 ساعات ودم بعد التوافق كل 12 ساعة."
+      },
+      {
+        "q": "وضع المريض والأكسجين والمتابعة؟",
+        "a": "وضع 45 درجة على ماسك أكسجين 5 لتر/دقيقة متقطع، علامات حيوية كل ساعتين، CVP كل 4 ساعات، خريطة سوائل يومياً، لا شيء بالفم، وسكر عشوائي كل 6 ساعات بإنسولين حسب الجدول."
+      },
+      {
+        "q": "بنود دليل SIGN الثمانية؟",
+        "a": "إنعاش بالسوائل، PPI 80 مجم بلعة ثم 8 مجم/ساعة 72 ساعة، منظار عاجل خلال 24 ساعة، استئصال H. pylori أسبوع مع PPI 3 أسابيع، إيقاف NSAID والأسبرين والكلوبيدوجريل والوارفارين، مضاد حيوي بلا فرق بين Norfloxacillin وCeftriaxone، Terlipressin 1 مجم مرتين وسوماتوستاتين 250 بلعة ثم 250/ساعة 72 ساعة، والوقاية منظار + Propranolol."
+      },
+      {
+        "q": "Hepamerz في النزيف الهضمي؟",
+        "a": "3 أمبولات + 250 سم جلوكوز 5 % الآن، ثم أمبول + 100 سم جلوكوز 5 % كل 12 ساعة."
+      },
+      {
+        "q": "الدوبامين في وقوف الضغط؟",
+        "a": "2 أمبول + 200 سم محلول ملح بمعدل 10 – 20 نقطة/دقيقة."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch10.pdf"
   }
 ]
 },
