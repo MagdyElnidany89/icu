@@ -19441,6 +19441,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch23.pdf"
+  },
+  {
+    "id": "ch24",
+    "n": 24,
+    "en": "ACLS and basic life support",
+    "ar": "دعم الحياة القلبي المتقدم",
+    "html": "<p>دعم الحياة القلبي المتقدم <span class=\"tm\">Advanced Cardiac Life Support (ACLS)</span>: الأساسيات، والإنعاش عالي الجودة، والإنعاش الكهربائي والأدوية، وخوارزمية توقف القلب عند الكبار، ثم مجرى الهواء وإدارة عودة الدورة الدموية.</p><h4 class=\"sh\">السيناريو <span class=\"tm\">Basic Life Support</span></h4><p>أنت في الشارع وواحد مرمي على الأرض وشكله مغمى عليه أو ميت، أو أنت في المستشفى لكن في قسم غير مجهز، بتتعامل مع الحالة دي بالصورة الآتية.</p><p>اتأكد من ثلاثة: <b class=\"num\">1</b>- مفيش استجابة <span class=\"tm\">unresponsiveness</span>، <b class=\"num\">2</b>- مفيش تنفس <span class=\"tm\">No Breathing</span>، <b class=\"num\">3</b>- مفيش نبض <span class=\"tm\">pulseless</span>.</p><p>ابدأ إنعاش قلبي رئوي عالي الجودة بالضغط فورًا وبدون تأخير، وما تنساش الخمسة بتوع الجودة:</p><div class=\"tw\"><table><thead><tr><th>#</th><th>بند الجودة <span class=\"tm\">Quality issue</span></th></tr></thead><tbody><tr><td>1</td><td>اضغط بقوة وسرعة <span class=\"tm\">push hard and fast</span>: <b class=\"num\">2</b> بوصة = <b class=\"num\">5</b> سم</td></tr><tr><td>2</td><td>اسمح بارتداد كامل للصدر <span class=\"tm\">Allow complete chest recoil</span></td></tr><tr><td>3</td><td>قلل التوقف <span class=\"tm\">minimize interruption</span></td></tr><tr><td>4</td><td>نسبة الضغط للتهوية <span class=\"tm\">Compression : Ventilation ratio</span> = <b class=\"num\">30 : 2</b></td></tr><tr><td>5</td><td>تجنب فرط التهوية <span class=\"tm\">Avoid Hyperventilation</span></td></tr></tbody></table></div><p>وبالبلدي: بمجرد ما تلاقي مفيش استجابة لنداء أو زغيق أو تنبيه على الكتف، ومفيش نفس أو حركة للصدر، نادي أو اطلب المساعدة حالًا في أسرع وقت، وبعدها حس النبض؛ لو مفيش نبض ابدأ على طول بالضغط على صدر العيان بالمواصفات اللي قلناها. ولو لاقيت نبض يكفي إنك تحافظ على مجرى الهواء وتعمله نفس.</p><h4 class=\"sh\">الإنعاش الكهربائي <span class=\"tm\">Defibrillation</span> والإيقاع</h4><p>بمجرد ما توصل المساعدة ويكون في مونيتور، وصّل العيان عليه، أو بمعنى أصح جهاز الصدمات، عشان تشوف كهربية القلب ماشية إزاي وهل هي من النوع اللي تُصعق ولا لا. وبالإنجليزي كلام الكتب كالآتي: <span class=\"tm\">When Defibrillator or AED present attach to patient immediately without delay and check the Rhythm</span>.</p><div class=\"tw\"><table><thead><tr><th>نوع الإيقاع</th><th>التفصيل</th></tr></thead><tbody><tr><td>إيقاع قابل للصعق <span class=\"tm\">Shockable Rhythm</span></td><td>رجفان بطيني <span class=\"tm\">VF</span> أو تسرع بطيني بلا نبض <span class=\"tm\">Pulseless VT</span> (بجهاز الصدمات اليدوي <span class=\"tm\">Manual Dfib</span>: <b class=\"num\">200</b> جول غير متزامن <span class=\"tm\">Unsynchronized</span>)</td></tr><tr><td>إيقاع غير قابل للصعق <span class=\"tm\">Non-Shockable Rhythm</span></td><td>انبساط <span class=\"tm\">Asystole</span> أو نشاط كهربي بلا نبض <span class=\"tm\">PEA</span></td></tr></tbody></table></div><p>مافيش قاعدة للأتروبين في دليل <span class=\"tm\">AHA</span> الجديد <b class=\"num\">2011</b> لدعم الحياة القلبي المتقدم <span class=\"tm\">NO More rule of Atropin</span>.</p><ul><li>بمجرد ما تعطي صدمة، ابدأ فورًا إنعاشًا عالي الجودة بالضغط، وبعد <b class=\"num\">2</b> دقيقة افحص الإيقاع: قابل للصعق أو لا.</li><li>الدراسات بتقول إن حالات الرجفان البطيني والتسرع البطيني بلا نبض اللي بتاخد صدمة مبكرة في أول <b class=\"num\">3</b> دقائق نتيجتها أفضل.</li><li>أعطِ الصدمة الأولى فورًا وبدون تأخير بمجرد وجود جهاز الصدمات جنبك، وبعدها الصدمة التانية، وخلال ده حاول توصل مدخل وريدي <span class=\"tm\">IV Access</span> لأن بعد الصدمة التالتة بندي الأدوية: إبينفرين <span class=\"tm\">Epinephrine</span> وأميودارون <span class=\"tm\">Amiodarone</span>.</li><li>في الانبساط والنشاط الكهربي بلا نبض <span class=\"tm\">Asystole \\ PEA</span>: كمّل الإنعاش وأعطِ إبينفرين كل <b class=\"num\">5</b> دقائق.</li></ul><h4 class=\"sh\">خوارزمية توقف القلب عند الكبار <span class=\"tm\">Adult Cardiac Arrest</span></h4><p>نادى أو اطلب المساعدة وفعّل استجابة الطوارئ <span class=\"tm\">Shout for Help / Activate Emergency Response</span>، وبعدها:</p><div class=\"tw\"><table><thead><tr><th>#</th><th>الخطوة</th></tr></thead><tbody><tr><td>1</td><td>ابدأ الإنعاش <span class=\"tm\">Start CPR</span>: أعطِ أكسجين، وركّب مونيتور أو جهاز صدمات</td></tr><tr><td>2</td><td>هل الإيقاع قابل للصعق؟ <span class=\"tm\">Rhythm shockable?</span> — نعم: رجفان بطيني أو تسرع بطيني بلا نبض <span class=\"tm\">VF/VT</span>. لا: انبساط أو نشاط كهربي بلا نبض <span class=\"tm\">Asystole/PEA</span>، وروح للخطوة <b class=\"num\">9</b></td></tr><tr><td>3</td><td>صدمة <span class=\"tm\">Shock</span></td></tr><tr><td>4</td><td>إنعاش <b class=\"num\">2</b> دقيقة <span class=\"tm\">CPR 2 min</span> + مدخل وريدي <span class=\"tm\">IV/IO access</span></td></tr><tr><td>5</td><td>هل الإيقاع قابل للصعق؟ — نعم: صدمة تانية</td></tr><tr><td>6</td><td>إنعاش <b class=\"num\">2</b> دقيقة + إبينفرين كل <b class=\"num\">3 – 5</b> دقائق + فكر في مجرى هواء متقدم و<span class=\"tm\">capnography</span></td></tr><tr><td>7</td><td>هل الإيقاع قابل للصعق؟ — نعم: صدمة تالتة</td></tr><tr><td>8</td><td>إنعاش <b class=\"num\">2</b> دقيقة + أميودارون + علاج الأسباب القابلة للعكس</td></tr><tr><td>9</td><td>في مسار غير القابل للصعق: إنعاش <b class=\"num\">2</b> دقيقة + مدخل وريدي + إبينفرين كل <b class=\"num\">3 – 5</b> دقائق + فكر في مجرى هواء متقدم و<span class=\"tm\">capnography</span></td></tr><tr><td>10</td><td>هل الإيقاع قابل للصعق؟ — نعم: ارجع للخطوة <b class=\"num\">5</b> أو <b class=\"num\">7</b></td></tr><tr><td>11</td><td>إنعاش <b class=\"num\">2</b> دقيقة + علاج الأسباب القابلة للعكس</td></tr><tr><td>12</td><td>لو مفيش علامات عودة الدورة الدموية التلقائية <span class=\"tm\">ROSC</span> اذهب للخطوة <b class=\"num\">10</b> أو <b class=\"num\">11</b>، ولو حصلت <span class=\"tm\">ROSC</span> اذهب لرعاية ما بعد توقف القلب <span class=\"tm\">Post-Cardiac Arrest Care</span></td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>جودة الإنعاش <span class=\"tm\">CPR Quality</span></td><td>اضغط أكثر من <b class=\"num\">2</b> بوصة (<b class=\"num\">5</b> سم) وبسرعة أكثر من <b class=\"num\">100</b>/دقيقة، واسمح بارتداد كامل للصدر، وقلل التوقف، وتجنب فرط التهوية، وبدّل الضاغط كل <b class=\"num\">2</b> دقيقة، ولو مفيش مجرى هواء متقدم فالنسبة <b class=\"num\">30 : 2</b></td></tr><tr><td>قياس الجودة</td><td>في الموجات الكمية <span class=\"tm\">Quantitative waveform capnography</span>: لو <span class=\"tm\">PETCO2</span> أقل من <b class=\"num\">10</b> ملم زئبق حاول تحسن جودة الإنعاش. وفي الضغط داخل الشريان: لو الضغط الانبساطي في مرحلة الارتخاء أقل من <b class=\"num\">20</b> ملم زئبق حاول تحسن جودة الإنعاش</td></tr><tr><td>عودة الدورة <span class=\"tm\">ROSC</span></td><td>نبض وضغط دم، وارتفاع مفاجئ مستمر في <span class=\"tm\">PETCO2</span> (عادة <b class=\"num\">40</b> ملم زئبق أو أكثر)، وموجات ضغط شرياني تلقائية مع المراقبة داخل الشريان</td></tr><tr><td>طاقة الصدمة <span class=\"tm\">Shock Energy</span></td><td>ثنائي الطور <span class=\"tm\">Biphasic</span>: حسب توصية المصنع من <b class=\"num\">120</b> إلى <b class=\"num\">200</b> جول، ولو مش معروف استخدم أقصى طاقة متاحة، والجرعات التانية واللي بعدها تكون مكافئة ويمكن النظر في جرعات أعلى. أحادي الطور <span class=\"tm\">Monophasic</span>: <b class=\"num\">360</b> جول</td></tr><tr><td>العلاج الدوائي <span class=\"tm\">Drug Therapy</span></td><td>إبينفرين وريد أو داخل العظم <span class=\"tm\">IV/IO</span>: <b class=\"num\">1</b> مجم كل <b class=\"num\">3 – 5</b> دقائق. فازوبريسين <span class=\"tm\">Vasopressin</span> وريد أو داخل العظم: <b class=\"num\">40</b> وحدة يمكن أن تحل محل الجرعة الأولى أو التانية من الإبينفرين. أميودارون وريد أو داخل العظم: الجرعة الأولى <b class=\"num\">300</b> مجم بلعة، والجرعة التانية <b class=\"num\">150</b> مجم</td></tr><tr><td>مجرى الهواء المتقدم <span class=\"tm\">Advanced Airway</span></td><td>مجرى هواء فوق المزمار <span class=\"tm\">Supraglottic advanced airway</span> أو تنبيب رغامي <span class=\"tm\">endotracheal intubation</span>، مع <span class=\"tm\">Waveform capnography</span> لتأكيد ومراقبة مكان الأنبوبة، و<b class=\"num\">8 – 10</b> نفس في الدقيقة مع ضغط صدري مستمر</td></tr><tr><td>الأسباب القابلة للعكس <span class=\"tm\">Reversible Causes</span></td><td>نقص حجم الدم <span class=\"tm\">Hypovolemia</span>، نقص الأكسجين <span class=\"tm\">Hypoxia</span>، أيونات الهيدروجين <span class=\"tm\">Hydrogen ion (acidosis)</span>، نقص أو زيادة البوتاسيوم <span class=\"tm\">Hypo-/hyperkalemia</span>، انخفاض الحرارة <span class=\"tm\">Hypothermia</span>، استرواح صدري ضاغط <span class=\"tm\">Tension pneumothorax</span>، دكاك قلبي <span class=\"tm\">Tamponade, cardiac</span>، سموم <span class=\"tm\">Toxins</span>، جلطة <span class=\"tm\">Thrombosis, pulmonary / coronary</span></td></tr></tbody></table></div><h4 class=\"sh\">مجرى الهواء <span class=\"tm\">Airway</span></h4><p>خلال فترة الخبرة القليلة في الشغل في المستشفيات، أول حالة بتجرى عليها وبتنادي على طول لدكتور التخدير أو العناية يجي يركب أنبوبة، في حين إن الأنبوبة الحنجرية مش مهمة بالصورة اللي أنت متخيلها. المهم بالنسبة لينا إننا نحافظ على مجرى الهواء مفتوح عشان نوصل أكسجين للمخ وللقلب، وده ممكن يتم بطرق كتيرة مش ضروري بتركيب الأنبوبة الحنجرية فقط. ومن ضمن الطرق المختلفة دي:</p><div class=\"tw\"><table><thead><tr><th>النوع</th><th>الطرق</th></tr></thead><tbody><tr><td>مناورات الفتح</td><td><b class=\"num\">1</b>- رفع الرأس وإمالته ورفع الذقن <span class=\"tm\">Head Tilt–Chin Lift</span>، <b class=\"num\">2</b>- دفع الفك <span class=\"tm\">Jaw Thrust</span></td></tr><tr><td>أدوات مساعدة <span class=\"tm\">Adjunctive Airway Instrument</span></td><td><b class=\"num\">1</b>- مجرى هواء فموي بلعومي <span class=\"tm\">oropharyngeal airway</span>، <b class=\"num\">2</b>- مجرى هواء أنفي بلعومي <span class=\"tm\">Nasopharyngeal airway</span></td></tr><tr><td>تهوية بالقناع والكيس <span class=\"tm\">Bag–Mask Ventilation</span></td><td>أثناء الإنعاش بتدي النفس بالطريقة دي، وهي أفضل من حاجز الحماية <span class=\"tm\">Barrier</span> ومن النفس فم لفم <span class=\"tm\">mouth–to–mouth Breath</span>، وبتتعمل بمنقذ واحد <span class=\"tm\">One Rescuer</span> أو بمنقذين <span class=\"tm\">Two Rescuer</span></td></tr><tr><td>متقدم</td><td><b class=\"num\">1</b>- قناع حنجري <span class=\"tm\">Laryngeal mask Airway</span>، <b class=\"num\">2</b>- تنبيب رغامي <span class=\"tm\">EndoTracheal Tube Intubation</span></td></tr></tbody></table></div><p>الميزة لما تركب أنبوبة حنجرية أو أنبوبة لارينجيال إنك بدل ما واحد يضغط <b class=\"num\">30</b> مرة والتاني ينفخ مرتين، دلوقتي هما الاتنين بقوا منفصلين عن بعض: <b class=\"num\">100</b> ضغطة في الدقيقة وتنفيخة كل <b class=\"num\">6</b> ثواني، يعني بمعدل <b class=\"num\">10</b> تنفيخات في الدقيقة. وطبعًا كدة وفرت حماية لمجرى الهواء من إن المريض يشرق، له بطنه مليانة أكل. ولو مش قدرت تركّب كانيولا تقدر تدّي العلاجات عن طريق الأنبوبة بس بجرعة مضاعفة مرتين أو تلات مرات. وأخيرًا، وده ممكن يكون خيال علمي للبعض، ممكن وحتى بالنسبة لا، بتوصل توصيلة من الأنبوبة للمونيتور اسمها <span class=\"tm\">Co2 Capnography Waveform</span> تقدر منها تشوف نسبة ثاني أكسيد الكربون بالدورة الدموية، واللي لازم تكون أعلى من <b class=\"num\">10</b> ملم زئبق، لأنه لو أقل من كدة معناها إنك مش بتعمل ضغط كويس ويفضل تحسن الأداء بتاعك.</p><p>ولما ربنا يكرّم والحمد لله لقيته رجع، عن طريق إنك بصيت على المونيتور ولاقيت الآتي: إيقاع منظم <span class=\"tm\">Organized Rhythm</span> + نبض يمكن حسّه <span class=\"tm\">Pulse could be felt</span>، الآن بنسميها عودة الدورة الدموية التلقائية <span class=\"tm\">ROSC</span>.</p><h4 class=\"sh\">إدارة عودة الدورة الدموية <span class=\"tm\">Management of ROSC</span></h4><div class=\"tw\"><table><thead><tr><th>#</th><th>البند</th></tr></thead><tbody><tr><td>1</td><td>الأكسجة والتهوية <span class=\"tm\">Oxygenation and Ventilation</span>: استهدف <span class=\"tm\">SaO2</span> من <b class=\"num\">94 %</b> إلى <b class=\"num\">99 %</b>، واضبط الـ <span class=\"tm\">Fio</span> في جهاز التنفس الصناعي على هذا الأساس</td></tr><tr><td>2</td><td>حافظ على ضغط دم كويس <span class=\"tm\">Maintaine a Good Blood Pressure</span>: أعطِ بلعة من <b class=\"num\">1 – 2</b> لتر محلول ملح أو رينجر لاكتات <span class=\"tm\">lactated Ringer</span>، وابدأ مقويات القلب <span class=\"tm\">Inotropes</span> لو في داعي: أدرينالين <span class=\"tm\">Adrenaline</span> <b class=\"num\">0.5 – 1</b> ميك / كجم / ساعة، ولمريض وزنه <b class=\"num\">70</b> كجم تبقى من <b class=\"num\">7</b> إلى <b class=\"num\">35</b> ميك / الدقيقة (كما هي في الورقة، راجع الحساب في الملاحظة أسفل الجدول)</td></tr><tr><td>3</td><td>بص على الاستجابة <span class=\"tm\">Responsiveness</span>: لو مش موجودة فمعناها حصلت إصابة عصبية <span class=\"tm\">Neurological insult</span>، فروح للتبريد العلاجي <span class=\"tm\">therapeutic hypothermia</span> بمحلول <b class=\"num\">4</b> درجة مئوية لمدة <b class=\"num\">12 – 24</b> ساعة لتحسين النتيجة وتقليل الضرر العصبي</td></tr><tr><td>4</td><td>موجات الكابنوجرافي <span class=\"tm\">Waveform Capnography</span> تكون بين <b class=\"num\">35</b> و<b class=\"num\">40</b> ملم زئبق</td></tr><tr><td>5</td><td>ما تنساش أبدًا الـ <span class=\"tm\">Hs & Ts</span> أثناء الإنعاش وبعده</td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>المجموعة</th><th>الأسباب</th></tr></thead><tbody><tr><td>الـ <span class=\"tm\">Hs</span></td><td>نقص حجم الدم <span class=\"tm\">Hypovolemia</span>، نقص الأكسجين <span class=\"tm\">Hypoxia</span>، أيونات الهيدروجين <span class=\"tm\">Hydrogen ions</span>، نقص أو زيادة البوتاسيوم <span class=\"tm\">Hypo/Hyper Kalemia</span>، نقص سكر الدم <span class=\"tm\">Hypoglycemia</span>، انخفاض الحرارة <span class=\"tm\">Hypothermia</span></td></tr><tr><td>الـ <span class=\"tm\">Ts</span></td><td>استرواح صدري ضاغط <span class=\"tm\">Tension pneumothorax</span>، دكاك قلبي <span class=\"tm\">Tamponade</span>، سموم <span class=\"tm\">Toxins</span>، جلطة <span class=\"tm\">Thrombosis</span> (رئوية <span class=\"tm\">Pulmonary</span> أو تاجية <span class=\"tm\">Coronary</span>)</td></tr></tbody></table></div><p>ملاحظة على جرعة الأدرينالين في الورقة: المكتوب <b class=\"num\">0.5 – 1</b> ميك / كجم / ساعة ولمريض <b class=\"num\">70</b> كجم من <b class=\"num\">7</b> إلى <b class=\"num\">35</b> ميك / الدقيقة. الحساب لا يطابق المكتوب، لأن <b class=\"num\">0.5</b> × <b class=\"num\">70</b> = <b class=\"num\">35</b> ميك / ساعة و<b class=\"num\">1</b> × <b class=\"num\">70</b> = <b class=\"num\">70</b> ميك / ساعة، يعني من <b class=\"num\">35</b> إلى <b class=\"num\">70</b> ميك / ساعة = <b class=\"num\">0.6</b> إلى <b class=\"num\">1.2</b> ميك / الدقيقة. فتُراجع الجرعة على الأصل قبل الاستخدام.</p>",
+    "questions": [
+      {
+        "q": "بنود الإنعاش عالي الجودة الخمسة؟",
+        "opts": [
+          "A. اضغط بقوة وسرعة (2 بوصة = 5 سم)، ارتداد كامل للصدر، أقل توقف، نسبة 30:2، وتجنب فرط التهوية.",
+          "B. اضغط ببطء وعمق قليل.",
+          "C. تهوية كثيرة فقط.",
+          "D. لا شيء."
+        ],
+        "ans": "A",
+        "why": "الورقة: 5 quality issues — 1-push hard and fast (2 inches = 5cm)، 2-Allow complete chest recoil، 3-minimize interruption، 4-Compression:Ventilation ratio 30:2، 5-Avoid Hyperventilation.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أنواع الإيقاع القابل للصعق وطاقة الصدمة اليدوية؟",
+        "opts": [
+          "A. VF و Pulseless VT، والطاقة 200 جول غير متزامن.",
+          "B. Asystole و PEA، 200 جول.",
+          "C. VF فقط، 50 جول.",
+          "D. كل الإيقاعات تُصعق."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1-Shockable Rhythm: VF \\ Pulseless VT (Manual Dfib. 200 Joules Unsynchronized)، 2-Non-Shockable Rhythm: Asystole\\PEA.",
+        "others": [
+          "B — دي غير قابلة للصعق.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "بعد كام صدمة نبدأ الأدوية (إبينفرين وأميودارون)؟",
+        "opts": [
+          "A. بعد الصدمة التالتة.",
+          "B. بعد الصدمة الأولى.",
+          "C. بعد 10 دقائق.",
+          "D. لا نبدأ أبدًا."
+        ],
+        "ans": "A",
+        "why": "الورقة: أعطِ الصدمة الأولى فورًا ثم التانية، وحاول توصل IV Access، لأن بعد الصدمة التالتة بندي الأدوية: Epinephrine & Amiodarone.",
+        "others": [
+          "B — بدري.",
+          "C — متأخر.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "في الانبساط والـ PEA: إبينفرين كل كام؟",
+        "opts": [
+          "A. كل 5 دقائق مع استمرار الإنعاش.",
+          "B. كل 30 ثانية.",
+          "C. مرة واحدة فقط.",
+          "D. كل ساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Asystole\\PEA: Continue CPR and give Epinephrine every 5 min. وفي الخوارزمية الإبينفرين كل 3-5 دقائق.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة الأميودارون في الخوارزمية؟",
+        "opts": [
+          "A. 300 مجم بلعة أولى، و150 مجم تانية.",
+          "B. 150 مجم أولى، و300 تانية.",
+          "C. 1 مجم كل 5 دقائق.",
+          "D. 40 وحدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Amiodarone IV/IO Dose: First dose 300 mg bolus، Second dose 150 mg.",
+        "others": [
+          "B — مقلوبة.",
+          "C — دي الإبينفرين.",
+          "D — دي الفازوبريسين."
+        ]
+      },
+      {
+        "q": "هدف الأكسجين بعد عودة الدورة ROSC؟",
+        "opts": [
+          "A. SaO2 من 94 % إلى 99 % مع ضبط FiO2.",
+          "B. 100 % دائمًا.",
+          "C. 70 % إلى 80 %.",
+          "D. لا يهم."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1-Oxygenation and Ventilation: Aim for SaO2 94%-99% and Optimize your Fio in mechanical Ventilator according to that.",
+        "others": [
+          "B — غلط.",
+          "C — منخفض.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "التبريد العلاجي بعد ROSC من غير استجابة؟",
+        "opts": [
+          "A. محلول 4 درجات مئوية لمدة 12-24 ساعة.",
+          "B. محلول 40 درجة لمدة ساعة.",
+          "C. لا تبريد.",
+          "D. تبريد لمدة أسبوع."
+        ],
+        "ans": "A",
+        "why": "الورقة: لو مفيش استجابة فمعناها حصلت إصابة عصبية، فروح للتبريد العلاجي therapeutic hypothermia بمحلول 4C لمدة 12-24 ساعة.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — مدة غير مذكورة."
+        ]
+      },
+      {
+        "q": "قيمة الكابنوجرافي المطلوبة بعد ROSC؟",
+        "opts": [
+          "A. من 35 إلى 40 ملم زئبق.",
+          "B. أقل من 10 ملم زئبق.",
+          "C. 100 ملم زئبق.",
+          "D. من 5 إلى 10."
+        ],
+        "ans": "A",
+        "why": "الورقة: 4-Waveform Capnography to be between 35-40 mmHg. وأثناء الإنعاش لازم تكون أعلى من 10 ملم زئبق.",
+        "others": [
+          "B — دي علامة ضغط غير كافي.",
+          "C — عالية جدًا.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "تأكد من إيه أول حاجة؟",
+        "a": "مفيش استجابة، مفيش تنفس، مفيش نبض: unresponsiveness، No Breathing، pulseless."
+      },
+      {
+        "q": "بنود جودة الإنعاش الخمسة؟",
+        "a": "اضغط بقوة وسرعة (2 بوصة = 5 سم)، ارتداد كامل للصدر، أقل توقف، نسبة 30:2، وتجنب فرط التهوية."
+      },
+      {
+        "q": "الإيقاعات القابلة للصعق وغير القابلة؟",
+        "a": "قابل: VF و Pulseless VT، وبالجهاز اليدوي 200 جول غير متزامن. غير قابل: Asystole و PEA."
+      },
+      {
+        "q": "قاعدة الأتروبين؟",
+        "a": "مفيش قاعدة للأتروبين في دليل AHA الجديد 2011 للـ ACLS."
+      },
+      {
+        "q": "تسلسل الصدمات والأدوية؟",
+        "a": "صدمة فورًا، إنعاش دقيقتين، فحص الإيقاع، صدمة تانية، وبعد الصدمة التالتة إبينفرين وأميودارون، مع محاولة IV Access."
+      },
+      {
+        "q": "جرعات الأدوية في الخوارزمية؟",
+        "a": "إبينفرين 1 مجم كل 3-5 دقائق، فازوبريسين 40 وحدة يمكن أن تحل محل أول أو تاني جرعة إبينفرين، أميودارون 300 ثم 150 مجم."
+      },
+      {
+        "q": "طاقة الصدمة؟",
+        "a": "ثنائي الطور 120-200 جول حسب المصنع أو أقصى طاقة متاحة، وأحادي الطور 360 جول."
+      },
+      {
+        "q": "الـ Hs والـ Ts؟",
+        "a": "Hs: نقص حجم، نقص أكسجين، حماض، بوتاسيوم، نقص سكر، انخفاض حرارة. Ts: استرواح ضاغط، دكاك، سموم، جلطة رئوية أو تاجية."
+      },
+      {
+        "q": "إدارة ROSC؟",
+        "a": "SaO2 من 94-99 %، بلعة 1-2 لتر محلول، مقويات قلب، تبريد علاجي 4 درجات لمدة 12-24 ساعة لو مفيش استجابة، وكابنوجرافي 35-40 ملم زئبق."
+      },
+      {
+        "q": "مجرى الهواء البديل للتنبيب؟",
+        "a": "رفع الرأس ودفع الفك، مجرى فموي أو أنفي بلعومي، قناع وكيس، وقناع حنجري، وكلها تغني عن التنبيب في البداية."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch24.pdf"
   }
 ]
 },
