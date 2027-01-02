@@ -1,0 +1,40 @@
+ الفصل السادس عشر: تجلط الجيب الكهفي والالتهاب السحائي.
+حالتان عصبيتان بتوصل العناية: تجلط الجيب الكهفي Cavernous Sinus Thrombosis، والالتهاب السحائي Meningitis بعلاماته المبكرة والمتأخرة وروشتته وحساب المضاد الحيوي حسب السن، وقاعدة الأشعة المقطعية قبل البذل القطني.
+
+4. تجلط الجيب الكهفي Cavernous Sinus Thrombosis.
+المريض: بثور الوجه facial pustules بتزيد في الحجم، وحمى عالية، ثم تورم بالوجه facial swelling مع حدقة لا تتفاعل pupil unreactive.
+المضاعفات: تورم داخلي ووذمة internal swelling & edema ← انسداد المجرى الهوائي airway compromise ← الوفاة: انفتاق جذع المخ Brain stem herniation.
+
+ملخص العلاج.
+مضادات حيوية: حسب الحالة.
+مضادات للحرارة: حسب الحرارة.
+Heparin infusion: 5 أمبولات + 500 سم محلول ملح (20 سم / الساعة).
+Streptokinase: في كتب بتقولها، بس خد رأي حد كبير.
+بقية العلاج: كمّل أسطمبة العلاج حسب ما أنت شايف.
+
+5. الالتهاب السحائي Meningitis (حسب OHCM).
+الأعراض والعلامات C/P: صداع، وحرارة عالية، وتيبس بالرقبة Neck Stiffness، وتغير الحالة الذهنية Altered Mental Status.
+
+الفحص Examination.
+مبكر Early: برودة اليدين والقدمين Cold hand/feet، وصداع، وألم في الساقين.
+متأخر Late: تيبس الرقبة، ورهاب الضوء photophobia، وعلامة كيرنج Kiring sign، وطفح لا يبهت بالضغط rash non-blanching (اعمل اختبار الكوب glass test).
+
+اعرف السبب Figure out the Cause.
+HSV: قرح برد أو حويصلات تناسلية cold sore/genital vesicle.
+HIV: تضخم غدد لمفاوية، وكانديدا، والتهاب قزحية lymphadenopathy, candidiasis, uveitis.
+Leptospirosis: نزيف + عين حمراء Bleeding + red eye.
+النكاف Mumps: تورم الغدد النكفية parotids swelling.
+حمى الغدد Glandular fever: التهاب حلق، ويرقان، وتضخم غدد sore throat, jaundice, nodes.
+نقص المناعة Immunodeficient: أثر عملية استئصال الطحال splenectomy scar.
+الوقاية للمخالطين Contact prophylaxis: ريفامبيسين Rifampicin 600 مجم / كل 12 ساعة لمدة 2 يوم.
+
+العلاج.
+المسار الأول ABCs: أكسجين عالي التدفق High flow O2، ومحلول وريدي وسوائل IVI + Fluid.
+لو الميكروب غير معروف ابدأ المضاد الحيوي فوراً:
+أقل من 55 سنة: Cefotaxim 2 جم / كل 6 ساعات وريد ببطء.
+أكبر من 55 سنة: Cefotaxim 2 جم / كل 6 ساعات وريد + Ampicillin 2 جم / كل 4 ساعات وريد.
+Acyclovir: 10 مجم / كجم / كل 8 ساعات وريد لمدة 14 يوم (21 يوم في نقص المناعة).
+Dexamethasone: 5 – 10 مجم / كل 6 ساعات وريد.
+اعمل أشعة مقطعية CT قبل البذل القطني Lumber Puncture لاستبعاد ارتفاع ضغط المخ Increased ICP لتجنب متلازمة الانفتاق herniation syndrome.
+
+كده الفصل السادس عشر خلص.

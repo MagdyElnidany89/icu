@@ -18181,6 +18181,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch16.pdf"
+  },
+  {
+    "id": "ch17",
+    "n": 17,
+    "en": "Cavernous sinus thrombosis and meningitis",
+    "ar": "تجلط الجيب الكهفي والالتهاب السحائي",
+    "html": "<p>حالتان عصبيتان بتوصل العناية: تجلط الجيب الكهفي <span class=\"tm\">Cavernous Sinus Thrombosis</span>، والالتهاب السحائي <span class=\"tm\">Meningitis</span> بعلاماته المبكرة والمتأخرة وروشتته وحساب المضاد الحيوي حسب السن، وقاعدة الأشعة المقطعية قبل البذل القطني.</p><h4 class=\"sh\">4. تجلط الجيب الكهفي <span class=\"tm\">Cavernous Sinus Thrombosis</span></h4><p>المريض: بثور الوجه <span class=\"tm\">facial pustules</span> بتزيد في الحجم، وحمى عالية، ثم تورم بالوجه <span class=\"tm\">facial swelling</span> مع حدقة لا تتفاعل <span class=\"tm\">pupil unreactive</span>.</p><p>المضاعفات: تورم داخلي ووذمة <span class=\"tm\">internal swelling & edema</span> ← انسداد المجرى الهوائي <span class=\"tm\">airway compromise</span> ← الوفاة: انفتاق جذع المخ <span class=\"tm\">Brain stem herniation</span>.</p><h4 class=\"sh\">ملخص العلاج</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>مضادات حيوية</td><td>حسب الحالة</td></tr><tr><td>مضادات للحرارة</td><td>حسب الحرارة</td></tr><tr><td>Heparin infusion</td><td><b class=\"num\">5</b> أمبولات + <b class=\"num\">500</b> سم محلول ملح (<b class=\"num\">20</b> سم / الساعة)</td></tr><tr><td>Streptokinase</td><td>في كتب بتقولها، بس خد رأي حد كبير</td></tr><tr><td>بقية العلاج</td><td>كمّل أسطمبة العلاج حسب ما أنت شايف</td></tr></tbody></table></div><h4 class=\"sh\">5. الالتهاب السحائي <span class=\"tm\">Meningitis</span> (حسب <span class=\"tm\">OHCM</span>)</h4><p>الأعراض والعلامات <span class=\"tm\">C/P</span>: صداع، وحرارة عالية، وتيبس بالرقبة <span class=\"tm\">Neck Stiffness</span>، وتغير الحالة الذهنية <span class=\"tm\">Altered Mental Status</span>.</p><h4 class=\"sh\">الفحص <span class=\"tm\">Examination</span></h4><div class=\"tw\"><table><thead><tr><th>المرحلة</th><th>العلامات</th></tr></thead><tbody><tr><td>مبكر <span class=\"tm\">Early</span></td><td>برودة اليدين والقدمين <span class=\"tm\">Cold hand/feet</span>، وصداع، وألم في الساقين</td></tr><tr><td>متأخر <span class=\"tm\">Late</span></td><td>تيبس الرقبة، ورهاب الضوء <span class=\"tm\">photophobia</span>، وعلامة كيرنج <span class=\"tm\">Kiring sign</span>، وطفح لا يبهت بالضغط <span class=\"tm\">rash non-blanching</span> (اعمل اختبار الكوب <span class=\"tm\">glass test</span>)</td></tr></tbody></table></div><h4 class=\"sh\">اعرف السبب <span class=\"tm\">Figure out the Cause</span></h4><div class=\"tw\"><table><thead><tr><th>المسبب</th><th>العلامة المميزة</th></tr></thead><tbody><tr><td><span class=\"tm\">HSV</span></td><td>قرح برد أو حويصلات تناسلية <span class=\"tm\">cold sore/genital vesicle</span></td></tr><tr><td><span class=\"tm\">HIV</span></td><td>تضخم غدد لمفاوية، وكانديدا، والتهاب قزحية <span class=\"tm\">lymphadenopathy, candidiasis, uveitis</span></td></tr><tr><td><span class=\"tm\">Leptospirosis</span></td><td>نزيف + عين حمراء <span class=\"tm\">Bleeding + red eye</span></td></tr><tr><td>النكاف <span class=\"tm\">Mumps</span></td><td>تورم الغدد النكفية <span class=\"tm\">parotids swelling</span></td></tr><tr><td>حمى الغدد <span class=\"tm\">Glandular fever</span></td><td>التهاب حلق، ويرقان، وتضخم غدد <span class=\"tm\">sore throat, jaundice, nodes</span></td></tr><tr><td>نقص المناعة <span class=\"tm\">Immunodeficient</span></td><td>أثر عملية استئصال الطحال <span class=\"tm\">splenectomy scar</span></td></tr></tbody></table></div><p>الوقاية للمخالطين <span class=\"tm\">Contact prophylaxis</span>: ريفامبيسين <span class=\"tm\">Rifampicin</span> <b class=\"num\">600</b> مجم / كل <b class=\"num\">12</b> ساعة لمدة <b class=\"num\">2</b> يوم.</p><h4 class=\"sh\">العلاج</h4><p>المسار الأول <span class=\"tm\">ABCs</span>: أكسجين عالي التدفق <span class=\"tm\">High flow O2</span>، ومحلول وريدي وسوائل <span class=\"tm\">IVI + Fluid</span>.</p><p>لو الميكروب غير معروف ابدأ المضاد الحيوي فوراً:</p><div class=\"tw\"><table><thead><tr><th>السن</th><th>المضاد الحيوي</th></tr></thead><tbody><tr><td>أقل من <b class=\"num\">55</b> سنة</td><td>Cefotaxim <b class=\"num\">2</b> جم / كل <b class=\"num\">6</b> ساعات وريد ببطء</td></tr><tr><td>أكبر من <b class=\"num\">55</b> سنة</td><td>Cefotaxim <b class=\"num\">2</b> جم / كل <b class=\"num\">6</b> ساعات وريد + Ampicillin <b class=\"num\">2</b> جم / كل <b class=\"num\">4</b> ساعات وريد</td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والمدة</th></tr></thead><tbody><tr><td>Acyclovir</td><td><b class=\"num\">10</b> مجم / كجم / كل <b class=\"num\">8</b> ساعات وريد لمدة <b class=\"num\">14</b> يوم (<b class=\"num\">21</b> يوم في نقص المناعة)</td></tr><tr><td>Dexamethasone</td><td><b class=\"num\">5 – 10</b> مجم / كل <b class=\"num\">6</b> ساعات وريد</td></tr></tbody></table></div><p>اعمل أشعة مقطعية <span class=\"tm\">CT</span> قبل البذل القطني <span class=\"tm\">Lumber Puncture</span> لاستبعاد ارتفاع ضغط المخ <span class=\"tm\">Increased ICP</span> لتجنب متلازمة الانفتاق <span class=\"tm\">herniation syndrome</span>.</p>",
+    "questions": [
+      {
+        "q": "مريض بثور في الوجه وحمى عالية وتورم بالوجه وحدقة لا تتفاعل، التشخيص؟",
+        "opts": [
+          "A. تجلط الجيب الكهفي Cavernous Sinus Thrombosis.",
+          "B. التهاب سحائي.",
+          "C. جلطة دماغية.",
+          "D. نزيف تحت العنكبوتية."
+        ],
+        "ans": "A",
+        "why": "الورقة: Cavernous Sinus Thrombosis — Patient: facial pustules increase in size, high grade fever → facial swelling (pupil unreactive).",
+        "others": [
+          "B — مش الصورة.",
+          "C — مش الصورة.",
+          "D — مش الصورة."
+        ]
+      },
+      {
+        "q": "إيه أخطر مضاعفة لتجلط الجيب الكهفي؟",
+        "opts": [
+          "A. تورم ووذمة داخلية تؤدي لانسداد المجرى الهوائي ثم انفتاق جذع المخ والوفاة.",
+          "B. ارتفاع السكر.",
+          "C. فشل كلوي.",
+          "D. قرحة معدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Complication: internal swelling & edema → airway compromise → Death: Brain stem herniation.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — مش في الورقة.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "علامات الالتهاب السحائي المبكرة؟",
+        "opts": [
+          "A. برودة اليدين والقدمين وصداع وألم بالساقين.",
+          "B. تيبس الرقبة ورهاب الضوء فقط.",
+          "C. طفح لا يبهت فقط.",
+          "D. لا شيء."
+        ],
+        "ans": "A",
+        "why": "الورقة: Early: Cold hand\\feet, Headache, legs pain. والـ Late: neck stiffness, photophobia, Kiring's sign, rash non-blanching (do the glass test).",
+        "others": [
+          "B — دي متأخرة.",
+          "C — دي متأخرة.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "المضاد الحيوي للمريض أكبر من 55 سنة في الالتهاب السحائي؟",
+        "opts": [
+          "A. Cefotaxim 2 جم كل 6 ساعات + Ampicillin 2 جم كل 4 ساعات وريد.",
+          "B. Cefotaxim 2 جم كل 6 ساعات فقط.",
+          "C. Ampicillin فقط.",
+          "D. Acyclovir فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: >55Ys: Cefotaxim 2g\\6 hours IV + Ampicillin 2g\\4 hours IV. وأقل من 55: Cefotaxim 2g\\6 hours IV slowly.",
+        "others": [
+          "B — دي لأقل من 55.",
+          "C — ناقص.",
+          "D — ده مضاد فيروسي مضاف."
+        ]
+      },
+      {
+        "q": "جرعة ومدة الأسيكلوفير في الالتهاب السحائي؟",
+        "opts": [
+          "A. 10 مجم/كجم كل 8 ساعات وريد لمدة 14 يوم (21 يوم في نقص المناعة).",
+          "B. 5 مجم/كجم كل 12 ساعة.",
+          "C. 500 مجم مرة يومياً.",
+          "D. 1 جم كل 4 ساعات."
+        ],
+        "ans": "A",
+        "why": "الورقة: Acyclovir 10mg\\kg\\8 hours IV for 14 days (21day immunodefic.).",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "ليه تعمل CT قبل البذل القطني؟",
+        "opts": [
+          "A. لاستبعاد ارتفاع ضغط المخ لتجنب متلازمة الانفتاق.",
+          "B. لتصوير العمود الفقري.",
+          "C. لقياس حجم المخ.",
+          "D. مش لازم."
+        ],
+        "ans": "A",
+        "why": "الورقة: CT before Lumber Puncture to exclude Increased ICP to avoid herniation syndrome.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — خطر."
+        ]
+      },
+      {
+        "q": "الوقاية للمخالطين في الالتهاب السحائي؟",
+        "opts": [
+          "A. ريفامبيسين 600 مجم كل 12 ساعة لمدة يومين.",
+          "B. أسبرين 75 مجم يومياً.",
+          "C. أسيكلوفير 14 يوم.",
+          "D. لا وقاية."
+        ],
+        "ans": "A",
+        "why": "الورقة: Contact prophylaxis: Rifampicin 600mg\\12hour for 2 days.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "علاج تجلط الجيب الكهفي بالهيبارين؟",
+        "opts": [
+          "A. 5 أمبولات + 500 سم محلول ملح بمعدل 20 سم/الساعة.",
+          "B. 1 أمبول مرة واحدة.",
+          "C. 1000 وحدة/ساعة.",
+          "D. بدون هيبارين."
+        ],
+        "ans": "A",
+        "why": "الورقة: هيبارين infusion 5 أمبولات + 500 سم م.م (20 سم/الساعة)، وفي كتب بتقول Streptokinase بس خد رأي حد كبير.",
+        "others": [
+          "B — قليل.",
+          "C — مش في الورقة.",
+          "D — عكس الورقة."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "صورة تجلط الجيب الكهفي؟",
+        "a": "بثور وجه تزيد في الحجم مع حمى عالية ثم تورم بالوجه وحدقة لا تتفاعل."
+      },
+      {
+        "q": "مضاعفة تجلط الجيب الكهفي؟",
+        "a": "تورم ووذمة داخلية ← انسداد المجرى الهوائي ← انفتاق جذع المخ والوفاة."
+      },
+      {
+        "q": "علاج تجلط الجيب الكهفي؟",
+        "a": "مضادات حيوية وخافض حرارة، وهيباريان infusion 5 أمبولات + 500 سم محلول ملح بمعدل 20 سم/الساعة، مع احتمال Streptokinase حسب رأي كبير، وتكميل أسطمبة العلاج."
+      },
+      {
+        "q": "أعراض الالتهاب السحائي؟",
+        "a": "صداع، حرارة عالية، تيبس رقبة، وتغير الحالة الذهنية."
+      },
+      {
+        "q": "علامات الالتهاب السحائي المبكرة والمتأخرة؟",
+        "a": "مبكر: برودة اليدين والقدمين وصداع وألم ساقين. متأخر: تيبس رقبة، رهاب ضوء، علامة كيرنج، وطفح لا يبهت بالضغط (اختبار الكوب)."
+      },
+      {
+        "q": "علامات السبب في الالتهاب السحائي؟",
+        "a": "HSV: قرح برد أو حويصلات تناسلية. HIV: تضخم غدد وكانديدا والتهاب قزحية. Leptospirosis: نزيف وعين حمراء. Mumps: تورم نكفي. حمى الغدد: التهاب حلق ويرقان وغدد. نقص المناعة: أثر استئصال طحال."
+      },
+      {
+        "q": "المضاد الحيوي في الالتهاب السحائي مجهول الميكروب؟",
+        "a": "أقل من 55 سنة: Cefotaxim 2 جم كل 6 ساعات وريد ببطء. أكبر من 55: نفس الجرعة + Ampicillin 2 جم كل 4 ساعات."
+      },
+      {
+        "q": "الأسيكلوفير والديكساميثازون في الالتهاب السحائي؟",
+        "a": "Acyclovir 10 مجم/كجم كل 8 ساعات وريد لمدة 14 يوم (21 في نقص المناعة)، و Dexamethasone 5-10 مجم كل 6 ساعات وريد."
+      },
+      {
+        "q": "الوقاية للمخالطين؟",
+        "a": "Rifampicin 600 مجم كل 12 ساعة لمدة يومين."
+      },
+      {
+        "q": "قاعدة الأشعة قبل البذل القطني؟",
+        "a": "CT قبل Lumber Puncture لاستبعاد ارتفاع ضغط المخ لتجنب متلازمة الانفتاق."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch17.pdf"
   }
 ]
 },
