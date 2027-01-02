@@ -19621,6 +19621,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch24.pdf"
+  },
+  {
+    "id": "ch25",
+    "n": 25,
+    "en": "Pediatric advanced life support (PALS)",
+    "ar": "دعم الحياة المتقدم للأطفال",
+    "html": "<p>دعم الحياة المتقدم للأطفال <span class=\"tm\">Pediatric Advanced Life Support (PALS)</span>: تقييم الجهاز التنفسي والدورة الدموية، وبروتوكول <span class=\"tm\">A, B, C, D, E</span>، وأنواع الصدمة الأربعة وعلاجها، وخوارزمية توقف القلب عند الأطفال، وقاعدة الأعلام الحمراء <span class=\"tm\">A RED FLAG</span> وحساب الجرعات من الوزن.</p><h4 class=\"sh\">الفكرة العامة</h4><p>تقريبًا مفيش فرق كبير بين الأطفال والكبار في الإنعاش القلبي الرئوي، بس الأطفال دائمًا بلاش نستناهم لحد ما القلب يوقف، يفضل دائمًا نلحقه بدري وهو مدروخ أو باين عليه علامات الإرهاق والنعب. وعشان كدة هسلط الضوء على جزئين هما الأهم بالنسبة لمشاكل الأطفال الكبيرة: الجهاز التنفسي <span class=\"tm\">Respiratory System</span> والجهاز الدوري <span class=\"tm\">Cardiovascular System</span>.</p><h4 class=\"sh\">تقييم الجهاز التنفسي <span class=\"tm\">Respiratory System Assessment</span></h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>المعدل الطبيعي <span class=\"tm\">Normal rate</span></td><td><b class=\"num\">60</b> للحديث <span class=\"tm\">neonates</span>، ومن <b class=\"num\">40</b> إلى <b class=\"num\">50</b> حتى <b class=\"num\">3</b> سنوات، ومن <b class=\"num\">20</b> إلى <b class=\"num\">30</b> حتى <b class=\"num\">9</b> سنوات</td></tr><tr><td>الضائقة أو الفشل</td><td>ضائقة تنفسية <span class=\"tm\">Respiratory Distress</span> (إكلينيكيًا) أو فشل تنفسي <span class=\"tm\">Respiratory failure</span> (بمقياس الأكسجين <span class=\"tm\">oximetry</span> أو غازات الدم <span class=\"tm\">ABG</span>)</td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>نوع المشكلة</th><th>الأمثلة</th></tr></thead><tbody><tr><td>انسداد المسالك العلوية <span class=\"tm\">Upper Respiratory tract obstruction</span></td><td>جسم غريب <span class=\"tm\">FB</span>، تورم <span class=\"tm\">Swelling</span>، تأق <span class=\"tm\">Anaphylaxis</span>، خُنّاق <span class=\"tm\">Croup</span></td></tr><tr><td>انسداد المسالك السفلية <span class=\"tm\">Lower Respiratory tract obstruction</span></td><td>ربو <span class=\"tm\">Asthma</span>، التهاب القصيبات <span class=\"tm\">Bronchiolitis</span></td></tr><tr><td>مرض نسيج الرئة <span class=\"tm\">Lung Tissue disease</span></td><td>التهاب رئوي <span class=\"tm\">Pneumonia</span>، متلازمة الضائقة التنفسية <span class=\"tm\">ARDS</span></td></tr><tr><td>اضطراب التحكم المركزي <span class=\"tm\">Central Control Disorder</span></td><td>تشنجات <span class=\"tm\">Seizures</span>، نزيف داخل المخ <span class=\"tm\">ICH</span>، شلل دماغي <span class=\"tm\">CP</span>، ضعف عضلي <span class=\"tm\">Muscle Weakness</span></td></tr></tbody></table></div><p>بغض النظر عن إيه هتكون مشكلة الطفل، نقدر نتكلم عنها بطريقتين: هنشرح الطريقة النظرية اللي في كل الكتب كزيادة لمعلوماتك، بس لما تيجي تتعامل مع طفل في حالة خطيرة هتحتاج أسلوب يكون بسيط وأقل تعقيدًا من كلام الكتب، تقدر بيه تفكر كل حاجة بسهولة.</p><h4 class=\"sh\">بروتوكول <span class=\"tm\">A, B, C, D, E</span></h4><div class=\"tw\"><table><thead><tr><th>الحرف</th><th>البند</th></tr></thead><tbody><tr><td>A <span class=\"tm\">Airway</span></td><td>مجرى هواء مفتوح أو مقفول: الطفل أو الرضيع يقدر يتكلم أو يعيط؟ لو مقفول، هل يمكن الحفاظ عليه أو لا؟ تقدر تتعامل مع مجرى الهواء بإيدك برفع الرأس وإمالته ورفع الذقن <span class=\"tm\">head tilt-chin lift</span> أو دفع الفك <span class=\"tm\">Jaw thrust</span>؟ لو لا، فكر في مجرى هواء مساعد <span class=\"tm\">Adjunctive airway</span> زي <span class=\"tm\">OPA</span> أو <span class=\"tm\">NPA</span>. هل بيتنفس بعد الحفاظ على مجرى الهواء؟ لو لا ساعده بالتنفس بكيس وأمبو <span class=\"tm\">Ampu-Bag</span>. ولو لسه صعب، روح للطرق الغازية: أنبوبة رغامية <span class=\"tm\">ETT</span> أو قناع حنجري <span class=\"tm\">LMA</span>. وما تنساش تعطي أكسجين دائمًا للحفاظ على التشبع فوق <b class=\"num\">94 %</b></td></tr><tr><td>B <span class=\"tm\">Breathing</span></td><td>معدل التنفس: تسرع <span class=\"tm\">tachypnea</span> أو بطء <span class=\"tm\">bradypnea</span> أو انقطاع <span class=\"tm\">Apnea</span>. مجهود التنفس: اتساع فتحتي الأنف <span class=\"tm\">Nasal Flaring</span>، والسحب <span class=\"tm\">retractions</span> (تحت الضلوع وبينها وفوق القص وفوق الترقوة)، وتمايل الرأس <span class=\"tm\">Head bobbing</span> (علامة فشل تنفسي)، والتنفس الانطباقي <span class=\"tm\">Seesaw breathing</span> (باستخدام عضلات الرقبة). اتساع الصدر: متماثل وسلس أو محدود. أصوات التنفس: صرير <span class=\"tm\">Stridors</span> (شهيقي عالي النبرة يدل على انسداد علوي)، وأزيز <span class=\"tm\">Wheezes</span> (زهيري منخفض النبرة يدل على انسداد سفلي)، وزمجرة <span class=\"tm\">Grunting</span> (علامة ضائقة شديدة). ومقياس الأكسجين <span class=\"tm\">Oximetry</span>: حاول تخلي التشبع دائمًا فوق <b class=\"num\">94 %</b></td></tr><tr><td>C <span class=\"tm\">Circulation</span></td><td>النبض: للحديث حتى <b class=\"num\">200</b>، ومن <b class=\"num\">1</b> إلى <b class=\"num\">3</b> سنوات حتى <b class=\"num\">130</b>، ومن <b class=\"num\">4</b> إلى <b class=\"num\">9</b> حتى <b class=\"num\">120</b>، ومن <b class=\"num\">10</b> سنة أو أكثر من <b class=\"num\">60</b> إلى <b class=\"num\">100</b>. وضغط الدم: للحديث لا يقل عن <b class=\"num\">60</b> ملم زئبق انقباضي، وعند سنة أكبر من <b class=\"num\">80</b>، ومن <b class=\"num\">1</b> إلى <b class=\"num\">9</b> سنوات (<b class=\"num\">70</b> + العمر بالسنوات × <b class=\"num\">2</b>)، ومن <b class=\"num\">10</b> سنة أو أكثر أقل من <b class=\"num\">90</b> ملم زئبق. وامتلاء الشعيرات <span class=\"tm\">Capillary refill</span>: طبيعي أقل من <b class=\"num\">2</b> ثانية. واللون: أزرق <span class=\"tm\">Blue</span>، تبقّع <span class=\"tm\">Mottling</span>، زرقة <span class=\"tm\">Cyanosis</span>، زرقة الأطراف <span class=\"tm\">Acrocyanosis</span>، شحوب <span class=\"tm\">pale</span>، مصفر <span class=\"tm\">Yellowish</span>، ووردي <span class=\"tm\">Pink</span></td></tr><tr><td>D <span class=\"tm\">Disability</span></td><td>مقياس <span class=\"tm\">AVPU</span>: واعٍ <span class=\"tm\">Alert</span> أو يستجيب للكلام <span class=\"tm\">Verbal</span> أو للألم <span class=\"tm\">Painful Stimuli</span>، أو لا يستجيب <span class=\"tm\">Unresponsiveness</span></td></tr><tr><td>E <span class=\"tm\">Exposure</span></td><td>الحرارة: للطفل في الرضح أو الغرق أو الغمر. والإصابة الرضحية: كدمات <span class=\"tm\">bruises</span> ونزيف جلدي <span class=\"tm\">ecchymosis</span>. واختبار سكر الإصبع <span class=\"tm\">Tip finger glucose test</span> لنقص السكر <span class=\"tm\">hypoglycemia</span></td></tr></tbody></table></div><h4 class=\"sh\">إدارة مشاكل التنفس <span class=\"tm\">Management of respiratory Problems</span></h4><div class=\"tw\"><table><thead><tr><th>المشكلة</th><th>العلاج</th></tr></thead><tbody><tr><td>انسداد علوي: جسم غريب <span class=\"tm\">F.B</span></td><td>أقل من سنة: اضرب على ظهره <b class=\"num\">5</b> مرات ثم اقلبه وأعطِ ضغطة صدرية. أكبر من سنة: اعمل ضغطة بطنية <span class=\"tm\">abdominal thrust</span></td></tr><tr><td>خُنّاق <span class=\"tm\">Croup</span></td><td>ديكساميثازون <span class=\"tm\">dexamethasone</span> (<b class=\"num\">0.6</b> مجم / كجم حتى <b class=\"num\">16</b> مجم) و/أو رذاذ إبينفرين <span class=\"tm\">Epinephrine nebulizer</span> <b class=\"num\">3</b> مل من محلول <b class=\"num\">1:10,000</b> يضاف إلى <b class=\"num\">3</b> مل محلول ملح</td></tr><tr><td>تأق <span class=\"tm\">Anaphylaxis</span></td><td>إبينفرين عضل <span class=\"tm\">IM</span> (<b class=\"num\">1/3</b> من السرنجة المعبأة <span class=\"tm\">prefilled syringe</span>)، ولو في انخفاض ضغط أعطِ بلعة وريد <b class=\"num\">20</b> مل / كجم محلول ملح أو رينجر لاكتات، ولو استمر ابدأ تسريب إبينفرين <b class=\"num\">0.1 – 1</b> مجم / كجم / ساعة</td></tr><tr><td>انسداد سفلي: ربو <span class=\"tm\">Asthma</span></td><td>أكسجين، رذاذ ألبوتيرول <span class=\"tm\">Albuterol nebulizer</span>، كورتيكوستيرويدات، إبراتروبيوم بروميد <span class=\"tm\">ipratropium bromide</span>، وضغط هوائي إيجابي مستمر غير غازي <span class=\"tm\">non-invasive CPAP</span></td></tr><tr><td>مرض نسيج الرئة <span class=\"tm\">Lung Tissue Disease</span></td><td>ابدأ مضادًا حيويًا فورًا، وادعم <span class=\"tm\">A, B, C</span>، وتهوية ميكانيكية لو في داعي مع <span class=\"tm\">PEEP</span></td></tr><tr><td>اضطرابات التحكم المركزي: ارتفاع ضغط المخ</td><td>فرط التهوية <span class=\"tm\">Hyperventilate</span> للمريض، وفكر في المانيتول <span class=\"tm\">Mannitol</span>، واطلب رأي خبير</td></tr><tr><td>اضطرابات التحكم المركزي: تشنجات</td><td>ادعم <span class=\"tm\">A, B, C</span>، وأعطِ تهدئة <span class=\"tm\">sedation</span> (وهنشرح حساب الجرعة بعدين)</td></tr></tbody></table></div><p>لما تتعامل مع طفل مفيش أي استجابة ومش بيتنفس: نادي على المساعدة فورًا، وابدأ اديله <b class=\"num\">5</b> نفخات تنفس سريع، كل نفس تديها في ثانية كاملة، وبعدها دور على النبض. لو مفيش نبض يبقى دي حالة توقف <span class=\"tm\">Arrest</span> وابدأ على طول إنعاش عالي الجودة. لكن لو في نبض فمعناها إن المشكلة في التنفس، ودة حاجة واردة جدًا في الأطفال، ولو اتعاملت معاها كويس فرصته في التحسن كبيرة عن إن يكون القلب هو المتوقف عن العمل. وفي الحالة دي بتتنفس الطفل كل <b class=\"num\">5 – 6</b> ثواني لمدة دقيقتين، وما تنساش تحس النبض، بس بشرط ما يكوّنش هيمنعك إنك تبدأ النفس، لأن الأولوية للنفس في الحالة دي.</p><h4 class=\"sh\">تقييم الجهاز الدوري <span class=\"tm\">Cardiovascular Assessment</span></h4><div class=\"tw\"><table><thead><tr><th>العمر</th><th>ضغط الدم</th><th>النبض</th><th>امتلاء الشعيرات</th></tr></thead><tbody><tr><td>حديث الولادة <span class=\"tm\">Neonate</span></td><td>أكبر من <b class=\"num\">60</b> ملم زئبق انقباضي</td><td>حتى <b class=\"num\">200</b> / دقيقة</td><td>أقل من <b class=\"num\">2</b> ثانية</td></tr><tr><td>سنة واحدة <span class=\"tm\">1 year</span></td><td>أكبر من <b class=\"num\">70</b> ملم زئبق انقباضي</td><td>حتى <b class=\"num\">160</b> / دقيقة</td><td>نفس الشيء</td></tr><tr><td>من <b class=\"num\">1</b> إلى <b class=\"num\">9</b> سنوات</td><td><b class=\"num\">70</b> + العمر بالسنوات × <b class=\"num\">2</b></td><td>حتى <b class=\"num\">120</b> / دقيقة</td><td>نفس الشيء</td></tr><tr><td>أكثر من <b class=\"num\">10</b> سنوات</td><td>أكبر من <b class=\"num\">90</b> ملم زئبق انقباضي</td><td>من <b class=\"num\">60</b> إلى <b class=\"num\">100</b> / دقيقة</td><td>نفس الشيء</td></tr></tbody></table></div><h4 class=\"sh\">حالات الدورة الدموية عالية الخطورة <span class=\"tm\">Cardiovascular Conditions of high Risk</span></h4><p>أولًا: توقف القلب <span class=\"tm\">Cardiac Arrest</span> (هنشرحه بعدين). ثانيًا: الصدمة <span class=\"tm\">Shock</span> بأربعة أنواع لازم تعرفها وتعرف تديرها.</p><div class=\"tw\"><table><thead><tr><th>نوع الصدمة</th><th>الأسباب</th></tr></thead><tbody><tr><td>نقص حجم الدم <span class=\"tm\">Hypovolemic shock</span></td><td>إسهال <span class=\"tm\">Diarrhea</span>، قيء <span class=\"tm\">Vomiting</span>، إدرار <span class=\"tm\">Duresis</span> زي الحماض الكيتوني <span class=\"tm\">DKA</span>، نزيف <span class=\"tm\">Bleed</span></td></tr><tr><td>قلبية المنشأ <span class=\"tm\">Cardiogenic shock</span></td><td>التهاب عضلة القلب <span class=\"tm\">Myocarditis</span>، اضطرابات النظم <span class=\"tm\">Arrythmias</span>، أمراض القلب الخلقية <span class=\"tm\">Cong. Ht. Disease</span></td></tr><tr><td>توزيعية <span class=\"tm\">Distributive shock</span></td><td>تأق <span class=\"tm\">Anaphylaxis</span>، تسممية <span class=\"tm\">Septic</span>، نخاعية <span class=\"tm\">Spinal</span></td></tr><tr><td>انسدادية <span class=\"tm\">Obstructive shock</span></td><td>استرواح صدري ضاغط <span class=\"tm\">Tension Pn.thorax</span>، دكاك قلبي <span class=\"tm\">Tamponad</span>، انغلاق القناة الشريانية <span class=\"tm\">Closed Ductus</span></td></tr></tbody></table></div><h4 class=\"sh\">علاج أنواع الصدمة المختلفة</h4><div class=\"tw\"><table><thead><tr><th>النوع</th><th>العلاج</th></tr></thead><tbody><tr><td>1- نقص حجم الدم</td><td>بلعة سوائل وريد أو داخل العظم <b class=\"num\">20</b> مل / كجم محلول ملح أو رينجر لاكتات حتى <b class=\"num\">3</b> مرات في <b class=\"num\">5 – 10</b> دقائق. ولو في نزيف أعطِ كرات دم حمراء معبأة <span class=\"tm\">Packed RBCs</span> <b class=\"num\">10</b> مل / كجم وريد أو داخل العظم على <b class=\"num\">10 – 20</b> دقيقة. وفي الحماض الكيتوني بندي <b class=\"num\">20</b> مل / كجم محلول ملح وريد أو داخل العظم على مدى ساعة. وكل <b class=\"num\">1</b> مل دم = <b class=\"num\">3</b> مل من البلورات <span class=\"tm\">crystalloids</span></td></tr><tr><td>2- قلبية المنشأ</td><td>فكر في مقويات القلب دوبامين أو دوبوتامين <span class=\"tm\">Dobamine / Dobutamine</span> تسريب <b class=\"num\">2 – 10</b> ميكروجرام / كجم / دقيقة، وعالج اضطرابات النظم حسب نوعها واستشر خبيرًا، وتحدي سوائل <b class=\"num\">10</b> مل / كجم وريد أو داخل العظم على مدى <b class=\"num\">30 – 150</b> دقيقة</td></tr><tr><td>3- توزيعية (التسممية أهمها)</td><td>بلعة سوائل سريعة وريد أو داخل العظم <b class=\"num\">20</b> مل / كجم على <b class=\"num\">5 – 10</b> دقائق حتى <b class=\"num\">3</b> مرات ويمكن أكثر. وفي الصدمة الدافئة <span class=\"tm\">Warm shock</span>: نورإبينفرين <span class=\"tm\">Nor-Epinephrine</span> تسريب <b class=\"num\">0.1 – 2</b> ميكروجرام / كجم / دقيقة. وفي الصدمة الباردة <span class=\"tm\">Cold shock</span>: إبينفرين تسريب <b class=\"num\">0.1 – 1</b> ميكروجرام / كجم / دقيقة. وفكر في التهوية الميكانيكية لو في داعي</td></tr><tr><td>4- انسدادية: استرواح صدري ضاغط</td><td>إبرة <b class=\"num\">16 – 18</b> جيج في المسافة الوربية التانية على الخط فوق الترقوة <span class=\"tm\">mid-clavicular line</span> للجانب المصاب، واطلب خبيرًا لتركيب أنبوبة صدرية</td></tr><tr><td>4- انسدادية: دكاك قلبي</td><td>ادعم بسوائل <b class=\"num\">10</b> مل / كجم على مدى <b class=\"num\">30</b> دقيقة، واطلب رأي خبير</td></tr><tr><td>4- انسدادية: انغلاق القناة الشريانية</td><td>اطلب مساعدة خبير لتسريب البروستاجلاندين <span class=\"tm\">Prostaglandins E2</span></td></tr></tbody></table></div><h4 class=\"sh\">خوارزمية توقف القلب عند الأطفال <span class=\"tm\">Cardiac Arrest Algorithm in Pediatrics</span></h4><div class=\"tw\"><table><thead><tr><th>#</th><th>الخطوة</th></tr></thead><tbody><tr><td>1</td><td>ابدأ الإنعاش: أكسجين، وركّب مونيتور أو جهاز صدمات</td></tr><tr><td>2</td><td>هل الإيقاع قابل للصعق؟ نعم: رجفان بطيني أو تسرع بطيني بلا نبض <span class=\"tm\">VF/VT</span>. لا: انبساط أو نشاط كهربي بلا نبض <span class=\"tm\">Asystole/PEA</span></td></tr><tr><td>3</td><td>صدمة <span class=\"tm\">Shock</span></td></tr><tr><td>4</td><td>إنعاش <b class=\"num\">2</b> دقيقة + مدخل وريدي أو داخل العظم <span class=\"tm\">IO/IV access</span></td></tr><tr><td>5</td><td>قابل للصعق؟ نعم: صدمة تانية</td></tr><tr><td>6</td><td>إنعاش <b class=\"num\">2</b> دقيقة + إبينفرين كل <b class=\"num\">3 – 5</b> دقائق + فكر في مجرى هواء متقدم</td></tr><tr><td>7</td><td>قابل للصعق؟ نعم: صدمة تالتة</td></tr><tr><td>8</td><td>إنعاش <b class=\"num\">2</b> دقيقة + أميودارون + علاج الأسباب القابلة للعكس</td></tr><tr><td>9</td><td>مسار غير القابل للصعق: إنعاش <b class=\"num\">2</b> دقيقة + مدخل وريدي أو داخل العظم + إبينفرين كل <b class=\"num\">3 – 5</b> دقائق + فكر في مجرى هواء متقدم</td></tr><tr><td>10</td><td>قابل للصعق؟ نعم: روح للخطوة <b class=\"num\">5</b> أو <b class=\"num\">7</b></td></tr><tr><td>11</td><td>إنعاش <b class=\"num\">2</b> دقيقة + علاج الأسباب القابلة للعكس</td></tr><tr><td>12</td><td>انبساط أو نشاط بلا نبض ← الخطوة <b class=\"num\">10</b> أو <b class=\"num\">11</b>، إيقاع منظم ← حس النبض، نبض موجود (عودة الدورة <span class=\"tm\">ROSC</span>) ← رعاية ما بعد توقف القلب</td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>البند</th><th>الجرعات والتفاصيل</th></tr></thead><tbody><tr><td>جودة الإنعاش <span class=\"tm\">CPR Quality</span></td><td>اضغط بقوة (ثلث القطر الأمامي الخلفي للصدر على الأقل) وبسرعة (<b class=\"num\">100</b>/دقيقة على الأقل) واسمح بارتداد كامل للصدر، وقلل التوقف، وتجنب فرط التهوية، وبدّل الضاغط كل <b class=\"num\">2</b> دقيقة. ولو مفيش مجرى هواء متقدم فالنسبة <b class=\"num\">15 : 2</b>، ولو في مجرى هواء متقدم فمن <b class=\"num\">8</b> إلى <b class=\"num\">10</b> نفس في الدقيقة مع ضغط صدري مستمر</td></tr><tr><td>طاقة الصدمة <span class=\"tm\">Shock Energy</span></td><td>الصدمة الأولى <b class=\"num\">2</b> جول / كجم، والتانية <b class=\"num\">4</b> جول / كجم، واللي بعدها <b class=\"num\">4</b> جول / كجم أو أكثر، بحد أقصى <b class=\"num\">10</b> جول / كجم أو جرعة الكبار</td></tr><tr><td>إبينفرين <span class=\"tm\">Epinephrine</span></td><td>وريد أو داخل العظم: <b class=\"num\">0.01</b> مجم / كجم (<b class=\"num\">0.1</b> مل / كجم من تركيز <b class=\"num\">1:10 000</b>)، وتتكرر كل <b class=\"num\">3 – 5</b> دقائق. ولو مفيش مدخل وريدي يمكن إعطاؤه داخل الرغامى <span class=\"tm\">endotracheal</span>: <b class=\"num\">0.1</b> مجم / كجم (<b class=\"num\">0.1</b> مل / كجم من تركيز <b class=\"num\">1:1000</b>)</td></tr><tr><td>أميودارون <span class=\"tm\">Amiodarone</span></td><td>وريد أو داخل العظم: <b class=\"num\">5</b> مجم / كجم بلعة أثناء توقف القلب، ويمكن تكرارها حتى مرتين في الرجفان أو التسرع البطيني المقاوم</td></tr><tr><td>مجرى الهواء المتقدم</td><td>تنبيب رغامي أو مجرى هواء فوق المزمار، مع كابنوجرافي موجي أو قياس كابنوجرافي لتأكيد ومراقبة مكان الأنبوبة، ونفس واحد كل <b class=\"num\">6 – 8</b> ثواني (<b class=\"num\">8 – 10</b> نفس في الدقيقة)</td></tr><tr><td>عودة الدورة <span class=\"tm\">ROSC</span></td><td>نبض وضغط دم، وموجات ضغط شرياني تلقائية مع المراقبة داخل الشريان</td></tr><tr><td>الأسباب القابلة للعكس</td><td>نقص حجم الدم، نقص الأكسجين، أيونات الهيدروجين (حماض)، نقص السكر، نقص أو زيادة البوتاسيوم، انخفاض الحرارة، استرواح صدري ضاغط، دكاك قلبي، سموم، جلطة رئوية، جلطة تاجية</td></tr></tbody></table></div><p>لاحظ إنها زيها زي الكبار، بس خد بالك من الجرعات بتاعة الأدوية والصدمة الكهربية بس، مش أكثر ولا أقل.</p><h4 class=\"sh\">قاعدة الأعلام الحمراء <span class=\"tm\">A RED FLAG</span></h4><p>قاعدة الـ <span class=\"tm\">A RED FLAG</span> أهم حاجة: بعد ما تقرا الكلام اللي هيتكتب هنا إن شاء الله هتقدر تدخل على أي حالة أطفال لو عملك استدعى، وترفع راسك وتراجع أطباء العناية المركزة.</p><div class=\"tw\"><table><thead><tr><th>الحرف</th><th>المعنى</th></tr></thead><tbody><tr><td>A</td><td>الحساسية <span class=\"tm\">Allergy</span></td></tr><tr><td>R</td><td>دور العمر <span class=\"tm\">Role of Age</span>: (العمر بالسنوات × <b class=\"num\">2</b>) + <b class=\"num\">8</b> = وزن الطفل بالكجم. ولو رضيع فكل <b class=\"num\">1</b> شهر يساوي <b class=\"num\">1</b> كجم، يعني طفل <b class=\"num\">5</b> شهور وزنه <b class=\"num\">5</b> كجم</td></tr><tr><td>E</td><td>طاقة الصدمة الكهربية لو احتجت <span class=\"tm\">Energy for Shock Delivery</span></td></tr><tr><td>D</td><td>الـ <span class=\"tm\">DOPE</span> والتشخيص التفريقي <span class=\"tm\">Differential Diagnosis</span>: انزياح <span class=\"tm\">Displacement</span> (لسان أو أنبوبة) ويحتاج الحفاظ على مجرى الهواء أو مجرى متقدم، انسداد <span class=\"tm\">Obstruction</span> (جسم غريب أو إفرازات) ويحتاج شفط، استرواح صدري <span class=\"tm\">Pneumothorax</span> (انزياح القصانة ونقص أصوات التنفس)، والمعدات <span class=\"tm\">Equipment</span> (هل وصّلنا أكسجين وهل عندنا إمداد؟)</td></tr><tr><td>F</td><td>السوائل <span class=\"tm\">Fluid</span>: <b class=\"num\">20</b> مل / كجم بلورات <span class=\"tm\">crystalloid</span>، و<b class=\"num\">10</b> مل / كجم غرويات <span class=\"tm\">Colloid</span></td></tr><tr><td>L</td><td>مقاس القناع الحنجري <span class=\"tm\">Laryngeal masks Airway size</span> (غالبًا <b class=\"num\">1</b> أو <b class=\"num\">2</b>)</td></tr><tr><td>A</td><td>جرعات الأدوية: أدرينالين <span class=\"tm\">Adrenaline</span> <b class=\"num\">0.01</b> مجم / كجم وريد (<b class=\"num\">0.1</b> مل / كجم من محلول <b class=\"num\">1:10.000</b>)، أميودارون <b class=\"num\">5</b> مجم / كجم وريد حتى <b class=\"num\">300</b> مجم، أدينوزين <span class=\"tm\">Adenosine</span> <b class=\"num\">0.1</b> مجم / كجم حتى <b class=\"num\">6</b> مجم وريد، و<b class=\"num\">0.2</b> مجم / كجم حتى <b class=\"num\">12</b> مجم للجرعة التانية</td></tr><tr><td>G</td><td>الجلوكوز <span class=\"tm\">Glucose</span>: احتياج من <b class=\"num\">0.5</b> إلى <b class=\"num\">1</b> جم / كجم. و<b class=\"num\">2 – 4</b> مل / كجم لمحلول <b class=\"num\">25 %</b>، و<b class=\"num\">5 – 10</b> مل / كجم لمحلول <b class=\"num\">10 %</b></td></tr></tbody></table></div><p>طب هل أنت بقة هتعتقد تحسب كل الحاجات دي في دماغك عشان تعرف الجرعة؟ وكل طفل بقة هنقعد نشوف وزنه كام، وبعد الوزن نشوف جرعة كل علاج شكلها إزاي، وإيه كمية الصدمة الكهربية اللي هيحتاجها؟ ولو افترضنا إنه محتاج مورفين أو مسكن أو مهدئ أو منوم عشان تركب أنبوبة أو عشان توصله على جهاز تنفس، كان أنا ممكن أعمل كل دة؟ بص اللعبة دي: طفل جالك عنده سنتين تمام، يا ترى إيه الطبخة بتاعته؟ (<b class=\"num\">2</b> سنة × <b class=\"num\">2</b>) + <b class=\"num\">8</b> = <b class=\"num\">12</b> كجم.</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>الرقم لطفل <b class=\"num\">12</b> كجم</th></tr></thead><tbody><tr><td>الجلوكوز لو في نقص سكر</td><td><b class=\"num\">6</b> جرام (نصف جرام / كجم)</td></tr><tr><td>السوائل</td><td>الغرويات <b class=\"num\">120</b> مل، والبلورات <b class=\"num\">240</b> مل (احتياج <b class=\"num\">20</b> مل / كجم)</td></tr><tr><td>الأدرينالين والأميودارون والأدينوزين</td><td><b class=\"num\">1.2</b> مجم (يُحسب بـ <b class=\"num\">0.1</b> مجم / كجم)</td></tr><tr><td>الأميودارون</td><td><b class=\"num\">60</b> مجم = <b class=\"num\">2</b> مل من أمبول <b class=\"num\">300</b> مجم / <b class=\"num\">10</b> مل</td></tr><tr><td>الصيانة</td><td><b class=\"num\">24</b> مل جلوكوز <b class=\"num\">10 %</b> في الساعة (يعني <b class=\"num\">2</b> مل / كجم / ساعة)</td></tr><tr><td>التحميل</td><td><b class=\"num\">48</b> مل = <b class=\"num\">12</b> مل دكستروز <b class=\"num\">50 %</b> يضاف إلى <b class=\"num\">36</b> مل ماء</td></tr><tr><td>الصدمة الكهربية</td><td><b class=\"num\">24</b> جول للصدمة الأولى (<b class=\"num\">2</b> جول / كجم)</td></tr></tbody></table></div><h4 class=\"sh\">سيناريو الطفل <b class=\"num\">4</b> شهور</h4><p>يبقى أنت عندك طفل عمره <b class=\"num\">4</b> شهور، وعملك استدعى إن الوليد تعبان وشكله هيدخل في توقف <span class=\"tm\">Arrest</span>. يا ترى هتروح وتلبس جوانتي في إيدك وتكتب عليه أرقام معينة؟ العمر بالشهور، فكل شهر = <b class=\"num\">1</b> كجم، وطفل <b class=\"num\">4</b> شهور = <b class=\"num\">4</b> كجم.</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>الرقم لطفل <b class=\"num\">4</b> كجم</th></tr></thead><tbody><tr><td>الجلوكوز لو في نقص سكر</td><td><b class=\"num\">2</b> جرام</td></tr><tr><td>السوائل</td><td>الغرويات <b class=\"num\">40</b> مل، والبلورات <b class=\"num\">80</b> مل</td></tr><tr><td>الأدرينالين والأميودارون والأدينوزين</td><td><b class=\"num\">0.4</b> مجم</td></tr><tr><td>الأميودارون</td><td><b class=\"num\">20</b> مجم = <b class=\"num\">0.4</b> مل من أمبول <b class=\"num\">150</b> مجم / <b class=\"num\">3</b> مل</td></tr><tr><td>الصيانة</td><td><b class=\"num\">8</b> مل دكستروز <b class=\"num\">10 %</b> في الساعة</td></tr><tr><td>التحميل</td><td><b class=\"num\">16</b> مل = <b class=\"num\">4</b> مل دكستروز <b class=\"num\">50 %</b> + <b class=\"num\">12</b> مل ماء</td></tr><tr><td>الصدمة الكهربية</td><td><b class=\"num\">8</b> جول للصدمة الأولى</td></tr></tbody></table></div><p>تخيل نفسك دلوقتي وأنت داخل: دكتور بسرعة، الطفل هيارست، هو عنده كام؟ <b class=\"num\">4</b> شهور (ثواني تفكير منك) تمام يعني <b class=\"num\">4</b> كجم وزنه. التمريض جهّز السى شوك، وأول صعقة هتيجي <b class=\"num\">2</b> وبعدها <b class=\"num\">4</b> وبعدها <b class=\"num\">8</b> وأقصى حاجة <b class=\"num\">16</b>. شوف السكر أخباره إيه: لو احتجنا جلوكوز هناخد <b class=\"num\">4</b> مل من أبو <b class=\"num\">50 %</b> ونزودهم على <b class=\"num\">12</b> مل مقطر أو محلول ملح عشان نعمل محلول مخفف تركيز <b class=\"num\">12.5 %</b>، ولو السكر يعلى هنمشي الوليد على <b class=\"num\">8</b> سم جلوكوز <b class=\"num\">10 %</b> في الساعة. وضغطه كام؟ (شكله عنده جفاف، كان بيرجع أو بيسهل) طب نيديله حالًا <b class=\"num\">80</b> مل محلول ملح أو رينجر لاكتات، ولو عندي دم أو بلازما يبقى هياخد <b class=\"num\">40</b> مل بس. ولو احتجنا ندي إدرينالين هياخد <b class=\"num\">0.4</b> مجم، يعني <b class=\"num\">4</b> مل أو شرط من السرنجة العشرة اللي عملناها محلول مخفف <b class=\"num\">1:10,000</b>.</p><h4 class=\"sh\">سيناريو الطفل <b class=\"num\">5</b> سنين</h4><p>استدعاء لقسم الأطفال: تشوف طفل تعبان وشكله كده مدى على <b class=\"num\">5</b> سنين؟ سهّل على نفسك الدنيا واعتبر الولد <b class=\"num\">4</b> سنين عشان الأرقام تطلع زوجية ومش هيحصل تفاوت جامد قوي في الجرعات. (<b class=\"num\">4</b> سنوات × <b class=\"num\">2</b>) + <b class=\"num\">8</b> = <b class=\"num\">16</b> كجم.</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>الرقم لطفل <b class=\"num\">16</b> كجم</th></tr></thead><tbody><tr><td>الجلوكوز لو في نقص سكر</td><td><b class=\"num\">8</b> جرام</td></tr><tr><td>السوائل</td><td>الغرويات <b class=\"num\">160</b> مل، والبلورات <b class=\"num\">320</b> مل</td></tr><tr><td>الأدرينالين والأميودارون والأدينوزين</td><td><b class=\"num\">1.6</b> مجم</td></tr><tr><td>الأميودارون</td><td><b class=\"num\">80</b> مجم = <b class=\"num\">1.6</b> مل من أمبول <b class=\"num\">150</b> مجم / <b class=\"num\">3</b> مل</td></tr><tr><td>الصيانة</td><td><b class=\"num\">32</b> مل دكستروز <b class=\"num\">10 %</b> في الساعة</td></tr><tr><td>التحميل</td><td><b class=\"num\">64</b> مل = <b class=\"num\">16</b> مل دكستروز <b class=\"num\">50 %</b> + <b class=\"num\">48</b> مل ماء</td></tr><tr><td>الصدمة الكهربية</td><td><b class=\"num\">32</b> جول للصدمة الأولى</td></tr></tbody></table></div><h4 class=\"sh\">أدوية تُعطى بنفس الجرعة في الحالات الحرجة</h4><div class=\"tw\"><table><thead><tr><th>الجرعة</th><th>الأدوية</th></tr></thead><tbody><tr><td><b class=\"num\">1</b> مجم / كجم</td><td>فوروسيميد <span class=\"tm\">furosemide</span>، بيكربونات <span class=\"tm\">Bicarbonate</span>، ليدوكايين <span class=\"tm\">lidocaine</span>، مانيتول <span class=\"tm\">mannitol</span></td></tr><tr><td><b class=\"num\">0.1</b> مجم / كجم</td><td>لورازيبام <span class=\"tm\">lorazepam</span>، نالوكسون <span class=\"tm\">naloxone</span>، ميدازولام <span class=\"tm\">midazolam</span>، مورفين <span class=\"tm\">morphine</span></td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "معدل التنفس الطبيعي عند حديث الولادة وحتى 9 سنوات؟",
+        "opts": [
+          "A. 60 للحديث، 40-50 حتى 3 سنوات، 20-30 حتى 9 سنوات.",
+          "B. 20 للحديث و60 للكبار.",
+          "C. 30 للجميع.",
+          "D. 12 للحديث."
+        ],
+        "ans": "A",
+        "why": "الورقة: Normal rate: 60 neonates, 50–40 up to 3 years, 30–20 up to 9 years.",
+        "others": [
+          "B — مقلوب.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أمثلة انسداد المسالك العلوية عند الطفل؟",
+        "opts": [
+          "A. جسم غريب وتورم وتأق وخُنّاق.",
+          "B. ربو والتهاب قصيبات.",
+          "C. التهاب رئوي و ARDS.",
+          "D. تشنجات."
+        ],
+        "ans": "A",
+        "why": "الورقة: Upper Respiratory tract obstruction: FB, Swelling, Anaphylaxis, Croup. والسفلية: Asthma, Bronchiolitis. ونسيج الرئة: Pneumonia, ARDS. والتحكم المركزي: Seizures, ICH, CP, Muscle Weakness.",
+        "others": [
+          "B — دي السفلية.",
+          "C — دي نسيج الرئة.",
+          "D — دي التحكم المركزي."
+        ]
+      },
+      {
+        "q": "جسم غريب في مجرى الهواء لطفل أقل من سنة؟",
+        "opts": [
+          "A. 5 ضربات على الظهر ثم اقلبه وأعطِ ضغطة صدرية.",
+          "B. ضغطة بطنية فورًا.",
+          "C. لا شيء.",
+          "D. تنبيب فوري."
+        ],
+        "ans": "A",
+        "why": "الورقة: F.B: <1Y, Slap on back 5 times then turn him and give chest thrust. >1Y, Do abdominal thrust.",
+        "others": [
+          "B — دي للأكبر من سنة.",
+          "C — غلط.",
+          "D — مش الخطوة الأولى."
+        ]
+      },
+      {
+        "q": "جرعة ديكساميثازون في الخُنّاق؟",
+        "opts": [
+          "A. 0.6 مجم/كجم حتى 16 مجم.",
+          "B. 6 مجم/كجم.",
+          "C. 16 مجم/كجم.",
+          "D. 0.06 مجم/كجم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Croup: give dexamethasone (0.6mg/kg up to 16mg) و/أو رذاذ إبينفرين 3 مل من 1:10,000 مضاف إلى 3 مل محلول ملح.",
+        "others": [
+          "B — عالية.",
+          "C — عالية جدًا.",
+          "D — قليلة."
+        ]
+      },
+      {
+        "q": "ضغط الدم الانقباضي الطبيعي لطفل من 1 إلى 9 سنوات؟",
+        "opts": [
+          "A. 70 + العمر بالسنوات × 2.",
+          "B. 90 + العمر × 2.",
+          "C. 60 ثابت.",
+          "D. 100 دائمًا."
+        ],
+        "ans": "A",
+        "why": "الورقة: Blood Pressure: 1–9 years child (70+years age in years X 2)، والحديث أكبر من 60، وسنة أكبر من 80، وأكثر من 10 سنوات أكبر من 90.",
+        "others": [
+          "B — غلط.",
+          "C — دي الحديث.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "بلعة السوائل في صدمة نقص حجم الدم عند الطفل؟",
+        "opts": [
+          "A. 20 مل/كجم محلول ملح أو رينجر لاكتات حتى 3 مرات في 5-10 دقائق.",
+          "B. 5 مل/كجم.",
+          "C. 100 مل/كجم.",
+          "D. 50 مل/كجم مرة واحدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Give IV\\IO fluid bolus of 20ml\\kg NS or LR up to 3 times in 5–10 minutes. ولو نزيف: كرات دم حمراء 10 مل/كجم على 10-20 دقيقة. وفي DKA 20 مل/كجم على مدى ساعة. وكل 1 مل دم = 3 مل بلورات.",
+        "others": [
+          "B — قليلة.",
+          "C — عالية جدًا.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "الصدمة الدافئة والتسممية: أي تسريب؟",
+        "opts": [
+          "A. نورإبينفرين 0.1-2 ميكروجرام/كجم/دقيقة، والباردة إبينفرين 0.1-1.",
+          "B. إبينفرين للدافئة ونورإبينفرين للباردة.",
+          "C. دوبامين للاثنين.",
+          "D. لا تسريب."
+        ],
+        "ans": "A",
+        "why": "الورقة: Warm shock: Nor-Epinephrine infusion 0.1–2 mcg\\kg\\min. Cold shock: Epinephrine infusion 0.1–1 mcg\\kg\\min.",
+        "others": [
+          "B — مقلوبة.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "طاقة الصدمة الكهربية في خوارزمية الأطفال؟",
+        "opts": [
+          "A. الأولى 2 جول/كجم، التانية 4، واللي بعدها 4 أو أكثر بحد أقصى 10 جول/كجم أو جرعة الكبار.",
+          "B. 200 جول دائمًا.",
+          "C. 1 جول/كجم فقط.",
+          "D. 50 جول للجميع."
+        ],
+        "ans": "A",
+        "why": "الورقة: First shock 2 J/kg، second shock 4 J/kg، subsequent shocks ≥4 J/kg، maximum 10 J/kg or adult dose.",
+        "others": [
+          "B — دي الكبار.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "معدل التنفس الطبيعي عند الأطفال؟",
+        "a": "60 للحديث، 40-50 حتى 3 سنوات، 20-30 حتى 9 سنوات."
+      },
+      {
+        "q": "أنواع مشاكل التنفس؟",
+        "a": "انسداد علوي (جسم غريب، تورم، تأق، خُنّاق)، انسداد سفلي (ربو، التهاب قصيبات)، مرض نسيج الرئة (التهاب رئوي، ARDS)، واضطراب التحكم المركزي (تشنجات، نزيف داخل المخ، شلل دماغي، ضعف عضلي)."
+      },
+      {
+        "q": "الـ ABCDE؟",
+        "a": "مجرى الهواء، التنفس، الدورة، الإعاقة AVPU، والتعرض (حرارة وإصابات وسكر الإصبع)."
+      },
+      {
+        "q": "جسم غريب وخُنّاق وتأق؟",
+        "a": "أقل من سنة: 5 ضربات ظهر ثم ضغطة صدرية، وأكبر من سنة ضغطة بطنية. الخُنّاق: ديكساميثازون 0.6 مجم/كجم حتى 16 مجم + رذاذ إبينفرين 3 مل 1:10,000. التأق: إبينفرين عضل ثلث السرنجة، وبلعة 20 مل/كجم لو انخفاض ضغط، وتسريب 0.1-1 مجم/كجم/ساعة لو استمر."
+      },
+      {
+        "q": "ضغط الدم والنبض الطبيعيان؟",
+        "a": "الحديث أكبر من 60 ونبض حتى 200، سنة أكبر من 70 وحتى 160، 1-9 سنوات 70 + العمر×2 وحتى 120، وأكثر من 10 أكبر من 90 ونبض 60-100، وامتلاء الشعيرات أقل من 2 ثانية."
+      },
+      {
+        "q": "أنواع الصدمة الأربعة؟",
+        "a": "نقص الحجم (إسهال وقيء وإدرار ونزيف)، قلبية (التهاب عضلة واضطراب نظم وعيب خلقي)، توزيعية (تأق وتسممية ونخاعية)، انسدادية (استرواح ضاغط ودكاك وانغلاق القناة)."
+      },
+      {
+        "q": "علاج الصدمة عند الطفل؟",
+        "a": "نقص الحجم: 20 مل/كجم بلورات حتى 3 مرات، و10 مل/كجم كرات دم للنزيف، وفي DKA 20 مل/كجم على ساعة. قلبية: دوبامين/دوبوتامين 2-10 ميك/كجم/دقيقة وتحدي 10 مل/كجم. توزيعية: بلعة 20 مل/كجم، ونورإبينفرين 0.1-2 للدافئة وإبينفرين 0.1-1 للباردة."
+      },
+      {
+        "q": "جرعات PALS في توقف القلب؟",
+        "a": "إبينفرين 0.01 مجم/كجم (0.1 مل/كجم من 1:10,000) كل 3-5 دقائق، وداخل الرغامى 0.1 مجم/كجم من 1:1000. أميودارون 5 مجم/كجم بلعة تتكرر مرتين. والصدمة 2 ثم 4 ثم 4 أو أكثر بحد أقصى 10 جول/كجم."
+      },
+      {
+        "q": "قاعدة A RED FLAG؟",
+        "a": "الحساسية، دور العمر ((العمر×2)+8 = الوزن، والرضيع كل شهر كجم)، طاقة الصدمة، DOPE والتشخيص التفريقي، السوائل 20 مل/كجم بلورات و10 غرويات، مقاس القناع الحنجري 1 أو 2، جرعات الأدوية، والجلوكوز 0.5-1 جم/كجم."
+      },
+      {
+        "q": "أدوية 1 مجم/كجم و0.1 مجم/كجم؟",
+        "a": "1 مجم/كجم: فوروسيميد، بيكربونات، ليدوكايين، مانيتول. 0.1 مجم/كجم: لورازيبام، نالوكسون، ميدازولام، مورفين."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch25.pdf"
   }
 ]
 },
