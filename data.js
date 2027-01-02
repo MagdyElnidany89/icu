@@ -17421,6 +17421,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch12.pdf"
+  },
+  {
+    "id": "ch13",
+    "n": 13,
+    "en": "ABG interpretation and ARDS",
+    "ar": "قراءة غازات الدم ومتلازمة الضائقة التنفسية",
+    "html": "<p>قراءة غازات الدم <span class=\"tm\">ABG</span> بأربع قواعد بسيطة، ثم لوحتين جاهزتين بأرقامهما ومداها الطبيعي، وبعدهما متلازمة الضائقة التنفسية الحادة <span class=\"tm\">ARDS</span>: تعريفها وأسبابها ومعايير تشخيصها وإعداد الجهاز لها.</p><h4 class=\"sh\">قواعد قراءة <span class=\"tm\">ABG</span></h4><div class=\"tw\"><table><thead><tr><th>القاعدة</th><th>التفصيل</th></tr></thead><tbody><tr><td>1</td><td>بص على ال <span class=\"tm\">PH</span> وعلى ال <span class=\"tm\">CO2</span>: لو الاتنين مع بعض يبقى <span class=\"tm\">metabolic</span>، ولو عكس بعض يبقى <span class=\"tm\">respiratory</span>.</td></tr><tr><td>2</td><td>وبعدها بالنظر على رقم ال <span class=\"tm\">PH</span>: هل هو تحت <b class=\"num\">7.35</b> يعني <span class=\"tm\">acidosis</span>، ولا هو فوق ال <b class=\"num\">7.45</b> ومعناها إنه <span class=\"tm\">Alkalosis</span>.</td></tr><tr><td>3</td><td>وبص على ال <span class=\"tm\">HCO3</span>: لو لقيتها رقم عالي قوي زي <b class=\"num\">30 – 40</b> معناها إن أنا مريض <span class=\"tm\">chronic COPD</span>.</td></tr><tr><td>4</td><td>بس لو في ال <span class=\"tm\">range</span> الطبيعي معناها إنه مريض <span class=\"tm\">Acute chest infection or asthma</span>.</td></tr></tbody></table></div><h4 class=\"sh\">لوحة تحاليل <span class=\"tm\">ABG</span> — الحالة الأولى</h4><div class=\"tw\"><table><thead><tr><th>القياس</th><th>القيمة</th><th>المدى الطبيعي</th></tr></thead><tbody><tr><td><span class=\"tm\">FiO2</span></td><td><b class=\"num\">0.21</b></td><td>—</td></tr><tr><td><span class=\"tm\">pH</span></td><td><b class=\"num\">7.24</b></td><td><b class=\"num\">7.35 – 7.45</b></td></tr><tr><td><span class=\"tm\">pCO2</span></td><td><b class=\"num\">92</b> mmHg</td><td><b class=\"num\">35 – 45</b></td></tr><tr><td><span class=\"tm\">pO2</span></td><td><b class=\"num\">45</b> mmHg</td><td><b class=\"num\">80 – 95</b></td></tr><tr><td><span class=\"tm\">Bicarbonate</span></td><td><b class=\"num\">49</b> mmol/L</td><td><b class=\"num\">22 – 28</b></td></tr><tr><td><span class=\"tm\">Base excess</span></td><td><b class=\"num\">10</b></td><td><b class=\"num\">−3 – +3</b></td></tr><tr><td><span class=\"tm\">O2 saturation</span></td><td><b class=\"num\">78 %</b></td><td>> <b class=\"num\">95</b></td></tr><tr><td><span class=\"tm\">Lactate</span></td><td><b class=\"num\">1.2</b> mmol/L</td><td>< <b class=\"num\">1.3</b></td></tr><tr><td><span class=\"tm\">Na+</span></td><td><b class=\"num\">142</b> mmol/L</td><td><b class=\"num\">134 – 146</b></td></tr><tr><td><span class=\"tm\">K+</span></td><td><b class=\"num\">3.8</b> mmol/L</td><td><b class=\"num\">3.4 – 5</b></td></tr><tr><td><span class=\"tm\">Cl−</span></td><td><b class=\"num\">86</b> mmol/L</td><td><b class=\"num\">98 – 106</b></td></tr><tr><td><span class=\"tm\">Glucose</span></td><td><b class=\"num\">11.4</b> mmol/L</td><td><b class=\"num\">3.5 – 5.5</b></td></tr><tr><td><span class=\"tm\">Haemoglobin</span></td><td><b class=\"num\">184</b> g/L</td><td><b class=\"num\">135 – 180</b></td></tr><tr><td><span class=\"tm\">Carboxy Hb</span></td><td><b class=\"num\">7 %</b></td><td>< <b class=\"num\">6 %</b></td></tr></tbody></table></div><h4 class=\"sh\">لوحة تحاليل <span class=\"tm\">ABG</span> — الحالة الثانية</h4><div class=\"tw\"><table><thead><tr><th>القياس</th><th>القيمة</th><th>المدى الطبيعي</th></tr></thead><tbody><tr><td><span class=\"tm\">pH</span></td><td><b class=\"num\">7.14</b></td><td><b class=\"num\">7.35 – 7.45</b></td></tr><tr><td><span class=\"tm\">pCO2</span></td><td><b class=\"num\">60</b> mmHg</td><td><b class=\"num\">35 – 45</b></td></tr><tr><td><span class=\"tm\">pO2</span></td><td><b class=\"num\">114</b></td><td><b class=\"num\">80 – 95</b></td></tr><tr><td><span class=\"tm\">HCO3−</span></td><td><b class=\"num\">17</b> mmol/L</td><td><b class=\"num\">21 – 28</b></td></tr><tr><td><span class=\"tm\">Lactate</span></td><td><b class=\"num\">1.4</b> mmol/L</td><td>< <b class=\"num\">2.0</b></td></tr><tr><td><span class=\"tm\">FiO2</span></td><td><b class=\"num\">50 %</b></td><td>—</td></tr><tr><td><span class=\"tm\">Na+</span></td><td><b class=\"num\">139</b> mmol/L</td><td><b class=\"num\">135 – 145</b></td></tr><tr><td><span class=\"tm\">K+</span></td><td><b class=\"num\">4.8</b> mmol/L</td><td><b class=\"num\">3.2 – 4.3</b></td></tr><tr><td><span class=\"tm\">Cl−</span></td><td><b class=\"num\">116</b> mmol/L</td><td><b class=\"num\">99 – 109</b></td></tr><tr><td><span class=\"tm\">Glucose</span></td><td><b class=\"num\">11.3</b> mmol/L</td><td><b class=\"num\">3.0 – 6.0</b></td></tr></tbody></table></div><h4 class=\"sh\">متلازمة الضائقة التنفسية الحادة <span class=\"tm\">Adult Respiratory Distress Syndrome</span></h4><p>هي التهاب شديد <span class=\"tm\">sever inflammation</span> مع إطلاق الكثير من الوسائط الالتهابية <span class=\"tm\">inflammatory mediators</span>، وأحياناً بتكون جزءاً من <span class=\"tm\">SIRS</span> (<span class=\"tm\">Systemic Inflammatory Immune response</span>).</p><div class=\"tw\"><table><thead><tr><th>السبب <span class=\"tm\">Etiology</span></th><th>التفصيل</th></tr></thead><tbody><tr><td>1- التهاب شديد <span class=\"tm\">Sever Inflammation</span></td><td>إنتان <span class=\"tm\">Sepsis</span>، وعدوى صدرية: <span class=\"tm\">MRSA</span>، <span class=\"tm\">Ebola</span>، <span class=\"tm\">H1N1</span></td></tr><tr><td>2- التهاب بنكرياس <span class=\"tm\">Pancreatitis</span></td><td>—</td></tr><tr><td>3- شفط <span class=\"tm\">Aspiration</span> </td><td>شفط كبير <span class=\"tm\">Gross</span></td></tr></tbody></table></div><h4 class=\"sh\">معايير التشخيص <span class=\"tm\">Criteria Of Diagnosis</span></h4><div class=\"tw\"><table><thead><tr><th>المعيار</th><th>التفصيل</th></tr></thead><tbody><tr><td>1</td><td>بداية حادة للأعراض <span class=\"tm\">Acute Onset of the Symptoms</span></td></tr><tr><td>2</td><td>ارتشاح ثنائي في أشعة الصدر <span class=\"tm\">Bilateral Infiltrate on CXR</span></td></tr><tr><td>3</td><td>نسبة <span class=\"tm\">PaO2/FiO2</span> أقل من <b class=\"num\">200</b> (و<b class=\"num\">200 – 300</b> تعني إصابة رئوية حادة <span class=\"tm\">acute lung injury ALI</span>)</td></tr></tbody></table></div><h4 class=\"sh\">إعداد الجهاز في <span class=\"tm\">ARDS</span></h4><p>نمط التهوية لهذه الحالة هو تهوية ميكانيكية واقية بحجم نفس منخفض <span class=\"tm\">Low Tidal Volume Protective mechanical ventilation</span> (<span class=\"tm\">CMV</span> + <span class=\"tm\">Low TV</span> + <span class=\"tm\">High PEEP</span>).</p><div class=\"tw\"><table><thead><tr><th>المعامل</th><th>القيمة</th></tr></thead><tbody><tr><td><span class=\"tm\">Tidal Volume</span></td><td><b class=\"num\">6</b> مل / كجم (<b class=\"num\">300 – 400</b> مل)</td></tr><tr><td><span class=\"tm\">Frequency</span></td><td><b class=\"num\">16 – 20</b> / دقيقة</td></tr><tr><td><span class=\"tm\">PEEP</span></td><td><b class=\"num\">15</b> سم، وممكن يزيد لحد <b class=\"num\">25</b> سم</td></tr><tr><td><span class=\"tm\">FiO2</span></td><td><b class=\"num\">100 % – 60 %</b>، مع التأكد إن <span class=\"tm\">SaO2</span> أكثر من <b class=\"num\">90 %</b></td></tr><tr><td><span class=\"tm\">I:E ratio</span></td><td><b class=\"num\">1 : 2</b>، وممكن تعكس النسبة لتهوية أفضل (أكثر استخداماً في مريض بعد العمليات لتحسين الانخماص <span class=\"tm\">atelectasis</span> اللي هو منطقة انطواء في الرئة، لعمل تجنيد رئوي جيد <span class=\"tm\">good lung recruitment</span>)</td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "القاعدة الأولى في قراءة ABG؟",
+        "opts": [
+          "A. لو الـ PH والـ CO2 في نفس الاتجاه يبقى metabolic، ولو عكس بعض يبقى respiratory.",
+          "B. بص على الـ PO2 فقط.",
+          "C. بص على السكر.",
+          "D. بص على الـ Hb."
+        ],
+        "ans": "A",
+        "why": "الورقة: بص على ال PH وعلى ال CO2 لو الاتنين مع بعض (metabolic) ولو عكس بعض (respiratory).",
+        "others": [
+          "B — مش القاعدة الأولى.",
+          "C — مش في الورقة.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "PH تحت 7.35 معناها إيه؟",
+        "opts": [
+          "A. Acidosis.",
+          "B. Alkalosis.",
+          "C. طبيعي.",
+          "D. غلط في العينة."
+        ],
+        "ans": "A",
+        "why": "الورقة: بالنظر على رقم ال PH هل هو تحت 7.35 يعني acidosis ولا هو فوق ال 7.45 ومعناها انه Alkalosis.",
+        "others": [
+          "B — دي فوق 7.45.",
+          "C — الطبيعي 7.35-7.45.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "HCO3 رقم عالي زي 30 – 40 معناها؟",
+        "opts": [
+          "A. مريض chronic COPD.",
+          "B. مريض حاد في الصدر.",
+          "C. مريض سكر.",
+          "D. عينة فاسدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: وبص على ال Hco3 لو لقيتها رقم عالي قوي زي 30-40 معناها ان انا مريض chronic COPD، ولو في الـ range الطبيعي معناها Acute chest infection or asthma.",
+        "others": [
+          "B — دي في الـ range الطبيعي.",
+          "C — مش في الورقة.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "تعريف ARDS؟",
+        "opts": [
+          "A. التهاب شديد مع إطلاق وسائط التهابية كثيرة، وأحياناً جزء من SIRS.",
+          "B. انسداد شعبي بسيط.",
+          "C. ارتفاع ضغط رئوي فقط.",
+          "D. جلطة رئوية."
+        ],
+        "ans": "A",
+        "why": "الورقة: It is a sever inflammation with release of many inflammatory mediators, sometimes it is a part of SIRS (Systemic Inflammatory Immune response).",
+        "others": [
+          "B — مش التعريف.",
+          "C — مش التعريف.",
+          "D — مش التعريف."
+        ]
+      },
+      {
+        "q": "معايير تشخيص ARDS؟",
+        "opts": [
+          "A. بداية حادة + ارتشاح ثنائي في أشعة الصدر + PaO2/FiO2 أقل من 200.",
+          "B. حمى وسعال فقط.",
+          "C. PaO2/FiO2 أكثر من 300.",
+          "D. ارتشاح في رئة واحدة فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1-Acute Onset of the Symptoms، 2-Bilateral Infiltrate on CXR، 3-PaO2/FiO2 ratio < 200 (200-300 acute lung injury ALI).",
+        "others": [
+          "B — ناقص.",
+          "C — عكس المطلوب.",
+          "D — لازم ثنائي."
+        ]
+      },
+      {
+        "q": "حجم النفس في تهوية مريض ARDS؟",
+        "opts": [
+          "A. 6 مل/كجم يعني 300 – 400 مل.",
+          "B. 10 مل/كجم.",
+          "C. 500 – 600 مل دايماً.",
+          "D. 800 مل."
+        ],
+        "ans": "A",
+        "why": "الورقة: Low Tidal Volume Protective mechanical ventilation — Tidal Volume 6 ml\\kg (300-400ml)، مع Frequency 16-20/دقيقة وPEEP 15 وممكن يزيد لـ 25.",
+        "others": [
+          "B — عالي.",
+          "C — ده للمعاملات العادية.",
+          "D — خطر."
+        ]
+      },
+      {
+        "q": "الـ PEEP في ARDS؟",
+        "opts": [
+          "A. 15 سم وممكن يزيد لحد 25 سم.",
+          "B. +7 فقط.",
+          "C. صفر.",
+          "D. 5 سم كحد أقصى."
+        ],
+        "ans": "A",
+        "why": "الورقة: PEEP: 15Cm May increase up to 25Cm، وFiO2 100%-60% مع الحفاظ على SaO2 أكثر من 90%.",
+        "others": [
+          "B — ده للمعاملات العادية.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "إمتى تعكس نسبة I:E؟",
+        "opts": [
+          "A. لتهوية أفضل، وأكثر استخداماً في مريض بعد العمليات لتحسين الانخماص atelectasis.",
+          "B. دايماً لكل المرضى.",
+          "C. في مريض السكر.",
+          "D. لو الضغط عالي."
+        ],
+        "ans": "A",
+        "why": "الورقة: I:E ratio: 1:2، you may reverse the ratio for more better ventilation (more used in post-operative patient to improve atelectasis which is area of lung collapse to do a good lung recruitment).",
+        "others": [
+          "B — مش دايماً.",
+          "C — مش في الورقة.",
+          "D — مش في الورقة."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "القاعدة الأولى في ABG؟",
+        "a": "الـ PH والـ CO2 في نفس الاتجاه = metabolic، وعكس بعض = respiratory."
+      },
+      {
+        "q": "القاعدة الثانية؟",
+        "a": "رقم الـ PH: تحت 7.35 acidosis، وفوق 7.45 Alkalosis."
+      },
+      {
+        "q": "القاعدة الثالثة؟",
+        "a": "HCO3 عالي زي 30 – 40 = مريض chronic COPD."
+      },
+      {
+        "q": "القاعدة الرابعة؟",
+        "a": "لو كل حاجة في الـ range الطبيعي = مريض acute chest infection or asthma."
+      },
+      {
+        "q": "المدى الطبيعي للـ pH والـ pCO2 والـ HCO3؟",
+        "a": "pH 7.35 – 7.45، pCO2 35 – 45 mmHg، HCO3 22 – 28 mmol/L (وفي اللوحة الثانية 21 – 28)."
+      },
+      {
+        "q": "تعريف ARDS؟",
+        "a": "التهاب شديد مع إطلاق وسائط التهابية كثيرة، وأحياناً جزء من SIRS."
+      },
+      {
+        "q": "أسباب ARDS؟",
+        "a": "التهاب شديد (Sepsis، عدوى صدرية بـMRSA أو Ebola أو H1N1)، والتهاب بنكرياس، والشفط الكبير."
+      },
+      {
+        "q": "معايير تشخيص ARDS الثلاثة؟",
+        "a": "بداية حادة، ارتشاح ثنائي في أشعة الصدر، وPaO2/FiO2 أقل من 200 (200-300 = ALI)."
+      },
+      {
+        "q": "إعداد الجهاز في ARDS؟",
+        "a": "CMV + حجم نفس منخفض + PEEP عالي: TV 6 مل/كجم (300-400 مل)، Frequency 16-20/دقيقة، PEEP 15 وممكن لـ 25، FiO2 100-60% مع SaO2 أكثر من 90%، وI:E 1:2."
+      },
+      {
+        "q": "إمتى تعكس I:E ولماذا؟",
+        "a": "لتهوية أفضل، وأكثر استخداماً بعد العمليات لتحسين الانخماص atelectasis والتجنيد الرئوي."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch13.pdf"
   }
 ]
 },

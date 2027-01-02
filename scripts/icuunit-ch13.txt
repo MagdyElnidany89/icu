@@ -1,0 +1,59 @@
+ الفصل الثاني عشر: قراءة غازات الدم ومتلازمة الضائقة التنفسية.
+قراءة غازات الدم ABG بأربع قواعد بسيطة، ثم لوحتين جاهزتين بأرقامهما ومداها الطبيعي، وبعدهما متلازمة الضائقة التنفسية الحادة ARDS: تعريفها وأسبابها ومعايير تشخيصها وإعداد الجهاز لها.
+
+قواعد قراءة ABG.
+1: بص على ال PH وعلى ال CO2: لو الاتنين مع بعض يبقى metabolic، ولو عكس بعض يبقى respiratory.
+2: وبعدها بالنظر على رقم ال PH: هل هو تحت 7.35 يعني acidosis، ولا هو فوق ال 7.45 ومعناها إنه Alkalosis.
+3: وبص على ال HCO3: لو لقيتها رقم عالي قوي زي 30 – 40 معناها إن أنا مريض chronic COPD.
+4: بس لو في ال range الطبيعي معناها إنه مريض Acute chest infection or asthma.
+
+لوحة تحاليل ABG — الحالة الأولى.
+القياس والقيمة والمدى الطبيعي.
+FiO2 و0.21 و—.
+pH و7.24 و7.35 – 7.45.
+pCO2 و92 mmHg و35 – 45.
+pO2 و45 mmHg و80 – 95.
+Bicarbonate و49 mmol/L و22 – 28.
+Base excess و10 و−3 – +3.
+O2 saturation و78 % و> 95.
+Lactate و1.2 mmol/L و< 1.3.
+Na+ و142 mmol/L و134 – 146.
+K+ و3.8 mmol/L و3.4 – 5.
+Cl− و86 mmol/L و98 – 106.
+Glucose و11.4 mmol/L و3.5 – 5.5.
+Haemoglobin و184 g/L و135 – 180.
+Carboxy Hb و7 % و< 6 %.
+
+لوحة تحاليل ABG — الحالة الثانية.
+القياس والقيمة والمدى الطبيعي.
+pH و7.14 و7.35 – 7.45.
+pCO2 و60 mmHg و35 – 45.
+pO2 و114 و80 – 95.
+HCO3− و17 mmol/L و21 – 28.
+Lactate و1.4 mmol/L و< 2.0.
+FiO2 و50 % و—.
+Na+ و139 mmol/L و135 – 145.
+K+ و4.8 mmol/L و3.2 – 4.3.
+Cl− و116 mmol/L و99 – 109.
+Glucose و11.3 mmol/L و3.0 – 6.0.
+
+متلازمة الضائقة التنفسية الحادة Adult Respiratory Distress Syndrome.
+هي التهاب شديد sever inflammation مع إطلاق الكثير من الوسائط الالتهابية inflammatory mediators، وأحياناً بتكون جزءاً من SIRS (Systemic Inflammatory Immune response).
+1- التهاب شديد Sever Inflammation: إنتان Sepsis، وعدوى صدرية: MRSA، Ebola، H1N1.
+2- التهاب بنكرياس Pancreatitis: —.
+3- شفط Aspiration: شفط كبير Gross.
+
+معايير التشخيص Criteria Of Diagnosis.
+1: بداية حادة للأعراض Acute Onset of the Symptoms.
+2: ارتشاح ثنائي في أشعة الصدر Bilateral Infiltrate on CXR.
+3: نسبة PaO2/FiO2 أقل من 200 (و200 – 300 تعني إصابة رئوية حادة acute lung injury ALI).
+
+إعداد الجهاز في ARDS.
+نمط التهوية لهذه الحالة هو تهوية ميكانيكية واقية بحجم نفس منخفض Low Tidal Volume Protective mechanical ventilation (CMV + Low TV + High PEEP).
+Tidal Volume: 6 مل / كجم (300 – 400 مل).
+Frequency: 16 – 20 / دقيقة.
+PEEP: 15 سم، وممكن يزيد لحد 25 سم.
+FiO2: 100 % – 60 %، مع التأكد إن SaO2 أكثر من 90 %.
+I:E ratio: 1 : 2، وممكن تعكس النسبة لتهوية أفضل (أكثر استخداماً في مريض بعد العمليات لتحسين الانخماص atelectasis اللي هو منطقة انطواء في الرئة، لعمل تجنيد رئوي جيد good lung recruitment).
+
+كده الفصل الثاني عشر خلص.
