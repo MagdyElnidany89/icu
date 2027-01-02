@@ -17977,6 +17977,210 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch15.pdf"
+  },
+  {
+    "id": "ch16",
+    "n": 16,
+    "en": "Cerebrovascular stroke: circulation, causes, thrombolysis and treatment",
+    "ar": "الجلطة الدماغية: الدورة والأسباب والإذابة والعلاج",
+    "html": "<p>الأعصاب الحرجة <span class=\"tm\">Critical Neurology</span>: الجلطة الدماغية <span class=\"tm\">Cerebro-Vascular Stroke</span>. أول حاجة لازم تعرفها هي الدورة الدموية للمخ، لأن الجلطات اللي تصيب المخ هي في النهاية عبارة عن ظاهرة وعائية <span class=\"tm\">Vascular Phenomenon</span>. والموضوع مش صعب، وأهم حاجة إنك تعرف الأمور المهمة والمناطق الحيوية في المخ اللي تخدمك كطبيب عناية مركزة. والموضوع بيتقسم لحاجتين كبار: الدورة الأمامية والخلفية <span class=\"tm\">Anterior & Posterior Circulation</span>.</p><h4 class=\"sh\">الدورة الأمامية <span class=\"tm\">Anterior Circulation</span></h4><p>الشريان السباتي الداخلي <span class=\"tm\">Internal Carotid</span>، والشريان المخي الأمامي والأوسط <span class=\"tm\">Anterior & Middle Cerebral Artery</span>. ومناطق المخ الرئيسية اللي بتغذيها (القشرة <span class=\"tm\">Cortex</span>): المنطقة الحركية وما قبل الحركية <span class=\"tm\">motor & pre-motor area</span>.</p><h4 class=\"sh\">قصور الشريان السباتي الداخلي <span class=\"tm\">Internal Carotid insufficiency</span></h4><p>أعراضه أكثر من <b class=\"num\">24</b> ساعة = النوبة الإقفارية العابرة <span class=\"tm\">TIA</span>، وتشمل:</p><ul><li>غيبوبة <span class=\"tm\">Coma</span>، وتشنجات <span class=\"tm\">Convulsion</span>، وارتباك <span class=\"tm\">Confusion</span>.</li><li>شلل نصفي في الجهة المقابلة <span class=\"tm\">Contralateral hemiplegia</span>، وفقد إحساس نصفي مقابل <span class=\"tm\">contralateral hemianesthesia</span>.</li><li>عمى نصفي متماثل <span class=\"tm\">Homonymous hemianopia</span>، وصداع <span class=\"tm\">Headache</span>، وعمى <span class=\"tm\">Blindness</span>.</li><li>حبسة <span class=\"tm\">Aphasia</span>، وتغيرات ذهنية <span class=\"tm\">Mental changes</span>.</li></ul><h4 class=\"sh\">قصور الشريان المخي الأوسط <span class=\"tm\">Middle Cerebral artery insufficiency</span></h4><p>الفرع المحفظي <span class=\"tm\">VIP (Capsular Branch)</span>، ويسمى الشريان العدسي المخطط <span class=\"tm\">Lenticulo-Striate artery</span>، وأعراضه تشمل: لا حبسة ولا فقد وعي <span class=\"tm\">No Aphasia or LOC</span>، وشلل نصفي مقابل، وفقد إحساس نصفي، وعمى نصفي.</p><div class=\"tw\"><table><thead><tr><th>العرض</th><th>الوصف</th></tr></thead><tbody><tr><td>الشلل <span class=\"tm\">Hemiplegia</span></td><td>نصفي في الجهة المقابلة <span class=\"tm\">Contralateral hemiplegia</span></td></tr><tr><td>الإحساس <span class=\"tm\">Hemi anesthesia</span></td><td>فقد إحساس نصفي مقابل</td></tr><tr><td>الرؤية <span class=\"tm\">Hemianopia</span></td><td>عمى نصفي</td></tr></tbody></table></div><h4 class=\"sh\">الدورة الخلفية <span class=\"tm\">Posterior Circulation</span></h4><p>الجهاز الفقري القاعدي والجهاز المخيخي <span class=\"tm\">Vertebro-Basilar System & cerebellar system</span>، ومناطق المخ الرئيسية اللي يغذيها: جذع المخ والمخيخ <span class=\"tm\">Brain stem, Cerebellum</span>.</p><div class=\"tw\"><table><thead><tr><th>الدرجة</th><th>الأعراض</th></tr></thead><tbody><tr><td>انسداد جزئي <span class=\"tm\">Partial Occlusion</span></td><td>إغماء <span class=\"tm\">Syncope</span>، وازدواج رؤية <span class=\"tm\">Diplopia</span>، وشلل عضلات العين <span class=\"tm\">Ophthalmoplegia</span>، ودوار <span class=\"tm\">Vertigo</span>، وأعراض بصمية <span class=\"tm\">Bulber symptoms</span> (صعوبة بلع <span class=\"tm\">dysphagia</span>، وصعوبة كلام <span class=\"tm\">dysarthria</span>، وبحة <span class=\"tm\">hoarsness</span>)، وعدم اتزان <span class=\"tm\">Ataxia</span>.</td></tr><tr><td>انسداد كامل <span class=\"tm\">Complete Occlusion</span></td><td>غيبوبة عميقة <span class=\"tm\">Deep Coma</span>، وشلل رباعي كامل <span class=\"tm\">Complete quadreplegia</span>، وشلل بصمي <span class=\"tm\">Bulber paralysis</span>، وتوقف تنفسي <span class=\"tm\">respiratory arrest</span>.</td></tr></tbody></table></div><p>طبعاً بحكم شغلي في العناية اخترت أسلط الضوء على الموضوع بالداخل، والتقسيمة دي وشرايين معينة غالباً هتشوفها كتير في شغلك، ولكن يظل كتاب أ.د حسن علوان مرجع بسيط وواضح، برجاء الرجوع ليه.</p><h4 class=\"sh\">مناقشة الحالات اللي هتجيلك العناية</h4><div class=\"tw\"><table><thead><tr><th>الآلية</th><th>التفصيل</th></tr></thead><tbody><tr><td>تجلط <span class=\"tm\">Thrombosis</span></td><td>بسبب ثلاثية فيرشو <span class=\"tm\">Virchow Triad</span>: الوعاء <span class=\"tm\">Vessel</span> تصلب شرياني <span class=\"tm\">Atherosclerosis</span>. والدم <span class=\"tm\">Blood</span> لزوجة عالية <span class=\"tm\">Viscosity</span> (كرات حمراء أو صفائح أو كرات بيضاء عالية). والدورة <span class=\"tm\">Circulation</span> انخفاض ضغط وهبوط قلب</td></tr><tr><td>انسداد <span class=\"tm\">Embolism</span></td><td>مع مصدر للصمة <span class=\"tm\">source of embolus</span>: القلب (رجفان أذيني <span class=\"tm\">AF</span>، جلطة جدارية <span class=\"tm\">Mural thrombus</span>، صمام صناعي <span class=\"tm\">Prosthetic Valve</span>)، والوعاء (تصلب في الشريان السباتي <span class=\"tm\">Atheroma in Carotid artery</span>)</td></tr><tr><td>نزيف <span class=\"tm\">Hemorrhage</span> — <span class=\"tm\">HH-AA-TT</span></td><td>ارتفاع ضغط الدم (أشهر سبب لنزيف المخ <span class=\"tm\">ICH</span>)، ومرض نزفي <span class=\"tm\">Hemorrhagic blood disease</span>، وصدمة أو ورم <span class=\"tm\">Trauma or Tumor</span>، وتمدد وعائي أو تشوه شرياني وريدي <span class=\"tm\">Aneurysm or A-V malformation</span> المسبب للنزيف تحت العنكبوتية <span class=\"tm\">SAH</span>.</td></tr></tbody></table></div><h4 class=\"sh\">مقياس الجلطة قبل المستشفى <span class=\"tm\">Cincinnati Pre-hospital Stroke Scale</span></h4><p>استعمل حاجة اسمها ال <span class=\"tm\">Cincinnati Pre-hospital Stroke Scale</span>: تدلي الوجه <span class=\"tm\">Facial droop</span>، وكلام غير طبيعي <span class=\"tm\">Abnormal Speech</span>، وانحراف الذراع <span class=\"tm\">Arm drift</span> (اطلب منه يمد دراعاته ويقفل عينه، واحدة هتنحرف). ودي حساسية <b class=\"num\">60 %</b> ونوعية <b class=\"num\">90 %</b>.</p><p>ومن ضمن أساليب العلاج الحديثة هي إذابة الجلطة. أنا عمري ما اشتغلتلها، بس قريت عنها وهكتبها عشان لو جتلك فرصة تشتغل في مكان نضيف تبقى على الأقل فاهماً ومش تلوش، لأن الموضوع أعتقد مش هيفرق كتير عن جلطة القلب.</p><h4 class=\"sh\">علاج إذابة الجلطة <span class=\"tm\">Fibrinolysis Therapy (rtPA)</span></h4><h4 class=\"sh\">خلال 3 ساعات من البداية</h4><div class=\"tw\"><table><thead><tr><th>المعايير</th><th>التفصيل</th></tr></thead><tbody><tr><td>معايير الدخول <span class=\"tm\">Inclusion</span></td><td>1- تشخيص جلطة مع عجز عصبي قابل للقياس. 2- الأعراض أقل من <b class=\"num\">3</b> ساعات. 3- العمر أكثر من <b class=\"num\">18</b> سنة.</td></tr><tr><td>معايير الاستبعاد <span class=\"tm\">Exclusion</span></td><td>1- صدمة بالرأس أو جلطة سابقة في <b class=\"num\">3</b> شهور. 2- نزيف <span class=\"tm\">Hemorrhage</span>. 3- نزيف نشط <span class=\"tm\">Active bleeding</span>. 4- سكر دم منخفض أقل من <b class=\"num\">50</b> مجم / دل. 5- احتشاء في أكثر من منطقة على الأشعة المقطعية أكثر من ثلث نصف الكرة المخية <span class=\"tm\">1/3 Cerebral hemisphere</span>. 6- ضغط دم عالي (انقباضي أكثر من <b class=\"num\">180</b>، وانبساطي أكثر من <b class=\"num\">110</b> mmHg).</td></tr></tbody></table></div><h4 class=\"sh\">من 3 إلى 4.5 ساعات</h4><div class=\"tw\"><table><thead><tr><th>المعايير</th><th>التفصيل</th></tr></thead><tbody><tr><td>معايير الدخول <span class=\"tm\">Inclusion</span></td><td>1- تشخيص جلطة مع عجز عصبي قابل للقياس. 2- الأعراض من <b class=\"num\">3 – 4.5</b> ساعات.</td></tr><tr><td>معايير الاستبعاد <span class=\"tm\">Exclusion</span></td><td>1- العمر أكثر من <b class=\"num\">80</b> سنة. 2- جلطة شديدة <span class=\"tm\">Sever Stroke</span>. 3- بياخد مضادات تخثر <span class=\"tm\">anti-coagulation</span>. 4- سكر <span class=\"tm\">DM</span>، أو جلطة سابقة.</td></tr></tbody></table></div><p>أي مريض هياخد Streptokinase أو TPA لازم تدي له أو لأي قريب له تشيك ليست فيها كل موانع الاستعمال <span class=\"tm\">Contraindications</span> يعلم عليها صح أو غلط، عشان لو حصل مضاعفات نتيجة حاجة منها تبقى حماية ليك من المساءلة القانونية.</p><h4 class=\"sh\">إرشادات مؤسسة القلب والجلطة <span class=\"tm\">Heart & Stroke Foundation Guidance</span></h4><div class=\"tw\"><table><thead><tr><th>المجموعة</th><th>الأدوية</th></tr></thead><tbody><tr><td>مضادات الضغط <span class=\"tm\">AntiHypertensive Medication</span></td><td>مثبطات الإنزيم المحول <span class=\"tm\">ACEI</span>، وحاصرات مستقبلات الأنجيوتنسين <span class=\"tm\">ARBS</span>، والمدرات (الهيدروكلوروثيازيد مفضل <span class=\"tm\">Hydrochlorothiazide preferred</span>)، وحاصرات قنوات الكالسيوم <span class=\"tm\">CCB</span>.</td></tr><tr><td>خافضات الدهون <span class=\"tm\">Lipid Lowering Agent</span></td><td>الستاتين <span class=\"tm\">Statin</span>.</td></tr><tr><td>مضادات التجلط <span class=\"tm\">Antithrombotic</span></td><td>مضادات الصفائح (الأسبرين مفضل <span class=\"tm\">Aspirin preferred</span>)، ومضادات التخثر (لو في داعي <span class=\"tm\">If indicated</span>).</td></tr><tr><td>السكر</td><td>ضبط السكر بأفضل صورة <span class=\"tm\">Optimize Diabetic Control</span>.</td></tr></tbody></table></div><p>فيما عدا هذا، الكلام هو شوية فسا وشغل سوق، لا أكثر ولا أقل، وكلنا بنكتبه عادي، لكن تبقى فاهم الصح إيه.</p><h4 class=\"sh\">ملخص العلاج</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Aspocid</td><td><b class=\"num\">75</b> مجم <b class=\"num\">4</b> أقراص الآن ثم <b class=\"num\">2</b> قرص يومياً</td></tr><tr><td>Ator</td><td><b class=\"num\">40</b> مجم قرص مساءً</td></tr><tr><td>Nootropil</td><td><b class=\"num\">2</b> أمبول وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Cerebrolysin</td><td><b class=\"num\">5</b> مل أمبول + <b class=\"num\">100</b> سم محلول ملح / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>سو مازينا</td><td>أمبول وريد مخفف / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>PK-Merz</td><td>نصف قرص / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>ايبانوتين</td><td><b class=\"num\">100</b> مجم أمبول مخفف بطيء جداً / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>B-complex</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح وريد / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td><b class=\"num\">500</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td><b class=\"num\">500</b> سم Ringer</td><td>وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>PK-Merz</td><td><b class=\"num\">500</b> سم وريد خلال <b class=\"num\">4</b> ساعات / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Zantac</td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>كورتجين</td><td>أمبول وريد مخفف / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Cefotax</td><td><b class=\"num\">1</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>يونيكتام</td><td><b class=\"num\">1.5</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Flagyl</td><td>زجاجة وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>برفجان</td><td>زجاجة وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>جلسة Atrovent</td><td>كل <b class=\"num\">6</b> ساعات</td></tr><tr><td>Dexamethasone</td><td>أمبول وريد مخفف / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Acetylcysteine</td><td>فوار / كل <b class=\"num\">8</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">لو الأشعة المقطعية طلعت وذمة بالمخ <span class=\"tm\">Brain Edema</span></h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Mannitol <b class=\"num\">20 %</b></td><td><b class=\"num\">200</b> سم وريد سريع خلال <b class=\"num\">15</b> دقيقة / كل <b class=\"num\">12</b> ساعة لمدة <b class=\"num\">48</b> ساعة</td></tr><tr><td>Glycerol شراب</td><td><b class=\"num\">15</b> سم بالرايل / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Dexamethasone</td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">لو حصلت تشنجات</h4><p>طبعاً مش هياخد منشطات المخ <span class=\"tm\">Brain Stimulant</span>، وهيكون التعامل كالآتي:</p><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>أمبول نيوريل</td><td>يحل على <b class=\"num\">10</b> سم ويعطى <b class=\"num\">5</b> سم الآن</td></tr><tr><td>ايبانوتين</td><td><b class=\"num\">250</b> مجم <b class=\"num\">3</b> أمبولات + <b class=\"num\">250</b> سم محلول ملح وريد الآن خلال <b class=\"num\">30</b> دقيقة، ثم أمبول <b class=\"num\">100</b> مجم وريد مخفف بطيء جداً / كل <b class=\"num\">8</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">2. النزيف داخل الجمجمة <span class=\"tm\">Intra-Cranial Hemorrhage</span></h4><p>نفس العلاجات ونفس فكرة الأسطمبات، بس شغّل مخك شوية: نزيف هتكتب له إيه؟</p><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>كابرون ودايسيتون <span class=\"tm\">Dicynone</span></td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Konakion</td><td>أمبول وريد مخفف / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>سيفارول</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح وريد / كل <b class=\"num\">24</b> ساعة</td></tr></tbody></table></div><h4 class=\"sh\">3. النزيف تحت العنكبوتية <span class=\"tm\">Sub-arachnoid Hemorrhage</span></h4><p>نفس العلاجات ونفس كل حاجة، بس حسب كتاب بول مارينو <span class=\"tm\">Paul Marino</span>:</p><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>نيموتوب \"نيموديبين\" <span class=\"tm\">Nimodipine</span></td><td><b class=\"num\">40</b> مجم قرص / كل <b class=\"num\">6</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">ملاحظات</h4><ul><li>نزّل الضغط تدريجياً ولا يقل عن <b class=\"num\">140 / 90</b>، عشان المخ فقد خاصية التنظيم الذاتي <span class=\"tm\">auto-regulation</span>، فبنحافظ على الضغط عالي شوية عشان نحافظ على تروية المخ <span class=\"tm\">Brain Perfusion</span>.</li><li>ممنوع جلوكوز <b class=\"num\">5 %</b> لأنه يعمل وذمة بالمخ <span class=\"tm\">Brain Edema</span>.</li><li>حالات المخ والأعصاب مشهورة باسمها \"حالة ال <span class=\"tm\">H</span>\"، يعني خد بالك من حاجات كلها بتبدأ بنفس الحرف:</li></ul><div class=\"tw\"><table><thead><tr><th>البند</th></tr></thead><tbody><tr><td><span class=\"tm\">Hyper or hypo volemia</span></td></tr><tr><td><span class=\"tm\">H+ Ions</span> acidosis, alkalosis</td></tr><tr><td><span class=\"tm\">Hypo or Hyper Thermia</span></td></tr><tr><td><span class=\"tm\">Hypo or Hyper Kalemia</span></td></tr><tr><td><span class=\"tm\">Hypo or Hyper Tension</span></td></tr><tr><td><span class=\"tm\">Hypo or Hyper Glycemia</span></td></tr><tr><td><span class=\"tm\">High Nurse Care</span></td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "أعراض قصور الشريان السباتي الداخلي؟",
+        "opts": [
+          "A. غيبوبة وتشنجات وشلل نصفي مقابل وعمى نصفي متماثل وحبسة وتغيرات ذهنية.",
+          "B. دوار وعدم اتزان فقط.",
+          "C. عمى نصفي فقط.",
+          "D. لا أعراض."
+        ],
+        "ans": "A",
+        "why": "الورقة: Internal Carotid insufficiency: Symptoms >24 hour = TIA includes: Coma, Convulsion, Confusion, Contralateral hemiplegia, contralateral hemianesthesia, Homonymous hemianopia, Headache, Blindness, Aphasia, Mental changes.",
+        "others": [
+          "B — دي الدورة الخلفية.",
+          "C — ناقص.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أعراض قصور الشريان العدسي المخطط Lenticulo-Striate؟",
+        "opts": [
+          "A. لا حبسة ولا فقد وعي، مع شلل نصفي مقابل وفقد إحساس نصفي وعمى نصفي.",
+          "B. حبسة وفقد وعي.",
+          "C. توقف تنفسي.",
+          "D. عمى كامل."
+        ],
+        "ans": "A",
+        "why": "الورقة: Middle Cerebral artery insufficiency: VIP (Capsular Branch) called Lenticulo-Striate artery symptoms include: No Aphasia or LOC, Contralateral hemiplegia, hemianesthesia & Hemianopia.",
+        "others": [
+          "B — عكس الورقة.",
+          "C — دي الانسداد الكامل في الدورة الخلفية.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "أعراض الانسداد الكامل في الدورة الخلفية؟",
+        "opts": [
+          "A. غيبوبة عميقة وشلل رباعي كامل وشلل بصمي وتوقف تنفسي.",
+          "B. دوار وإغماء فقط.",
+          "C. حبسة فقط.",
+          "D. صداع فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: Complete Occlusion: Deep Coma, Complete quadreplegia, Bulber paralysis, respiratory arrest. والانسداد الجزئي: Syncope, Diplopia, Ophthalmoplegia, Vertigo, Bulber symptoms, Ataxia.",
+        "others": [
+          "B — دي جزئي.",
+          "C — دي أمامية.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "ثلاثية فيرشو في تجلط المخ؟",
+        "opts": [
+          "A. الوعاء (تصلب شرياني)، الدم (لزوجة عالية)، والدورة (انخفاض ضغط وهبوط قلب).",
+          "B. الحرارة والرطوبة والضغط.",
+          "C. السكر والدهون والتدخين.",
+          "D. العمر والجنس والوراثة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Thrombosis: Due to Virchow's Triad — Vessel: Atherosclerosis. Blood: Viscosity (High RBC, Platelets, WBC). Circulation: Hypotension, Heart Failure.",
+        "others": [
+          "B — غلط.",
+          "C — عوامل خطر مش الثلاثية.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أشهر سبب لنزيف المخ ICH؟",
+        "opts": [
+          "A. ارتفاع ضغط الدم.",
+          "B. التشوه الشرياني الوريدي.",
+          "C. الصدمة.",
+          "D. مرض نزفي."
+        ],
+        "ans": "A",
+        "why": "الورقة: Hemorrhage: HH-AA-TT — Hypertension: commonest cause of ICH.",
+        "others": [
+          "B — ده سبب SAH.",
+          "C — من الأسباب.",
+          "D — من الأسباب."
+        ]
+      },
+      {
+        "q": "معايير الدخول لإذابة الجلطة خلال 3 ساعات؟",
+        "opts": [
+          "A. تشخيص جلطة بعجز عصبي قابل للقياس + الأعراض أقل من 3 ساعات + العمر أكثر من 18 سنة.",
+          "B. أي مريض عنده صداع.",
+          "C. الأعراض أقل من 24 ساعة.",
+          "D. العمر أقل من 18 سنة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Inclusion Criteria — 1-Diagnosing of stroke with measurable neurological deficit، 2-Symptoms less than 3 hours، 3-Age more than 18 years.",
+        "others": [
+          "B — غلط.",
+          "C — دي TIA.",
+          "D — عكس الورقة."
+        ]
+      },
+      {
+        "q": "من موانع إذابة الجلطة؟",
+        "opts": [
+          "A. سكر دم أقل من 50 مجم/دل، ونزيف نشط، وضغط انقباضي أكثر من 180 أو انبساطي أكثر من 110.",
+          "B. العمر أكثر من 18 سنة.",
+          "C. الأعراض أقل من 3 ساعات.",
+          "D. تشخيص الجلطة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Exclusion Criteria — Head trauma or prior stroke in 3 months، Hemorrhage، Active bleeding، Low blood glucose less than 50mg/dl، multilobal infarction more than 1/3 cerebral hemisphere، high blood pressure (systolic >180, diastolic >110 mmHg).",
+        "others": [
+          "B — ده من الدخول.",
+          "C — ده من الدخول.",
+          "D — ده من الدخول."
+        ]
+      },
+      {
+        "q": "ملاحظات الضغط والجلوكوز في حالات المخ؟",
+        "opts": [
+          "A. نزّل الضغط تدريجياً ولا يقل عن 140/90، وممنوع جلوكوز 5 % لأنه يعمل وذمة بالمخ.",
+          "B. نزّل الضغط لأقل من 90/60.",
+          "C. أعط جلوكوز 5 % دائماً.",
+          "D. لا داعي لقياس الضغط."
+        ],
+        "ans": "A",
+        "why": "الورقة: نزّل الضغط تدريجياً ولا يقل عن 140\\90 عشان المخ فقد خاصية auto-regulation فبنحافظ على الضغط عالي شوية عشان نحافظ على Brain Perfusion، وممنوع جلوكوز 5 % لأنه يعمل Brain Edema.",
+        "others": [
+          "B — خطر.",
+          "C — ممنوع.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "أقسام دورة المخ؟",
+        "a": "دورة أمامية: Internal Carotid و Anterior & Middle Cerebral Artery (قشرة: حركية وما قبل حركية). ودورة خلفية: Vertebro-Basilar والمخيخي (جذع المخ والمخيخ)."
+      },
+      {
+        "q": "أعراض قصور السباتي الداخلي؟",
+        "a": "Coma، Convulsion، Confusion، شلل نصفي مقابل، فقد إحساس نصفي، Homonymous hemianopia، صداع، عمى، Aphasia، وتغيرات ذهنية. وأكثر من 24 ساعة = TIA."
+      },
+      {
+        "q": "أعراض قصور الشريان المخي الأوسط (العدسي المخطط)؟",
+        "a": "لا حبسة ولا فقد وعي، مع شلل نصفي مقابل وفقد إحساس نصفي وعمى نصفي."
+      },
+      {
+        "q": "أعراض قصور الدورة الخلفية؟",
+        "a": "جزئي: Syncope، Diplopia، Ophthalmoplegia، Vertigo، Bulber symptoms، Ataxia. كامل: Deep Coma، Complete quadreplegia، Bulber paralysis، respiratory arrest."
+      },
+      {
+        "q": "ثلاثية فيرشو؟",
+        "a": "الوعاء: تصلب شرياني. الدم: لزوجة عالية (كرات حمراء أو صفائح أو كرات بيضاء). الدورة: انخفاض ضغط وهبوط قلب."
+      },
+      {
+        "q": "مصادر الصمة في جلطة المخ؟",
+        "a": "القلب: AF، Mural thrombus، Prosthetic Valve. والوعاء: Atheroma في الشريان السباتي."
+      },
+      {
+        "q": "HH-AA-TT؟",
+        "a": "Hypertension (أشهر سبب ICH)، Hemorrhagic blood disease، Trauma or Tumor، Aneurysm or A-V malformation (يسبب SAH)."
+      },
+      {
+        "q": "Cincinnati Pre-hospital Stroke Scale؟",
+        "a": "Facial droop، Abnormal Speech، Arm drift (يمد دراعاته ويقفل عينه فتنحرف واحدة)، حساسية 60 % ونوعية 90 %."
+      },
+      {
+        "q": "معايير إذابة الجلطة خلال 3 ساعات؟",
+        "a": "دخول: جلطة بعجز عصبي قابل للقياس، أعراض أقل من 3 ساعات، عمر أكثر من 18. استبعاد: صدمة رأس أو جلطة في 3 شهور، نزيف، نزيف نشط، سكر أقل من 50 مجم/دل، احتشاء أكثر من ثلث نصف الكرة، ضغط أكثر من 180/110."
+      },
+      {
+        "q": "معايير 3 إلى 4.5 ساعات؟",
+        "a": "دخول: جلطة بعجز قابل للقياس وأعراض 3-4.5 ساعات. استبعاد: عمر أكثر من 80، جلطة شديدة، مضادات تخثر، سكر أو جلطة سابقة."
+      },
+      {
+        "q": "إرشادات مؤسسة القلب والجلطة؟",
+        "a": "مضادات ضغط (ACEI، ARBS، مدرات والهيدروكلوروثيازيد مفضل، CCB)، ستاتين، مضادات صفائح (الأسبرين مفضل) ومضادات تخثر لو في داعي، وضبط السكر."
+      },
+      {
+        "q": "روشتة الجلطة الدماغية؟",
+        "a": "Aspocid 75 مجم 4 أقراص الآن ثم 2 يومياً، Ator 40 مساءً، Nootropil 2 أمبول كل 8 ساعات، Cerebrolysin 5 مل + 100 سم محلول ملح كل 12 ساعة، ايبانوتين 100 مجم كل 8 ساعات، و B-complex و500 سم محلول ملح و Ringer و Zantac و Cefotax ويونيكتام و Flagyl وبرفجان و Atrovent و Dexamethasone و Acetylcysteine."
+      },
+      {
+        "q": "لو طلعت وذمة بالمخ؟",
+        "a": "Mannitol 20 % 200 سم وريد سريع خلال 15 دقيقة كل 12 ساعة لمدة 48 ساعة، Glycerol شراب 15 سم بالرايل كل 8 ساعات، و Dexamethasone أمبول وريد مخفف كل 8 ساعات."
+      },
+      {
+        "q": "لو حصلت تشنجات؟",
+        "a": "ممنوع منشطات المخ: أمبول نيوريل يحل على 10 سم ويعطى 5 سم الآن، وايبانوتين 250 مجم 3 أمبولات + 250 سم محلول ملح خلال 30 دقيقة ثم 100 مجم كل 8 ساعات."
+      },
+      {
+        "q": "علاج ICH و SAH؟",
+        "a": "ICH: كابرون و Dicynone كل 8 ساعات، Konakion كل 24 ساعة، وسيفارول + 100 سم محلول ملح كل 24 ساعة. و SAH حسب بول مارينو: نيموديبين 40 مجم قرص كل 6 ساعات."
+      },
+      {
+        "q": "حالة الـ H في الأعصاب؟",
+        "a": "Hyper/hypo volemia، H+ acidosis أو alkalosis، Hypo/Hyper Thermia، Hypo/Hyper Kalemia، Hypo/Hyper Tension، Hypo/Hyper Glycemia، و High Nurse Care."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch16.pdf"
   }
 ]
 },
