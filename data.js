@@ -17789,6 +17789,194 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch14.pdf"
+  },
+  {
+    "id": "ch15",
+    "n": 15,
+    "en": "Acute kidney injury: RIFLE and AKIN, investigations and treatment",
+    "ar": "إصابة الكلى الحادة: التصنيف والتحاليل والعلاج",
+    "html": "<p>إصابة الكلى الحادة <span class=\"tm\">Acute Kidney Injury</span>: أسبابها، وتصنيف <span class=\"tm\">RIFLE</span> و<span class=\"tm\">AKIN</span>، والتحاليل اللي تفرّق بيها بين الحاد والمزمن وبين الموضع المرضي، وخطة العلاج العامة، ثم العلاج حسب السبب: الصبغة، والهرس العضلي، والبوتاسيوم العالي، وال <span class=\"tm\">ATN</span>، ومتلازمة الكبد والكلى، وال <span class=\"tm\">HUS</span> و<span class=\"tm\">TTP</span>.</p><h4 class=\"sh\">الأسباب الأولية <span class=\"tm\">Pre renal Azotemia</span></h4><div class=\"tw\"><table><thead><tr><th>نوع الفقد</th><th>الأمثلة</th></tr></thead><tbody><tr><td>نقص حجم الدم <span class=\"tm\">Hypovolemia</span></td><td>الجهاز الهضمي <span class=\"tm\">GIT</span>: قيء، إسهال، نزيف</td></tr><tr><td>فقد كلوي <span class=\"tm\">Renal loss</span></td><td>مدرات البول <span class=\"tm\">Diuretics</span>، والفقد الأسموزي مثل فرط سكر الدم <span class=\"tm\">hyperglycemia</span>.</td></tr><tr><td>فقد جلدي <span class=\"tm\">Skin loss</span></td><td>حروق <span class=\"tm\">Burn</span>، وحمى <span class=\"tm\">Fever</span>.</td></tr><tr><td>نزيف <span class=\"tm\">Hemorrhage</span></td><td>بعد العمليات <span class=\"tm\">post-operative</span>.</td></tr></tbody></table></div><h4 class=\"sh\">تصنيف <span class=\"tm\">RIFLE</span></h4><div class=\"tw\"><table><thead><tr><th>المرحلة</th><th>معيار الكرياتينين أو معدل الترشيح <span class=\"tm\">Cr / GFR</span></th><th>معيار كمية البول <span class=\"tm\">Urine Output</span></th></tr></thead><tbody><tr><td>خطر <span class=\"tm\">Risk</span></td><td>زيادة الكرياتينين × <b class=\"num\">1.5</b> أو نقص معدل الترشيح أكثر من <b class=\"num\">25 %</b></td><td>أقل من <b class=\"num\">0.5</b> مل / كجم / ساعة لمدة <b class=\"num\">6</b> ساعات</td></tr><tr><td>إصابة <span class=\"tm\">Injury</span></td><td>زيادة الكرياتينين × <b class=\"num\">2</b> أو نقص معدل الترشيح أكثر من <b class=\"num\">50 %</b></td><td>أقل من <b class=\"num\">0.5</b> مل / كجم / ساعة لمدة <b class=\"num\">12</b> ساعة</td></tr><tr><td>فشل <span class=\"tm\">Failure</span></td><td>زيادة الكرياتينين × <b class=\"num\">3</b> أو نقص معدل الترشيح أكثر من <b class=\"num\">75 %</b>، أو كرياتينين <b class=\"num\">4</b> مجم / دل أو أكثر (مع زيادة حادة <b class=\"num\">0.5</b> مجم / دل أو أكثر)</td><td>أقل من <b class=\"num\">0.3</b> مل / كجم / ساعة لمدة <b class=\"num\">24</b> ساعة، أو انقطاع بول <span class=\"tm\">anuria</span> لمدة <b class=\"num\">12</b> ساعة</td></tr><tr><td>فقد <span class=\"tm\">Loss</span></td><td>فشل كلوي حاد مستمر = فقد كامل لوظائف الكلى لمدة أكثر من <b class=\"num\">4</b> أسابيع</td><td>—</td></tr><tr><td>مرض كلوي نهائي <span class=\"tm\">ESRD</span></td><td>المرض الكلوي في مراحله النهائية <span class=\"tm\">End Stage Renal Disease</span></td><td>—</td></tr></tbody></table></div><h4 class=\"sh\">تصنيف <span class=\"tm\">AKIN</span></h4><div class=\"tw\"><table><thead><tr><th>المرحلة</th><th>معيار الكرياتينين <span class=\"tm\">Cr</span></th><th>معيار كمية البول <span class=\"tm\">Urine Output</span></th></tr></thead><tbody><tr><td>المرحلة 1</td><td>زيادة الكرياتينين × <b class=\"num\">1.5</b> أو <b class=\"num\">0.3</b> مجم / دل أو أكثر</td><td>أقل من <b class=\"num\">0.5</b> مل / كجم / ساعة لمدة <b class=\"num\">6</b> ساعات</td></tr><tr><td>المرحلة 2</td><td>زيادة الكرياتينين × <b class=\"num\">2</b></td><td>أقل من <b class=\"num\">0.5</b> مل / كجم / ساعة لمدة <b class=\"num\">12</b> ساعة</td></tr><tr><td>المرحلة 3</td><td>زيادة الكرياتينين × <b class=\"num\">3</b> أو كرياتينين <b class=\"num\">4</b> مجم / دل أو أكثر (مع زيادة حادة <b class=\"num\">0.5</b> مجم / دل أو أكثر)</td><td>أقل من <b class=\"num\">0.3</b> مل / كجم / ساعة لمدة <b class=\"num\">24</b> ساعة، أو انقطاع بول <b class=\"num\">12</b> ساعة</td></tr></tbody></table></div><p>المريض اللي بيتعمل له علاج بديل للكلى <span class=\"tm\">Renal Replacement Therapy (RRT)</span> يعتبر إنه حقق معايير المرحلة 3 بغض النظر عن المرحلة اللي هو فيها وقت بدء ال <span class=\"tm\">RRT</span>.</p><h4 class=\"sh\">التشخيص بالطريقة البسيطة <span class=\"tm\">Diagnosis</span></h4><p>قلة البول <span class=\"tm\">Oliguria</span>: أقل من <b class=\"num\">400</b> مل بول في اليوم، أو أقل من <b class=\"num\">0.5</b> مل / كجم / ساعة. أو تمشي على معايير <span class=\"tm\">RIFLE</span> و<span class=\"tm\">AKIN</span>.</p><h4 class=\"sh\">التحاليل <span class=\"tm\">Investigation</span></h4><div class=\"tw\"><table><thead><tr><th>الهدف</th><th>المطلوب</th></tr></thead><tbody><tr><td>لتأكيد التشخيص</td><td>الأملاح <span class=\"tm\">Electrolyte</span> + وظائف الكلى <span class=\"tm\">Renal Function</span> + غازات الدم <span class=\"tm\">ABG</span></td></tr><tr><td>للتفرقة بين الحاد والمزمن <span class=\"tm\">Acute of Chronic DD</span></td><td>الهيموغلوبين + الكالسيوم والفوسفات ووظائف جارة الدرقية <span class=\"tm\">Parathyroid Profile</span>، وأشعة تلفزيونية للتفريق بين القشرة والنخاع <span class=\"tm\">Cortico-medullary differentiation</span> والدرجات (<span class=\"tm\">I-II-III-IV</span>)</td></tr><tr><td>لمعرفة الموضع المرضي <span class=\"tm\">Pathology</span></td><td>تحليل بول + تحاليل سيرولوجية <span class=\"tm\">Serological tests</span> + عينة <span class=\"tm\">Biopsy</span></td></tr></tbody></table></div><div class=\"tw\"><table><thead><tr><th>الفحص</th><th>النتيجة والدلالة</th></tr></thead><tbody><tr><td>تحليل البول <span class=\"tm\">Urine analysis</span></td><td>أسطوانات كرات دم حمراء <span class=\"tm\">RBCs cast</span> (كبيبات <span class=\"tm\">Glomerular</span>)، وأسطوانات كرات بيضاء <span class=\"tm\">WBCs cast</span> (بيني <span class=\"tm\">interstitial</span>)، وأسطوانات دهنية <span class=\"tm\">fatty cast</span> (نسيجي <span class=\"tm\">Nephrotic</span>)، وأسطوانات حبيبية عكرة <span class=\"tm\">Muddy granular cast</span> (أنبوبي حاد <span class=\"tm\">ATN</span>)، وحمضات <span class=\"tm\">Eosinophil</span> (ATN)، وبروتين (Nephrotic)</td></tr><tr><td>صورة دم كاملة <span class=\"tm\">CBC</span></td><td>هيموغلوبين منخفض، وصفائح منخفضة (<span class=\"tm\">TTP</span>، <span class=\"tm\">HUS</span>)</td></tr><tr><td>سيرولوجيا <span class=\"tm\">Serology</span></td><td>أجسام مضادة للنواة وخيط مزدوج <span class=\"tm\">ANA & Anti double strands</span> (الذئبة <span class=\"tm\">SLE</span>)، و<span class=\"tm\">ANCA</span> (التهاب الأوعية <span class=\"tm\">Vasculitis</span>)، والمكمل <span class=\"tm\">Complement</span> (التهاب كبيبات <span class=\"tm\">GN</span>)</td></tr><tr><td>أشعة تلفزيونية <span class=\"tm\">U/S</span></td><td>للاستسقاء <span class=\"tm\">Obstruction</span> بحصوة أو كتلة أو ورم أو التصاقات</td></tr><tr><td>دوبلر <span class=\"tm\">Duplex</span></td><td>لتضيق الشريان الكلوي <span class=\"tm\">Renal Artery Stenosis</span></td></tr><tr><td>عينة <span class=\"tm\">Biopsy</span></td><td>لو في داعي حسب الاستشاري</td></tr></tbody></table></div><h4 class=\"sh\">خطة العلاج العامة لكل حالات إصابة الكلى الحادة</h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>الوزن والبول</td><td>وزن المريض يومياً ومتابعة كمية البول <span class=\"tm\">U.O.P</span></td></tr><tr><td>الضغط</td><td>الحفاظ على ضغط شرياني متوسط <span class=\"tm\">MAP</span> أكثر من <b class=\"num\">70 mmHg</b> وضغط وريدي مركزي <span class=\"tm\">CVP</span> أكثر من <b class=\"num\">10 – 12</b></td></tr><tr><td>المدرات</td><td>تجربة مدرات + سوائل (<b class=\"num\">120</b> مجم لازكس تسريب)</td></tr><tr><td>الممنوعات</td><td>تقييد البوتاسيوم والماغنسيوم، وتجنب الأدوية السامة للكلى <span class=\"tm\">Nephrotoxic</span></td></tr><tr><td>البيكاربونات</td><td>تسريب بيكاربونات لو في داعي وال <span class=\"tm\">PH</span> أقل من <b class=\"num\">7.1</b></td></tr><tr><td>الأدوية</td><td>تعديل جرعات الأدوية اللي بتخرج عن طريق الكلى</td></tr></tbody></table></div><h4 class=\"sh\">تحدي السوائل <span class=\"tm\">Fluid Challenge</span></h4><p>ركّب <span class=\"tm\">CVP</span> وادي العيان تحدي سوائل، يعني خلال <b class=\"num\">30</b> دقيقة، في صورة <b class=\"num\">500 – 1000</b> سم محلول كريستالويد <span class=\"tm\">crystalloid</span> أو <b class=\"num\">300 – 500</b> سم محلول كولويد <span class=\"tm\">Colloid</span>. ولو كان في نقص في الألبومين يتم تعويضه بالألبومين البشري.</p><h4 class=\"sh\">الدوبامين بجرعة الكلى <span class=\"tm\">nephrogenic dose</span></h4><p>بناءً على كتاب <span class=\"tm\">ICU Book</span>، جرعة دوبامين بجرعة الكلى تعتبر بدون فائدة، بل مكتوب في الكتاب <span class=\"tm\">Bad Medicine</span> للآتي:</p><ul><li>تأثير ضار على الديناميكا الدموية <span class=\"tm\">Have deleterious effect on hemodynamics</span> (نقص تدفق الدم الحشوي <span class=\"tm\">decrease splanchnic blood flow</span>).</li><li>تأثير على وظيفة المناعة <span class=\"tm\">Affect immune function</span> (تثبيط خلايا الليمفاويات التائية <span class=\"tm\">inhibit T-cell lymphocyte</span>).</li><li>تأثير على الغدد <span class=\"tm\">Affect endocrine system</span> (تثبيط إفراز الهرمون المنشط للدرقية من الغدة النخامية <span class=\"tm\">Inhibit TSH released from pituitary</span>).</li></ul><p>وممكن تدي العيان لازكس <span class=\"tm\">infusion</span> كمحاولة لاستحثاث الكلى إنها تنزل بول، بجرعة <b class=\"num\">40</b> مجم في الساعة، بحد أقصى <b class=\"num\">160</b> مجم في الساعة.</p><p>وأنت بتكتب العلاجات حط في بالك الأدوية اللي بتخرج عن طريق الكلية، بالذات المضادات الحيوية، وخلّي جرعتها <b class=\"num\">50 %</b>.</p><h4 class=\"sh\">ملخص العلاج (حسب الحالة تختلف التدخلات)</h4><div class=\"tw\"><table><thead><tr><th>الحالة</th><th>العلاج</th></tr></thead><tbody><tr><td>اليوريميا <span class=\"tm\">Uremia</span> (ربو يوريمي <span class=\"tm\">uremic asthma</span>، واعتلال دماغي <span class=\"tm\">encephalopathy</span>)</td><td>جلسة Farcolin <b class=\"num\">4 – 6</b> ساعات، وNootropil أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات، ومحاليل وريدية</td></tr><tr><td>السبب المستطاع (دواء، صبغة، هرس عضلي)</td><td>يوقف العلاج المتسبب في الفشل الكلوي، ولو السبب صبغة تحضير أشعة فحاجتين هما العلاج: محاليل <b class=\"num\">100</b> مللي مستمر في الساعة <b class=\"num\">6</b> ساعات قبل الصبغة و<b class=\"num\">6</b> ساعات بعدها، وAcetylcysteine فوار <b class=\"num\">600</b> مجم بالفم كيس فوار / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>حادثة والكلية قطعت بول <span class=\"tm\">rhabdomyolysis</span></td><td>التحاليل: كرياتينين أكثر من <b class=\"num\">1.5</b> + CPK أكثر من <b class=\"num\">10,000 IU/L</b> + عجز قاعدي <span class=\"tm\">base deficit</span> أقل من <b class=\"num\">4</b> + ميوجلوبين في البول. والعلاج: محاليل <b class=\"num\">200 – 300</b> سم محلول ملح وريد مستمر في الساعة، و<b class=\"num\">3</b> فيال صوديوم بيكارب + <b class=\"num\">1000</b> سم جلوكوز <b class=\"num\">5 %</b> وريد على مدار ساعتين، وتحليل كالسيوم وتعويضه لو في نقص، وخد بالك إن البوتاسيوم بيخرج من العضلات المتدمرة وممكن يرتفع، وحط في بالك احتمالية إنه يحتاج غسيل كلى</td></tr><tr><td>البوتاسيوم العالي في الفشل الكلوي</td><td><b class=\"num\">200</b> سم جلوكوز <b class=\"num\">10 %</b> + <b class=\"num\">15</b> وحدة إنسولين مائي مستمر <b class=\"num\">10</b> سم / الساعة، وجلسة Farcolin <b class=\"num\">6</b> ساعات، وCalcium gluconate أمبول + <b class=\"num\">50</b> سم محلول ملح وريد / كل <b class=\"num\">8 – 12</b> ساعة</td></tr><tr><td>الفشل نتيجة <span class=\"tm\">ATN</span></td><td>غالباً بسبب حساسية لدواء <span class=\"tm\">hypersensitivity to drug reaction</span>، وحمضات وكرات بيضاء في البول <span class=\"tm\">Eosinophil and WBCs cast in urine</span> (تشخيص مرضي <span class=\"tm\">Ch.Ch diagnostic</span>): Prednisolone <b class=\"num\">1 – 5</b> مجم / كجم يومياً لمدة أسبوع إلى <b class=\"num\">4</b> أسابيع، ويُسحب تدريجياً على مدار شهرين، ويوقف العلاج المتسبب نهائياً</td></tr><tr><td>متلازمة الكبد والكلى <span class=\"tm\">hepato-renal syndrome</span></td><td>Midodrine أقراص <b class=\"num\">5 – 10</b> مجم قرص <b class=\"num\">3</b> مرات يومياً، وTerlipressin أمبول تحت الجلد / كل <b class=\"num\">12</b> ساعة، وألبومين بشري خفيف الملح محلول مستمر بمعدل <b class=\"num\">1</b> مجم / كجم / اليوم لمدة يومين (إن عاش)</td></tr><tr><td>حالات نادرة <span class=\"tm\">HUS & TTP</span></td><td>العلامات: إصابة كلوية حادة، وأنيميا انحلالية <span class=\"tm\">Hemolytic Anemia</span>، وصفائح منخفضة <span class=\"tm\">Low Platelets</span> (<span class=\"tm\">HUS</span>)، ولو زادت حمى وأعراض عصبية <span class=\"tm\">Neurological Symptoms</span> يبقى <span class=\"tm\">TTP</span>. والعلاج: تبديل البلازما <span class=\"tm\">Plasma Exchange</span>.</td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "تعريف قلة البول Oliguria بالطريقة البسيطة؟",
+        "opts": [
+          "A. أقل من 400 مل بول في اليوم أو أقل من 0.5 مل/كجم/ساعة.",
+          "B. أقل من 2 لتر في اليوم.",
+          "C. أقل من 100 مل في الساعة.",
+          "D. أي كمية بول مع ألم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Diagnosis (Simple way) Oliguria → less than 400 ml urine\\day or less than 0.5 ml\\kg\\hour، أو تمشي على معايير RIFLE وAKIN.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "مرحلة الخطر Risk في تصنيف RIFLE؟",
+        "opts": [
+          "A. كرياتينين × 1.5 أو نقص معدل الترشيح أكثر من 25 %، وبول أقل من 0.5 مل/كجم/ساعة لمدة 6 ساعات.",
+          "B. كرياتينين × 3.",
+          "C. بول أقل من 0.3 مل/كجم/ساعة لمدة 24 ساعة.",
+          "D. فشل كلوي نهائي."
+        ],
+        "ans": "A",
+        "why": "الورقة: RIFLE — Risk: Increased Cr x1.5 or GFR decreases >25%، وUO <0.5 ml/kg/hr x 6 hr.",
+        "others": [
+          "B — دي Failure.",
+          "C — دي Failure في كمية البول.",
+          "D — دي ESRD."
+        ]
+      },
+      {
+        "q": "مرحلة الفشل Failure في RIFLE بكمية البول؟",
+        "opts": [
+          "A. أقل من 0.3 مل/كجم/ساعة لمدة 24 ساعة أو انقطاع بول 12 ساعة.",
+          "B. أقل من 0.5 لمدة 6 ساعات.",
+          "C. أقل من 0.5 لمدة 12 ساعة.",
+          "D. أقل من 400 مل في اليوم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Failure — UO <0.3 ml/kg/hr x 24 hr or anuria x 12 hr. ومرحلة Injury هي أقل من 0.5 لمدة 12 ساعة.",
+        "others": [
+          "B — دي Risk.",
+          "C — دي Injury.",
+          "D — دي تعريف قلة البول البسيط."
+        ]
+      },
+      {
+        "q": "المريض اللي بدأ علاج بديل للكلى RRT يعتبر في أي مرحلة AKIN؟",
+        "opts": [
+          "A. المرحلة 3 بغض النظر عن مرحلته وقت البدء.",
+          "B. المرحلة 1.",
+          "C. المرحلة 2.",
+          "D. لا يعتبر مصاباً."
+        ],
+        "ans": "A",
+        "why": "الورقة: Patients who receive renal replacement therapy (RRT) are considered to have met the criteria for stage 3 irrespective of the stage they are in at the time of commencement of RRT.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "الأسطوانات الحبيبية العكرة Muddy granular cast تدل على؟",
+        "opts": [
+          "A. الأنبوبي الحاد ATN.",
+          "B. الكبيبات Glomerular.",
+          "C. النسيجي Nephrotic.",
+          "D. البيني interstitial."
+        ],
+        "ans": "A",
+        "why": "الورقة: RBCs cast (Glomerular)، WBCs cast (interstitial)، fatty cast (Nephrotic)، Muddy granular cast (ATN)، Eosinophil (ATN)، Protein (Nephrotic).",
+        "others": [
+          "B — دي أسطوانات كرات حمراء.",
+          "C — دي دهنية.",
+          "D — دي كرات بيضاء."
+        ]
+      },
+      {
+        "q": "هدف الضغط الشرياني المتوسط و CVP في علاج إصابة الكلى الحادة؟",
+        "opts": [
+          "A. MAP أكثر من 70 mmHg و CVP أكثر من 10 – 12.",
+          "B. MAP أكثر من 100 و CVP أكثر من 20.",
+          "C. MAP أكثر من 50 و CVP صفر.",
+          "D. لا يهم."
+        ],
+        "ans": "A",
+        "why": "الورقة: Maintain adequate Blood Pressure MAP>70mmHg and CVP>10-12.",
+        "others": [
+          "B — عالي.",
+          "C — قليل.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "الدوبامين بجرعة الكلى nephrogenic dose؟",
+        "opts": [
+          "A. بدون فائدة وله تأثيرات ضارة على الديناميكا والمناعة والغدد، ومكتوب عنه Bad Medicine في ICU Book.",
+          "B. هو العلاج الأساسي لكل مريض.",
+          "C. يزيد تدفق الدم الحشوي بلا ضرر.",
+          "D. يستخدم فقط في الأطفال."
+        ],
+        "ans": "A",
+        "why": "الورقة: بناء على كتاب ICU Book جرعة دوبامين (nephrogenic dose) تعتبر بدون فائدة بل مكتوب في الكتاب Bad Medicine: تأثير ضار على hemodynamics (decrease splanchnic blood flow)، وaffect immune function (inhibit T-cell lymphocyte)، وaffect endocrine system (Inhibit TSH released from pituitary).",
+        "others": [
+          "B — غلط.",
+          "C — عكس الورقة.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "علاج فرط البوتاسيوم في الفشل الكلوي؟",
+        "opts": [
+          "A. 200 سم جلوكوز 10 % + 15 وحدة إنسولين مائي مستمر 10 سم/الساعة، وجلسة Farcolin 6 ساعات، وCalcium gluconate أمبول + 50 سم محلول ملح / 8-12 ساعة.",
+          "B. 100 سم محلول ملح فقط.",
+          "C. لازكس 160 مجم فقط.",
+          "D. لا شيء حتى الغسيل."
+        ],
+        "ans": "A",
+        "why": "الورقة: في فشل الكلى الـ K مستواه في الدم بيعلى احمي المريض منه عشان ما يدخلش منك في Cardiac Arrest — 200 سم جلوكوز 10 % + 15 وحدة إنسولين مائي مستمر 10 سم/الساعة، جلسة فاركولين 6 ساعات، كالسيوم جلوكوزونات أمبول + 50 سم م.م وريد / 8-12 ساعة.",
+        "others": [
+          "B — مش كافي.",
+          "C — مش كافي.",
+          "D — خطر."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "أسباب ما قبل الكلوية؟",
+        "a": "نقص حجم الدم (قيء، إسهال، نزيف)، فقد كلوي (مدرات، فرط سكر)، فقد جلدي (حروق، حمى)، ونزيف بعد العمليات."
+      },
+      {
+        "q": "تصنيف RIFLE بالكرياتينين؟",
+        "a": "Risk ×1.5 أو نقص GFR أكثر من 25%، Injury ×2 أو أكثر من 50%، Failure ×3 أو أكثر من 75% أو كرياتينين 4 مجم/دل أو أكثر مع زيادة حادة 0.5، Loss فشل مستمر أكثر من 4 أسابيع، وESRD."
+      },
+      {
+        "q": "تصنيف RIFLE بكمية البول؟",
+        "a": "Risk أقل من 0.5 مل/كجم/ساعة لمدة 6 ساعات، Injury نفس القيمة 12 ساعة، Failure أقل من 0.3 لمدة 24 ساعة أو انقطاع بول 12 ساعة."
+      },
+      {
+        "q": "تصنيف AKIN؟",
+        "a": "المرحلة 1: كرياتينين ×1.5 أو زيادة 0.3 مجم/دل. المرحلة 2: ×2. المرحلة 3: ×3 أو 4 مجم/دل أو أكثر مع زيادة حادة 0.5، أو بول أقل من 0.3 لمدة 24 ساعة أو انقطاع 12 ساعة. ومن يبدأ RRT يعتبر مرحلة 3."
+      },
+      {
+        "q": "دلالات الأسطوانات في تحليل البول؟",
+        "a": "RBCs cast كبيبات، WBCs cast بيني، fatty cast نسيجي، Muddy granular cast وEosinophil أنبوبي حاد ATN، والبروتين نسيجي."
+      },
+      {
+        "q": "خطة العلاج العامة في AKI؟",
+        "a": "وزن يومي ومتابعة البول، MAP أكثر من 70 وCVP أكثر من 10-12، تجربة مدرات + سوائل (120 مجم لازكس تسريب)، تقييد البوتاسيوم والماغنسيوم وتجنب السام للكلى، بيكاربونات لو pH أقل من 7.1، وتعديل جرعات الأدوية."
+      },
+      {
+        "q": "تحدي السوائل؟",
+        "a": "500-1000 سم كريستالويد أو 300-500 سم كولويد خلال 30 دقيقة، مع CVP، وتعويض نقص الألبومين بالألبومين البشري."
+      },
+      {
+        "q": "الدوبامين بجرعة الكلى؟",
+        "a": "بدون فائدة وBad Medicine: تأثير ضار على hemodynamics ونقص تدفق حشوي، وتثبيط المناعة (T-cell)، وتثبيط TSH. والبديل لازكس تسريب 40 مجم/ساعة بحد أقصى 160 مجم/ساعة."
+      },
+      {
+        "q": "جرعات الأدوية في الفشل الكلوي؟",
+        "a": "عدّل جرعات الأدوية اللي بتخرج عن طريق الكلية، بالذات المضادات الحيوية، وخلّي جرعتها 50 %."
+      },
+      {
+        "q": "علاج هرس العضلات rhabdomyolysis؟",
+        "a": "التحاليل: كرياتينين أكثر من 1.5، CPK أكثر من 10,000، base deficit أقل من 4، وميوجلوبين في البول. العلاج: محاليل 200-300 سم/ساعة، 3 فيال بيكارب + 1000 سم جلوكوز 5 % على ساعتين، تعويض الكالسيوم، ومراقبة البوتاسيوم واحتمال الغسيل."
+      },
+      {
+        "q": "علاج ATN التحسسي؟",
+        "a": "Prednisolone 1-5 مجم/كجم يومياً من أسبوع إلى 4 أسابيع ويُسحب تدريجياً على شهرين، ويوقف الدواء المتسبب نهائياً، والتشخيص بحمضات وكرات بيضاء في البول."
+      },
+      {
+        "q": "علاج متلازمة الكبد والكلى وHUS/TTP؟",
+        "a": "Midodrine 5-10 مجم 3 مرات يومياً، Terlipressin أمبول تحت الجلد كل 12 ساعة، وألبومين بشري خفيف الملح 1 مجم/كجم/اليوم ليومين. وHUS/TTP: إصابة كلوية + أنيميا انحلالية + صفائح منخفضة، ومع الحمى والأعراض العصبية TTP، والعلاج تبديل البلازما."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch15.pdf"
   }
 ]
 },
