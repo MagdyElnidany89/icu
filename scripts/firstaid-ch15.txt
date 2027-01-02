@@ -1,31 +1,81 @@
-الشابتر الخمستاشر والأخير في الكتاب اسمه Essential ICU medications، يعني أدوية العناية الأساسية. والشابتر ده مش عن المضادات، هو عن أربع مجموعات بتتكتب كل يوم في أي وحدة عناية: الوقاية من قرحة الـ stress، والوقاية من الـ DVT، ومضادات التخثر العلاجية، والـ sedation مع الـ neuromuscular blockers. وكل مجموعة فيهم ليها سؤال بسيط: مين يحتاجها فعلًا، وإمتى تكون خطر.
+ الفصل الخامس عشر: أدوية العناية الأساسية.
 
-نبدأ بالوقاية من قرحة الـ stress. ودواعيها محددة، مش أي عيان في المستشفى. فيه عيان very high risk، وعيان high risk. الـ very high risk هو اللي عنده liver cell failure، أو mechanical ventilation من غير enteral feeding. والـ high risk هو اللي عنده coagulopathy، والـ coagulopathy معرّفة بـ INR أكبر من 1.5، أو platelets أقل من 50,000، مع أي من: mechanical ventilation with enteral feeding، أو shock، أو sepsis، أو AKI. وخد بالك من التفصيلة دي: التهوية الميكانيكية لوحدها من غير تغذية معوية بتخلي العيان very high risk، لكن لو معاها enteral feeding بتبقى من بنود الـ high risk، يعني محتاجة عامل تاني معاها.
+الوقاية من قرحة الـ stress.
+دواعي الوقاية:
+عيان very high risk: liver cell failure، أو mechanical ventilation من غير enteral feeding.
+عيان high risk: coagulopathy (معرّفة بـ INR > 1.5 أو platelets < 50,000) + أي من: mechanical ventilation with enteral feeding، أو shock، أو sepsis، أو AKI.
+طرق الوقاية:
+Proton pump inhibitors وH2 blockers، والاتنين ينفعوا، والـ PPI أكتر فاعلية.
+Early enteral nutrition كافية لوحدها لمنع قرحة الـ stress في العيان اللي عنده خطر low or moderate لنزيف الجزء العلوي من الجهاز الهضمي.
+من الأخطاء الشائعة في العناية والممارسة الطبية الإفراط في إعطاء الوقاية من قرحة الـ stress لأي عيان في المستشفى أو بعد الجراحة من غير داعي حقيقي. والممارسة دي ليها عواقب:
+بتزود حدوث العدوى (وخصوصًا الـ pneumonia)، والعدوى أكتر شيوعًا وأخطر من نزيف الجزء العلوي من الجهاز الهضمي.
+Dysbiosis ونتايجها الوحشة.
+زيادة الـ costs / drug interactions.
 
-طرق الوقاية بسيطة: proton pump inhibitors وH2 blockers، والاتنين ينفعوا، والـ PPI أكتر فاعلية. وearly enteral nutrition كافية لوحدها لمنع قرحة الـ stress في العيان اللي عنده خطر low or moderate لنزيف الجزء العلوي من الجهاز الهضمي.
+الوقاية من الـ DVT: مين يحتاجها؟.
+العيان في المستشفى بياخد pharmacological DVT prophylaxis لو الـ Padua score ≥ 4.
+والـ Padua score بيتحسب من البنود دي:
+3 points: أي من: immobility for 3 days، active cancer، previous VTE، known thrombophilic condition.
+2 points: Recent trauma or surgery (خلال شهر أو أقل).
+1 point: أي من: age ≥ 70، obesity، heart failure، respiratory failure، MI، stroke، acute infection، hormonal treatment.
+N.B.: أغلب العيانين الحرجين، وخصوصًا في وحدات الجراحة، عندهم immobility for 3 days (3 نقط) و recent trauma or surgery (نقطتين) وأي من بنود النقطة الواحدة، فبيجمعوا الـ 4 نقط بسهولة.
 
-والشابتر بيحط هنا تحذير مهم، وهو من الأخطاء الشائعة في العناية والممارسة الطبية: الإفراط في إعطاء الوقاية من قرحة الـ stress لأي عيان في المستشفى أو بعد الجراحة من غير داعي حقيقي. والممارسة دي ليها عواقب. بتزود حدوث العدوى، وخصوصًا الـ pneumonia، والعدوى أكتر شيوعًا وأخطر من نزيف الجزء العلوي من الجهاز الهضمي. وبتعمل dysbiosis ونتايجها الوحشة. وبتزود الـ costs والـ drug interactions. يعني الحكاية مش حقنة آمنة زيادة، هي ضرر حقيقي.
+الوقاية الدوائية: إمتى تكون ممنوعة، وإمتى نستخدم الوسيلة الميكانيكية.
+ممنوعة في:
+Active bleeding.
+أول فترة بعد الجراحة مع خطر نزيف عالي (early postoperative period with high risk of bleeding).
+Recent intracranial bleeding.
+Coagulopathy (INR > 1.5 وplatelets < 50,000).
+الـ mechanical prophylaxis (intermittent pneumatic compression):
+بتستخدم لما تكون الوقاية الدوائية ممنوعة.
+مفيش فايدة موثقة من إضافة الوقاية الميكانيكية للعيان اللي بياخد الوقاية الدوائية أصلًا.
 
-تعالى للوقاية من الـ DVT. القاعدة: العيان في المستشفى بياخد pharmacological DVT prophylaxis لو الـ Padua score أكبر من أو يساوي 4. والـ Padua score بيتحسب من البنود دي. 3 نقط لأي من: immobility for 3 days، أو active cancer، أو previous VTE، أو known thrombophilic condition. ونقطتين للـ recent trauma or surgery، يعني خلال شهر أو أقل. ونقطة واحدة لأي من: age أكبر من أو يساوي 70، وobesity، وheart failure، وrespiratory failure، وMI، وstroke، وacute infection، وhormonal treatment. والملاحظة العملية إن أغلب العيانين الحرجين، وخصوصًا في وحدات الجراحة، عندهم immobility for 3 days، يعني 3 نقط، وrecent trauma or surgery، يعني نقطتين، وأي من بنود النقطة الواحدة، فبيجمعوا الـ 4 نقط بسهولة. عشان كده الـ Padua في العناية مش ورقة تملأها وتنساها، هي اللي بتقرر هل العيان ده ياخد heparin ولا لأ.
+أدوية وجرعات الوقاية من الـ DVT.
+Average weight patient: enoxaparin 40 مجم/24 ساعة.
+Obese patient: enoxaparin 40 مجم/12 ساعة.
+Renal impairment أو high risk of bleeding: unfractionated heparin 5000 unit/8 ساعات.
+Heparin-induced thrombocytopenia: fondaparinux 2.5 مجم/24 ساعة.
+Direct oral anticoagulants: تنفع للوقاية في العيان اللي مش حرج (زي بعد تركيب مفصل): Apixaban 2.5 مجم/12 ساعة أو Rivaroxaban 10 مجم/24 ساعة. و avoid rivaroxaban في الـ renal impairment.
 
-والوقاية الدوائية ممنوعة في أربع حالات: active bleeding؛ وأول فترة بعد الجراحة مع خطر نزيف عالي، يعني early postoperative period with high risk of bleeding؛ وrecent intracranial bleeding؛ وcoagulopathy، يعني INR أكبر من 1.5 وplatelets أقل من 50,000.
+الـ therapeutic anticoagulation.
+دواعي مضادات التخثر العلاجية:
+Deep venous thrombosis.
+Venous thromboembolism.
+Atrial fibrillation مع خطر عالي لجلطة مخية.
+Acute coronary syndromes.
+Mechanical cardiac valves.
+ECMO.
+Enoxaparin: الوقاية من الجلطة في الـ atrial fibrillation: 1 مجم/12 ساعة.
+Fondaparinux: 7.5 مجم/24 ساعة، ولو body weight > 100 kg تبقى 10 مجم/24 ساعة.
+Heparin: 60-80 unit/kg ثم 12-18 unit/kg/h، والهدف PTT من 1.5 لـ 2 مثل الـ control.
+Warfarin: 2-5 مجم/24 ساعة ثم تعديل، والهدف INR 2-3 (و2.5-3.5 في الـ prosthetic valves).
+Apixaban: للوقاية في الـ AF: 5 مجم/12 ساعة، أو 2.5 مجم/12 ساعة لو age > 80 أو weight < 60 kg أو creatinine > 1.5 mg/dL. ولعلاج الـ DVT وpulmonary embolism: 10 مجم/12 ساعة لمدة 7 أيام وبعدها 5 مجم/12 ساعة.
+Rivaroxaban: للوقاية في الـ AF: 20 مجم/24 ساعة، أو 15 مجم/24 ساعة في الـ renal impairment. ولعلاج الـ DVT وpulmonary embolism: 15 مجم/12 ساعة لمدة 21 يوم وبعدها 20 مجم/24 ساعة.
 
-وفي الحالات دي بنستخدم الـ mechanical prophylaxis، يعني intermittent pneumatic compression. وبتستخدم لما تكون الوقاية الدوائية ممنوعة. وملحوظة مهمة: مفيش فايدة موثقة من إضافة الوقاية الميكانيكية للعيان اللي بياخد الوقاية الدوائية أصلًا، يعني مش بنجمع الاتنين عشان نطمّن نفسنا.
+الـ Sedation في العيان الحرج: الأهداف وأدوات التقييم.
+أهداف الـ sedation: تخفيف pain and anxiety، وتحسين patient-ventilator synchrony، والسماح بالإجراءات التداخلية، ومنع إيذاء النفس ونزع الأجهزة.
+أدوات التقييم: Richmond Agitation Sedation scale (RASS)، و CAM-ICU لتحري الـ delirium.
 
-وأدوية الوقاية وجرعاتها: العيان متوسط الوزن، average weight patient، بياخد enoxaparin 40 مجم كل 24 ساعة. والعيان الـ obese بياخد enoxaparin 40 مجم كل 12 ساعة، يعني الجرعة بتتقسم على مرتين. والعيان اللي عنده renal impairment أو high risk of bleeding بياخد unfractionated heparin 5000 unit كل 8 ساعات. والعيان اللي عنده heparin-induced thrombocytopenia بياخد fondaparinux 2.5 مجم كل 24 ساعة. والـ direct oral anticoagulants، يعني الـ DOACs، تنفع للوقاية في العيان اللي مش حرج، زي بعد تركيب مفصل: Apixaban 2.5 مجم كل 12 ساعة، أو Rivaroxaban 10 مجم كل 24 ساعة. وavoid الـ rivaroxaban في الـ renal impairment. والفكرة اللي وراء الجدول ده إن اختيار الدواء بيمشي على وزن العيان، وحالة الكلى، وخطر النزيف، وتاريخ الـ HIT.
+القواعد الذهبية في الـ sedation.
+Analgesia first then hypnosis: التسكين الفعّال ممكن يلغي الحاجة للـ sedation أو يقللها.
+استهدف lightest effective sedation، يعني RASS −1 لـ 0. أنت عايز عيان هادي ومتفاعل، مش بيتخانق مع الـ ventilator، وبيستجيب للأوامر اللفظية (RASS 0) أو للمنبه غير المؤلم (RASS −1).
+Stop sedation daily وأعد التقييم، لأن احتياج الـ sedation بيقل مع الوقت.
+حاول de-escalate أدوية الـ sedation في أقرب وقت.
+Avoid benzodiazepines، وخصوصًا بالـ infusion، لأن كام ساعة من benzodiazepine infusion ممكن تحتاج أيام عشان الوعي يرجع.
 
-بعد الوقاية، الـ therapeutic anticoagulation، يعني الجرعات العلاجية. ودواعيها: deep venous thrombosis، وvenous thromboembolism، وatrial fibrillation مع خطر عالي لجلطة مخية، وacute coronary syndromes، وmechanical cardiac valves، وECMO.
+أدوية وبروتوكولات الـ sedation.
+Dexmedetomidine: الدواء الأكثر توصية، لما يكون متاح، في العيان اللي مش معرض لخطر hypotension / bradycardia. فعّال جدًا في منع وعلاج الـ delirium، وبيسمح بـ cooperative sedation، و minimal respiratory depression فممكن يُستخدم أثناء الـ weaning. الجرعة: 0.2 mcg/kg/h، مع أو بدون loading 0.5 mcg/kg على 20 دقيقة.
+Fentanyl: Rapid onset / hemodynamic stability أكتر من الـ dexmedetomidine، لكن ممكن يتراكم مع الاستخدام المطوّل، مع habituation / probable addiction. الجرعة: initial bolus 0.5-2 mcg/kg، وinfusion 0.5-3 mcg/kg/h مع التعديل حسب استجابة العيان.
+Propofol: Rapid onset and offset، وأهم عيوبه الـ hypotension / hypertiglyceridemia. الجرعة: 300-900 mcg/kg/h.
+Ketamine: الاختيار في العيان الـ hemodynamically unstable، ولازم يتجمع مع أدوية sedation تانية ومش لوحده. الجرعة: 1-3 mg/kg/h.
 
-والجرعات: Enoxaparin للوقاية من الجلطة في الـ atrial fibrillation، 1 مجم كل 12 ساعة. وFondaparinux، 7.5 مجم كل 24 ساعة، ولو body weight أكبر من 100 كجم تبقى 10 مجم كل 24 ساعة. والـ Heparin، 60 لـ 80 unit/kg ثم 12 لـ 18 unit/kg/h، والهدف الـ PTT من 1.5 لـ 2 مثل الـ control. والـ Warfarin، 2 لـ 5 مجم كل 24 ساعة ثم تعديل، والهدف INR من 2 لـ 3، و2.5 لـ 3.5 في الـ prosthetic valves. والـ Apixaban: للوقاية في الـ AF، 5 مجم كل 12 ساعة، أو 2.5 مجم كل 12 ساعة لو age أكبر من 80، أو weight أقل من 60 كجم، أو creatinine أكبر من 1.5 mg/dL. ولعلاج الـ DVT والـ pulmonary embolism: 10 مجم كل 12 ساعة لمدة 7 أيام، وبعدها 5 مجم كل 12 ساعة. والـ Rivaroxaban: للوقاية في الـ AF، 20 مجم كل 24 ساعة، أو 15 مجم كل 24 ساعة في الـ renal impairment. ولعلاج الـ DVT والـ pulmonary embolism: 15 مجم كل 12 ساعة لمدة 7 أيام، وبعدها 20 مجم كل 24 ساعة.
+الـ neuromuscular blockers في العيان الحرج.
+دواعي استخدامها:
+Severe ARDS (وأحيانًا الـ moderate) لما يكون الـ patient-ventilator asynchrony مساهم بشكل واضح في الـ hypoxemia بعد فشل الـ deep sedation.
+Refractory status epilepticus.
+أحيانًا في ارتفاع الـ intracranial tension.
+والبروتوكول المقترح في الـ ARDS:
+ابدأ بـ light sedation، ولو فشل عمّق الـ sedation، ولو فشل استخدم intermittent neuromuscular blockers، ولو فشل استخدم continuous neuromuscular blockers، وحاول تعمل de-escalate على فترات منتظمة، وخلي مدة الـ NM blockers 48 ساعة كحد أقصى.
+الدواء الموصى به هو cisatracurium: bolus 0.2 mg/kg ثم infusion 1-3 mcg/kg/min.
 
-بعد كده الـ sedation في العيان الحرج. وأهدافه: تخفيف الـ pain and anxiety، وتحسين الـ patient-ventilator synchrony، والسماح بالإجراءات التداخلية، ومنع إيذاء النفس ونزع الأجهزة. وأدوات التقييم: الـ Richmond Agitation Sedation scale، يعني الـ RASS، والـ CAM-ICU لتحري الـ delirium. وأدوات التقييم دي مش رفاهية، هي اللي بتخليك تعرف هل العيان ده محتاج تعميق ولا محتاج تقليل، وبتخليك تلاحظ الـ delirium بدري.
-
-والشابتر بيحط خمس قواعد ذهبية في الـ sedation. القاعدة الأولى: analgesia first then hypnosis، يعني التسكين الأول وبعدين التنويم، لأن التسكين الفعّال ممكن يلغي الحاجة للـ sedation أو يقللها. القاعدة التانية: استهدف lightest effective sedation، يعني RASS من سالب 1 لـ 0. أنت عايز عيان هادي ومتفاعل، مش بيتخانق مع الـ ventilator، وبيستجيب للأوامر اللفظية، وده RASS 0، أو للمنبه غير المؤلم، وده RASS سالب 1. القاعدة التالتة: stop sedation daily وأعد التقييم، لأن احتياج الـ sedation بيقل مع الوقت. القاعدة الرابعة: حاول تعمل de-escalate لأدوية الـ sedation في أقرب وقت. والقاعدة الخامسة: avoid benzodiazepines، وخصوصًا بالـ infusion، لأن كام ساعة من benzodiazepine infusion ممكن تحتاج أيام عشان الوعي يرجع.
-
-وأدوية الـ sedation وبروتوكولاتها. Dexmedetomidine: الدواء الأكثر توصية، لما يكون متاح، في العيان اللي مش معرض لخطر hypotension وbradycardia. وهو فعّال جدًا في منع وعلاج الـ delirium، وبيسمح بـ cooperative sedation، وminimal respiratory depression، فممكن يُستخدم أثناء الـ weaning. والجرعة: 0.2 mcg/kg/h، مع أو بدون loading 0.5 mcg/kg على 20 دقيقة. وFentanyl: rapid onset وhemodynamic stability أكتر من الـ dexmedetomidine، لكن ممكن يتراكم مع الاستخدام المطوّل، مع habituation وprobable addiction. والجرعة: initial bolus 0.5 لـ 2 mcg/kg، وinfusion 0.5 لـ 3 mcg/kg/h مع التعديل حسب استجابة العيان. وPropofol: rapid onset and offset، وأهم عيوبه الـ hypotension وhypertiglyceridemia، والجرعة 300 لـ 900 mcg/kg/h. وKetamine: الاختيار في العيان الـ hemodynamically unstable، ولازم يتجمع مع أدوية sedation تانية ومش لوحده، والجرعة 1 لـ 3 mg/kg/h.
-
-وبعد الـ sedation، الـ neuromuscular blockers في العيان الحرج. ودواعي استخدامها: severe ARDS، وأحيانًا الـ moderate، لما يكون الـ patient-ventilator asynchrony مساهم بشكل واضح في الـ hypoxemia بعد فشل الـ deep sedation؛ وrefractory status epilepticus؛ وأحيانًا في ارتفاع الـ intracranial tension.
-
-والبروتوكول المقترح في الـ ARDS بيتدرج، مش بيقفز للشلل مباشرة. ابدأ بـ light sedation، ولو فشل عمّق الـ sedation، ولو فشل استخدم intermittent neuromuscular blockers، ولو فشل استخدم continuous neuromuscular blockers، وحاول تعمل de-escalate على فترات منتظمة، وخلي مدة الـ NM blockers 48 ساعة كحد أقصى. والدواء الموصى به هو cisatracurium: bolus 0.2 mg/kg ثم infusion 1 لـ 3 mcg/kg/min.
-
-وخلاصة الشابتر: وقاية قرحة الـ stress لدواعي محددة، ومش لكل عيان في المستشفى؛ والـ Padua 4 نقط أو أكتر معناها وقاية من الـ DVT، والاختيار بيمشي على الوزن والكلى وخطر النزيف؛ والجرعات العلاجية بتختلف عن الوقاية في نفس الدواء؛ والـ sedation الخفيف هو الهدف، والـ benzodiazepines تتجنب؛ والـ cisatracurium في الـ ARDS بحد أقصى 48 ساعة.
+كده الفصل الخامس عشر خلص.
