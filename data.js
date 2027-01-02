@@ -15957,6 +15957,190 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch4.pdf"
+  },
+  {
+    "id": "ch5",
+    "n": 5,
+    "en": "SVT, VT and the Brugada criteria",
+    "ar": "الرجفة فوق البطينية والبطينية",
+    "html": "<p>الرجفة اللي فوق البطينية بتيجي ضيقة ومرتبة، وبعدها بيبدأ الامتحان الحقيقي: الرجفة دي بطينية ولا فوق بطينية موصّلة بشكل شاذ؟ والورقة بتديك علامات الرسم اللي ترجّح البطينية واحدة واحدة، وبعدها معايير بروجادا، وبعدها العلاج.</p><h4 class=\"sh\">الرجفة فوق البطينية <span class=\"tm\">SupraVentricular Tachycardia (SVT)</span></h4><p>في الرسم: مركّب ضيق <span class=\"tm\">Narrow complex</span>، سرعة <b class=\"num\">140</b> في الدقيقة، منتظمة <span class=\"tm\">regular</span>، وموجة <span class=\"tm\">P</span> غايبة.</p><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والملاحظات</th></tr></thead><tbody><tr><td><span class=\"tm\">Adenosine</span> (أدينوكارديا)</td><td>أمبول غالي تقريباً سعره يوصل <b class=\"num\">300</b> جنيه. جرعته بتبدأ بمبلغ مخفف في الوريد بطيء خلال دقائق، وما تحاولش تبدأه ببطء أكتر من كده وما فعله مش هيشتغل. نصف عمر الدواء <span class=\"tm\">Half life of drug</span> = <b class=\"num\">10</b> ثواني. والجرعة <b class=\"num\">3 , 6 , 9 , 12</b> مجم حسب المرجع المصري. طريقة العمل: منشط الفوسفودايستراز <span class=\"tm\">Phospho-Diesterase Stimulator</span>، والترياق <span class=\"tm\">Antidote</span> مثبط الفوسفودايستراز = أمينوفيلين <span class=\"tm\">Aminophylline</span>.</td></tr><tr><td><span class=\"tm\">Verapamil</span> (إيزوبتين)</td><td>أمبول <b class=\"num\">5</b> مجم يحل على <b class=\"num\">10</b> سم ويُعطى وريدياً ببطء خلال <b class=\"num\">10</b> دقائق، وأقصى جرعة مسموحة <b class=\"num\">15</b> مجم.</td></tr></tbody></table></div><h4 class=\"sh\">إمتى ال SVT بتيجي بشكل مركّب عريض <span class=\"tm\">wide complex</span>؟</h4><ul><li>رجفة فوق بطينية مع توصيل شاذ بسبب حصار الحزمة <span class=\"tm\">SVT with aberrant conduction due to bundle branch block</span>.</li><li>رجفة فوق بطينية مع توصيل شاذ بسبب متلازمة وولف باركنسون وايت <span class=\"tm\">Wolff-Parkinson-White syndrome</span>.</li></ul><h4 class=\"sh\">إزاي نعرف إنها بطينية <span class=\"tm\">VT</span> ولا فوق بطينية موصّلة شاذة <span class=\"tm\">SVT with aberrancy</span>؟</h4><p>فيه خصائص في الرسم الكهربي بتزيد احتمال إنها بطينية <span class=\"tm\">VT</span>:</p><ul><li>غياب الشكل النموذجي لحصار الحزمة اليمين أو اليسار <span class=\"tm\">Absence of typical RBBB or LBBB morphology</span>.</li><li>انحراف المحور الشديد (محور الشمال الغربي <span class=\"tm\">northwest axis</span>): <span class=\"tm\">QRS</span> موجب في <span class=\"tm\">aVR</span> وسالب في <span class=\"tm\">I</span> و<span class=\"tm\">aVF</span>.</li><li>مركّبات عريضة جداً (أكثر من <b class=\"num\">160 ms</b>).</li><li>انفصال الأذين عن البطين <span class=\"tm\">AV dissociation</span>: موجات <span class=\"tm\">P</span> وال <span class=\"tm\">QRS</span> بسرعات مختلفة.</li><li>ضربات الالتقاط <span class=\"tm\">Capture beats</span>: تحصل لما العقدة الجيبية أذينية تلتقط البطينين لحظياً، فتنتج مركّب <span class=\"tm\">QRS</span> بمدة طبيعية.</li><li>ضربات الاندماج <span class=\"tm\">Fusion beats</span>: تحصل لما ضربة جيبية وضربة بطينية يتوافقوا فينتج مركّب هجين.</li><li>التوافق الموجب أو السالب على طول مجاورات الصدر <span class=\"tm\">concordance</span>، يعني <span class=\"tm\">V1-6</span> كلها موجبة (<span class=\"tm\">R</span>) أو كلها سالبة (<span class=\"tm\">QS</span>) وبدون أي مركّب <span class=\"tm\">RS</span>.</li><li>علامة بروجادا <span class=\"tm\">Brugada s sign</span>: المسافة من بداية ال <span class=\"tm\">QRS</span> لحضيض موجة <span class=\"tm\">S</span> أكثر من <b class=\"num\">100 ms</b>.</li><li>علامة جوزيفسون <span class=\"tm\">Josephson s sign</span>: تعرّج قريب من حضيض موجة <span class=\"tm\">S</span>.</li><li>مركّبات <span class=\"tm\">RSR</span> بأذن أرنب يسرى أعلى: دي أكتر علامة محددة لصالح البطينية <span class=\"tm\">VT</span>، وعلى عكسها في حصار الحزمة اليمين تكون أذن الأرنب اليمنى هي الأعلى.</li></ul><h4 class=\"sh\">احتمال البطينية بيزيد كمان مع</h4><ul><li>السن أكثر من <b class=\"num\">35</b> (قيمة تنبؤية موجبة <b class=\"num\">85 %</b>).</li><li>مرض بنيوي في القلب <span class=\"tm\">Structural heart disease</span>، ومرض نقص تروية <span class=\"tm\">Ischaemic heart disease</span>، وجلطة سابقة <span class=\"tm\">Previous MI</span>.</li><li>هبوط القلب الاحتقاني <span class=\"tm\">Congestive heart failure</span>، واعتلال عضلة القلب <span class=\"tm\">Cardiomyopathy</span>.</li><li>تاريخ عائلي لموت قلبي مفاجئ، وده بيوحي بحالات زي الاعتلال الضخامي الانسدادي <span class=\"tm\">HOCM</span>، وطول <span class=\"tm\">QT</span> الخلقي، ومتلازمة بروجادا، وخلل التنسج البطيني الأيمن المسبب لاضطراب النظم <span class=\"tm\">arrhythmogenic right ventricular dysplasia</span>.</li></ul><h4 class=\"sh\">معايير بروجادا <span class=\"tm\">The Brugada Criteria</span></h4><div class=\"tw\"><table><thead><tr><th>الخطوة</th><th>القاعدة</th></tr></thead><tbody><tr><td><b class=\"num\">1</b></td><td>غياب مركّب <span class=\"tm\">RS</span> في كل مجاورات الصدر: لو كل ال <span class=\"tm\">V</span> فيها <span class=\"tm\">R</span> بس أو <span class=\"tm\">S</span> بس → بطينية <span class=\"tm\">VT</span>. ولو فيه مركّب <span class=\"tm\">RS</span> → الخطوة <b class=\"num\">2</b>.</td></tr><tr><td><b class=\"num\">2</b></td><td>مدة <span class=\"tm\">RS</span> أكثر من <b class=\"num\">100 ms</b> في أي مجوار صدري → بطينية. غير كده → الخطوة <b class=\"num\">3</b>.</td></tr><tr><td><b class=\"num\">3</b></td><td>وجود انفصال أذيني بطيني <span class=\"tm\">AV dissociation</span> → بطينية. غير كده → الخطوة <b class=\"num\">4</b>.</td></tr><tr><td><b class=\"num\">4</b></td><td>المعايير الشكلية <span class=\"tm\">Morphological Criteria</span>: بص على <span class=\"tm\">V1</span> لو فيه <span class=\"tm\">R</span> عالية فهذا حصار حزمة يمين <span class=\"tm\">RBBB</span>، وله تلات أشكال للبطينية: <span class=\"tm\">R</span> ناعمة وحيدة الشكل، أو أذن أرنب يسرى أعلى، أو <span class=\"tm\">qR</span> (ولو كانت <span class=\"tm\">rsR</span> تبقى فوق بطينية). وبص على <span class=\"tm\">V6</span> لو فيه <span class=\"tm\">QS</span> أو <span class=\"tm\">rS</span> ونسبة <span class=\"tm\">R/S</span> أقل من <b class=\"num\">1</b> → بطينية. وبص على <span class=\"tm\">V1</span> لو فيه <span class=\"tm\">S</span> عميقة فهذا حصار حزمة يسار <span class=\"tm\">LBBB</span>: <span class=\"tm\">R</span> أولية أكثر من <b class=\"num\">30 ms</b>، وتعرّج في موجة <span class=\"tm\">S</span>، ومدة <span class=\"tm\">RS</span> أكثر من <b class=\"num\">60 ms</b> في <span class=\"tm\">V1</span>، وبص على موجة <span class=\"tm\">QS</span> أو <span class=\"tm\">qR</span> في <span class=\"tm\">V6</span>.</td></tr></tbody></table></div><h4 class=\"sh\">علاج البطينية <span class=\"tm\">VT</span> اللي بتنفع تكتبه كالآتي</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة</th></tr></thead><tbody><tr><td>كوردارون <b class=\"num\">300</b> مجم</td><td><b class=\"num\">2</b> أمبول على <b class=\"num\">100</b> سم محلول ملحي وريدياً خلال <b class=\"num\">30</b> دقيقة</td></tr><tr><td>ثم</td><td><b class=\"num\">3</b> أمبولات + <b class=\"num\">450</b> سم محلول ملحي بمعدل <b class=\"num\">14</b> نقطة / دقيقة</td></tr><tr><td>ثم</td><td><b class=\"num\">3</b> أمبولات + <b class=\"num\">450</b> سم محلول ملحي بمعدل <b class=\"num\">7</b> نقطة / دقيقة</td></tr><tr><td>زايلوكين</td><td>فيال <b class=\"num\">50</b> مجم + <b class=\"num\">500</b> سم بمعدل <b class=\"num\">20</b> سم / الساعة</td></tr></tbody></table></div><p>وأخيراً: لا تنسى أي مريض غير مستقر ديناميكياً <span class=\"tm\">hemodynamic unstable patient</span>، في صورة هبوط ضغط <span class=\"tm\">low Blp</span> أو ألم صدر <span class=\"tm\">Chest pain</span> أو وذمة رئوية <span class=\"tm\">pulmonary oedema</span>، ياخد صدمة كهربية <span class=\"tm\">DC shock</span>.</p>",
+    "questions": [
+      {
+        "q": "وصف SVT في الرسم؟",
+        "opts": [
+          "A. مركّب ضيق، سرعة 140/دقيقة، منتظمة، وموجة P غايبة.",
+          "B. مركّب عريض غير منتظم.",
+          "C. مركّب ضيق غير منتظم مع P.",
+          "D. خط مستقيم."
+        ],
+        "ans": "A",
+        "why": "الورقة: SVT — Narrow complex , tachycardia (140 / min) , regular , absent P wave.",
+        "others": [
+          "B — ده VT أو AF.",
+          "C — ده AF.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "الأدينوزين: نصف عمره وكيف يعمل؟",
+        "opts": [
+          "A. نصف عمره 10 ثواني، منشط الفوسفودايستراز، وترياقه الأمينوفيلين.",
+          "B. نصف عمره ساعة.",
+          "C. مثبط للفوسفودايستراز.",
+          "D. مفيش ترياق."
+        ],
+        "ans": "A",
+        "why": "الورقة: Adenosine — Half life of drug = 10 seconds، Mode of action: Phospho-Diesterase Stimulator، Antidote: Phosphodiesterase inhibitor = Aminophylline، والجرعة 3 , 6 , 9 , 12 مجم حسب المرجع المصري.",
+        "others": [
+          "B — غلط.",
+          "C — بالعكس.",
+          "D — فيه أمينوفيلين."
+        ]
+      },
+      {
+        "q": "أقصى جرعة مسموحة من الإيزوبتين؟",
+        "opts": [
+          "A. 15 مجم.",
+          "B. 5 مجم.",
+          "C. 45 مجم.",
+          "D. 100 مجم."
+        ],
+        "ans": "A",
+        "why": "الورقة: أمبول إيزوبتين 5 مجم يحل على 10 سم ويُعطى وريدياً ببطء خلال 10 دقائق، وأقصى جرعة مسموحة 15 مجم.",
+        "others": [
+          "B — دي جرعة الأمبول.",
+          "C — غلط.",
+          "D — خطير."
+        ]
+      },
+      {
+        "q": "إيه العلامة الأكثر تحديداً لصالح البطينية VT في الرسم؟",
+        "opts": [
+          "A. مركّبات RSR' بأذن أرنب يسرى أعلى، بعكس حصار الحزمة اليمين اللي أذنه اليمنى هي الأعلى.",
+          "B. مركّب ضيق.",
+          "C. وجود موجات P قبل كل QRS.",
+          "D. سرعة أقل من 100."
+        ],
+        "ans": "A",
+        "why": "الورقة: RSR' complexes with a taller left rabbit ear. This is the most specific finding in favour of VT، وهذا بعكس RBBB حيث الأذن اليمنى هي الأعلى.",
+        "others": [
+          "B — ده SVT.",
+          "C — ده نظم جيبي.",
+          "D — مش بطينية."
+        ]
+      },
+      {
+        "q": "انحراف المحور الشديد في VT؟",
+        "opts": [
+          "A. QRS موجب في aVR وسالب في I و aVF.",
+          "B. QRS سالب في aVR.",
+          "C. QRS موجب في II فقط.",
+          "D. محور طبيعي."
+        ],
+        "ans": "A",
+        "why": "الورقة: Extreme axis deviation (northwest axis) — QRS is positive in aVR and negative in I + aVF.",
+        "others": [
+          "B — بالعكس.",
+          "C — مش المذكور.",
+          "D — ده طبيعي."
+        ]
+      },
+      {
+        "q": "خطوة 2 في معايير بروجادا؟",
+        "opts": [
+          "A. مدة RS أكثر من 100 ms في أي مجوار صدري → بطينية.",
+          "B. غياب مركّب RS.",
+          "C. انفصال أذيني بطيني.",
+          "D. نسبة R/S في V6."
+        ],
+        "ans": "A",
+        "why": "الورقة: 2. RS interval > 100 ms in one precordial lead → VT، غير كده نروح للخطوة 3 (AV dissociation)، وبعدها الخطوة 4 (المعايير الشكلية).",
+        "others": [
+          "B — دي الخطوة 1.",
+          "C — دي الخطوة 3.",
+          "D — دي الخطوة 4."
+        ]
+      },
+      {
+        "q": "جرعة الكوردارون في البطينية VT؟",
+        "opts": [
+          "A. 300 مجم (2 أمبول) على 100 سم خلال 30 دقيقة، ثم 3 أمبولات + 450 سم بمعدل 14 نقطة/دقيقة، ثم 7 نقطة/دقيقة.",
+          "B. 150 مجم مرة واحدة.",
+          "C. 6 أمبولات على 500 سم خلال 24 ساعة.",
+          "D. أمبول عضل."
+        ],
+        "ans": "A",
+        "why": "الورقة: كوردارون 300 مجم (2 أمبول) على 100 سم وريدياً خلال 30 دقيقة، ثم 3 أمبولات + 450 سم بمعدل 14 نقطة/دقيقة، ثم 3 أمبولات + 450 سم بمعدل 7 نقطة/دقيقة، وزايلوكين فيال 50 مجم + 500 سم بمعدل 20 سم/الساعة.",
+        "others": [
+          "B — ناقصة.",
+          "C — دي جرعة الـ rate control.",
+          "D — الطريق غلط."
+        ]
+      },
+      {
+        "q": "مريض VT غير مستقر ديناميكياً (هبوط ضغط، ألم صدر، وذمة رئوية)؟",
+        "opts": [
+          "A. صدمة كهربية DC shock.",
+          "B. كوردارون فقط.",
+          "C. أدينوزين.",
+          "D. إيزوبتين."
+        ],
+        "ans": "A",
+        "why": "الورقة: لا تنسى أي hemodynamic unstable patient في صورة low BP أو Chest pain أو pulmonary oedema ياخد صدمة كهربية DC shock.",
+        "others": [
+          "B — للأدوية دور في غير المستقر؟ لا، الصدمة أولاً.",
+          "C — للـ SVT.",
+          "D — للـ SVT."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "SVT في الرسم؟",
+        "a": "Narrow complex، سرعة 140/دقيقة، منتظمة، وموجة P غايبة."
+      },
+      {
+        "q": "الأدينوزين: الجرعة والعمل والترياق؟",
+        "a": "3, 6, 9, 12 مجم، نصف عمر 10 ثواني، منشط الفوسفودايستراز، والترياق أمينوفيلين."
+      },
+      {
+        "q": "الإيزوبتين؟",
+        "a": "أمبول 5 مجم على 10 سم ببطء خلال 10 دقائق، وأقصى جرعة 15 مجم."
+      },
+      {
+        "q": "إمتى SVT بتيجي مركّب عريض؟",
+        "a": "مع توصيل شاذ بسبب حصار حزمة، أو بسبب متلازمة وولف باركنسون وايت."
+      },
+      {
+        "q": "علامات الرسم اللي ترجّح VT؟",
+        "a": "غياب الشكل النموذجي لـ RBBB/LBBB، انحراف محور شديد، مركّبات > 160 ms، AV dissociation، capture beats، fusion beats، concordance، علامة بروجادا، علامة جوزيفسون، وRSR' بأذن أرنب يسرى أعلى."
+      },
+      {
+        "q": "علامة بروجادا وعلامة جوزيفسون؟",
+        "a": "بروجادا: من بداية QRS لحضيض S أكثر من 100 ms. جوزيفسون: تعرّج قريب من حضيض S."
+      },
+      {
+        "q": "إيه اللي بيزيد احتمال VT؟",
+        "a": "سن > 35 (قيمة تنبؤية موجبة 85 %)، مرض بنيوي أو إقفاري، جلطة سابقة، هبوط قلب، اعتلال عضلة، وتاريخ عائلي لموت قلبي مفاجئ."
+      },
+      {
+        "q": "خطوات بروجادا الأربعة؟",
+        "a": "1 غياب RS في كل المجاورات الصدرية، 2 مدة RS > 100 ms، 3 AV dissociation، 4 المعايير الشكلية في V1 و V6."
+      },
+      {
+        "q": "المعايير الشكلية في V6؟",
+        "a": "QS أو rS ونسبة R/S أقل من 1 → بطينية."
+      },
+      {
+        "q": "علاج VT في الورقة؟",
+        "a": "كوردارون 300 مجم على 100 سم خلال 30 دقيقة، ثم 3 أمبولات + 450 سم 14 نقطة/دقيقة، ثم 7 نقطة/دقيقة، وزايلوكين فيال 50 مجم + 500 سم بمعدل 20 سم/الساعة."
+      },
+      {
+        "q": "إمتى نعمل DC shock؟",
+        "a": "في أي مريض غير مستقر ديناميكياً: هبوط ضغط، ألم صدر، أو وذمة رئوية."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch5.pdf"
   }
 ]
 },
