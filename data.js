@@ -17601,6 +17601,194 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch13.pdf"
+  },
+  {
+    "id": "ch14",
+    "n": 14,
+    "en": "DKA and hyperosmolar hyperglycemic syndrome",
+    "ar": "الحماض الكيتوني والمتلازمة فرط الأسموزية",
+    "html": "<p>مضاعفات السكر الحادة: الحماض الكيتوني <span class=\"tm\">DKA</span> والمتلازمة فرط سكرية فرط أسموزية <span class=\"tm\">HHS</span>: الأعراض، والعوامل المفجّرة، وجدول التشخيص بالدرجات، وخطة العلاج الأربعة، والملخص المصري بالجرعات، ثم الحسابات (البيكاربونات نصف التصحيح، والإنسولين لكل كجم).</p><h4 class=\"sh\">الحماض الكيتوني السكري <span class=\"tm\">Diabetic Ketoacidosis (DKA)</span></h4><p>المريض المصاب غالباً من النوع الأول <span class=\"tm\">Type I</span>، والسمنة من النوع الثاني كذلك <span class=\"tm\">obese Type II</span>.</p><h4 class=\"sh\">الأعراض والعلامات <span class=\"tm\">Clinical features</span></h4><ul><li>تدهور على مدى عدة أيام، وخمول وضعف، وكثرة بول وعطش <span class=\"tm\">polyuria & polydipsia</span>.</li><li>علامات الجفاف ونقص حجم الدم <span class=\"tm\">hypovolemia</span>، مثل هبوط الضغط عند الوقوف <span class=\"tm\">postural hypotension</span>.</li><li>الغثيان والقيء علامة منذرة <span class=\"tm\">ominous sign</span>.</li><li>تنفس كوسماول <span class=\"tm\">Kussmaul breathing</span> (سريع وعميق).</li></ul><h4 class=\"sh\">العوامل المفجّرة <span class=\"tm\">Precipitating factors</span></h4><div class=\"tw\"><table><thead><tr><th>العامل</th><th>النسبة</th></tr></thead><tbody><tr><td>عدوى <span class=\"tm\">Infection</span></td><td><b class=\"num\">30 – 50 %</b></td></tr><tr><td>علاج إنسولين غير كافٍ <span class=\"tm\">inadequate insulin treatment</span></td><td><b class=\"num\">20 – 40 %</b></td></tr><tr><td>نقص تروية عضلة القلب <span class=\"tm\">myocardial ischemia</span></td><td><b class=\"num\">5 %</b></td></tr><tr><td>أخرى <span class=\"tm\">Others</span></td><td>جلطة مخ <span class=\"tm\">Stroke</span>، جلطة رئوية <span class=\"tm\">Pulmonary embolism</span>، انسداد معوي <span class=\"tm\">IO</span>، التهاب بنكرياس <span class=\"tm\">Pancreatitis</span>، كورتيزول <span class=\"tm\">Cortisol</span>، مدر ثيازيد <span class=\"tm\">Thiazide diuretic</span></td></tr></tbody></table></div><h4 class=\"sh\">التشخيص <span class=\"tm\">Diagnosis</span></h4><div class=\"tw\"><table><thead><tr><th>المعيار</th><th>خفيف <span class=\"tm\">Mild</span></th><th>متوسط <span class=\"tm\">Moderate</span></th><th>شديد <span class=\"tm\">Sever</span></th></tr></thead><tbody><tr><td>سكر الدم <span class=\"tm\">Glucose level</span></td><td>مرتفع أكثر من <b class=\"num\">250</b> مجم / دل وحتى <b class=\"num\">1000</b> مجم / دل</td><td></td><td></td></tr><tr><td>الأسموزية <span class=\"tm\">Osmolality</span></td><td>متغيرة <span class=\"tm\">Variable</span></td><td>متغيرة</td><td>متغيرة</td></tr><tr><td>كيتونات البول <span class=\"tm\">Ketones in Urine</span></td><td>موجبة <span class=\"tm\">Positive</span></td><td>موجبة</td><td>موجبة</td></tr><tr><td>حموضة الدم الشرياني <span class=\"tm\">Arterial PH</span></td><td><b class=\"num\">7.30 – 7.20</b></td><td><b class=\"num\">7.20 – 7.10</b></td><td>أقل من <b class=\"num\">7.00</b></td></tr><tr><td>البيكاربونات <span class=\"tm\">Bicarbonate</span></td><td><b class=\"num\">18 – 15</b></td><td><b class=\"num\">15 – 10</b></td><td>أقل من <b class=\"num\">10</b></td></tr><tr><td>فجوة الأنيونات <span class=\"tm\">Anion Gap</span></td><td>أكثر من <b class=\"num\">10</b></td><td>أكثر من <b class=\"num\">10</b></td><td>أكثر من <b class=\"num\">10</b></td></tr></tbody></table></div><h4 class=\"sh\">خطة العلاج <span class=\"tm\">Plane of Management</span></h4><p>أربعة بنود: 1- نقص حجم الدم <span class=\"tm\">Hypovolemia</span>. 2- الأملاح <span class=\"tm\">Electrolytes</span>. 3- الإنسولين <span class=\"tm\">Insulin</span>. 4- علاج السبب <span class=\"tm\">Treat the Cause</span>.</p><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>نقص حجم الدم <span class=\"tm\">Hypovolemia</span></td><td>بلعة <b class=\"num\">1000</b> مل محلول ملح <b class=\"num\">0.9 %</b> خلال ساعة، ثم <b class=\"num\">200 – 400</b> مل / ساعة بهدف <b class=\"num\">6 – 8</b> لتر في أول <b class=\"num\">24</b> ساعة</td></tr><tr><td>الأملاح <span class=\"tm\">Electrolytes</span></td><td>المريض الطبيعي أو ناقص البوتاسيوم غالباً عنده بوتاسيوم منخفض <span class=\"tm\">low K</span>، فأضف <b class=\"num\">10</b> مللي مكافئ كلوريد بوتاسيوم <span class=\"tm\">KCl</span> على كل لتر محلول. ولو الفوسفات منخفض <span class=\"tm\">low P</span> أضف أمبول فوسفات بوتاسيوم بدلاً منه</td></tr><tr><td>الإنسولين <span class=\"tm\">Insulin</span></td><td>بلعة وريدية <b class=\"num\">10</b> وحدة إنسولين، ثم تسريب من <b class=\"num\">5 – 10</b> وحدة / ساعة. ولو سكر الدم نزل أكثر من <b class=\"num\">100</b> مجم / ساعة اضبط التسريب على هذا الأساس</td></tr><tr><td>علاج السبب <span class=\"tm\">Treat the Cause</span></td><td>مضادات حيوية للعدوى (التهاب رئوي، التهاب مسالك، التهاب تنفسي علوي)</td></tr></tbody></table></div><h4 class=\"sh\">ملخص العلاج (بالطريقة المصرية وشغل السوق)</h4><div class=\"tw\"><table><thead><tr><th>المحلول</th><th>التوقيت</th></tr></thead><tbody><tr><td><b class=\"num\">1000</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>خلال نصف ساعة</td></tr><tr><td><b class=\"num\">1000</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>خلال ساعتين</td></tr><tr><td><b class=\"num\">1000</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>خلال <b class=\"num\">4</b> ساعات</td></tr><tr><td><b class=\"num\">100</b> وحدة إنسولين + <b class=\"num\">100</b> سم محلول ملح <b class=\"num\">0.9 %</b></td><td>مستمر بمعدل <b class=\"num\">10</b> نقطة / دقيقة، مع قياس سكر عشوائي كل ساعة، وإذا وصل السكر إلى أقل من <b class=\"num\">250</b> يتم استبدال محلول الملح بجلوكوز <b class=\"num\">5 %</b></td></tr></tbody></table></div><h4 class=\"sh\">بقية الأدوية</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>أمبول بوتاسيوم كلورايد</td><td>على كل لتر محلول (في حالة البوتاسيوم المنخفض <span class=\"tm\">low K</span>)</td></tr><tr><td>صوديوم بيكاربونات <span class=\"tm\">Sodium bicarbonate</span></td><td>إذا لزم الأمر (بالحساب الآتي)</td></tr><tr><td>Cefotax</td><td><b class=\"num\">1</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>يوناسين</td><td><b class=\"num\">1.5</b> جم فيال وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>Flagyl</td><td><b class=\"num\">500</b> مجم زجاجة وريد / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>برفجان</td><td>زجاجة وريد عند اللزوم</td></tr><tr><td>Zantac</td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>برمزان</td><td>أمبول وريد مخفف / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>B-complex</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح وريد / كل <b class=\"num\">24</b> ساعة</td></tr><tr><td>Clexane</td><td><b class=\"num\">40</b> مجم أمبول تحت الجلد / كل <b class=\"num\">24</b> ساعة</td></tr></tbody></table></div><h4 class=\"sh\">علاج السبب</h4><ul><li>لو جلطة قلب: علاج القلب.</li><li>مشاكل صدرية: جلسات وشاميهات (كمادات دافئة).</li><li>نزلة معوية: مطهر معوي <span class=\"tm\">Intestinal antiseptic</span>.</li><li>بعد ما ياخد المريض محاليل الطوارئ يفضل ياخد يومياً <b class=\"num\">3</b> لتر سوائل:</li></ul><div class=\"tw\"><table><thead><tr><th>المحلول</th><th>التوقيت</th></tr></thead><tbody><tr><td><b class=\"num\">500</b> سم محلول ملح <b class=\"num\">0.9 %</b> وريد</td><td>كل <b class=\"num\">8</b> ساعات</td></tr><tr><td><b class=\"num\">500</b> سم Ringer وريد</td><td>كل <b class=\"num\">8</b> ساعات</td></tr></tbody></table></div><h4 class=\"sh\">ملاحظات هامة</h4><ul><li>يتم إعطاء الإنسولين مش عشان ينزّل السكر، لأ عشان يمنع ال <span class=\"tm\">Ketosis</span>، عشان كده بيقف الإنسولين لما تحليل الأسيتون في البول يطلع سلبي أو واحد، بمعنى إن الأسيتون بيفضل موجود في الجسم فترة حتى بعد ما المريض يخف (كلام الكتب لحد ما نتيجة <span class=\"tm\">ABG</span> تتحسن، بس دي حسب إمكانيات البلد وظروفها، وأحياناً بنستعين بالأسيتون في البلدان).</li><li>حساب جرعة الصوديوم بيكاربونات: أولاً لازم يكون العجز <span class=\"tm\">deficit</span> أكبر من <b class=\"num\">10</b> عشان يبقى فعال، فنقول المريض ده بيتعمل له نصف تصحيح <span class=\"tm\">Half Correction</span>، أو إن ال <span class=\"tm\">PH</span> أقل من <b class=\"num\">7.1</b>.</li></ul><p>مثال محسوب: البيكاربونات <b class=\"num\">9</b> (الطبيعي <b class=\"num\">20 – 26</b>). أحتاج أصحح الرقم إلى <b class=\"num\">23</b>، فالعجز = <b class=\"num\">23 − 9 = 12</b>. التصحيح = العجز × وزن الجسم ÷ <b class=\"num\">3</b> = <b class=\"num\">12 × 90 ÷ 3 = 12 × 30 = 360</b>. وأعطي المريض نصف التصحيح = <b class=\"num\">360 ÷ 2 = 180</b>. وفيال البيكاربونات <b class=\"num\">25</b>، فكام فيال نحتاج = <b class=\"num\">180 ÷ 25</b>، وتقريباً <b class=\"num\">175 ÷ 25 = 7</b>، يعني <b class=\"num\">7</b> فيال بيكاربونات. ويتم إعطاء <b class=\"num\">3</b> فيال صوديوم بيكارب وريد مباشر و<b class=\"num\">4</b> فيال على المحلول.</p><p>ازاي بنحسب جرعة الإنسولين: <b class=\"num\">0.1</b> وحدة / كجم / ساعة، فلمريض وزنه <b class=\"num\">90</b> كجم تكون الجرعة / ساعة = <b class=\"num\">9</b> وحدات، يعني <b class=\"num\">90</b> وحدة إنسولين مائي + <b class=\"num\">100</b> سم محلول ملح <b class=\"num\">0.9 %</b> بمعدل <b class=\"num\">10</b> نقطة / دقيقة.</p><p>وخد بالك من حاجة: كده كده <b class=\"num\">100</b> سم محلول ملح <b class=\"num\">0.9 %</b>، وبتتغير جرعة الإنسولين بناءً على وزن العيان: لو العيان وزنه <b class=\"num\">100</b> نحط <b class=\"num\">100</b> وحدة إنسولين، ولو وزنه <b class=\"num\">80</b> نحط <b class=\"num\">80</b> وحدة إنسولين، ولو وزنه <b class=\"num\">150</b> نحط <b class=\"num\">150</b> وحدة إنسولين، والسرعة تبقى ثابتة <b class=\"num\">10</b> نقطة / دقيقة.</p><p>لما المريض أموره تِعدّي على خير نرجع نقيس له السكر كل <b class=\"num\">6</b> ساعات وياخد إنسولين مائي تحت الجلد حسب الجدول. ولما تدي أول جرعة إنسولين تحت الجلد ما توقفش المحلول غير بعد <b class=\"num\">2 – 3</b> ساعات لحد ما جرعة تحت الجلد تبدأ تشتغل.</p><p>ولو كان المريض ده ماشي على أقراص، يبقى هيروح على إنسولين موضوع منتهي وهمشي على واحدة من الطريقتين المشهورين:</p><div class=\"tw\"><table><thead><tr><th>النظام</th><th>الجرعة</th></tr></thead><tbody><tr><td>Mixtard 30/70</td><td><b class=\"num\">30</b> وحدة بعد الفطار صباحاً، و<b class=\"num\">15</b> وحدة بعد العشاء مساءً</td></tr><tr><td>Mixtard 30/70 + Actrapid</td><td><b class=\"num\">20</b> وحدة مساءً قبل النوم، وActrapid (إنسولين مائي) <b class=\"num\">15</b> وحدة مع كل وجبة</td></tr></tbody></table></div><h4 class=\"sh\">المتلازمة فرط سكرية فرط أسموزية <span class=\"tm\">Hyperglycemic Hyperosmolar Syndrome (HHS)</span></h4><div class=\"tw\"><table><thead><tr><th>المعيار</th><th>النتيجة</th></tr></thead><tbody><tr><td>سكر الدم <span class=\"tm\">Glucose</span></td><td>أكثر من <b class=\"num\">600</b> مجم / دل</td></tr><tr><td>الأسموزية <span class=\"tm\">Osmolality</span></td><td>أكثر من <b class=\"num\">320</b></td></tr><tr><td>كيتونات البول <span class=\"tm\">Ketones in Urine</span></td><td>سلبية أو قليلة <span class=\"tm\">Negative or Small</span></td></tr><tr><td>حموضة الدم الشرياني <span class=\"tm\">Arterial PH</span></td><td>أكثر من <b class=\"num\">7.30</b></td></tr><tr><td>البيكاربونات <span class=\"tm\">Bicarbonate</span></td><td>أكثر من <b class=\"num\">15</b></td></tr><tr><td>فجوة الأنيونات <span class=\"tm\">Anion Gap</span></td><td>أكثر من <b class=\"num\">12</b> أو متغيرة</td></tr></tbody></table></div><h4 class=\"sh\">الفرق في العلاج عن <span class=\"tm\">DKA</span></h4><div class=\"tw\"><table><thead><tr><th>البند</th><th>التفصيل</th></tr></thead><tbody><tr><td>السوائل <span class=\"tm\">Fluid</span></td><td><b class=\"num\">1000</b> مل وريد خلال ساعة، ثم <b class=\"num\">200</b> مل / ساعة على مدى ال <b class=\"num\">24</b> ساعة القادمة</td></tr><tr><td>الإنسولين <span class=\"tm\">Insulin</span></td><td>الهدف <b class=\"num\">5</b> وحدات / ساعة، ولو السكر أقل من <b class=\"num\">200</b> مجم / دل غيّر المحلول الملح إلى جلوكوز <b class=\"num\">5 %</b> (<span class=\"tm\">DW5 %</span>)</td></tr><tr><td>الأملاح <span class=\"tm\">Electrolytes</span></td><td>نفس ال <span class=\"tm\">DKA</span></td></tr><tr><td>علاج السبب <span class=\"tm\">Treatment of the Cause</span></td><td>نفس ال <span class=\"tm\">DKA</span></td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "أعراض الحماض الكيتوني المميزة للتنفس؟",
+        "opts": [
+          "A. تنفس كوسماول سريع وعميق.",
+          "B. تنفس شايني ستوكس.",
+          "C. تنفس ضحل بطيء.",
+          "D. تنفس طبيعي."
+        ],
+        "ans": "A",
+        "why": "الورقة: Kussmaul breathing (rapid and deep)، مع تدهور على مدى أيام وخمول وضعف وكثرة بول وعطش، والغثيان والقيء علامة منذرة.",
+        "others": [
+          "B — مش في الورقة.",
+          "C — مش في الورقة.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أشهر عامل مفجّر للحماض الكيتوني ونسبته؟",
+        "opts": [
+          "A. العدوى 30 – 50 %.",
+          "B. نقص تروية القلب 30 – 50 %.",
+          "C. الكورتيزول 30 – 50 %.",
+          "D. مدر الثيازيد 30 – 50 %."
+        ],
+        "ans": "A",
+        "why": "الورقة: Infection (30-50 %), inadequate insulin treatment (20-40 %), myocardial ischemia (5 %), others: Stroke, Pulmonary embolism, IO, Pancreatitis, Cortisol, Thiazide diuretic.",
+        "others": [
+          "B — دي 5 %.",
+          "C — من الأخرى.",
+          "D — من الأخرى."
+        ]
+      },
+      {
+        "q": "البيكاربونات في الحماض الكيتوني الشديد؟",
+        "opts": [
+          "A. أقل من 10.",
+          "B. 18 – 15.",
+          "C. 15 – 10.",
+          "D. أكثر من 20."
+        ],
+        "ans": "A",
+        "why": "الورقة: Bicarbonate — Mild 18-15، Moderate 15-10، Sever <10، والـ Arterial PH الشديد أقل من 7.00.",
+        "others": [
+          "B — دي الخفيف.",
+          "C — دي المتوسط.",
+          "D — طبيعي."
+        ]
+      },
+      {
+        "q": "سوائل الحماض الكيتوني في أول ساعة؟",
+        "opts": [
+          "A. 1000 مل محلول ملح 0.9 % خلال ساعة، ثم 200 – 400 مل/ساعة بهدف 6 – 8 لتر في أول 24 ساعة.",
+          "B. 200 مل فقط.",
+          "C. 3 لتر في الساعة.",
+          "D. جلوكوز 5 % فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: Hypovolemia: Give Bolus 1000 ml Normal Saline 0.9 % over 1 hour, Then go for 200-400 ml\\hour aiming to 6-8 Liters in first 24 hours.",
+        "others": [
+          "B — قليل.",
+          "C — خطر.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "البوتاسيوم في سوائل الحماض الكيتوني؟",
+        "opts": [
+          "A. 10 مللي مكافئ KCl على كل لتر محلول، ولو الفوسفات منخفض أمبول فوسفات بوتاسيوم بدلاً منه.",
+          "B. 40 مللي مكافئ على كل لتر.",
+          "C. لا يضاف أبداً.",
+          "D. 100 مللي مكافئ مرة واحدة."
+        ],
+        "ans": "A",
+        "why": "الورقة: Electrolytes: Norm-or-Hypokalemic patient mostly having low K, So add 10mEq of KCl to each liter of fluid. If low P add K phosphate ampoule instead.",
+        "others": [
+          "B — عالي.",
+          "C — خطر.",
+          "D — خطر."
+        ]
+      },
+      {
+        "q": "بلعة الإنسولين وتسريبه في DKA؟",
+        "opts": [
+          "A. 10 وحدات وريد ثم تسريب 5 – 10 وحدات/ساعة.",
+          "B. 50 وحدة وريد مرة واحدة.",
+          "C. 1 وحدة/ساعة فقط.",
+          "D. 20 وحدة عضل كل 6 ساعات."
+        ],
+        "ans": "A",
+        "why": "الورقة: Insulin: Give IV bolus of 10 units insulin, then start infusion ranging from 5-10 units\\hour. If blood glucose drop >100mg\\hour adjust infusion accordingly.",
+        "others": [
+          "B — خطر.",
+          "C — قليل.",
+          "D — مش في الورقة."
+        ]
+      },
+      {
+        "q": "إمتى تستبدل محلول الملح بجلوكوز 5 % في الملخص المصري؟",
+        "opts": [
+          "A. لما السكر يوصل لأقل من 250.",
+          "B. لما السكر يوصل 600.",
+          "C. من أول يوم.",
+          "D. أبداً."
+        ],
+        "ans": "A",
+        "why": "الورقة: 100 وحدة إنسولين + 100 سم م.م 9 % مستمر بمعدل 10 ن/الدقيقة، قياس سكر عشوائي كل ساعة، وإذا وصلت نسبة السكر أقل من 250 يتم استبدال محلول الملح بجلوكوز 5 %.",
+        "others": [
+          "B — متأخر.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "إزاي تحسب جرعة الصوديوم بيكاربونات؟",
+        "opts": [
+          "A. العجز = 23 − البيكاربونات، والتصحيح = العجز × الوزن ÷ 3، وتعطي نصف التصحيح.",
+          "B. 8 فيال لكل مريض.",
+          "C. 1 فيال لكل 10 كجم.",
+          "D. حسب الضغط."
+        ],
+        "ans": "A",
+        "why": "الورقة: HCO3 9 (normal 20-26)، أصحح إلى 23 فالعجز 12، والتصحيح = العجز × الوزن ÷ 3 = 12 × 90 ÷ 3 = 360، ونصف التصحيح 180، والفيال 25 فـ 180 ÷ 25 ≈ 7 فيال (3 مباشر و4 على المحلول).",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — غلط."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "أعراض DKA؟",
+        "a": "تدهور على مدى أيام، خمول وضعف، كثرة بول وعطش، علامات جفاف وهبوط ضغط عند الوقوف، غثيان وقيء (علامة منذرة)، وتنفس كوسماول سريع وعميق."
+      },
+      {
+        "q": "العوامل المفجّرة لـ DKA ونسبها؟",
+        "a": "عدوى 30-50 %، إنسولين غير كافٍ 20-40 %، نقص تروية قلب 5 %، وأخرى: جلطة مخ، جلطة رئوية، انسداد معوي، التهاب بنكرياس، كورتيزول، مدر ثيازيد."
+      },
+      {
+        "q": "درجات DKA بالبيكاربونات والـ pH؟",
+        "a": "خفيف: pH 7.30-7.20 وبيكاربونات 18-15. متوسط: 7.20-7.10 و15-10. شديد: أقل من 7.00 وأقل من 10. والسكر أكثر من 250 حتى 1000 مجم/دل، والكيتونات موجبة، وفجوة الأنيونات أكثر من 10."
+      },
+      {
+        "q": "خطة العلاج الأربعة؟",
+        "a": "نقص حجم الدم، الأملاح، الإنسولين، وعلاج السبب."
+      },
+      {
+        "q": "سوائل DKA؟",
+        "a": "بلعة 1000 مل محلول ملح 0.9 % خلال ساعة، ثم 200-400 مل/ساعة بهدف 6-8 لتر في أول 24 ساعة."
+      },
+      {
+        "q": "الإنسولين في DKA؟",
+        "a": "بلعة 10 وحدات وريد ثم تسريب 5-10 وحدات/ساعة، ولو السكر نزل أكثر من 100 مجم/ساعة اضبط التسريب. وحسابياً 0.1 وحدة/كجم/ساعة: مريض 90 كجم = 9 وحدات/ساعة = 90 وحدة + 100 سم محلول ملح بمعدل 10 نقطة/دقيقة."
+      },
+      {
+        "q": "البوتاسيوم في DKA؟",
+        "a": "10 مللي مكافئ KCl على كل لتر محلول، ولو الفوسفات منخفض أمبول فوسفات بوتاسيوم بدلاً منه."
+      },
+      {
+        "q": "ليه بنعطي الإنسولين وإمتى نوقفه؟",
+        "a": "مش عشان ينزّل السكر، لأ عشان يمنع الـ Ketosis، وبيوقف لما الأسيتون في البول يطلع سلبي أو واحد (أو حسب تحسن ABG وظروف البلد)."
+      },
+      {
+        "q": "حساب البيكاربونات بالخطوات؟",
+        "a": "العجز = 23 − HCO3، والتصحيح = العجز × الوزن ÷ 3، ونصف التصحيح = التصحيح ÷ 2، وعدد الفيال = نصف التصحيح ÷ 25، ويُعطى 3 فيال مباشر و4 على المحلول."
+      },
+      {
+        "q": "أنظمة الإنسولين بعد التحسن؟",
+        "a": "سكر كل 6 ساعات وإنسولين مائي تحت الجلد حسب الجدول، وما توقفش المحلول غير بعد 2-3 ساعات من أول جرعة تحت الجلد. وللمريض اللي على أقراص: Mixtard 30/70 30 وحدة بعد الفطار و15 بعد العشاء، أو 20 وحدة قبل النوم مع Actrapid 15 وحدة مع كل وجبة."
+      },
+      {
+        "q": "معايير HHS؟",
+        "a": "سكر أكثر من 600 مجم/دل، أسموزية أكثر من 320، كيتونات سلبية أو قليلة، pH أكثر من 7.30، بيكاربونات أكثر من 15، وفجوة أنيونات أكثر من 12 أو متغيرة."
+      },
+      {
+        "q": "الفرق في علاج HHS؟",
+        "a": "سوائل: 1000 مل خلال ساعة ثم 200 مل/ساعة على 24 ساعة. إنسولين: 5 وحدات/ساعة، ولو السكر أقل من 200 مجم/دل غيّر الملح إلى جلوكوز 5 %. والأملاح وعلاج السبب نفس DKA."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch14.pdf"
   }
 ]
 },
