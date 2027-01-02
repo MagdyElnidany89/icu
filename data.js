@@ -16505,6 +16505,194 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch7.pdf"
+  },
+  {
+    "id": "ch8",
+    "n": 8,
+    "en": "Hypertensive crisis and heart failure",
+    "ar": "أزمة الضغط وهبوط القلب",
+    "html": "<p>أزمة الضغط الخبيثة: تعريف برقمين وقاع عين، وخطرها إنها تكسر عضو من الأعضاء. وهبوط القلب: تصنيف NYHA وستة مجموعات دواء، وجرعاتها بالبداية والهدف من كتاب توبول.</p><h4 class=\"sh\">أزمة الضغط الخبيثة <span class=\"tm\">Hypertensive Crisis (Malignant)</span></h4><p>التعريف: ارتفاع ضغط شديد (انقباضي أكثر من <b class=\"num\">200 mmHg</b>) و (انبساطي أكثر من <b class=\"num\">130 mmHg</b>) + نزيف شبكية ثنائي <span class=\"tm\">bilateral retinal Hemorrhage</span> + وذمة حليمة العصب البصري <span class=\"tm\">papilledema</span>.</p><p>وممكن تفجّر: فشل كلوي حاد، فشل قلب حاد، واعتلال دماغي <span class=\"tm\">Encephalopathy</span>، واللي بنسميه الطارئ الضغطي <span class=\"tm\">hypertensive emergency</span>.</p><p>الأساسي <span class=\"tm\">Essential</span>: سبب غير معروف في <b class=\"num\">95 %</b> من الحالات. والثانوي <span class=\"tm\">Secondary</span>: <b class=\"num\">5 %</b> من الحالات.</p><div class=\"tw\"><table><thead><tr><th>السبب الثانوي</th><th>التفصيل</th></tr></thead><tbody><tr><td>أمراض الكلى</td><td><b class=\"num\">75 %</b> داخلي <span class=\"tm\">intrinsic</span> (التهاب كبيبات، <span class=\"tm\">PAN</span>، تصلب، التهاب حويضة مزمن)، و<b class=\"num\">25 %</b> وعائي كلوي <span class=\"tm\">Renovascular</span> (مدخن كبير بالسن: تصلب شرياني <span class=\"tm\">atheroma</span>، وأنثى صغيرة: خلل التنسج العضلي الليفي <span class=\"tm\">fibromuscular dysplasia</span>)</td></tr><tr><td>الغدد الصماء <span class=\"tm\">Endocrine</span></td><td>كوشينج <span class=\"tm\">Cushing</span>، كون <span class=\"tm\">Conne</span>، ورم القواتم <span class=\"tm\">Pheochromocytoma</span>، فرط جارة الدرقية <span class=\"tm\">hyperparathyroidism</span></td></tr><tr><td>أخرى <span class=\"tm\">Other</span></td><td>ستيرويد، حبوب منع الحمل، حمل، مثبطات أوكسيداز أحادي الأمين <span class=\"tm\">MAOI</span>، تضيق الأورطى <span class=\"tm\">Coarctation</span></td></tr></tbody></table></div><h4 class=\"sh\">أول ما المريض يدخل</h4><p>ما تستقبلش مريض ضغطه عالي ودخل في غيبوبة أو عنده ضعف في جسمه أو نص وشه متعوّج، أو جاله وجع في قلبه أو لون البول أحمر، أو قطع بول: اطلب أشعة مقطعية على المخ <span class=\"tm\">CT Brain</span>، واعمل فحص قاع العين <span class=\"tm\">Fundoscopy</span>.</p><p>ننزل الضغط <b class=\"num\">25 %</b> من القراءة اللي المريض جالك بيها، ولا يقل الضغط عن <b class=\"num\">140 / 90</b>، عشان الخاصة ال <span class=\"tm\">autoregulation</span> فقدت بسبب هذا الحدث، فالضغط العالي بنحافظ عليه عشان نضمن التروية الجيدة <span class=\"tm\">Good Perfusion</span> للأعضاء المهمة: القلب، المخ، والكلى.</p><h4 class=\"sh\">ملخص العلاج</h4><div class=\"tw\"><table><thead><tr><th>الدواء</th><th>الجرعة</th></tr></thead><tbody><tr><td>نيتروغليسرين (ترايديل)</td><td><b class=\"num\">10</b> سم + <b class=\"num\">90</b> سم بمعدل <b class=\"num\">10</b> نقطة / دقيقة أو <b class=\"num\">10</b> سم / الساعة</td></tr><tr><td>نيتروبروسيد <span class=\"tm\">Nitroprusside</span></td><td>فيال <b class=\"num\">50</b> مجم في <b class=\"num\">50</b> سم (يعني كل <b class=\"num\">1</b> سم فيه <b class=\"num\">1</b> مجم = <b class=\"num\">1000</b> ميكروجرام)، والجرعة <b class=\"num\">10</b> – <b class=\"num\">200</b> ميكروجرام / دقيقة</td></tr><tr><td>مضادات حيوية</td><td>إذا لزم الأمر</td></tr><tr><td>أكسجين وجلسات</td><td>إذا لزم الأمر</td></tr><tr><td>مانيتول ولازكس <span class=\"tm\">dehydrating measured</span></td><td>لو الأشعة المقطعية طلعت وذمة بالمخ <span class=\"tm\">Brain Oedema</span></td></tr><tr><td>زانتاك</td><td>أمبول وريد مخفف / كل <b class=\"num\">12</b> ساعة</td></tr><tr><td>أدوية لتنشيط المخ أو ضد التشنجات</td><td>إذا لزم الأمر</td></tr><tr><td>أدوية أخرى تنزل الضغط</td><td>كونكور، كابوتن، الكابرس، أميلو، نورفاسك</td></tr></tbody></table></div><p>وحساب النقط: <b class=\"num\">10</b> سم = <b class=\"num\">10</b> مجم = <b class=\"num\">10,000</b> ميكروجرام / <b class=\"num\">100</b> سم محلول، يعني <b class=\"num\">100</b> ميكروجرام / <b class=\"num\">1</b> سم، و<b class=\"num\">1</b> سم = <b class=\"num\">15</b> نقطة كبيرة = <b class=\"num\">60</b> نقطة صغيرة، و<b class=\"num\">10</b> ميكروجرام / <b class=\"num\">2</b> سم، و<b class=\"num\">2</b> سم = <b class=\"num\">3</b> نقطة كبيرة = <b class=\"num\">10</b> نقطة صغيرة.</p><h4 class=\"sh\">التحاليل المطلوبة</h4><div class=\"tw\"><table><thead><tr><th>الهدف</th><th>التحليل</th></tr></thead><tbody><tr><td>ضرر الأعضاء <span class=\"tm\">Organ Damage</span></td><td>رسم قلب وإيكو (القلب)، وكرياتينين ويوريا وتحليل بول (الكلى)</td></tr><tr><td>تقييم الخطورة <span class=\"tm\">Risk Assessment</span></td><td>سكر صائم، كوليسترول، <span class=\"tm\">HDL</span>، <span class=\"tm\">LDL</span>، دهون ثلاثية</td></tr><tr><td>استثناء سبب ثانوي</td><td>بوتاسيوم منخفض في كون <span class=\"tm\">Conne</span>، وكالسيوم مرتفع في فرط جارة الدرقية، وحمض فانيليل مانديليك <span class=\"tm\">VMA</span> أو كورتيزول في بول <b class=\"num\">24</b> ساعة، ونسبة رينين لألدوستيرون</td></tr><tr><td>أشعة</td><td>أشعة كلى بالموجات فوق الصوتية <span class=\"tm\">Renal US</span> (معامل المقاومة <span class=\"tm\">resistivity index</span>)، وتصوير الشرايين الكلوية <span class=\"tm\">renal arteriography</span></td></tr></tbody></table></div><h4 class=\"sh\">هبوط القلب <span class=\"tm\">Heart Failure</span></h4><p>الأسباب: مرض شرايين القلب الإقفاري <span class=\"tm\">IHD</span> وغالباً الجلطة، وارتفاع الضغط، وأمراض الصمامات، والعدوى، والالتهاب، والارتشاح <span class=\"tm\">Infiltration</span>.</p><p>هبوط القلب الأيسر <span class=\"tm\">Left Sided Ht.Failure</span>: أعراض احتقان رئوي. أو هبوط القلب الأيمن <span class=\"tm\">Right Sided Ht.Failure</span>: أعراض احتقان معمم.</p><div class=\"tw\"><table><thead><tr><th>تصنيف NYHA</th><th>الوصف</th></tr></thead><tbody><tr><td>I</td><td>ضيق نفس مع مجهود أكثر من العادي</td></tr><tr><td>II</td><td>ضيق نفس مع المجهود العادي</td></tr><tr><td>III</td><td>ضيق نفس مع مجهود أقل من العادي</td></tr><tr><td>IV</td><td>ضيق نفس في الراحة</td></tr></tbody></table></div><h4 class=\"sh\">إجراءات مقاومة الهبوط <span class=\"tm\">Anti-Failure measurements</span> (حسب <span class=\"tm\">HOCM</span>)</h4><ul><li>مدرات البول <span class=\"tm\">Diuretics</span>: لحمل الحجم الزائد والأعراض الاحتقانية، وأضف ثيازيد للتأثير التضافري.</li><li>مثبطات الإنزيم المحول <span class=\"tm\">ACEI</span>: ما تستخدمهاش لو الكرياتينين أكثر من <b class=\"num\">3 mg/dl</b> أو البوتاسيوم أكثر من <b class=\"num\">5.5 mmol/L</b>. والبديل حاصرات مستقبلات الأنجيوتنسين <span class=\"tm\">ARBs</span> أو الهيدرالازين.</li><li>حاصرات بيتا <span class=\"tm\">Beta-Blockers</span>: لفئة NYHA <span class=\"tm\">II-III</span>، وتُضبط الجرعة <span class=\"tm\">Titrate dose</span> كل <b class=\"num\">2 – 4</b> أسابيع حسب التحمل.</li><li>سبيرونولاكتون <span class=\"tm\">Spironolactone</span>: لفئة NYHA <span class=\"tm\">I-II-III-IV</span>، ويُتجنب في فرط البوتاسيوم والخلل الكلوي.</li><li>ديجوكسين <span class=\"tm\">Digoxin</span>: بعد الخروج، لتقليل إعادة الحجز بالمستشفى.</li><li>نيتروغليسرين <span class=\"tm\">Nitroglycerine</span>: لفئة NYHA <span class=\"tm\">I-II-III-IV</span>.</li></ul><h4 class=\"sh\">الجرعات حسب كتاب توبول لأمراض القلب <span class=\"tm\">Topol Text Book Of Cardiology</span></h4><div class=\"tw\"><table><thead><tr><th>المجموعة والدواء</th><th>البداية</th><th>الهدف</th></tr></thead><tbody><tr><td>كابتوبريل <span class=\"tm\">Capoten</span> <b class=\"num\">25</b> مجم</td><td><b class=\"num\">6.25 – 12.5</b> ثلاث مرات</td><td><b class=\"num\">50</b> ثلاث مرات</td></tr><tr><td>ليزينوبريل <span class=\"tm\">Zestril</span> <b class=\"num\">10</b> و<b class=\"num\">20</b> مجم</td><td><b class=\"num\">2.5 – 5</b> مرة</td><td><b class=\"num\">20</b> مرة</td></tr><tr><td>إينالابريل <span class=\"tm\">Vasotec</span> <b class=\"num\">5</b> مجم</td><td><b class=\"num\">2.5 – 5</b> مرتين</td><td><b class=\"num\">10</b> مرتين</td></tr><tr><td>كانديسارتان <span class=\"tm\">Atacand</span> <b class=\"num\">8</b> مجم</td><td><b class=\"num\">16</b> مرة</td><td><b class=\"num\">32</b> مرة</td></tr><tr><td>فالسارتان <span class=\"tm\">Diovan</span> <b class=\"num\">80</b> مجم</td><td><b class=\"num\">80</b> مرة</td><td><b class=\"num\">160</b> مرة</td></tr><tr><td>تلميسارتان <span class=\"tm\">Micardis</span> <b class=\"num\">40</b> مجم</td><td><b class=\"num\">40</b> مرة</td><td><b class=\"num\">80</b> مرة</td></tr><tr><td>أيزوسوربيد ثنائي النترات <span class=\"tm\">Isosorbide Dinitrate</span></td><td><b class=\"num\">10 – 20</b> مرتين</td><td><b class=\"num\">80</b> مرتين</td></tr><tr><td>سبيرونولاكتون <span class=\"tm\">Aldactone</span> <b class=\"num\">25</b> مجم</td><td><b class=\"num\">12.5 – 25</b> مرة</td><td><b class=\"num\">25 – 50</b> مرة</td></tr><tr><td>فوروسيميد <span class=\"tm\">Lasix</span> أقراص <b class=\"num\">40</b> مجم</td><td><b class=\"num\">20</b> مرة</td><td><b class=\"num\">120</b> مرتين</td></tr><tr><td>توراسيميد <span class=\"tm\">Examid</span> <b class=\"num\">10</b> مجم</td><td><b class=\"num\">5</b> مرة</td><td><b class=\"num\">10</b> مرة</td></tr><tr><td>كارفيديلول <span class=\"tm\">Carvid , Delatrol</span> <b class=\"num\">25</b> مجم</td><td><b class=\"num\">3.125</b> مرتين</td><td><b class=\"num\">6.25 – 25</b> مرتين</td></tr><tr><td>بيسوبرولول <span class=\"tm\">Concor , Bistol</span> <b class=\"num\">5</b> مجم</td><td><b class=\"num\">1.25 – 2.5</b> مرة</td><td><b class=\"num\">5 – 10</b> مرتين</td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "تعريف أزمة الضغط الخبيثة؟",
+        "opts": [
+          "A. ضغط انقباضي أكثر من 200 وانبساطي أكثر من 130 + نزيف شبكية ثنائي + وذمة حليمة العصب البصري.",
+          "B. ضغط أكثر من 140/90.",
+          "C. ضغط أكثر من 160/100 بدون أعراض.",
+          "D. هبوط ضغط."
+        ],
+        "ans": "A",
+        "why": "الورقة: Definition — sever hypertension (systolic > 200 mmHg) & (diastolic > 130 mmHg) + bilateral retinal Hemorrhage + papilledema، وممكن تفجّر فشل كلوي حاد أو فشل قلب حاد أو اعتلال دماغي وهو hypertensive emergency.",
+        "others": [
+          "B — ده ارتفاع عادي.",
+          "C — ناقص.",
+          "D — عكس المطلوب."
+        ]
+      },
+      {
+        "q": "كام في المية من حالات الضغط المرتفع سببها غير معروف؟",
+        "opts": [
+          "A. 95 %.",
+          "B. 5 %.",
+          "C. 50 %.",
+          "D. 75 %."
+        ],
+        "ans": "A",
+        "why": "الورقة: Essential: unknown cause 95 % of cases، وSecondary: 5 % من الحالات.",
+        "others": [
+          "B — دي النسبة الثانوية.",
+          "C — غلط.",
+          "D — دي نسبة الأمراض الكلوية الداخلية داخل الثانوي."
+        ]
+      },
+      {
+        "q": "الضغط العالي بينزل بكام في الأزمة الخبيثة؟",
+        "opts": [
+          "A. 25 % من القراءة اللي المريض جالها بيه، ولا يقل عن 140/90.",
+          "B. 50 % فوراً.",
+          "C. لحد 90/60.",
+          "D. ما ينزلش خالص."
+        ],
+        "ans": "A",
+        "why": "الورقة: ننزل الضغط 25 % من القراءة اللي المريض جالك بيها ولا يقل الضغط عن 140/90، لأن autoregulation فقدت والهبوط المفاجئ يسبب فقدان التروية للمخ والقلب والكلى.",
+        "others": [
+          "B — خطر.",
+          "C — خطر.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة النيتروبروسيد؟",
+        "opts": [
+          "A. فيال 50 مجم في 50 سم، والجرعة 10 – 200 ميكروجرام/دقيقة.",
+          "B. 500 مجم في 100 سم.",
+          "C. 10 مجم/كجم.",
+          "D. 1 جرام في الساعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: فيال النيتروبروسيد 50 مجم في 50 سم (1 سم = 1 مجم = 1000 ميكروجرام)، والجرعة 10 – 200 ميكروجرام/دقيقة، و1 سم = 15 نقطة كبيرة = 60 نقطة صغيرة.",
+        "others": [
+          "B — غلط.",
+          "C — غلط.",
+          "D — جرعة خطيرة."
+        ]
+      },
+      {
+        "q": "إيه أول فحص تطلبه لمريض ضغطه عالي ودخل في غيبوبة؟",
+        "opts": [
+          "A. أشعة مقطعية على المخ وفحص قاع العين.",
+          "B. أشعة صدر.",
+          "C. موجات صوتية على البطن.",
+          "D. رسم قلب فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: ما تستقبلش مريض ضغطه عالي ودخل في غيبوبة أو عنده ضعف أو نص وشه متعوّج أو وجع في قلبه أو بول أحمر أو قطع بول: اطلب CT Brain واعمل Fundoscopy.",
+        "others": [
+          "B — مش الأول.",
+          "C — مش الأول.",
+          "D — مش الأول."
+        ]
+      },
+      {
+        "q": "تصنيف NYHA فئة III؟",
+        "opts": [
+          "A. ضيق نفس مع مجهود أقل من العادي.",
+          "B. ضيق نفس مع مجهود أكثر من العادي.",
+          "C. ضيق نفس في الراحة.",
+          "D. ضيق نفس مع المجهود العادي."
+        ],
+        "ans": "A",
+        "why": "الورقة: NYHA — I مع مجهود أكثر من العادي، II مع المجهود العادي، III مع مجهود أقل من العادي، IV في الراحة.",
+        "others": [
+          "B — دي I.",
+          "C — دي IV.",
+          "D — دي II."
+        ]
+      },
+      {
+        "q": "إمتى ما نستخدمش مثبطات الإنزيم المحول ACEI في هبوط القلب؟",
+        "opts": [
+          "A. لو الكرياتينين أكثر من 3 mg/dl أو البوتاسيوم أكثر من 5.5 mmol/L، والبديل ARBs أو هيدرالازين.",
+          "B. لو الضغط أقل من 160.",
+          "C. لو المريض أكبر من 50 سنة.",
+          "D. دايماً ممنوعة."
+        ],
+        "ans": "A",
+        "why": "الورقة: ACEI: do not use if Creatinine > 3 mg/dl , Pottasium > 5.5 mmol/L. Alternative ARBS or Hydralazine.",
+        "others": [
+          "B — مش الشرط.",
+          "C — مش الشرط.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "جرعة الكارفيديلول من البداية للهدف؟",
+        "opts": [
+          "A. 3.125 مرتين إلى 6.25 – 25 مرتين.",
+          "B. 25 مرة إلى 50 مرة.",
+          "C. 5 مرة إلى 10 مرة.",
+          "D. 1.25 مرة إلى 5 مرتين."
+        ],
+        "ans": "A",
+        "why": "الورقة: Carvedilol (Carvid , Delatrol) 25 مجم: start 3.125 1x2، target 6.25 – 25 1x2. والبيسوبرولول 5 مجم: 1.25 – 2.5 1x1 إلى 5 – 10 1x2.",
+        "others": [
+          "B — دي جرعة أعلى من الهدف.",
+          "C — دي البيسوبرولول تقريباً.",
+          "D — دي بداية البيسوبرولول."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "تعريف أزمة الضغط الخبيثة؟",
+        "a": "انقباضي > 200 وانبساطي > 130 + نزيف شبكية ثنائي + papilledema، وممكن تفجّر فشل كلوي أو فشل قلب حاد أو اعتلال دماغي (hypertensive emergency)."
+      },
+      {
+        "q": "أسباب الضغط الثانوي؟",
+        "a": "كلى (75 % داخلي و25 % وعائي كلوي)، وغدد صماء (Cushing, Conne, Pheochromocytoma, hyperparathyroidism)، وأخرى (ستيرويد، حبوب حمل، حمل، MAOI، Coarctation)."
+      },
+      {
+        "q": "قاعدة تنزيل الضغط في الأزمة؟",
+        "a": "ننزل 25 % من قراءة الدخول ولا يقل عن 140/90، لأن autoregulation فقدت."
+      },
+      {
+        "q": "روشتة أزمة الضغط؟",
+        "a": "نيتروغليسرين 10 سم + 90 سم بمعدل 10 نقطة/دقيقة أو 10 سم/الساعة، ونيتروبروسيد 50 مجم في 50 سم بجرعة 10 – 200 ميكروجرام/دقيقة، ومانيتول ولازكس لو وذمة مخ، وزناتاك أمبول مخفف كل 12 ساعة."
+      },
+      {
+        "q": "حساب نقط النيتروبروسيد؟",
+        "a": "10 سم = 10 مجم = 10,000 ميكروجرام في 100 سم، يعني 100 ميكروجرام/سم، و1 سم = 15 نقطة كبيرة = 60 صغيرة، و10 ميكروجرام = 2 سم = 3 نقط كبيرة = 10 صغيرة."
+      },
+      {
+        "q": "تحاليل أزمة الضغط؟",
+        "a": "Organ damage: ECG و Echo و Creatinine و urea و urine analysis. Risk: سكر صائم ودهون. استثناء سبب ثانوي: K في Conne، Ca في فرط الجارة، VMA أو كورتيزول بول 24 ساعة، ونسبة رينين/ألدوستيرون. وأشعة: Renal US و renal arteriography."
+      },
+      {
+        "q": "أسباب هبوط القلب؟",
+        "a": "IHD وغالباً MI، وارتفاع الضغط، وأمراض الصمامات، والعدوى، والالتهاب، والارتشاح. والأيسر أعراضه رئوية والأيمن احتقان معمم."
+      },
+      {
+        "q": "تصنيف NYHA؟",
+        "a": "I مع مجهود أكثر من العادي، II مع المجهود العادي، III مع مجهود أقل من العادي، IV في الراحة."
+      },
+      {
+        "q": "ست مجموعات دواء لهبوط القلب؟",
+        "a": "Diuretics، ACEI (مع بديل ARBs أو هيدرالازين)، Beta-Blockers لفئة II-III، Spironolactone لكل الفئات ما عدا فرط البوتاسيوم والخلل الكلوي، Digoxin بعد الخروج، وNitroglycerine."
+      },
+      {
+        "q": "جرعات الكابتوبريل والليزينوبريل والإينالابريل؟",
+        "a": "كابتوبريل 6.25 – 12.5 ثلاث مرات إلى 50 ثلاث مرات، ليزينوبريل 2.5 – 5 مرة إلى 20 مرة، إينالابريل 2.5 – 5 مرتين إلى 10 مرتين."
+      },
+      {
+        "q": "جرعات الفوروسيميد والتوراسيميد؟",
+        "a": "فوروسيميد 20 مرة إلى 120 مرتين، وتوراسيميد 5 مرة إلى 10 مرة."
+      },
+      {
+        "q": "جرعات البيسوبرولول؟",
+        "a": "1.25 – 2.5 مرة إلى 5 – 10 مرتين، والكارفيديلول 3.125 مرتين إلى 6.25 – 25 مرتين."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch8.pdf"
   }
 ]
 },
