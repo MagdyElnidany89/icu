@@ -1,6 +1,6 @@
 /* ICU — app shell cache: network first, cache only when the network fails.
    Audio and the PDF stay on the network (range requests). */
-var CACHE = 'icu-v217';
+var CACHE = 'icu-v218';
 var PREFIX = 'icu-';
 
 var SHELL = [
