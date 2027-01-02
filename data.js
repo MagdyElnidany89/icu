@@ -18541,6 +18541,186 @@ window.APP_DATA.textbooks = {
       }
     ],
     "pdf": "pdfs/icuunit-ch18.pdf"
+  },
+  {
+    "id": "ch19",
+    "n": 19,
+    "en": "Potassium: hyperkalemia and hypokalemia",
+    "ar": "البوتاسيوم: الزيادة والنقص",
+    "html": "<p>البوتاسيوم <span class=\"tm\">K</span>: زيادة البوتاسيوم <span class=\"tm\">Hyperkalemia</span> بأسبابها وعلاجها، ونقصه <span class=\"tm\">Hypokalemia</span> بعلاماته وأسبابه وجدول التفرقة بين الحماض والقلويات وصوديوم البول، وقواعد الإعطاء الوريدي بالسرعة الآمنة.</p><h4 class=\"sh\">زيادة البوتاسيوم <span class=\"tm\">Hyperkalemia</span> — <span class=\"tm\">S.K > 5.5 meq/L</span></h4><h4 class=\"sh\">الأسباب <span class=\"tm\">Causes</span></h4><div class=\"tw\"><table><thead><tr><th>السبب</th><th>التفصيل</th></tr></thead><tbody><tr><td>1- خطأ في العينة <span class=\"tm\">Artifact</span></td><td>خطأ معملي غالباً، أو رباط ضاغط طويل <span class=\"tm\">prolonged tourniquet</span>، أو تكسر الدم <span class=\"tm\">hemolysis</span>.</td></tr><tr><td>2- إعادة التوزيع <span class=\"tm\">Redistribution</span></td><td>حماض <span class=\"tm\">Acidosis</span>، ونقص الإنسولين <span class=\"tm\">Insulin deficiency</span> (حماض كيتوني)، وأدوية <span class=\"tm\">Drugs</span> (ديجيتاليس، حاصرات بيتا، سكسينيل كولين <span class=\"tm\">succinic choline</span>)، والإجهاد <span class=\"tm\">Stress</span> (حروق، صدمة).</td></tr></tbody></table></div><h4 class=\"sh\">العلاج</h4><div class=\"tw\"><table><thead><tr><th>الدواء أو الإجراء</th><th>الجرعة والطريق والتوقيت</th></tr></thead><tbody><tr><td>Calcium gluconate</td><td>أمبول + <b class=\"num\">100</b> سم محلول ملح وريد / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>Insulin + Glucose</td><td><b class=\"num\">10</b> وحدات إنسولين + <b class=\"num\">25</b> جرام جلوكوز وريد خلال <b class=\"num\">30</b> دقيقة، تتكرر إذا لزم الأمر (<b class=\"num\">25</b> جرام جلوكوز يعني <b class=\"num\">50</b> سم جلوكوز <b class=\"num\">50 %</b> أو <b class=\"num\">100</b> سم جلوكوز <b class=\"num\">25 %</b> أو <b class=\"num\">250</b> سم جلوكوز <b class=\"num\">10 %</b>)</td></tr><tr><td>جلسات Farcolin</td><td>كل <b class=\"num\">4 – 6 – 8</b> ساعات</td></tr><tr><td>Calcium resonium أقراص</td><td><b class=\"num\">15</b> جم / كل <b class=\"num\">8</b> ساعات</td></tr><tr><td>غسيل كلوي <span class=\"tm\">dialysis</span></td><td>إذا لزم الأمر</td></tr></tbody></table></div><h4 class=\"sh\">نقص البوتاسيوم <span class=\"tm\">Hypokalemia</span> — <span class=\"tm\">S.K < 3.5 mmol/L</span></h4><h4 class=\"sh\">العلامات <span class=\"tm\">Clinical Features</span></h4><div class=\"tw\"><table><thead><tr><th>العضو</th><th>العلامات</th></tr></thead><tbody><tr><td>العضلات <span class=\"tm\">Muscles</span></td><td>ضعف <span class=\"tm\">weakness</span>، وتقلصات <span class=\"tm\">cramp</span>، وشلل معوي <span class=\"tm\">ileus</span>، وتكسر عضلي <span class=\"tm\">rhabdomyolysis</span>.</td></tr><tr><td>القلب <span class=\"tm\">Heart</span></td><td>رجفان أذيني <span class=\"tm\">Atrial fibrillation</span>، ورجفان بطيني <span class=\"tm\">Ventricular Fibrillation</span>، وضربات القلب المتعددة الشكل <span class=\"tm\">Torsade de point</span>.</td></tr></tbody></table></div><p>والخطورة بتزيد لو اتحد مع أدوية بتطوّل فترة <span class=\"tm\">QT</span>، أو متلازمة الشريان التاجي الحادة <span class=\"tm\">ACS</span>، أو نقص الماغنسيوم <span class=\"tm\">Hypo-Mg</span>، أو سمية الديجيتال <span class=\"tm\">Digitalis toxicity</span>.</p><h4 class=\"sh\">الأسباب <span class=\"tm\">Causes</span></h4><div class=\"tw\"><table><thead><tr><th>السبب</th><th>التفصيل</th></tr></thead><tbody><tr><td>1- قلة المدخول <span class=\"tm\">Poor Intake</span></td><td>مجاعة <span class=\"tm\">Starvation</span>، وفقدان الشهية <span class=\"tm\">Anorexia</span>.</td></tr><tr><td>2- فقد من الجهاز الهضمي <span class=\"tm\">GIT loss</span></td><td>شفط أنبوب معدي <span class=\"tm\">NG Drainage</span>، وإسهال <span class=\"tm\">Diarrhea</span>، وإساءة استخدام الملينات <span class=\"tm\">Laxative abuse</span>، وفغرة <span class=\"tm\">Stoma</span>.</td></tr><tr><td>3- إعادة التوزيع <span class=\"tm\">Redistribution</span></td><td>قلويات الدم <span class=\"tm\">Alkalosis</span>، وإنسولين <span class=\"tm\">Insulin</span>، وأدرينالين <span class=\"tm\">Epinephrine</span>.</td></tr><tr><td>4- فقد كلوي <span class=\"tm\">Renal Loss</span></td><td>مدرات <span class=\"tm\">Diuretics</span>، وحماض أنبوبي كلوي <span class=\"tm\">RTA</span>، وكثرة بول <span class=\"tm\">Polyuria</span>، وزيادة الكورتيكوستيرويدات المعدنية <span class=\"tm\">Mineralo-corticosteroid</span>.</td></tr></tbody></table></div><h4 class=\"sh\">زيادة الكورتيكوستيرويدات المعدنية <span class=\"tm\">Mineralo-Corticosteroid excess</span></h4><div class=\"tw\"><table><thead><tr><th>النوع</th><th>التفصيل</th></tr></thead><tbody><tr><td>أولي <span class=\"tm\">1ry</span></td><td>ورم <span class=\"tm\">Tumor</span>، وفرط تنسج كظري خلقي <span class=\"tm\">CAH</span> (ألدوستيرون عالي + رينين منخفض)</td></tr><tr><td>ثانوي <span class=\"tm\">2ry</span></td><td>مرض وعائي كلوي <span class=\"tm\">Renal Vascular Disease</span> (ألدوستيرون عالي + رينين عالي)</td></tr><tr><td>كاذب <span class=\"tm\">Pseudo</span></td><td>كوشينج <span class=\"tm\">Cushing</span> (ألدوستيرون ورينين طبيعي أو منخفض)</td></tr></tbody></table></div><h4 class=\"sh\">التشخيص <span class=\"tm\">Diagnosis</span></h4><div class=\"tw\"><table><thead><tr><th>غازات الدم الشرياني</th><th>صوديوم البول أقل من <b class=\"num\">13</b> مكافئ / لتر</th><th>صوديوم البول أكثر من <b class=\"num\">13</b> مكافئ / لتر</th></tr></thead><tbody><tr><td>حماض <span class=\"tm\">Acidosis</span></td><td>إسهال <span class=\"tm\">Diarrhea</span>، وإساءة الملينات <span class=\"tm\">Laxative</span> (الأشهر)</td><td>حماض أنبوبي كلوي نوع 1 و2 <span class=\"tm\">RTA I, II</span>، وحماض كيتوني <span class=\"tm\">DKA</span> (الأشهر)</td></tr><tr><td>قلويات <span class=\"tm\">Alkalosis</span></td><td>قيء <span class=\"tm\">Vomiting</span>، وملينات <span class=\"tm\">Laxative</span> (أقل شيوعاً)</td><td>ألدوستيرون عالي <span class=\"tm\">High Aldosterone</span></td></tr></tbody></table></div><h4 class=\"sh\">العلاج</h4><ul><li>علاج نقص البوتاسيوم المصحوب بأعراض <span class=\"tm\">Symptomatic Low Potassium</span>.</li><li>علاج السبب <span class=\"tm\">Treat the Etiology</span>.</li><li>اتأكد إن المريض عالي الخطورة عنده بوتاسيوم أكثر من <b class=\"num\">4</b> مكافئ / لتر، زي متلازمة الشريان التاجي الحادة، ونقص تروية القلب، واضطرابات النظم النشطة.</li></ul><h4 class=\"sh\">إعطاء البوتاسيوم</h4><p>البوتاسيوم في السوق شراب أو أمبولات (التركيبتين بتحتوي بوتاسيوم كلورايد). طول ما المريض يقدر يبلع ومفيش أي مشاكل في ضربات القلب أو خطورة عليه، ياخد البوتاسيوم شراب بمعدل كل <b class=\"num\">6</b> ساعات ملعقة كبيرة بعد الأكل.</p><p>لكن لو محتاج ياخد البوتاسيوم عن طريق الوريد، فالقاعدة: <span class=\"tm\">KCl Ampules 10 meq/L in peripheral Veins</span> أو <span class=\"tm\">20 meq/L in Central Veins</span>.</p><p>كل أمبول <b class=\"num\">10</b> مللي مكافئ بيصلح حوالي <b class=\"num\">0.1</b> في تحليل البوتاسيوم. فعلى سبيل المثال: لو عندنا مريض البوتاسيوم بتاعه <b class=\"num\">2.5</b> وعايز أوصله لحد <b class=\"num\">3.5</b>، والأمبول الواحد بيصلح للمريض <b class=\"num\">0.1</b> فقط، يبقى المريض ده هيحتاج <b class=\"num\">10</b> أمبولات، هياخدهم على مدار <b class=\"num\">10</b> ساعات لو هنصح <b class=\"num\">10</b> مللي / الساعة، أو على مدار <b class=\"num\">5</b> ساعات لو هنصح <b class=\"num\">20</b> / الساعة.</p><div class=\"tw\"><table><thead><tr><th>الطريقة</th><th>التفصيل</th></tr></thead><tbody><tr><td><b class=\"num\">5</b> أمبولات بوتاسيوم كلورايد + <b class=\"num\">500</b> سم Ringer</td><td>بمعدل <b class=\"num\">100</b> سم / الساعة، ويتم عمل تحليل بوتاسيوم بعد انتهاء المحلول</td></tr><tr><td>السرعة القصوى</td><td>ما تصحّحش أكثر من <b class=\"num\">20 mmol/hour</b></td></tr></tbody></table></div>",
+    "questions": [
+      {
+        "q": "تعريف زيادة البوتاسيوم؟",
+        "opts": [
+          "A. أكثر من 5.5 مكافئ/لتر.",
+          "B. أكثر من 3.5.",
+          "C. أقل من 3.5.",
+          "D. أكثر من 145."
+        ],
+        "ans": "A",
+        "why": "الورقة: Hyperkalemia S.K > 5.5 meq/L. ونقص البوتاسيوم Hypokalemia S.K < 3.5 mmol/L.",
+        "others": [
+          "B — غلط.",
+          "C — ده نقص البوتاسيوم.",
+          "D — ده صوديوم."
+        ]
+      },
+      {
+        "q": "أسباب زيادة البوتاسيوم؟",
+        "opts": [
+          "A. خطأ في العينة (رباط طويل أو تكسر دم)، وإعادة توزيع (حماض، نقص إنسولين، أدوية، إجهاد).",
+          "B. القيء والإسهال.",
+          "C. المدرات.",
+          "D. قلة المدخول."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1- Artifact: laboratory error mostly, prolonged tourniquet, hemolysis. 2- Redistribution: Acidosis, Insulin deficiency (DKA), Drugs (Digitalis, B-blockers, succinic choline), Stress (burn, trauma).",
+        "others": [
+          "B — دي نقص بوتاسيوم.",
+          "C — دي نقص بوتاسيوم.",
+          "D — دي نقص بوتاسيوم."
+        ]
+      },
+      {
+        "q": "جرعة الإنسولين والجلوكوز في زيادة البوتاسيوم؟",
+        "opts": [
+          "A. 10 وحدات إنسولين + 25 جرام جلوكوز وريد خلال 30 دقيقة وتتكرر إذا لزم.",
+          "B. 50 وحدة إنسولين + 100 جرام جلوكوز.",
+          "C. 5 وحدات إنسولين فقط.",
+          "D. لا يعطى إنسولين."
+        ],
+        "ans": "A",
+        "why": "الورقة: 10 وحدات انسولين + 25 جرام جلوكوز وريد خلال 30 دقيقة تتكرر إذا لزم الأمر، و25 جرام جلوكوز = 50 سم جلوكوز 50 % أو 100 سم جلوكوز 25 % أو 250 سم جلوكوز 10 %.",
+        "others": [
+          "B — خطر.",
+          "C — ناقص.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "علامات نقص البوتاسيوم على القلب؟",
+        "opts": [
+          "A. رجفان أذيني ورجفان بطيني و Torsade de point.",
+          "B. بطء قلب جيبي فقط.",
+          "C. ارتفاع مقطع ST فقط.",
+          "D. لا يوجد تأثير."
+        ],
+        "ans": "A",
+        "why": "الورقة: Heart: Atrial fibrillation, Ventricular Fibrillation, Torsade de point. والخطورة بتزيد مع أدوية تطوّل QT أو ACS أو نقص الماغنسيوم أو سمية الديجيتال.",
+        "others": [
+          "B — مش المذكور.",
+          "C — مش المذكور.",
+          "D — غلط."
+        ]
+      },
+      {
+        "q": "أسباب نقص البوتاسيوم الأربعة؟",
+        "opts": [
+          "A. قلة المدخول، فقد من الجهاز الهضمي، إعادة التوزيع، وفقد كلوي.",
+          "B. زيادة المدخول فقط.",
+          "C. الفشل الكلوي فقط.",
+          "D. الحروق فقط."
+        ],
+        "ans": "A",
+        "why": "الورقة: 1- Poor Intake (Starvation, Anorexia)، 2- GIT loss (NG Drainage, Diarrhea, Laxative abuse, Stoma)، 3- Redistribution (Alkalosis, Insulin, Epinephrine)، 4- Renal Loss (Diuretics, RTA, Polyuria, Mineralo-corticosteroid).",
+        "others": [
+          "B — غلط.",
+          "C — مش الأربعة.",
+          "D — مش الأربعة."
+        ]
+      },
+      {
+        "q": "في حالة حماض مع صوديوم بول أكثر من 13، التشخيص المرجح؟",
+        "opts": [
+          "A. RTA I و II وحماض كيتوني.",
+          "B. إسهال.",
+          "C. قيء.",
+          "D. ألدوستيرون عالي."
+        ],
+        "ans": "A",
+        "why": "الورقة: جدول التشخيص — Acidosis مع Urine K/Urine Cr > 13: RTA I, II و DKA***. ومع أقل من 13: Diarrhea و Laxative***.",
+        "others": [
+          "B — دي مع أقل من 13.",
+          "C — دي في القلويات.",
+          "D — دي في القلويات مع أكثر من 13."
+        ]
+      },
+      {
+        "q": "في حالة قلويات مع صوديوم بول أكثر من 13؟",
+        "opts": [
+          "A. ألدوستيرون عالي.",
+          "B. قيء.",
+          "C. إسهال.",
+          "D. RTA."
+        ],
+        "ans": "A",
+        "why": "الورقة: Alkalosis مع >13: High Aldosterone. ومع <13: Vomiting و Laxative*.",
+        "others": [
+          "B — دي مع أقل من 13.",
+          "C — دي حماض.",
+          "D — دي حماض."
+        ]
+      },
+      {
+        "q": "السرعة القصوى لتصحيح البوتاسيوم وريدياً؟",
+        "opts": [
+          "A. لا تصلح أكثر من 20 mmol/hour، والأمبول 10 مكافئ يصلح حوالي 0.1.",
+          "B. 100 mmol/hour.",
+          "C. 40 mmol/hour في الوريد الطرفي.",
+          "D. بدون حد أقصى."
+        ],
+        "ans": "A",
+        "why": "الورقة: ما تصلحش اكتر من 20 mmol/hour، و KCl Ampules 10 meq/L in peripheral Veins or 20 meq/L in Central Veins، وكل أمبول 10 مللي مكافئ يصلح 0.1.",
+        "others": [
+          "B — خطر.",
+          "C — أعلى من الحد.",
+          "D — خطر."
+        ]
+      }
+    ],
+    "cards": [
+      {
+        "q": "تعريف زيادة ونقص البوتاسيوم؟",
+        "a": "زيادة: أكثر من 5.5 مكافئ/لتر. نقص: أقل من 3.5 مللي مول/لتر."
+      },
+      {
+        "q": "أسباب زيادة البوتاسيوم؟",
+        "a": "خطأ في العينة (خطأ معملي، رباط ضاغط طويل، تكسر الدم)، وإعادة توزيع (حماض، نقص إنسولين/DKA، ديجيتاليس وحاصرات بيتا وسكسينيل كولين، إجهاد كالحروق والصدمة)."
+      },
+      {
+        "q": "علاج زيادة البوتاسيوم؟",
+        "a": "Calcium gluconate أمبول + 100 سم محلول ملح كل 8 ساعات، و10 وحدات إنسولين + 25 جرام جلوكوز خلال 30 دقيقة، وجلسات Farcolin، و Calcium resonium 15 جم كل 8 ساعات، وغسيل كلوي إذا لزم."
+      },
+      {
+        "q": "علامات نقص البوتاسيوم؟",
+        "a": "عضلات: ضعف وتقلصات وشلل معوي وتكسر عضلي. قلب: رجفان أذيني ورجفان بطيني و Torsade de point، والخطورة تزيد مع أدوية تطوّل QT أو ACS أو نقص الماغنسيوم أو سمية الديجيتال."
+      },
+      {
+        "q": "أسباب نقص البوتاسيوم؟",
+        "a": "قلة مدخول (مجاعة، فقدان شهية)، فقد هضمي (شفط معدي، إسهال، ملينات، فغرة)، إعادة توزيع (قلويات، إنسولين، أدرينالين)، وفقد كلوي (مدرات، RTA، كثرة بول، كورتيكوستيرويدات معدنية)."
+      },
+      {
+        "q": "أنواع زيادة الكورتيكوستيرويدات المعدنية؟",
+        "a": "أولي: ورم أو CAH (ألدوستيرون عالي ورينين منخفض). ثانوي: مرض وعائي كلوي (الاثنان عاليان). كاذب: كوشينج (الاثنان طبيعي أو منخفض)."
+      },
+      {
+        "q": "جدول تشخيص نقص البوتاسيوم؟",
+        "a": "حماض + بول أقل من 13: إسهال وملينات. حماض + أكثر من 13: RTA I و II و DKA. قلويات + أقل من 13: قيء وملينات. قلويات + أكثر من 13: ألدوستيرون عالي."
+      },
+      {
+        "q": "هدف البوتاسيوم في المريض عالي الخطورة؟",
+        "a": "أكثر من 4 مكافئ/لتر في ACS ونقص تروية القلب واضطرابات النظم النشطة."
+      },
+      {
+        "q": "قواعد الإعطاء الوريدي للبوتاسيوم؟",
+        "a": "KCl 10 مكافئ/لتر في الوريد الطرفي أو 20 في المركزي، وكل أمبول 10 مكافئ يصلح 0.1، و5 أمبولات + 500 سم Ringer بمعدل 100 سم/ساعة مع تحليل بعد الانتهاء، والحد الأقصى 20 mmol/hour."
+      },
+      {
+        "q": "متى تكفي أقراص أو شراب البوتاسيوم؟",
+        "a": "طول ما المريض يقدر يبلع ومفيش مشاكل في ضربات القلب أو خطورة عليه، ملعقة كبيرة كل 6 ساعات بعد الأكل."
+      }
+    ],
+    "pdf": "pdfs/icuunit-ch19.pdf"
   }
 ]
 },
